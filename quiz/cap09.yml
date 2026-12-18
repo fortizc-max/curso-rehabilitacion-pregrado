@@ -1,0 +1,122 @@
+# Preguntas de práctica del capítulo 9 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 9
+titulo: Prescripción de ejercicio y recuperación funcional
+preguntas:
+
+  - id: c09-q01
+    tipo: unica
+    enunciado: >
+      Un hombre de 40 años tiene una frecuencia cardíaca de reposo de 70 lpm.
+      Con la FCmáx estimada por Tanaka (180 lpm), ¿cuál es su frecuencia
+      objetivo al 50 % de la reserva según Karvonen?
+    opciones:
+      - texto: 125 lpm
+        correcta: true
+      - texto: 90 lpm
+        explicacion: Es el 50 % de la FCmáx; Karvonen trabaja sobre la reserva y suma la FC de reposo.
+      - texto: 55 lpm
+        explicacion: Es solo el 50 % de la reserva (110 lpm), sin sumar la FC de reposo.
+      - texto: 145 lpm
+        explicacion: No resulta de la fórmula; corresponde a una intensidad mayor.
+    explicacion: >
+      FC objetivo = FC reposo + % intensidad × (FCmáx − FC reposo) = 70 + 0,5 ×
+      (180 − 70) = 125 lpm. Karvonen incorpora la FC de reposo e individualiza
+      el objetivo.
+    fuente: "Cap. 9, «Capacidad aeróbica e intensidad del entrenamiento»"
+
+  - id: c09-q02
+    tipo: vf
+    enunciado: >
+      En un paciente que toma betabloqueadores, la frecuencia cardíaca objetivo
+      calculada con Karvonen es una guía fiable de la intensidad.
+    respuesta: falso
+    explicacion: >
+      Con betabloqueadores la FCmáx cae 20–30 % y las fórmulas pierden
+      validez. Se prescribe por esfuerzo percibido con la escala de Borg
+      modificada (4–6 moderada, 7–8 vigorosa) o con el *talk test*.
+    fuente: "Cap. 9, «Dónde fallan las fórmulas, y qué hacer entonces»"
+
+  - id: c09-q03
+    tipo: unica
+    enunciado: >
+      Una paciente camina 20 minutos, 3 días por semana, sin molestias. ¿Cómo
+      se progresa su programa aeróbico?
+    opciones:
+      - texto: Aumentando cerca del 10 % una sola variable por semana
+        correcta: true
+      - texto: Duplicando el tiempo y subiendo la intensidad la misma semana
+        explicacion: Se modifica una sola variable a la vez, nunca dos al tiempo.
+      - texto: Pasando de inmediato a 150 minutos semanales
+        explicacion: Saltar a la dosis recomendada en un paciente que está empezando favorece el abandono.
+      - texto: Manteniendo la misma dosis indefinidamente
+        explicacion: Una prescripción sin plan de progresión termina por estancarse.
+    explicacion: >
+      Se aumenta cerca del 10 % por semana una sola de las variables
+      (frecuencia, duración o intensidad). En el aeróbico, primero el tiempo y
+      después la intensidad.
+    fuente: "Cap. 9, «Progresión»"
+
+  - id: c09-q04
+    tipo: unica
+    enunciado: >
+      Una paciente con fatiga y dolor difuso de un año, con estudios que
+      descartaron razonablemente una causa estructural, pregunta qué tiene.
+      ¿Cuál es la conducta que propone el capítulo?
+    opciones:
+      - texto: Afirmar el diagnóstico de forma positiva y explicar el mecanismo
+        correcta: true
+      - texto: Decirle que no se le encontró nada
+        explicacion: Esa frase deja a la paciente en la incertidumbre y empuja a más estudios.
+      - texto: Solicitar nuevos estudios hasta encontrar la causa
+        explicacion: La búsqueda persistente de una causa biomédica es uno de los sostenedores del cuadro.
+      - texto: Explicarle que el síntoma es psicológico
+        explicacion: Afirmar evita el matiz peyorativo de «psicológico» o «no orgánico».
+    explicacion: >
+      Se afirma que los síntomas son reales y comunes, que existe una
+      explicación y que la mayoría mejora; se explica el mecanismo (un sistema
+      de alarma que se quedó encendido) y se reintroduce la actividad de forma
+      gradual.
+    fuente: "Cap. 9, «Cómo conducir la consulta»"
+
+  - id: c09-q05
+    tipo: unica
+    enunciado: >
+      Un hombre de 78 años se ha caído dos veces en los últimos 12 meses, sin
+      lesión. ¿En qué nivel de riesgo de caídas se ubica?
+    opciones:
+      - texto: Alto
+        correcta: true
+      - texto: Bajo
+        explicacion: El riesgo bajo admite como máximo una caída no grave sin alteración de la marcha.
+      - texto: Intermedio
+        explicacion: El intermedio es una caída no grave con problemas de marcha o equilibrio.
+      - texto: No se puede estratificar sin densitometría
+        explicacion: La estratificación es clínica; la densitometría evalúa el riesgo de fractura.
+    explicacion: >
+      Dos o más caídas en 12 meses, una caída con lesión, la fragilidad, la
+      incapacidad de levantarse solo en una hora o la sospecha de síncope
+      definen el riesgo alto: valoración multifactorial e intervención
+      multidominio.
+    fuente: "Cap. 9, «Lo esencial en la consulta del médico general» (caídas)"
+
+  - id: c09-q06
+    tipo: unica
+    enunciado: >
+      Una mujer sedentaria con diabetes tipo 2, sin síntomas cardiovasculares,
+      quiere empezar a caminar. Según el tamizaje preparticipación, ¿qué
+      corresponde?
+    opciones:
+      - texto: Aval médico antes de iniciar ejercicio de cualquier intensidad
+        correcta: true
+      - texto: Iniciar sin aval a intensidad ligera a moderada
+        explicacion: Eso aplica a quien no tiene enfermedad ni síntomas.
+      - texto: Prueba de esfuerzo obligatoria antes de cualquier actividad
+        explicacion: El ACSM ya no considera obligatoria la prueba de esfuerzo en asintomáticos.
+      - texto: Iniciar directamente a intensidad vigorosa
+        explicacion: En una persona sedentaria con enfermedad conocida se requiere aval antes de iniciar.
+    explicacion: >
+      En quien no hace ejercicio regular y tiene enfermedad conocida
+      (cardiovascular, metabólica o renal) sin síntomas, el aval médico se
+      obtiene antes de iniciar ejercicio de cualquier intensidad.
+    fuente: "Cap. 9, «Tamizaje preparticipación»"

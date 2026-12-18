@@ -1,0 +1,116 @@
+# Preguntas de práctica del capítulo 2 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 2
+titulo: Actividades, participación y factores contextuales
+preguntas:
+
+  - id: c02-q01
+    tipo: unica
+    enunciado: >
+      La hija de un paciente con secuela de ataque cerebrovascular cuenta que
+      su padre ya no sale solo a la tienda de la esquina. ¿Qué tipo de dato es?
+    opciones:
+      - texto: Un dato de desempeño
+        correcta: true
+      - texto: Un dato de capacidad
+        explicacion: La capacidad es lo que el paciente puede hacer en un entorno estandarizado, medido con pruebas que el clínico aplica.
+      - texto: Una deficiencia de función corporal
+        explicacion: Las funciones corporales son, por ejemplo, la fuerza o el tono; salir a la tienda es una actividad.
+      - texto: Un factor personal
+        explicacion: Los factores personales son edad, escolaridad u ocupación previa, no lo que la persona hace.
+    explicacion: >
+      El desempeño es lo que el paciente realmente hace en su vida cotidiana,
+      con sus barreras y facilitadores reales. Se recoge con cuestionarios y con
+      el reporte del paciente o del cuidador.
+    fuente: "Cap. 2, «Marco CIF y los dos cualificadores»"
+
+  - id: c02-q02
+    tipo: unica
+    enunciado: >
+      En el WG-SS, una persona responde «alguna dificultad» en ver, oír y
+      caminar, y «ninguna dificultad» en los otros tres dominios. ¿Cumple el
+      umbral estándar de discapacidad?
+    opciones:
+      - texto: "No: ningún dominio llega al umbral"
+        correcta: true
+      - texto: Sí, porque tiene dificultad en tres dominios
+        explicacion: El umbral no depende del número de dominios con «alguna dificultad».
+      - texto: Sí, porque basta «alguna dificultad» en un dominio
+        explicacion: «Alguna dificultad» queda por debajo del umbral.
+      - texto: No se puede saber sin calcular el puntaje de 0 a 100
+        explicacion: El WG-SS da un resultado categórico (sí/no); el puntaje de 0 a 100 es del WHODAS 2.0-12.
+    explicacion: >
+      El umbral estándar del WG-SS es «mucha dificultad» o «le resulta
+      imposible» en al menos uno de los seis dominios.
+    fuente: "Cap. 2, «Cuestionario poblacional: Washington Group Short Set (WG-SS)»"
+
+  - id: c02-q03
+    tipo: vf
+    enunciado: >
+      Un índice de Barthel de 100 descarta que el paciente tenga discapacidad.
+    respuesta: falso
+    explicacion: >
+      El Barthel mide actividades básicas de la vida diaria, no participación.
+      Un paciente puede tener un Barthel de 100 y un WHODAS elevado sin
+      contradicción, porque cada escala mide un dominio distinto.
+    fuente: "Cap. 2, «Por qué cada escala mide algo distinto: los dominios de la CIF»"
+
+  - id: c02-q04
+    tipo: unica
+    enunciado: >
+      Una mujer de 78 años completa el TUG en 18 s. ¿Qué indica el resultado?
+    opciones:
+      - texto: Riesgo elevado de caída en comunidad
+        correcta: true
+      - texto: Indicación de silla de ruedas por alteración severa de la movilidad
+        explicacion: Ese corte es de más de 30 s.
+      - texto: Un resultado normal para la edad
+        explicacion: Por encima de 15 s el riesgo de caída es elevado.
+      - texto: Fragilidad establecida
+        explicacion: El libro gradúa la fragilidad con la velocidad de marcha (< 0,6 m/s, fragilidad establecida) y el SPPB, no con este corte del TUG.
+    explicacion: >
+      Un TUG mayor de 15 s identifica riesgo elevado de caída en comunidad y
+      obliga a una valoración multifactorial; mayor de 30 s sugiere alteración
+      severa de la movilidad y orienta a indicar silla de ruedas.
+    fuente: "Cap. 2, «Prueba cronometrada de levantarse y caminar (TUG)»"
+
+  - id: c02-q05
+    tipo: unica
+    enunciado: >
+      En el Mini-Cog, un paciente recuerda una de las tres palabras y dibuja un
+      reloj alterado. ¿Cuál es el puntaje y qué significa?
+    opciones:
+      - texto: 1/5, sospechoso de deterioro cognitivo
+        correcta: true
+      - texto: 3/5, normal
+        explicacion: El reloj alterado vale 0, no 2.
+      - texto: 1/5, suficiente para diagnosticar demencia sin más estudios
+        explicacion: El Mini-Cog tamiza; un resultado positivo abre una evaluación, no diagnostica demencia.
+      - texto: 2/5, normal
+        explicacion: El puntaje es 1, y un puntaje de 2/5 o menos ya es sospechoso.
+    explicacion: >
+      Se suma una palabra recordada (1) y el reloj alterado (0). Un puntaje de
+      2/5 o menos es sospechoso de deterioro cognitivo y obliga a evaluación
+      adicional.
+    fuente: "Cap. 2, «Mini-Cog»"
+
+  - id: c02-q06
+    tipo: unica
+    enunciado: >
+      Un paciente con secuela de ataque cerebrovascular tose al beber de corrido
+      90 mL de agua. ¿Qué conducta corresponde?
+    opciones:
+      - texto: Contraindicar la vía oral hasta confirmar con cinevideodeglución
+        correcta: true
+      - texto: Repetir la prueba con 180 mL
+        explicacion: La tos durante la prueba ya indica trastorno deglutorio probable.
+      - texto: Mantener la dieta y aplicar el EAT-10 en el control
+        explicacion: El EAT-10 tamiza; ante una prueba de las 3 onzas positiva no se mantiene la vía oral.
+      - texto: Registrar FOIS nivel 7
+        explicacion: El nivel 7 de la FOIS es vía oral completa sin restricciones.
+    explicacion: >
+      En la prueba de las 3 onzas, la tos o el cambio en el timbre de la voz
+      durante o inmediatamente después de beber indican trastorno deglutorio
+      probable y contraindican la vía oral hasta confirmar con
+      cinevideodeglución.
+    fuente: "Cap. 2, «Prueba clínica de las 3 onzas»"

@@ -1,0 +1,6 @@
+_site/
+.quarto/
+/libro
+.DS_Store
+**/*.quarto_ipynb
+ERRATAS-*.md

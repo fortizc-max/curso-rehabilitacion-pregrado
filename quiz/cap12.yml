@@ -1,0 +1,113 @@
+# Preguntas de práctica del capítulo 12 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 12
+titulo: Ayudas para la movilidad
+preguntas:
+
+  - id: c12-q01
+    tipo: unica
+    enunciado: >
+      Un paciente con coxartrosis derecha dolorosa necesita un bastón. ¿En qué
+      mano se usa y con qué pierna avanza?
+    opciones:
+      - texto: En la mano izquierda, avanzando a la vez que la pierna derecha
+        correcta: true
+      - texto: En la mano derecha, avanzando con la pierna derecha
+        explicacion: Del mismo lado se pierde el momento que sostiene la pelvis y descarga la cadera.
+      - texto: En la mano izquierda, avanzando con la pierna izquierda
+        explicacion: El bastón avanza a la vez que el miembro inferior afectado.
+      - texto: En la mano dominante, sea cual sea el lado afectado
+        explicacion: El lado lo decide el miembro afectado, no la dominancia.
+    explicacion: >
+      El bastón va en la mano contralateral y avanza con el miembro afectado:
+      crea un momento contrario al que debe generar el *gluteus medius* y
+      reproduce el patrón normal de la marcha.
+    fuente: "Cap. 12, «Lado de uso»"
+
+  - id: c12-q02
+    tipo: vf
+    enunciado: >
+      La almohadilla de la muleta axilar debe apoyarse firmemente en la axila
+      para descargar peso.
+    respuesta: falso
+    explicacion: >
+      La almohadilla queda 2–3 dedos por debajo de la axila; el peso se apoya
+      en la mano. Apoyarla en la axila comprime las estructuras
+      neurovasculares.
+    fuente: "Cap. 12, «Cómo medir la altura»"
+
+  - id: c12-q03
+    tipo: unica
+    enunciado: >
+      Una paciente con ataxia cerebelosa severa pide un bastón. ¿Qué se
+      prescribe?
+    opciones:
+      - texto: Caminador estándar
+        correcta: true
+      - texto: Bastón de cuatro patas
+        explicacion: La ataxia cerebelosa es una limitación del bastón de cuatro patas.
+      - texto: Bastón estándar
+        explicacion: Oscila con el temblor, aumenta el gasto y no agrega estabilidad.
+      - texto: Caminador de cuatro ruedas
+        explicacion: Se indica en ataxia leve; en la severa se prefiere el estándar.
+    explicacion: >
+      En la ataxia cerebelosa moderada o severa el bastón no resuelve; el
+      caminador estándar es la opción.
+    fuente: "Cap. 12, «Cuándo el bastón no es la respuesta»"
+
+  - id: c12-q04
+    tipo: unica
+    enunciado: >
+      Un hombre de 79 años camina 4 m a 0,5 m/s con caminador y no llega a la
+      tienda de la esquina sin descansar. ¿Qué conducta corresponde?
+    opciones:
+      - texto: Formular silla de ruedas para desplazamientos largos, conservando la marcha domiciliaria
+        correcta: true
+      - texto: Insistir solo en la marcha, porque la silla lo hará dependiente
+        explicacion: Por debajo de 0,6 m/s la silla devuelve autonomía.
+      - texto: Retirar el caminador y prescribir solo silla
+        explicacion: La silla complementa las ayudas de marcha; no las sustituye.
+      - texto: Esperar a que el TUG supere 30 s
+        explicacion: Basta cualquiera de los tres umbrales.
+    explicacion: >
+      Velocidad < 0,6 m/s, TUG > 30 s o distancia insuficiente para el día
+      justifican la silla, aunque sea de uso parcial.
+    fuente: "Cap. 12, «Cuándo formular una silla de ruedas»"
+
+  - id: c12-q05
+    tipo: unica
+    enunciado: >
+      Un paciente en silla de ruedas llega a control. ¿Cuál es el hallazgo más
+      frecuente y más grave al revisarla?
+    opciones:
+      - texto: Que no tenga cojín de redistribución de presiones
+        correcta: true
+      - texto: Que los frenos estén flojos
+        explicacion: Es un defecto, pero el libro señala el cojín como el más frecuente y grave.
+      - texto: Que el respaldo sea alto
+        explicacion: Puede ser adecuado si falla el control de tronco.
+      - texto: Que las llantas estén desgastadas
+        explicacion: Se revisa, pero no es el hallazgo que el libro destaca.
+    explicacion: >
+      Una silla sin cojín de redistribución de presiones es una úlcera en
+      curso.
+    fuente: "Cap. 12, «Cómo reconocer, en un minuto, una silla mal adaptada»"
+
+  - id: c12-q06
+    tipo: unica
+    enunciado: >
+      Un paciente con pie caído por lesión del peroneo común necesita una
+      órtesis. ¿Cuál es la indicada?
+    opciones:
+      - texto: OTP prefabricada de resorte posterior
+        correcta: true
+      - texto: ORTP con bloqueo de extensión
+        explicacion: Se indica en genu recurvatum por debilidad del *quadriceps femoris*.
+      - texto: Plantilla con soporte de arco
+        explicacion: Se indica en pie cavo o plano sintomático.
+      - texto: OTP hecha a la medida con control en varios planos
+        explicacion: El problema es simple; la prefabricada basta.
+    explicacion: >
+      Asistir solo la dorsiflexión es un problema simple: OTP prefabricada de
+      resorte posterior en polipropileno.
+    fuente: "Cap. 12, «Prefabricada o hecha a la medida»"

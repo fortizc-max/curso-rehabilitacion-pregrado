@@ -1,0 +1,121 @@
+# Preguntas de práctica del capítulo 8 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 8
+titulo: Rehabilitación de lesiones neurológicas
+preguntas:
+
+  - id: c08-q01
+    tipo: unica
+    enunciado: >
+      Un paciente con trauma raquimedular conserva la sensibilidad perianal,
+      pero no tiene ninguna función motora útil por debajo del nivel
+      neurológico. ¿Qué grado AIS tiene?
+    opciones:
+      - texto: B
+        correcta: true
+      - texto: A
+        explicacion: El grado A exige ausencia de función motora y sensitiva en S4–S5; aquí hay sensibilidad sacra.
+      - texto: C
+        explicacion: El grado C exige función motora preservada bajo el nivel, aunque la mayoría de los músculos clave tenga fuerza menor de 3.
+      - texto: D
+        explicacion: El grado D exige que la mayoría de los músculos clave caudales venza la gravedad.
+    explicacion: >
+      AIS B es la lesión incompleta sensitiva: sensibilidad sacra preservada
+      sin función motora útil bajo el nivel. La preservación sacra es lo que
+      separa el grado A del B.
+    fuente: "Cap. 8, «Determinación del nivel y clasificación ASIA»"
+
+  - id: c08-q02
+    tipo: vf
+    enunciado: >
+      Un examen ASIA A tomado en las primeras horas tras el trauma, con el
+      paciente aún en *shock* medular, permite dar a la familia un pronóstico
+      de marcha.
+    respuesta: falso
+    explicacion: >
+      El examen ASIA solo tiene valor pronóstico una vez superado el *shock*
+      medular, que se reconoce por la reaparición del reflejo
+      bulbocavernoso.
+    fuente: "Cap. 8, «El AIS no es solo una etiqueta: es el pronóstico»"
+
+  - id: c08-q03
+    tipo: unica
+    enunciado: >
+      Según el estudio de Copenhague, ¿qué proporción de los pacientes con ACV
+      alcanzó su mejor función en actividades básicas a las seis semanas?
+    opciones:
+      - texto: El 80 %
+        correcta: true
+      - texto: El 50 %
+        explicacion: La cifra del estudio a las seis semanas es mayor.
+      - texto: El 95 %
+        explicacion: El 95 % es la proporción que completó la recuperación funcional dentro de las 12,5 semanas.
+      - texto: El 30 %
+        explicacion: Es muy inferior a lo descrito; la mayor parte de la recuperación es temprana.
+    explicacion: >
+      El 80 % alcanzó su mejor función en actividades básicas a las 6 semanas
+      y el 95 % completó su recuperación funcional dentro de las 12,5 semanas.
+      El tiempo perdido en esa ventana no se recupera después.
+    fuente: "Cap. 8, «Recuperación motora: las fases de Brunnstrom y su temporalidad»"
+
+  - id: c08-q04
+    tipo: unica
+    enunciado: >
+      En el trauma craneoencefálico moderado-severo, ¿cuál se considera el
+      predictor pronóstico funcional más robusto?
+    opciones:
+      - texto: La duración de la amnesia postraumática
+        correcta: true
+      - texto: La presencia de déficit motor focal
+        explicacion: En el TCE las deficiencias motoras puras son menos frecuentes que las cognitivo-conductuales.
+      - texto: El puntaje del Barthel al egreso
+        explicacion: Muchos pacientes tienen Barthel alto y aun así no logran reincorporarse a estudio o trabajo.
+      - texto: El nivel de Rancho Los Amigos al ingreso
+        explicacion: La escala de Rancho describe la fase de recuperación y orienta las estrategias; no es el predictor más robusto.
+    explicacion: >
+      La duración de la amnesia postraumática, medida con instrumentos como el
+      GOAT, es el predictor más robusto. Una APT mayor de 4 semanas se asocia a
+      discapacidad significativa al año; mayor de 12 semanas, a dependencia.
+    fuente: "Cap. 8, «Trauma craneoencefálico», instrumentos funcionales"
+
+  - id: c08-q05
+    tipo: unica
+    enunciado: >
+      Un paciente con ELA ha perdido el 12 % de su peso y tiene disfagia para
+      líquidos. Su capacidad vital forzada es del 65 % del predicho. ¿Qué
+      conducta corresponde?
+    opciones:
+      - texto: Valorar la gastrostomía ahora, antes de que la CVF baje del 50 %
+        correcta: true
+      - texto: Esperar a que la CVF baje del 50 % para indicar la gastrostomía
+        explicacion: La gastrostomía se indica antes de ese umbral para minimizar el riesgo anestésico-respiratorio.
+      - texto: Iniciar ventilación invasiva con traqueostomía
+        explicacion: La ventilación invasiva es una decisión individualizada y anticipada; la pérdida de peso no la indica.
+      - texto: Indicar solo suplemento oral, porque la gastrostomía no cambia el pronóstico
+        explicacion: El libro indica la gastrostomía ante pérdida de peso mayor del 10 % o disfagia significativa.
+    explicacion: >
+      Ante pérdida de peso mayor del 10 % o disfagia significativa se indica
+      gastrostomía endoscópica percutánea antes de que la CVF descienda por
+      debajo del 50 %, para minimizar el riesgo anestésico-respiratorio.
+    fuente: "Cap. 8, «Esclerosis lateral amiotrófica», soporte nutricional"
+
+  - id: c08-q06
+    tipo: unica
+    enunciado: >
+      Un paciente con lesión medular crónica y espasticidad estable consulta
+      porque en los últimos días la espasticidad empeoró de forma brusca. ¿Qué
+      se hace primero?
+    opciones:
+      - texto: Buscar un estímulo nociceptivo desencadenante
+        correcta: true
+      - texto: Aumentar la dosis de baclofén
+        explicacion: Escalar fármacos sin buscar la causa deja sin tratar el desencadenante.
+      - texto: Remitir para toxina botulínica
+        explicacion: La toxina es parte del arsenal del fisiatra, pero el primer paso es descartar el estímulo que agrava el tono.
+      - texto: Suspender el programa de estiramientos
+        explicacion: El estiramiento y el posicionamiento son la base del manejo escalonado.
+    explicacion: >
+      Una espasticidad que empeora bruscamente obliga a buscar un estímulo
+      nociceptivo (infección urinaria, fecaloma, úlcera, uña encarnada, vejiga
+      llena) antes de escalar fármacos.
+    fuente: "Cap. 8, «Complicaciones específicas», espasticidad"

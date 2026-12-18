@@ -1,0 +1,20 @@
+/*-- scss:defaults --*/
+// Colores del libro
+$jamared: #C8102E;
+$azulacad: #003366;
+$verdeun: #4C5520;
+
+$primary: $azulacad;
+$link-color: $azulacad;
+$font-family-sans-serif: "Fira Sans", "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-size-root: 18px;
+$line-height-base: 1.6;
+$headings-color: $azulacad;
+$navbar-bg: $azulacad;
+$sidebar-fg: #222;
+$toc-color: $azulacad;
+
+/*-- scss:rules --*/
+h1.title { color: $jamared; font-weight: 700; }
+h2 { border-bottom: 2px solid rgba($jamared, .25); padding-bottom: .2rem; }
+.sidebar-title { color: $azulacad; font-weight: 700; }

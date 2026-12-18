@@ -1,0 +1,78 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "capitulos/*.qmd"
+  resources:
+    - figuras/
+    - assets/curso.js
+
+lang: es
+
+shortcodes:
+  - filtros/quiz.lua
+
+website:
+  title: "Curso de Rehabilitación para el Médico General"
+  description: "Curso interactivo basado en el Manual de Rehabilitación para el Médico General · Universidad Nacional de Colombia"
+  search: true
+  page-navigation: true
+  reader-mode: false
+  sidebar:
+    style: docked
+    collapse-level: 2
+    contents:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Mi progreso"
+        href: progreso.qmd
+      - section: "Rotación de adulto · 7.º semestre"
+        contents:
+          - capitulos/cap01-funciones-estructuras.qmd
+          - capitulos/cap01-evaluacion.qmd
+          - capitulos/cap02-actividades.qmd
+          - capitulos/cap02-evaluacion.qmd
+          - capitulos/cap03-epidemiologia.qmd
+          - capitulos/cap03-evaluacion.qmd
+          - capitulos/cap04-dolor.qmd
+          - capitulos/cap04-evaluacion.qmd
+          - capitulos/cap05-lumbalgia.qmd
+          - capitulos/cap05-evaluacion.qmd
+          - capitulos/cap06-problemas-frecuentes.qmd
+          - capitulos/cap06-evaluacion.qmd
+          - capitulos/cap07-electrodiagnostico.qmd
+          - capitulos/cap07-evaluacion.qmd
+          - capitulos/cap08-lesiones-neurologicas.qmd
+          - capitulos/cap08-evaluacion.qmd
+          - capitulos/cap09-ejercicio.qmd
+          - capitulos/cap09-evaluacion.qmd
+          - capitulos/cap10-adulto-mayor.qmd
+          - capitulos/cap10-evaluacion.qmd
+          - capitulos/cap11-desacondicionamiento.qmd
+          - capitulos/cap11-evaluacion.qmd
+          - capitulos/cap12-ayudas-movilidad.qmd
+          - capitulos/cap12-evaluacion.qmd
+      - section: "Rotación pediátrica · 8.º semestre"
+        contents:
+          - capitulos/cap13-habilitacion-infantil-1.qmd
+          - capitulos/cap13-evaluacion.qmd
+          - capitulos/cap14-habilitacion-infantil-2.qmd
+          - capitulos/cap14-evaluacion.qmd
+  page-footer:
+    left: "Basado en el *Manual de Rehabilitación para el Médico General* (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)"
+    right: "Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/estilo.scss]
+    css: assets/curso.css
+    toc: true
+    toc-title: "En esta página"
+    number-sections: false
+    lightbox: true
+    include-in-header:
+      - assets/config.html
+    include-after-body:
+      - assets/curso-js.html

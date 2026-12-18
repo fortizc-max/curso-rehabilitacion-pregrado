@@ -1,0 +1,620 @@
+# Banco de evaluación del capítulo 7 · Electrodiagnóstico aplicado
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 8.
+capitulo: 7
+titulo: Electrodiagnóstico aplicado
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Neuroconducción ─────────────────────────────────────────────
+
+  - id: c07-b01
+    tipo: unica
+    enunciado: >
+      ¿Qué parámetro de la neuroconducción es un marcador indirecto del número
+      de axones funcionantes?
+    opciones:
+      - texto: "La amplitud del potencial"
+        correcta: true
+      - texto: "La latencia distal"
+        explicacion: "La latencia se prolonga cuando la mielina está alterada en el segmento."
+      - texto: "La velocidad de conducción"
+        explicacion: "La velocidad disminuye en la desmielinización."
+      - texto: "La duración del estímulo"
+        explicacion: "No es un parámetro de la respuesta."
+    explicacion: >
+      La amplitud cae con la pérdida axonal, pero también con la dispersión
+      temporal, el bloqueo de conducción, la posición de los electrodos y la
+      temperatura.
+    fuente: "Cap. 7, «Neuroconducción nerviosa»"
+
+  - id: c07-b02
+    tipo: unica
+    enunciado: >
+      ¿Qué otra situación, además de la pérdida axonal, reduce la amplitud del
+      CMAP?
+    opciones:
+      - texto: "El bloqueo de conducción o la dispersión temporal"
+        correcta: true
+      - texto: "La temperatura alta de la extremidad"
+        explicacion: "Es la temperatura baja la que altera latencias y velocidades."
+      - texto: "La prolongación aislada de la latencia distal"
+        explicacion: "La latencia prolongada refleja alteración de la mielina, no reducción de amplitud."
+      - texto: "La edad joven del paciente"
+        explicacion: "No es un factor que describa el capítulo."
+    explicacion: >
+      Un bloqueo de conducción o una dispersión temporal reducen la amplitud
+      sin pérdida axonal primaria; por eso el informe habla de un patrón
+      predominantemente axonal, desmielinizante o mixto.
+    fuente: "Cap. 7, «Neuroconducción nerviosa»"
+
+  - id: c07-b03
+    tipo: unica
+    enunciado: >
+      Una extremidad fría durante la neuroconducción puede simular:
+    opciones:
+      - texto: "Desmielinización"
+        correcta: true
+      - texto: "Pérdida axonal"
+        explicacion: "El frío prolonga latencias y disminuye velocidades, que son los parámetros de la mielina."
+      - texto: "Miopatía"
+        explicacion: "El patrón miopático se define en la aguja."
+      - texto: "Radiculopatía"
+        explicacion: "La radiculopatía se define por la aguja con SNAP normales."
+    explicacion: >
+      Las temperaturas bajas prolongan latencias y disminuyen velocidades,
+      simulando desmielinización; un laboratorio serio calienta la extremidad.
+    fuente: "Cap. 7, «Variabilidad técnica y contexto»"
+
+  - id: c07-b04
+    tipo: unica
+    enunciado: >
+      En una lesión del nervio, ¿qué se recupera en semanas una vez
+      remielinizado el segmento?
+    opciones:
+      - texto: "El bloqueo por desmielinización focal"
+        correcta: true
+      - texto: "Toda lesión axonal, sin excepción"
+        explicacion: "La recuperación axonal depende de cuántos axones se perdieron, de la continuidad, la distancia y el tiempo."
+      - texto: "La neurotmesis"
+        explicacion: "La sección completa requiere reparación quirúrgica."
+      - texto: "El neuroma en continuidad"
+        explicacion: "Sin cirugía, la recuperación útil es improbable."
+    explicacion: >
+      Lo que se recupera rápido es el bloqueo por desmielinización focal. La
+      lesión axonal no es sinónimo de irreversible, pero su recuperación es más
+      lenta y variable.
+    fuente: "Cap. 7, «Neuroconducción nerviosa»"
+
+  # ── Respuestas tardías ──────────────────────────────────────────
+
+  - id: c07-b05
+    tipo: unica
+    enunciado: >
+      ¿Por qué la onda F es poco sensible en la radiculopatía?
+    opciones:
+      - texto: "Porque cada músculo recibe varias raíces y una sola se diluye"
+        correcta: true
+      - texto: "Porque solo explora el segmento distal del nervio"
+        explicacion: "Recorre todo el trayecto motor, ida y vuelta."
+      - texto: "Porque es un reflejo que depende de las fibras Ia y de la sinapsis medular"
+        explicacion: "La onda F no es un reflejo; el que depende de las fibras Ia es el reflejo H."
+      - texto: "Porque no se altera en la desmielinización"
+        explicacion: "Su rendimiento está justamente en las polineuropatías desmielinizantes."
+    explicacion: >
+      Como la onda F recorre el nervio entero y cada músculo recibe varias
+      raíces, la lesión de una sola raíz se diluye en el promedio.
+    fuente: "Cap. 7, «Las respuestas tardías: onda F y reflejo H»"
+
+  - id: c07-b06
+    tipo: unica
+    enunciado: >
+      Un paciente de 60 años con lumbalgia irradiada actual tiene el reflejo H
+      ausente de un lado. Hace quince años tuvo una ciática del mismo lado.
+      ¿Qué limitación del reflejo H aplica?
+    opciones:
+      - texto: "No fecha la lesión"
+        correcta: true
+      - texto: "No explora la raíz S1"
+        explicacion: "Explora el arco S1 completo."
+      - texto: "Solo se altera en la polineuropatía"
+        explicacion: "También se altera en la radiculopatía S1 y en la neuropatía del ciático."
+      - texto: "Se interpreta por su valor absoluto"
+        explicacion: "Se interpreta por la diferencia entre los dos lados."
+    explicacion: >
+      Una vez que se pierde, el reflejo H puede no regresar nunca: un reflejo
+      ausente puede corresponder a una radiculopatía antigua y no al episodio
+      actual.
+    fuente: "Cap. 7, «Las respuestas tardías: onda F y reflejo H»"
+
+  - id: c07-b07
+    tipo: unica
+    enunciado: >
+      ¿Qué estudio se pide en la parálisis facial para localizar la lesión en el
+      arco trigémino-facial o en el tronco?
+    opciones:
+      - texto: "El reflejo de parpadeo (*blink reflex*)"
+        correcta: true
+      - texto: "La onda F del nervio mediano"
+        explicacion: "Explora el trayecto motor del mediano."
+      - texto: "El reflejo H"
+        explicacion: "Explora el arco S1."
+      - texto: "La estimulación repetitiva"
+        explicacion: "Evalúa la unión neuromuscular."
+    explicacion: >
+      Se estimula el supraorbitario y se registra en ambos *orbicularis oculi*:
+      R1 ipsilateral (pontina) y R2 bilateral (bulbar). El patrón localiza la
+      lesión.
+    fuente: "Cap. 7, «Reflejo de parpadeo»"
+
+  # ── Electromiografía con aguja ──────────────────────────────────
+
+  - id: c07-b08
+    tipo: unica
+    enunciado: >
+      En la electromiografía de un músculo se observan unidades motoras grandes
+      y polifásicas con reclutamiento reducido. ¿Qué indica?
+    opciones:
+      - texto: "Proceso neurogénico crónico"
+        correcta: true
+      - texto: "Miopatía"
+        explicacion: "La miopatía da unidades pequeñas, de duración corta, con reclutamiento precoz."
+      - texto: "Músculo normal"
+        explicacion: "El reclutamiento reducido no es normal."
+      - texto: "Trastorno de la unión neuromuscular"
+        explicacion: "La unión neuromuscular se evalúa con la estimulación repetitiva."
+    explicacion: >
+      Las unidades grandes y polifásicas indican reinervación crónica de origen
+      neurogénico; el reclutamiento reducido, con pocas unidades a alta
+      frecuencia, es propio de los trastornos neurogénicos.
+    fuente: "Cap. 7, «Electromiografía con aguja»"
+
+  - id: c07-b09
+    tipo: unica
+    enunciado: >
+      Una mujer con debilidad proximal y lesiones cutáneas tiene potenciales de
+      fibrilación en la aguja. ¿Cómo se interpretan en este contexto?
+    opciones:
+      - texto: "Necrosis de fibras en una miopatía inflamatoria"
+        correcta: true
+      - texto: "Siempre indican denervación neurógena, sea cual sea el contexto"
+        explicacion: "En las miopatías inflamatorias reflejan necrosis, no denervación neurógena."
+      - texto: "Descartan una dermatomiositis"
+        explicacion: "La dermatomiositis es justamente un ejemplo de miopatía con potenciales de fibrilación."
+      - texto: "Indican un artefacto técnico"
+        explicacion: "Son un hallazgo real; el contexto y el resto del estudio los interpretan."
+    explicacion: >
+      Los potenciales de fibrilación aparecen también en las miopatías
+      inflamatorias (dermatomiositis, polimiositis); el contexto clínico y el
+      patrón del resto del estudio diferencian ambas situaciones.
+    fuente: "Cap. 7, «Electromiografía con aguja»"
+
+  - id: c07-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué significa una actividad de inserción reducida o ausente?
+    opciones:
+      - texto: "Sustitución del músculo por fibrosis o grasa"
+        correcta: true
+      - texto: "Denervación reciente con inestabilidad de la membrana"
+        explicacion: "La denervación reciente prolonga la actividad de inserción."
+      - texto: "Músculo sano en reposo"
+        explicacion: "El músculo sano tiene una actividad de inserción breve, no ausente."
+      - texto: "Reinervación crónica"
+        explicacion: "La reinervación se lee en la morfología de la unidad motora."
+    explicacion: >
+      La actividad de inserción se prolonga con la membrana inestable y se
+      reduce o desaparece cuando el músculo ha sido sustituido por fibrosis o
+      grasa.
+    fuente: "Cap. 7, «Electromiografía con aguja»"
+
+  # ── Ultrasonido ─────────────────────────────────────────────────
+
+  - id: c07-b11
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el único dato del ultrasonido que separa de forma consistente el
+      nervio sano del enfermo?
+    opciones:
+      - texto: "El área de sección transversal"
+        correcta: true
+      - texto: "La ecogenicidad"
+        explicacion: "Es un dato que aporta la imagen, pero no separa de forma consistente."
+      - texto: "El flujo en Doppler"
+        explicacion: "Tampoco es el dato consistente."
+      - texto: "La movilidad del nervio"
+        explicacion: "No es el dato que el capítulo destaca."
+    explicacion: >
+      El área de sección transversal, trazada por dentro del epineuro, aumenta
+      por edema, desmielinización con remielinización y fibrosis: indica que
+      algo le ocurre al nervio, no qué le ocurre.
+    fuente: "Cap. 7, «Ultrasonido neuromuscular como complemento»"
+
+  - id: c07-b12
+    tipo: unica
+    enunciado: >
+      Un paciente con clínica típica de túnel del carpo tiene neuroconducción
+      normal y un ultrasonido con mediano de área normal. ¿Qué se concluye?
+    opciones:
+      - texto: "No descarta el diagnóstico"
+        correcta: true
+      - texto: "Se descarta el túnel del carpo"
+        explicacion: "La sensibilidad del ultrasonido en esta situación puede bajar al 27 %."
+      - texto: "Se confirma un dolor nociplástico"
+        explicacion: "El resultado normal no confirma otro diagnóstico."
+      - texto: "El paciente debe operarse para aclararlo"
+        explicacion: "No es una conducta que derive del estudio."
+    explicacion: >
+      En el STC clínico con electrodiagnóstico negativo, un ultrasonido
+      positivo confirma (especificidad 93–100 %), pero uno negativo no descarta
+      (sensibilidad 27–73 %).
+    fuente: "Cap. 7, tabla «Rendimiento del ultrasonido neuromuscular»"
+
+  - id: c07-b13
+    tipo: unica
+    enunciado: >
+      Tras una herida en el antebrazo con pérdida de la función distal, ¿qué
+      aporta el ultrasonido antes que el electrodiagnóstico?
+    opciones:
+      - texto: "Si el nervio conserva continuidad"
+        correcta: true
+      - texto: "El grado de pérdida axonal definitiva"
+        explicacion: "El ultrasonido no dice cuánta función se perdió."
+      - texto: "La velocidad de conducción del segmento"
+        explicacion: "Es un dato de la neuroconducción."
+      - texto: "La presencia de potenciales de fibrilación"
+        explicacion: "Es un dato de la aguja y tarda semanas en aparecer."
+    explicacion: >
+      En la lesión traumática el ultrasonido separa la axonotmesis de la
+      neurotmesis y detecta neuromas antes que el electrodiagnóstico, que
+      necesita semanas para la degeneración walleriana.
+    fuente: "Cap. 7, «Ultrasonido neuromuscular como complemento»"
+
+  # ── Indicaciones y limitaciones ─────────────────────────────────
+
+  - id: c07-b14
+    tipo: unica
+    enunciado: >
+      ¿En cuál de estas situaciones está indicada la electromiografía?
+    opciones:
+      - texto: "Atrofia muscular sin antecedente compresivo"
+        correcta: true
+      - texto: "Fibromialgia"
+        explicacion: "El electrodiagnóstico no diagnostica esa entidad y añade confusión."
+      - texto: "Lumbalgia mecánica sin déficit neurológico"
+        explicacion: "La EMG no cambia la conducta."
+      - texto: "Tamizaje en un paciente asintomático"
+        explicacion: "Genera más incertidumbre que claridad."
+    explicacion: >
+      La atrofia sin antecedente compresivo obliga a localizar la lesión y a
+      descartar enfermedad de motoneurona.
+    fuente: "Cap. 7, tabla «¿Pedir o no pedir electromiografía?»"
+
+  - id: c07-b15
+    tipo: unica
+    enunciado: >
+      Antes de pensar en electrodiagnóstico en una polineuropatía distal
+      simétrica, ¿qué estudio inicial propone el capítulo?
+    opciones:
+      - texto: "Hemograma, perfil metabólico, glucemia, TSH, B12 y electroforesis"
+        correcta: true
+      - texto: "Biopsia de nervio sural y estudio genético de neuropatías hereditarias"
+        explicacion: "No forma parte del estudio inicial."
+      - texto: "Resonancia de columna lumbar"
+        explicacion: "No es el estudio inicial de la polineuropatía."
+      - texto: "Punción lumbar"
+        explicacion: "El líquido cefalorraquídeo no es tamizaje."
+    explicacion: >
+      El estudio inicial es de laboratorio; el electrodiagnóstico rinde si los
+      síntomas son preocupantes o si persisten con ese estudio normal.
+    fuente: "Cap. 7, «Indicaciones desde atención primaria»"
+
+  - id: c07-b16
+    tipo: unica
+    enunciado: >
+      Una mujer tiene dolor urente en los pies con tacto y propiocepción
+      preservados y un electrodiagnóstico completamente normal. ¿Qué se
+      sospecha?
+    opciones:
+      - texto: "Neuropatía de fibra pequeña"
+        correcta: true
+      - texto: "Polineuropatía desmielinizante"
+        explicacion: "Alteraría latencias y velocidades."
+      - texto: "Radiculopatía S1"
+        explicacion: "No explica dolor urente bilateral en los pies."
+      - texto: "Ausencia de neuropatía, porque el estudio es normal"
+        explicacion: "El estudio evalúa fibras gruesas; una neuropatía de fibra pequeña puede tenerlo normal."
+    explicacion: >
+      La biopsia de piel para densidad de fibras intraepidérmicas y las pruebas
+      autonómicas aportan la evidencia objetiva, integradas con la clínica.
+    fuente: "Cap. 7, «Falsos negativos comunes»"
+
+  - id: c07-b17
+    tipo: unica
+    enunciado: >
+      Un médico recibe un informe que no le cuadra con la clínica del paciente.
+      ¿Qué es más útil?
+    opciones:
+      - texto: "Discutirlo con el electromiografista"
+        correcta: true
+      - texto: "Repetir el estudio en otro laboratorio"
+        explicacion: "Repetir sin nueva pregunta es uno de los errores a evitar."
+      - texto: "Ignorar el informe y seguir la clínica"
+        explicacion: "El informe aporta evidencia a favor o en contra de la hipótesis."
+      - texto: "Tomar la conclusión como diagnóstico definitivo"
+        explicacion: "La conclusión es electrofisiológica, no clínica."
+    explicacion: >
+      El estudio depende del operador; ante la duda con un informe, discutirlo
+      con el electromiografista es más útil que repetirlo.
+    fuente: "Cap. 7, «Variabilidad técnica y contexto»"
+
+  # ── Túnel del carpo ─────────────────────────────────────────────
+
+  - id: c07-b18
+    tipo: unica
+    enunciado: >
+      Las pruebas estándar del mediano son normales, pero la comparativa
+      mediano-cubital en el cuarto dedo está alterada. ¿Qué grado de Padua es?
+    opciones:
+      - texto: "Mínimo"
+        correcta: true
+      - texto: "Negativo"
+        explicacion: "En el negativo también las comparativas son normales."
+      - texto: "Leve"
+        explicacion: "En el leve ya está alterada la conducción sensitiva dedo-muñeca."
+      - texto: "Moderado"
+        explicacion: "En el moderado la latencia motora distal es anormal."
+    explicacion: >
+      El grado mínimo es el caso en que las pruebas estándar son normales y
+      solo una comparativa detecta el atrapamiento.
+    fuente: "Cap. 7, tabla «Clasificación electrofisiológica del síndrome del túnel del carpo»"
+
+  - id: c07-b19
+    tipo: unica
+    enunciado: >
+      ¿Qué dato no incorpora la escala de Padua y debe valorarse aparte?
+    opciones:
+      - texto: "La pérdida axonal (amplitudes y denervación)"
+        correcta: true
+      - texto: "La latencia motora distal"
+        explicacion: "Es el criterio que separa el leve del moderado."
+      - texto: "La ausencia de respuesta sensitiva"
+        explicacion: "Define el grado severo."
+      - texto: "Las pruebas comparativas"
+        explicacion: "Definen el grado mínimo."
+    explicacion: >
+      La escala se construye sobre latencias y ausencia de respuestas, no sobre
+      amplitudes; la pérdida axonal pesa en la decisión quirúrgica tanto o más
+      que el grado.
+    fuente: "Cap. 7, «Cómo se construye el diagnóstico»"
+
+  - id: c07-b20
+    tipo: unica
+    enunciado: >
+      Un paciente con parestesias persistentes en el territorio del mediano tiene
+      una neuroconducción del mediano claramente normal. ¿Cuál es la conducta?
+    opciones:
+      - texto: "Ampliar el estudio"
+        correcta: true
+      - texto: "Descartar un problema neurológico"
+        explicacion: "Descartar un atrapamiento leve por una neuroconducción normal es uno de los errores a evitar."
+      - texto: "Operar de todos modos"
+        explicacion: "No hay base electrofisiológica para la cirugía."
+      - texto: "Dar de alta"
+        explicacion: "Los síntomas persisten y el estudio no se cierra ahí."
+    explicacion: >
+      Si la neuroconducción del mediano es claramente normal en un paciente con
+      parestesias persistentes, el estudio no se cierra ahí: se amplía.
+    fuente: "Cap. 7, «Qué diferenciales resuelve el estudio»"
+
+  # ── Radiculopatía ───────────────────────────────────────────────
+
+  - id: c07-b21
+    tipo: unica
+    enunciado: >
+      ¿Qué hallazgo de la aguja apoya una radiculopatía?
+    opciones:
+      - texto: "Denervación en músculos de una raíz y de nervios distintos"
+        correcta: true
+      - texto: "Denervación limitada a los músculos inervados por un solo nervio"
+        explicacion: "Esa distribución orienta a neuropatía focal."
+      - texto: "Unidades pequeñas con reclutamiento precoz"
+        explicacion: "Es el patrón miopático."
+      - texto: "Denervación simétrica distal en las cuatro extremidades"
+        explicacion: "Es el patrón de la polineuropatía axonal."
+    explicacion: >
+      Cuando la denervación en músculos de la misma raíz y distintos nervios
+      concuerda con la clínica, es evidencia fuerte de radiculopatía; el
+      diagnóstico lo sostiene la concordancia.
+    fuente: "Cap. 7, «Patrón electrodiagnóstico característico»"
+
+  - id: c07-b22
+    tipo: unica
+    enunciado: >
+      Un paciente tiene una hernia discal posterolateral L4–L5. ¿Qué raíz se
+      compromete con mayor frecuencia?
+    opciones:
+      - texto: "L5"
+        correcta: true
+      - texto: "L4"
+        explicacion: "La hernia posterolateral contacta la raíz que desciende, no la que sale por ese foramen."
+      - texto: "S1"
+        explicacion: "S1 se compromete típicamente con la hernia L5–S1."
+      - texto: "L3"
+        explicacion: "No corresponde a ese nivel."
+    explicacion: >
+      La hernia posterolateral contacta la raíz que desciende por el canal
+      vertebral, de modo que una hernia L4–L5 produce con mayor frecuencia
+      radiculopatía L5.
+    fuente: "Cap. 7, «Lo específico de la radiculopatía lumbosacra»"
+
+  - id: c07-b23
+    tipo: unica
+    enunciado: >
+      Un hombre de 70 años tiene torpeza de manos, marcha alterada e
+      hiperreflexia, con un electrodiagnóstico normal. ¿Qué se concluye?
+    opciones:
+      - texto: "Es esperable en la mielopatía pura; se pide resonancia"
+        correcta: true
+      - texto: "Se descarta la mielopatía"
+        explicacion: "En la mielopatía pura el daño está en los cordones medulares y el estudio es típicamente normal."
+      - texto: "Es una radiculopatía cervical que el estudio todavía no alcanza a mostrar"
+        explicacion: "La radiculopatía daría denervación en el miotomo; los signos son de neurona motora superior."
+      - texto: "Se repite el estudio en un mes"
+        explicacion: "Repetir no resuelve; el diagnóstico es clínico y de imagen."
+    explicacion: >
+      En la estenosis cervical con mielopatía pura la neuroconducción y la aguja
+      son típicamente normales; el diagnóstico es clínico y de resonancia.
+    fuente: "Cap. 7, «Lo específico de la radiculopatía cervical»"
+
+  # ── Polineuropatías ─────────────────────────────────────────────
+
+  - id: c07-b24
+    tipo: unica
+    enunciado: >
+      En la polineuropatía diabética, ¿cuál es la primera anomalía que documenta
+      la neuroconducción?
+    opciones:
+      - texto: "Amplitud sensitiva disminuida en los miembros inferiores"
+        correcta: true
+      - texto: "Velocidad de conducción motora disminuida en los miembros superiores"
+        explicacion: "Las anomalías aparecen primero en los nervios sensitivos distales de los miembros inferiores."
+      - texto: "Ausencia de ondas F"
+        explicacion: "Es un hallazgo temprano del Guillain-Barré, no de la polineuropatía diabética."
+      - texto: "Denervación en los paraespinales"
+        explicacion: "Apoya el origen radicular."
+    explicacion: >
+      La primera anomalía es la disminución de la amplitud de los potenciales
+      sensitivos distales de los miembros inferiores; lo demás aparece de forma
+      progresiva.
+    fuente: "Cap. 7, «Polineuropatía diabética como prototipo»"
+
+  - id: c07-b25
+    tipo: unica
+    enunciado: >
+      Después de un estudio completo, ¿qué proporción de las polineuropatías
+      queda sin causa identificada?
+    opciones:
+      - texto: "25 a 46 %"
+        correcta: true
+      - texto: "Menos del 5 %"
+        explicacion: "La proporción es mucho mayor y aumenta con la edad."
+      - texto: "1 a 7 %"
+        explicacion: "Es la prevalencia de la polineuropatía en la población general."
+      - texto: "Más del 80 %"
+        explicacion: "No es la cifra del capítulo."
+    explicacion: >
+      La polineuropatía queda como idiopática en el 25 a 46 % de los casos,
+      proporción que aumenta con la edad. No haber encontrado la causa no
+      significa haber estudiado mal.
+    fuente: "Cap. 7, «Polineuropatías»"
+
+  - id: c07-b26
+    tipo: unica
+    enunciado: >
+      Una mujer de 55 años tiene, desde hace tres meses, debilidad progresiva
+      proximal y distal de las cuatro extremidades, con arreflexia y
+      parestesias. ¿Qué se sospecha?
+    opciones:
+      - texto: "Polineuropatía desmielinizante inflamatoria crónica (CIDP)"
+        correcta: true
+      - texto: "Polineuropatía axonal distal simétrica común, de origen diabético"
+        explicacion: "La combinación proximal y distal con arreflexia es lo que separa la CIDP de la forma distal común."
+      - texto: "Miopatía inflamatoria"
+        explicacion: "La miopatía no da síntomas sensitivos ni arreflexia."
+      - texto: "Guillain-Barré"
+        explicacion: "El Guillain-Barré es agudo; aquí la evolución supera las ocho semanas."
+    explicacion: >
+      La CIDP se sospecha ante debilidad progresiva o recurrente, proximal y
+      distal, con arreflexia y síntomas sensitivos, de al menos ocho semanas. Es
+      tratable y basta la sospecha para remitir.
+    fuente: "Cap. 7, «Polineuropatía desmielinizante inflamatoria crónica (CIDP)»"
+
+  # ── Nervio periférico ───────────────────────────────────────────
+
+  - id: c07-b27
+    tipo: unica
+    enunciado: >
+      En la clasificación de Sunderland, ¿qué grado corresponde a un nervio en
+      continuidad en el que solo persiste el epineuro?
+    opciones:
+      - texto: "Grado IV, neuroma en continuidad"
+        correcta: true
+      - texto: "Grado II"
+        explicacion: "En el grado II se conservan endoneuro, perineuro y epineuro."
+      - texto: "Grado I"
+        explicacion: "Es la neurapraxia, con axón íntegro."
+      - texto: "Grado V"
+        explicacion: "Es la sección completa."
+    explicacion: >
+      En el grado IV el nervio queda en continuidad pero cicatrizado por dentro;
+      sin cirugía, la recuperación útil es improbable.
+    fuente: "Cap. 7, tabla «Equivalencia entre las clasificaciones de Seddon y de Sunderland»"
+
+  - id: c07-b28
+    tipo: unica
+    enunciado: >
+      Un paciente sufre una lesión cerrada del nervio radial sin indicación
+      quirúrgica inmediata. ¿Cuándo rinde más el electrodiagnóstico para
+      cuantificar la pérdida axonal?
+    opciones:
+      - texto: "Alrededor de las 3 a 4 semanas"
+        correcta: true
+      - texto: "En las primeras 24 horas"
+        explicacion: "La actividad espontánea tarda en aparecer, porque depende de la degeneración walleriana."
+      - texto: "Después de un año"
+        explicacion: "Ese plazo retrasa decisiones; el tiempo juega en contra de la placa motora."
+      - texto: "Nunca; solo sirve el ultrasonido"
+        explicacion: "El estudio localiza y cuantifica; el ultrasonido responde otra pregunta."
+    explicacion: >
+      El estudio rinde más a las 3 a 4 semanas para cuantificar la pérdida
+      axonal; antes ya puede localizar la lesión y demostrar un bloqueo de
+      conducción.
+    fuente: "Cap. 7, «Temporalidad del estudio»"
+
+  # ── Patrones y lectura del informe ──────────────────────────────
+
+  - id: c07-b29
+    tipo: unica
+    enunciado: >
+      Un paciente tiene atrofia del *interosseus primus*. El *abductor pollicis
+      brevis* está respetado, hay hipoestesia del quinto dedo y no hay dolor
+      cervicobraquial. ¿Qué se sospecha?
+    opciones:
+      - texto: "Neuropatía cubital en el codo"
+        correcta: true
+      - texto: "Radiculopatía C8"
+        explicacion: "En la radiculopatía C8 el déficit cruza territorios y el *abductor pollicis brevis* también se atrofia."
+      - texto: "Esclerosis lateral amiotrófica"
+        explicacion: "Se sospecharía con signos de neurona motora superior y fasciculaciones difusas, sin déficit sensitivo."
+      - texto: "Síndrome del túnel del carpo"
+        explicacion: "El túnel del carpo atrofia la eminencia tenar, no el *interosseus primus*."
+    explicacion: >
+      El discriminador es comparar músculos de la misma raíz inervados por
+      nervios distintos: el *abductor pollicis brevis* respetado orienta a
+      neuropatía cubital.
+    fuente: "Cap. 7, «Atrofia del primer interóseo dorsal: tres rutas»"
+
+  - id: c07-b30
+    tipo: unica
+    enunciado: >
+      En el algoritmo de cinco pasos para leer un informe, ¿cuál es el primero?
+    opciones:
+      - texto: "Releer la pregunta clínica del estudio"
+        correcta: true
+      - texto: "Revisar los valores de las tablas de neuroconducción"
+        explicacion: "La conclusión se busca antes que las tablas, y todo parte de la pregunta."
+      - texto: "Decidir qué cambia en la conducta"
+        explicacion: "Es el último paso."
+      - texto: "Graduar la severidad"
+        explicacion: "Es el cuarto paso."
+    explicacion: >
+      Sin la pregunta clínica el informe es indescifrable. Luego se verifica el
+      resumen clínico, se lee la conclusión, se gradúa la severidad y se decide
+      qué cambia.
+    fuente: "Cap. 7, «Algoritmo de lectura en cinco pasos»"

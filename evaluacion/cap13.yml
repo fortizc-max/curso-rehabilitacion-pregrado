@@ -1,0 +1,604 @@
+# Banco de evaluación del capítulo 13 · Habilitación infantil I
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 14.
+capitulo: 13
+titulo: "Habilitación infantil I: desarrollo, evaluación y tamizaje"
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Habilitación, plasticidad y CIF-NJ ─────────────────────────
+
+  - id: c13-b01
+    tipo: unica
+    enunciado: >
+      ¿Por qué en la mayoría de los cuadros del desarrollo se habla de
+      habilitación y no de rehabilitación?
+    opciones:
+      - texto: Porque se construye una función que el niño aún no ha adquirido
+        correcta: true
+      - texto: Porque en el niño no hay pérdida de funciones
+        explicacion: Hay situaciones de regresión (trauma craneoencefálico, enfermedades progresivas) en las que el niño sí pierde lo adquirido.
+      - texto: Porque la habilitación la hace solo la familia
+        explicacion: La familia es el eje del cuidado, pero el término alude a la función que se construye, no a quién la trabaja.
+      - texto: Porque el niño no tiene plasticidad cerebral suficiente
+        explicacion: Es al revés; la plasticidad del primer año es la ventaja del lactante.
+    explicacion: >
+      En el adulto se recupera una función que existió; en el niño, muchas
+      capacidades todavía no se han adquirido y se trata de construirlas. La
+      distinción no es absoluta: habilitar y rehabilitar conviven.
+    fuente: "Cap. 13, «Introducción: de la rehabilitación a la habilitación»"
+
+  - id: c13-b02
+    tipo: unica
+    enunciado: >
+      Un niño de 2 años que decía diez palabras y jugaba con sus hermanos dejó
+      de hablar y de buscar el contacto en los últimos tres meses. ¿Qué patrón
+      describe y qué implica?
+    opciones:
+      - texto: Regresión; es una bandera roja que obliga a estudiarlo
+        correcta: true
+      - texto: Retraso; basta con vigilar en el siguiente control
+        explicacion: "No llegó tarde a un hito: perdió hitos que ya tenía."
+      - texto: Disociación entre lenguaje y motricidad, sin urgencia
+        explicacion: La disociación es una diferencia de ritmo entre dominios, no la pérdida de lo adquirido.
+      - texto: Variación normal del desarrollo
+        explicacion: La pérdida de hitos ya adquiridos nunca es normal.
+    explicacion: >
+      La regresión es la adquisición de hitos y su posterior pérdida. Siempre
+      es bandera roja (sugiere una enfermedad neurodegenerativa o metabólica) y
+      obliga a estudiar al niño de inmediato.
+    fuente: "Cap. 13, «El neurodesarrollo normal»"
+
+  - id: c13-b03
+    tipo: unica
+    enunciado: >
+      En el marco CIF-NJ, ¿a qué plano corresponde «jugar con otros niños en
+      el recreo del colegio»?
+    opciones:
+      - texto: Participación
+        correcta: true
+      - texto: Funciones y estructuras
+        explicacion: Ese plano incluye tono, fuerza, reflejos, visión y audición.
+      - texto: Actividades
+        explicacion: Las actividades son tareas como rolar, sentarse, caminar, manipular o comunicar.
+      - texto: Factores personales
+        explicacion: Jugar e integrarse a la escuela es participación en la vida social.
+    explicacion: >
+      La CIF-NJ organiza al niño en funciones y estructuras, actividades y
+      participación (jugar, integrarse a la familia y a la escuela).
+    fuente: "Cap. 13, «El marco CIF en la infancia (CIF-NJ)»"
+
+  # ── Neurodesarrollo normal y patrones ─────────────────────────
+
+  - id: c13-b04
+    tipo: unica
+    enunciado: >
+      Una niña de 15 meses dice diez palabras con sentido, pero aún no logra
+      sentarse sola. ¿Qué patrón de alteración presenta?
+    opciones:
+      - texto: Disociación
+        correcta: true
+      - texto: Desviación
+        explicacion: La desviación es el desarrollo no secuencial de un dominio, como el gateo no recíproco.
+      - texto: Regresión
+        explicacion: No ha perdido hitos adquiridos.
+      - texto: Retraso global
+        explicacion: El retraso global compromete dos o más dominios; aquí el lenguaje es adecuado.
+    explicacion: >
+      La disociación es una diferencia importante entre el ritmo de dos
+      dominios, como un desarrollo motor muy por detrás del lenguaje.
+    fuente: "Cap. 13, «El neurodesarrollo normal»"
+
+  - id: c13-b05
+    tipo: unica
+    enunciado: >
+      ¿Cuál es un ejemplo de desviación del desarrollo?
+    opciones:
+      - texto: Un gateo no recíproco
+        correcta: true
+      - texto: Caminar a los 18 meses
+        explicacion: Es una variación en la velocidad, no un desarrollo no secuencial.
+      - texto: Perder palabras ya adquiridas
+        explicacion: Eso es regresión.
+      - texto: Hablar bien con un retraso motor marcado
+        explicacion: Eso es disociación.
+    explicacion: >
+      La desviación es el desarrollo no secuencial de un dominio: el gateo no
+      recíproco o la disfemia.
+    fuente: "Cap. 13, «El neurodesarrollo normal»"
+
+  - id: c13-b06
+    tipo: unica
+    enunciado: >
+      ¿Qué define el retraso global del neurodesarrollo?
+    opciones:
+      - texto: Un retraso de dos desviaciones estándar en dos o más dominios
+        correcta: true
+      - texto: Un retraso de una desviación estándar en el dominio motor
+        explicacion: Exige dos desviaciones estándar por debajo de la media y al menos dos dominios.
+      - texto: Un diagnóstico etiológico de causa genética
+        explicacion: Es una descripción funcional que obliga a buscar la causa, no un diagnóstico etiológico.
+      - texto: La pérdida de hitos en cualquier dominio
+        explicacion: Eso es regresión.
+    explicacion: >
+      Retraso significativo (dos desviaciones estándar por debajo de la media)
+      en dos o más dominios. Afecta al 1–3 % de los niños y obliga a buscar la
+      causa y a derivar.
+    fuente: "Cap. 13, «El neurodesarrollo normal»"
+
+  - id: c13-b07
+    tipo: unica
+    enunciado: >
+      ¿A qué edad aproximada aparece la pinza fina pulgar-índice?
+    opciones:
+      - texto: 10–12 meses
+        correcta: true
+      - texto: 2–3 meses
+        explicacion: A esa edad el niño lleva las manos a la línea media y tiene agarre cubital.
+      - texto: 5–6 meses
+        explicacion: A esa edad hay agarre voluntario y pinza radial.
+      - texto: 3–5 años
+        explicacion: A esa edad aparece la pinza trípode.
+    explicacion: >
+      La secuencia va del agarre cubital (2–3 m) a la pinza radial (5–6 m), la
+      radio-digital (8–9 m) y la pinza fina pulgar-índice (10–12 m).
+    fuente: "Cap. 13, tabla de hitos del neurodesarrollo"
+
+  - id: c13-b08
+    tipo: unica
+    enunciado: >
+      Las listas de hitos del CDC revisadas en 2022 ubican cada hito en la edad
+      a la que lo cumple…
+    opciones:
+      - texto: el 75 % o más de los niños
+        correcta: true
+      - texto: el 50 % de los niños (la mediana)
+        explicacion: Con la mediana, la mitad de los niños quedaría «normal» por debajo del hito y se favorecería esperar a ver.
+      - texto: el 25 % de los niños
+        explicacion: Un umbral tan bajo no permitiría usar el hito no alcanzado como señal de actuar.
+      - texto: el 100 % de los niños
+        explicacion: El umbral elegido es de 75 %, no la totalidad.
+    explicacion: >
+      Con el umbral del 75 %, no alcanzar un hito a su edad es señal de actuar,
+      no de esperar.
+    fuente: "Cap. 13, «El neurodesarrollo normal»"
+
+  - id: c13-b09
+    tipo: unica
+    enunciado: >
+      Un niño de 2 años tiene un retraso aislado del lenguaje expresivo, con
+      desarrollo motor normal. ¿Qué se descarta primero?
+    opciones:
+      - texto: Una hipoacusia
+        correcta: true
+      - texto: Una distrofia muscular
+        explicacion: El desarrollo motor es normal; el retraso aislado del lenguaje orienta primero al oído.
+      - texto: Un efecto del bilingüismo
+        explicacion: El bilingüismo no causa retraso.
+      - texto: Una displasia de cadera
+        explicacion: No guarda relación con el lenguaje.
+    explicacion: >
+      El lenguaje es el mejor predictor de la capacidad intelectual futura, y
+      un retraso aislado obliga a descartar antes que nada una hipoacusia: el
+      oído es la puerta de entrada del lenguaje.
+    fuente: "Cap. 13, «El desarrollo del lenguaje y su vigilancia»"
+
+  # ── Examen según la edad ───────────────────────────────────────
+
+  - id: c13-b10
+    tipo: unica
+    enunciado: >
+      En el control de un lactante, el perímetro cefálico dejó de crecer en los
+      últimos dos meses. ¿Cómo se interpreta?
+    opciones:
+      - texto: Como bandera roja
+        correcta: true
+      - texto: Como variación normal si la talla es adecuada
+        explicacion: La detención del crecimiento craneano es una bandera roja con independencia de la talla.
+      - texto: Como dato relevante solo si el perímetro aumenta
+        explicacion: Tanto la detención como la aceleración son banderas rojas.
+      - texto: Como hallazgo esperable en el segundo semestre
+        explicacion: No hay una detención fisiológica del perímetro cefálico en el primer año.
+    explicacion: >
+      Una detención o una aceleración del crecimiento craneano son banderas
+      rojas del examen general.
+    fuente: "Cap. 13, «Examen físico general»"
+
+  - id: c13-b11
+    tipo: unica
+    enunciado: >
+      ¿Hasta qué edad se considera fisiológico el estrabismo del lactante?
+    opciones:
+      - texto: Hasta los 6–8 meses
+        correcta: true
+      - texto: Hasta el mes de vida
+        explicacion: Al mes el niño fija, pero el estrabismo sigue siendo fisiológico varios meses más.
+      - texto: Hasta los 2 años
+        explicacion: Pasados los 6–8 meses ya no se considera fisiológico.
+      - texto: Hasta los 4 años, cuando la agudeza llega a 20/20
+        explicacion: Los 4 años son la edad de la agudeza 20/20, no el límite del estrabismo fisiológico.
+    explicacion: >
+      El estrabismo es fisiológico hasta los 6–8 meses.
+    fuente: "Cap. 13, tabla de visión y audición en el primer año"
+
+  - id: c13-b12
+    tipo: unica
+    enunciado: >
+      En la evolución fisiológica del tono muscular, ¿en qué periodo se
+      registra la hipotonía máxima?
+    opciones:
+      - texto: Entre los 14 y 24 meses
+        correcta: true
+      - texto: Al nacer
+        explicacion: Al nacer predomina el hipertono flexor.
+      - texto: Entre los 3 y 6 meses
+        explicacion: En ese periodo el hipertono flexor va en descenso.
+      - texto: Hacia los 2½ años
+        explicacion: Hacia los 2½ años se alcanza el eutono.
+    explicacion: >
+      El tono va del hipertono flexor neonatal a la hipotonía (6–8 m), con
+      hipotonía máxima entre los 14 y 24 meses y eutono hacia los 2½ años.
+    fuente: "Cap. 13, tabla de evolución fisiológica del tono"
+
+  - id: c13-b13
+    tipo: unica
+    enunciado: >
+      Un lactante de 9 meses de edad corregida mantiene la mano cerrada cada
+      vez que se le estimula el borde cubital de la palma. ¿Cómo se interpreta?
+    opciones:
+      - texto: Persistencia de la prensión palmar más allá de su edad de integración
+        correcta: true
+      - texto: Reflejo normal, que se integra hacia los 12 meses
+        explicacion: La prensión palmar se integra hacia los 6 meses; la que persiste hasta los 9–12 meses es la plantar.
+      - texto: Respuesta adaptativa que debe perdurar
+        explicacion: La prensión palmar es un reflejo primitivo, no una respuesta adaptativa.
+      - texto: Reacción positiva de soporte
+        explicacion: Esa reacción es el aumento del tono extensor de las piernas al suspender al niño.
+    explicacion: >
+      Cada reflejo primitivo tiene su edad de integración; su persistencia más
+      allá de ella es un signo de alarma. La prensión palmar va del nacimiento
+      a los 6 meses.
+    fuente: "Cap. 13, tabla de reflejos primitivos"
+
+  - id: c13-b14
+    tipo: unica
+    enunciado: >
+      Al explorar a un recién nacido hipotónico, el codo cruza la línea media
+      cuando se lleva el brazo hacia el hombro contrario. ¿Qué maniobra es?
+    opciones:
+      - texto: Signo de la bufanda
+        correcta: true
+      - texto: Tracción a sedente
+        explicacion: En la tracción a sedente se observa si la cabeza queda rezagada.
+      - texto: Suspensión ventral
+        explicacion: En la suspensión ventral el hipotónico adopta una «U» invertida.
+      - texto: Suspensión vertical
+        explicacion: En la suspensión vertical el hipotónico se escurre entre las manos.
+    explicacion: >
+      El signo de la bufanda es positivo cuando el codo cruza la línea media.
+      Todas estas maniobras se interpretan según la edad gestacional.
+    fuente: "Cap. 13, «El recién nacido (0–3 meses)»"
+
+  - id: c13-b15
+    tipo: unica
+    enunciado: >
+      Recién nacido hipotónico con debilidad marcada, arreflexia y cara alerta.
+      ¿Qué entidad tratable exige prueba genética inmediata?
+    opciones:
+      - texto: Atrofia muscular espinal
+        correcta: true
+      - texto: Síndrome de Down
+        explicacion: Da hipotonía neonatal con rasgos dismórficos, pero no la debilidad marcada con arreflexia de la unidad motora.
+      - texto: Hipotonía por sulfato de magnesio materno
+        explicacion: Es reversible y no exige prueba genética.
+      - texto: Hipotiroidismo congénito
+        explicacion: Se detecta en el tamizaje neonatal, no con estudio genético urgente.
+    explicacion: >
+      La atrofia muscular espinal tiene hoy tratamiento modificador; en el
+      recién nacido es una urgencia neuromuscular y la prueba genética es
+      inmediata.
+    fuente: "Cap. 13, «Hipotonía: causas tratables que no se deben pasar por alto»"
+
+  - id: c13-b16
+    tipo: unica
+    enunciado: >
+      Un lactante hipotónico tiene fuerza relativamente conservada, reflejos
+      vivos, convulsiones y microcefalia. ¿Qué estudios orientan primero?
+    opciones:
+      - texto: Neuroimagen y estudio genético
+        correcta: true
+      - texto: CK y electrodiagnóstico
+        explicacion: Se piden en la hipotonía periférica, con debilidad y reflejos débiles o ausentes.
+      - texto: Solo observación hasta los 12 meses
+        explicacion: Los signos del sistema nervioso central obligan a estudiar.
+      - texto: Ecografía de cadera
+        explicacion: No guarda relación con la localización de la hipotonía.
+    explicacion: >
+      Fuerza conservada, reflejos normales o vivos y otros signos del sistema
+      nervioso central localizan una hipotonía central, la más frecuente: se
+      estudia con neuroimagen y estudio genético.
+    fuente: "Cap. 13, «El recién nacido (0–3 meses)»"
+
+  - id: c13-b17
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas respuestas aparece hacia los 6 meses y perdura toda la
+      vida?
+    opciones:
+      - texto: La reacción protectora (paracaídas)
+        correcta: true
+      - texto: El reflejo de Moro
+        explicacion: El Moro se presenta del nacimiento a los 3 meses.
+      - texto: La marcha automática
+        explicacion: La marcha automática va del nacimiento a los 2–3 meses.
+      - texto: El reflejo tónico laberíntico
+        explicacion: Es un reflejo primitivo que va del nacimiento a los 4 meses.
+    explicacion: >
+      Las reacciones protectoras aparecen hacia los 6 meses y perduran; su
+      ausencia o su asimetría orientan a una lesión.
+    fuente: "Cap. 13, «El lactante (3–12 meses)»"
+
+  - id: c13-b18
+    tipo: unica
+    enunciado: >
+      Una niña de 14 meses usa siempre la mano derecha y casi nunca la
+      izquierda. ¿Cómo se interpreta?
+    opciones:
+      - texto: Sugiere debilidad o hemiparesia del lado izquierdo
+        correcta: true
+      - texto: Indica dominancia diestra establecida
+        explicacion: La dominancia se establece entre los 4 y 6 años.
+      - texto: Es normal si el resto del desarrollo es adecuado
+        explicacion: La preferencia manual antes de los 2 años no es normal.
+      - texto: Se debe a la persistencia del reflejo tónico cervical asimétrico
+        explicacion: La preferencia manual orienta a debilidad del lado no usado, no a un reflejo primitivo.
+    explicacion: >
+      La preferencia manual antes de los 2 años no es normal: sugiere debilidad
+      o hemiparesia del lado no usado y obliga a buscar una lesión.
+    fuente: "Cap. 13, «El niño que ya camina (más de 12 meses)»"
+
+  - id: c13-b19
+    tipo: unica
+    enunciado: >
+      Un niño de 4 años camina con las puntas hacia dentro. No tiene dolor,
+      asimetría ni limitación funcional, y el examen neurológico es normal.
+      ¿Cuál es la causa más probable y la conducta?
+    opciones:
+      - texto: Anteversión femoral aumentada; observación y tranquilizar a la familia
+        correcta: true
+      - texto: Displasia de cadera; ecografía de cadera
+        explicacion: La ecografía sirve antes de los 4–6 meses, y la marcha en rotación interna sin otros hallazgos es una variante benigna.
+      - texto: Parálisis cerebral leve; remisión urgente
+        explicacion: El examen neurológico normal y la ausencia de asimetría no apoyan esa hipótesis.
+      - texto: Pie equino; órtesis tobillo-pie
+        explicacion: No hay equino ni limitación funcional.
+    explicacion: >
+      La anteversión femoral aumentada, máxima entre los 3 y 6 años, es una
+      variante torsional benigna que se corrige con el crecimiento.
+    fuente: "Cap. 13, «El niño que ya camina (más de 12 meses)»"
+
+  - id: c13-b20
+    tipo: unica
+    enunciado: >
+      Un niño de 3 años cojea desde hace una semana, sin trauma conocido. ¿Cuál
+      es la conducta?
+    opciones:
+      - texto: Evaluación especializada, porque la cojera nunca es normal
+        correcta: true
+      - texto: Tranquilizar, porque es una variante del patrón inmaduro de marcha
+        explicacion: El patrón inmaduro es simétrico; la cojera es siempre un signo de alarma.
+      - texto: Observar hasta el siguiente control de crecimiento y desarrollo
+        explicacion: Puede traducir una artritis séptica u otra causa que debe descartarse sin demora.
+      - texto: Indicar plantillas y control en tres meses
+        explicacion: No se ha descartado la patología de cadera ni la infección.
+    explicacion: >
+      La cojera puede traducir displasia de cadera, Legg-Calvé-Perthes,
+      epifisiólisis o artritis séptica, y obliga a evaluación especializada.
+    fuente: "Cap. 13, «El niño que ya camina (más de 12 meses)»"
+
+  - id: c13-b21
+    tipo: unica
+    enunciado: >
+      En el cribado de un niño que camina en puntas, ¿qué hallazgo obliga a
+      pensar en una distrofia muscular?
+    opciones:
+      - texto: Que trepe sobre sí mismo para incorporarse del suelo
+        correcta: true
+      - texto: Que también pueda apoyar el talón
+        explicacion: Es un rasgo de la marcha en punta de pies idiopática.
+      - texto: Que corra y salte sin asimetrías
+        explicacion: Es un hallazgo normal en el cribado.
+      - texto: Que la dorsiflexión pasiva del tobillo sea completa
+        explicacion: La dorsiflexión limitada, no la completa, orienta a acortamiento o espasticidad.
+    explicacion: >
+      La maniobra de Gowers (trepar sobre sí mismo) traduce debilidad proximal
+      y obliga a pensar en una distrofia muscular.
+    fuente: "Cap. 13, «El niño que ya camina (más de 12 meses)»"
+
+  # ── Edades clave, coeficiente y signos de alarma ──────────────
+
+  - id: c13-b22
+    tipo: unica
+    enunciado: >
+      Un niño de 10 meses de edad corregida tiene un desarrollo equivalente a 6
+      meses. ¿Cuál es su coeficiente de desarrollo y cómo se clasifica?
+    opciones:
+      - texto: 60 %, compromiso moderado
+        correcta: true
+      - texto: 60 %, compromiso leve
+        explicacion: El compromiso leve va de 65 a 85 %.
+      - texto: 167 %, normal
+        explicacion: El cociente es edad neurológica sobre edad corregida, no al revés.
+      - texto: 40 %, compromiso severo
+        explicacion: 6/10 × 100 es 60 %, no 40 %.
+    explicacion: >
+      CD = edad neurológica / edad corregida × 100 = 6/10 × 100 = 60 %. Mayor
+      de 85 % normal; 65–85 % leve; 50–65 % moderado; menor de 50 % severo.
+    fuente: "Cap. 13, «Coeficiente de desarrollo»"
+
+  - id: c13-b23
+    tipo: unica
+    enunciado: >
+      Entre las edades clave del neurodesarrollo, ¿qué representa la de los 4
+      meses?
+    opciones:
+      - texto: La edad de la duda
+        correcta: true
+      - texto: La edad del diagnóstico global
+        explicacion: Corresponde a los 9 meses.
+      - texto: La edad del pronóstico
+        explicacion: Corresponde a los 18 meses.
+      - texto: La edad del diagnóstico preciso
+        explicacion: Corresponde a los 12 meses.
+    explicacion: >
+      Nacimiento a 1 mes: riesgo; 4 meses: duda; 9 meses: diagnóstico global;
+      12 meses: diagnóstico preciso; 18 meses: pronóstico.
+    fuente: "Cap. 13, tabla de edades clave"
+
+  - id: c13-b24
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos hallazgos es un signo de alarma del lenguaje?
+    opciones:
+      - texto: Ausencia de palabras con sentido a los 16 meses
+        correcta: true
+      - texto: Comprender más palabras de las que dice a los 14 meses
+        explicacion: La comprensión precede a la expresión; es lo esperado.
+      - texto: Mezclar dos idiomas a los 2 años
+        explicacion: El bilingüismo no causa retraso; el repertorio total es normal.
+      - texto: Ausencia de frases de dos palabras a los 15 meses
+        explicacion: Las frases de dos palabras aparecen hacia los 24 meses.
+    explicacion: >
+      Son signos de alarma la ausencia de balbuceo a los 9 meses, de palabras
+      con sentido a los 16, de frases de dos palabras a los 24, y cualquier
+      regresión.
+    fuente: "Cap. 13, «El desarrollo del lenguaje y su vigilancia»"
+
+  - id: c13-b25
+    tipo: unica
+    enunciado: >
+      Lactante de 10 meses con tos frecuente al comer, tomas de más de una hora
+      y dos neumonías en el semestre. ¿Qué se sospecha y qué se hace?
+    opciones:
+      - texto: Disfagia con aspiración; remitir a fonoaudiología y estudio de la deglución
+        correcta: true
+      - texto: Reflujo fisiológico; espesar las tomas y esperar
+        explicacion: Tos con la comida, tomas prolongadas e infecciones de repetición son banderas de disfagia.
+      - texto: Inmadurez transitoria; control en tres meses
+        explicacion: Estas banderas obligan a remitir y no a esperar.
+      - texto: Asma del lactante; broncodilatadores
+        explicacion: Las neumonías de repetición con tos al comer orientan a aspiración.
+    explicacion: >
+      Tos o atragantamiento con la comida, tomas muy prolongadas, rechazo de
+      texturas, infecciones respiratorias de repetición y estancamiento del
+      crecimiento son banderas de disfagia.
+    fuente: "Cap. 13, «Alimentación y deglución»"
+
+  # ── Tamizajes del primer año ──────────────────────────────────
+
+  - id: c13-b26
+    tipo: unica
+    enunciado: >
+      ¿Cuándo se toma idealmente la muestra del tamizaje neonatal
+      endocrino-metabólico?
+    opciones:
+      - texto: Entre las 48 y 72 horas de vida, tras al menos tres tomas completas
+        correcta: true
+      - texto: En las primeras 6 horas, antes de la primera toma
+        explicacion: Tomarla sin alimentación previa favorece los falsos negativos.
+      - texto: Al mes de vida, junto con el tamizaje auditivo
+        explicacion: El límite admisible es de 120 horas.
+      - texto: Solo si el recién nacido tiene factores de riesgo
+        explicacion: Es obligatorio y universal.
+    explicacion: >
+      Punción capilar de talón en papel filtro entre las 48 y 72 horas (límite
+      120 horas), tras al menos tres tomas completas. Todo resultado alterado
+      es una urgencia con rellamado inmediato.
+    fuente: "Cap. 13, «Tamizaje neonatal endocrino-metabólico»"
+
+  - id: c13-b27
+    tipo: unica
+    enunciado: >
+      ¿Qué prueba auditiva es la de elección en un recién nacido de la unidad
+      de cuidado intensivo neonatal?
+    opciones:
+      - texto: Potenciales evocados auditivos de tronco
+        correcta: true
+      - texto: Emisiones otoacústicas
+        explicacion: Son el tamizaje de primera línea, pero no evalúan la vía retrococlear.
+      - texto: Audiometría tonal
+        explicacion: No se menciona como prueba de tamizaje neonatal.
+      - texto: Reflejo cócleo-palpebral
+        explicacion: Es una respuesta subcortical del recién nacido, no una prueba de tamizaje.
+    explicacion: >
+      Los potenciales evocados auditivos de tronco evalúan toda la vía hasta el
+      tronco: prueba de elección en el recién nacido de alto riesgo y
+      confirmatoria tras unas emisiones otoacústicas alteradas.
+    fuente: "Cap. 13, tabla de pruebas de tamizaje auditivo"
+
+  - id: c13-b28
+    tipo: unica
+    enunciado: >
+      Lactante de 2 meses, primogénita, nacida en presentación podálica, con
+      exploración dudosa de la cadera. ¿Qué estudio de imagen corresponde?
+    opciones:
+      - texto: Ecografía de cadera
+        correcta: true
+      - texto: Radiografía anteroposterior de pelvis
+        explicacion: Se usa después de los 4–6 meses, cuando el núcleo femoral se osifica.
+      - texto: Resonancia de cadera
+        explicacion: No es el estudio que indica el capítulo.
+      - texto: Ninguno, porque Ortolani y Barlow siguen siendo sensibles
+        explicacion: Pierden sensibilidad después de las 8–12 semanas, y hay factores de riesgo.
+    explicacion: >
+      Antes de los 4–6 meses el núcleo femoral no está osificado y el estudio
+      es la ecografía. Una exploración dudosa con factores de riesgo se remite
+      a ortopedia infantil.
+    fuente: "Cap. 13, «Detección de displasia del desarrollo de la cadera»"
+
+  # ── Trastornos frecuentes e intervención ──────────────────────
+
+  - id: c13-b29
+    tipo: unica
+    enunciado: >
+      Niño de 20 meses que no responde a su nombre, no señala y evita el
+      contacto visual. ¿Qué instrumento de tamizaje corresponde?
+    opciones:
+      - texto: M-CHAT-R/F
+        correcta: true
+      - texto: Escala de Alberta (AIMS)
+        explicacion: Es una escala motora para el seguimiento del niño de alto riesgo.
+      - texto: HINE
+        explicacion: Es un examen neurológico con valor pronóstico motor.
+      - texto: Emisiones otoacústicas
+        explicacion: Tamizan la audición, no el trastorno del espectro autista.
+    explicacion: >
+      El déficit de atención conjunta, contacto visual y respuesta al nombre
+      orienta al trastorno del espectro autista; se tamiza con M-CHAT-R/F entre
+      los 16 y 30 meses.
+    fuente: "Cap. 13, tabla de trastornos del neurodesarrollo"
+
+  - id: c13-b30
+    tipo: unica
+    enunciado: >
+      ¿Cuál es un principio común de los programas de intervención temprana con
+      mejor evidencia?
+    opciones:
+      - texto: La participación de la familia como eje del cuidado
+        correcta: true
+      - texto: La ayuda «de mano» constante del terapeuta
+        explicacion: Se minimiza la ayuda de mano para que el niño explore y aprenda por ensayo y error.
+      - texto: Postergar los dispositivos de asistencia hasta los 5 años
+        explicacion: Se recomienda su implementación temprana.
+      - texto: Un ambiente simple, con pocos juguetes
+        explicacion: Se recomienda enriquecer el ambiente con variedad de juguetes, tareas y posiciones.
+    explicacion: >
+      Los programas comparten participación de la familia, objetivos
+      funcionales, exploración por ensayo y error, enriquecimiento del ambiente
+      y dispositivos de asistencia tempranos.
+    fuente: "Cap. 13, «Intervención temprana»"

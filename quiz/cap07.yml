@@ -1,0 +1,122 @@
+# Preguntas de práctica del capítulo 7 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 7
+titulo: Electrodiagnóstico aplicado
+preguntas:
+
+  - id: c07-q01
+    tipo: unica
+    enunciado: >
+      Un paciente con hipoestesia en el dorso del pie tiene una respuesta
+      sensitiva (SNAP) del peroneo superficial normal. ¿Dónde se localiza la
+      lesión?
+    opciones:
+      - texto: "Proximal al ganglio de la raíz dorsal, en la raíz"
+        correcta: true
+      - texto: "En el nervio peroneo común"
+        explicacion: "Una lesión del nervio, distal al ganglio, haría caer el SNAP."
+      - texto: "En el plexo lumbosacro"
+        explicacion: "La plexopatía es posganglionar y altera los SNAP de los nervios que nacen del tronco afectado."
+      - texto: "En una polineuropatía distal"
+        explicacion: "La polineuropatía reduce la amplitud sensitiva de forma simétrica."
+    explicacion: >
+      El SNAP evalúa los axones sensitivos distales al ganglio. Normal pese a
+      hipoestesia orienta a lesión preganglionar: es lo que separa la
+      radiculopatía de la plexopatía y la neuropatía.
+    fuente: "Cap. 7, tabla «Las seis señales del informe electrodiagnóstico»"
+
+  - id: c07-q02
+    tipo: unica
+    enunciado: >
+      Un hombre de 35 años tiene debilidad ascendente de cuatro días tras una
+      diarrea. La neuroconducción convencional es casi normal. ¿Qué hallazgo
+      puede ser el único alterado en esta fase?
+    opciones:
+      - texto: "Prolongación o ausencia de las ondas F"
+        correcta: true
+      - texto: "Potenciales de fibrilación en la aguja"
+        explicacion: "La actividad espontánea tarda semanas en aparecer."
+      - texto: "Reflejo H ausente de un solo lado"
+        explicacion: "La asimetría del reflejo H apoya un compromiso de S1, no el Guillain-Barré."
+      - texto: "Unidades motoras pequeñas con reclutamiento temprano"
+        explicacion: "Es el patrón miopático."
+    explicacion: >
+      En el Guillain-Barré temprano la desmielinización empieza en las raíces,
+      y la onda F, que recorre todo el trayecto motor, puede ser el único
+      hallazgo. La conducta es remitir de inmediato a urgencias.
+    fuente: "Cap. 7, «Las respuestas tardías: onda F y reflejo H»"
+
+  - id: c07-q03
+    tipo: vf
+    enunciado: >
+      Un informe que describe «denervación activa» indica que la causa del daño
+      sigue actuando en este momento.
+    respuesta: falso
+    explicacion: >
+      Significa que hay fibras denervadas, no que la causa siga actuando. Los
+      potenciales de fibrilación pueden persistir meses después de que el daño
+      se haya detenido; hablan de un proceso reciente o no reinervado.
+    fuente: "Cap. 7, «Electromiografía con aguja»"
+
+  - id: c07-q04
+    tipo: unica
+    enunciado: >
+      Un STC tiene velocidad de conducción sensitiva dedo-muñeca disminuida y
+      latencia motora distal anormal. ¿Qué grado de Padua es y qué conducta
+      indica?
+    opciones:
+      - texto: "Moderado; indicación general quirúrgica, salvo que mejore con férula y cambio de actividad"
+        correcta: true
+      - texto: "Leve; manejo conservador"
+        explicacion: "En el leve la latencia motora distal es normal."
+      - texto: "Severo; cirugía sin excepciones"
+        explicacion: "En el severo ya no hay respuesta sensitiva."
+      - texto: "Mínimo; control en seis meses"
+        explicacion: "En el mínimo las pruebas estándar son normales."
+    explicacion: >
+      Conducción sensitiva alterada y latencia motora distal anormal definen el
+      grado moderado. El único grado que admite esperar es el moderado que
+      responde a la férula y al cambio de actividad.
+    fuente: "Cap. 7, «Qué implica el grado para el tratamiento»"
+
+  - id: c07-q05
+    tipo: unica
+    enunciado: >
+      Una mujer diabética tiene parestesias simétricas en calcetín, de lenta
+      evolución, que la historia y el examen ya explican. ¿Se pide
+      electrodiagnóstico?
+    opciones:
+      - texto: "No; en ese cuadro el estudio no está indicado de rutina"
+        correcta: true
+      - texto: "Sí, para confirmar el diagnóstico antes de tratar el dolor"
+        explicacion: "El diagnóstico es clínico; en una serie el estudio cambió la conducta en dos de 368 pacientes."
+      - texto: "Sí, como tamizaje anual"
+        explicacion: "La electromiografía no se usa para tamizar."
+      - texto: "Sí, para medir la fibra pequeña"
+        explicacion: "El estudio evalúa fibras gruesas mielinizadas."
+    explicacion: >
+      El estudio rinde ante inicio agudo, asimetría, predominio motor o
+      autonómico, curso rápido, o síntomas persistentes con estudio de
+      laboratorio inicial normal.
+    fuente: "Cap. 7, «Limitaciones del electrodiagnóstico»"
+
+  - id: c07-q06
+    tipo: unica
+    enunciado: >
+      Un hombre de 60 años tiene deterioro motor progresivo con atrofia,
+      fasciculaciones e hiperreflexia en un solo miembro superior, sin otra
+      explicación. Según los criterios de Gold Coast, ¿qué se concluye?
+    opciones:
+      - texto: "Ya cumple criterios de ELA y se remite a neurología"
+        correcta: true
+      - texto: "Es una ELA «posible»; se espera que se extienda a otra región"
+        explicacion: "Gold Coast eliminó las categorías de certeza; esperar a que el cuadro se complete es un error."
+      - texto: "No cumple criterios hasta que haya signos en tres regiones"
+        explicacion: "Basta una región con signos de neurona motora superior e inferior."
+      - texto: "Las fasciculaciones lo explican; se tranquiliza al paciente"
+        explicacion: "Las fasciculaciones aisladas no diagnostican nada, pero aquí acompañan a atrofia, debilidad progresiva y signos piramidales."
+    explicacion: >
+      Gold Coast exige deterioro motor progresivo, signos de neurona motora
+      superior e inferior en al menos una región (o inferior en dos) y
+      exclusión de otros procesos.
+    fuente: "Cap. 7, «Los criterios diagnósticos y por qué cambiaron»"

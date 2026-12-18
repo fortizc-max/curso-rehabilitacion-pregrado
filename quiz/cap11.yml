@@ -1,0 +1,113 @@
+# Preguntas de práctica del capítulo 11 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 11
+titulo: Desacondicionamiento por hospitalización
+preguntas:
+
+  - id: c11-q01
+    tipo: vf
+    enunciado: >
+      Los cambios fisiológicos del reposo en cama aparecen solo en los mayores
+      de 65 años.
+    respuesta: falso
+    explicacion: >
+      Empiezan en la tercera década de la vida y en las primeras 24 a 48 horas
+      de reposo. Lo que cambia con la edad y la reserva es cuánto se recupera
+      después.
+    fuente: "Cap. 11, «Qué le hace al cuerpo el reposo»"
+
+  - id: c11-q02
+    tipo: unica
+    enunciado: >
+      Al tercer día de hospitalización, un paciente se ve igual que al ingreso
+      pero no logra levantarse de la silla. ¿Qué se perdió primero?
+    opciones:
+      - texto: La fuerza, más rápido de lo que la atrofia explica
+        correcta: true
+      - texto: La masa muscular visible
+        explicacion: La masa se pierde a 0,5–1 % por día; la fuerza cae aún más rápido.
+      - texto: La densidad ósea
+        explicacion: No explica la incapacidad para levantarse al tercer día.
+      - texto: La capacidad aeróbica, sin cambio de fuerza
+        explicacion: Lo primero que se pierde es la fuerza.
+    explicacion: >
+      Lo primero que se pierde no es la masa sino la fuerza; por eso el
+      paciente puede verse igual y no poder levantarse.
+    fuente: "Cap. 11, «La cascada de las primeras 48 horas»"
+
+  - id: c11-q03
+    tipo: unica
+    enunciado: >
+      ¿Qué puntaje del MRC *sum-score* indica debilidad adquirida en UCI?
+    opciones:
+      - texto: Menos de 48/60
+        correcta: true
+      - texto: Menos de 30/60
+        explicacion: El umbral es 48/60, equivalente a un promedio de 4/5.
+      - texto: Menos de 60/60
+        explicacion: Un punto menos no define la debilidad generalizada.
+      - texto: Menos de 24/60
+        explicacion: El umbral es 48/60.
+    explicacion: >
+      Seis grupos explorados en ambos lados, máximo 60. Por debajo de 48/60 la
+      debilidad predice ventilación prolongada, fracaso del destete y mayor
+      mortalidad hospitalaria.
+    fuente: "Cap. 11, «Qué mide exactamente el MRC sum-score»"
+
+  - id: c11-q04
+    tipo: unica
+    enunciado: >
+      En el paquete ABCDEF, ¿qué significa la letra B?
+    opciones:
+      - texto: Interrupción diaria de la sedación y prueba de respiración espontánea
+        correcta: true
+      - texto: Evitar benzodiacepinas
+        explicacion: Eso forma parte de la C (elección de analgesia y sedación).
+      - texto: Bloqueo neuromuscular programado
+        explicacion: El bloqueo neuromuscular es un factor de riesgo, no un componente.
+      - texto: Balance hídrico estricto
+        explicacion: No es parte del paquete.
+    explicacion: >
+      B = *Both spontaneous awakening and breathing trials*. El paquete reduce
+      delirium, debilidad adquirida en UCI, días de ventilación y mortalidad.
+    fuente: "Cap. 11, «Paquete ABCDEF»"
+
+  - id: c11-q05
+    tipo: unica
+    enunciado: >
+      Una mujer de 35 años, cuatro meses después de COVID-19, empeora durante
+      dos días cada vez que hace un esfuerzo. ¿Qué no se le prescribe?
+    opciones:
+      - texto: Entrenamiento aeróbico progresivo estándar
+        correcta: true
+      - texto: Actividad en posición recumbente
+        explicacion: Es una de las alternativas recomendadas.
+      - texto: Fortalecimiento de baja intensidad
+        explicacion: Es una de las alternativas recomendadas.
+      - texto: Entrenamiento autonómico
+        explicacion: Es una de las alternativas recomendadas.
+    explicacion: >
+      El malestar post-esfuerzo (agravamiento que persiste más de 24 horas)
+      contraindica el entrenamiento aeróbico progresivo estándar; es el único
+      escenario del manual en que ese ejercicio puede empeorar al paciente.
+    fuente: "Cap. 11, «Post-COVID con malestar post-esfuerzo»"
+
+  - id: c11-q06
+    tipo: unica
+    enunciado: >
+      En la ronda, un paciente lleva sonda vesical desde el ingreso; ya no hay
+      retención ni se necesita balance estricto. ¿Qué se hace?
+    opciones:
+      - texto: Retirarla hoy
+        correcta: true
+      - texto: Mantenerla hasta el alta para medir la diuresis
+        explicacion: Sin indicación vigente, la sonda es un ancla que fija al paciente a la cama.
+      - texto: Cambiarla por una nueva
+        explicacion: El problema es la indicación, no el dispositivo.
+      - texto: Esperar a que fisioterapia lo movilice
+        explicacion: La sonda impide la movilización; se retira antes.
+    explicacion: >
+      Cada ancla se reevalúa con una pregunta: ¿qué pasa si la retiro hoy?
+      Quitar una al día es, habitualmente, la intervención de rehabilitación más
+      efectiva de la jornada.
+    fuente: "Cap. 11, «Retirar las anclas iatrogénicas»"

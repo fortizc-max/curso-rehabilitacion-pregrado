@@ -1,0 +1,608 @@
+# Banco de evaluación del capítulo 14 · Habilitación infantil II
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo siguiente.
+capitulo: 14
+titulo: "Habilitación infantil II: patologías discapacitantes"
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Objetivos de la atención rehabilitadora ───────────────────
+
+  - id: c14-b01
+    tipo: unica
+    enunciado: >
+      En un niño con una enfermedad neuromuscular progresiva, ¿cuál es la meta
+      de la rehabilitación?
+    opciones:
+      - texto: Conservar lo que hay, anticiparse a las pérdidas y equipar antes
+        correcta: true
+      - texto: Lograr progreso motor sostenido con terapia intensiva
+        explicacion: Prometer progreso motor en una enfermedad progresiva es el error más común y el que más confianza cuesta.
+      - texto: Recuperar lo perdido y acompañar el reingreso escolar
+        explicacion: Esa es la meta en un cuadro adquirido, como el trauma craneoencefálico.
+      - texto: Progresar en función y contener la deformidad del crecimiento
+        explicacion: Esa es la meta en un cuadro estático, como la parálisis cerebral.
+    explicacion: >
+      La historia natural fija la meta: progresar en el cuadro estático,
+      recuperar en el adquirido, conservar y anticiparse en el progresivo.
+    fuente: "Cap. 14, «Objetivos de la atención rehabilitadora»"
+
+  - id: c14-b02
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos es un objetivo de rehabilitación bien formulado?
+    opciones:
+      - texto: Que se pase de la silla a la cama sin ayuda en tres meses
+        correcta: true
+      - texto: Mejorar el equilibrio
+        explicacion: No es concreto, observable por la familia ni tiene plazo.
+      - texto: Aumentar la fuerza global del niño
+        explicacion: Es vago y no tiene plazo.
+      - texto: Normalizar el tono muscular
+        explicacion: No es funcional ni observable por la familia.
+    explicacion: >
+      Un objetivo útil es concreto, funcional, observable por la familia y con
+      plazo. Se acuerda con la familia, se escribe y se revisa en la consulta
+      siguiente.
+    fuente: "Cap. 14, «Objetivos que sirven»"
+
+  # ── Parálisis cerebral: definición, causas y clasificación ─────
+
+  - id: c14-b03
+    tipo: unica
+    enunciado: >
+      ¿Qué afirmación sobre la parálisis cerebral es correcta?
+    opciones:
+      - texto: La lesión no es progresiva, pero sus manifestaciones cambian con el crecimiento
+        correcta: true
+      - texto: La lesión cerebral progresa con la edad
+        explicacion: La alteración es única y no progresiva.
+      - texto: Una vez establecida, el cuadro no cambia en toda la vida
+        explicacion: La espasticidad genera contracturas, deformidades y luxación de cadera; el seguimiento es de por vida.
+      - texto: La lesión ocurre solo en el periodo perinatal
+        explicacion: La causa es prenatal en la mayoría de los casos.
+    explicacion: >
+      Es un cuadro estático en su origen pero dinámico en su expresión, que
+      evoluciona a lo largo de toda la vida.
+    fuente: "Cap. 14, «Parálisis cerebral»"
+
+  - id: c14-b04
+    tipo: unica
+    enunciado: >
+      ¿En qué periodo se ubica la causa de la mayoría de los casos de
+      parálisis cerebral?
+    opciones:
+      - texto: Prenatal
+        correcta: true
+      - texto: Perinatal
+        explicacion: La encefalopatía hipóxico-isquémica es menos frecuente que las causas prenatales.
+      - texto: Posnatal
+        explicacion: Meningitis, trauma o evento vascular posnatal son menos frecuentes.
+      - texto: Preconcepcional
+        explicacion: Es uno de los momentos en que se buscan factores de riesgo, no donde se ubica la mayoría de las causas.
+    explicacion: >
+      La causa es prenatal en la mayoría de los casos: malformaciones,
+      infecciones congénitas, lesiones de la sustancia blanca del prematuro,
+      eventos vasculares.
+    fuente: "Cap. 14, «Etiología y momento de la lesión»"
+
+  - id: c14-b05
+    tipo: unica
+    enunciado: >
+      Niño con parálisis cerebral sin antecedentes perinatales, con rasgos
+      dismórficos y un primo con un cuadro parecido. ¿Qué se considera?
+    opciones:
+      - texto: Estudio genético
+        correcta: true
+      - texto: Nada más, porque la parálisis cerebral no tiene base genética
+        explicacion: Hasta el 30 % de los casos tiene una contribución genética.
+      - texto: Electromiografía
+        explicacion: No orienta la causa de una parálisis cerebral.
+      - texto: Repetir la historia perinatal hasta encontrar la causa
+        explicacion: Ante una parálisis cerebral sin causa adquirida clara se considera el estudio genético.
+    explicacion: >
+      Hasta el 30 % de los casos tiene una contribución genética. Sin causa
+      adquirida clara, y sobre todo con malformaciones, dismorfias o
+      antecedentes familiares, se considera el estudio genético.
+    fuente: "Cap. 14, «Etiología y momento de la lesión»"
+
+  - id: c14-b06
+    tipo: unica
+    enunciado: >
+      ¿A qué gestante se indica sulfato de magnesio como neuroprotector fetal?
+    opciones:
+      - texto: A la que tiene amenaza de parto antes de las 30 semanas
+        correcta: true
+      - texto: A toda gestante a término
+        explicacion: La indicación es la amenaza de parto antes de las 30 semanas.
+      - texto: A la que tiene amenaza de parto entre las 34 y 37 semanas
+        explicacion: El umbral que da el capítulo es antes de las 30 semanas.
+      - texto: Al recién nacido con encefalopatía en las primeras 6 horas
+        explicacion: En ese caso la intervención es la hipotermia terapéutica.
+    explicacion: >
+      Sulfato de magnesio a la madre con amenaza de parto antes de las 30
+      semanas: NNT cercano a 56–60, alta certeza.
+    fuente: "Cap. 14, «Prevención: la parálisis cerebral se puede reducir»"
+
+  - id: c14-b07
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el tipo de trastorno motor más frecuente en la parálisis
+      cerebral?
+    opciones:
+      - texto: Espástico, alrededor del 85 %
+        correcta: true
+      - texto: Discinético
+        explicacion: Es menos frecuente que el espástico.
+      - texto: Atáxico
+        explicacion: Es una forma poco frecuente.
+      - texto: Mixto
+        explicacion: Es menos frecuente que el espástico.
+    explicacion: >
+      La forma espástica (hipertonía, hiperreflexia, signo de Babinski) es la
+      más frecuente, cerca del 85 %.
+    fuente: "Cap. 14, tabla de ejes de clasificación de la parálisis cerebral"
+
+  - id: c14-b08
+    tipo: unica
+    enunciado: >
+      Un niño con parálisis cerebral bilateral tiene compromiso de predominio
+      en los miembros inferiores. ¿Cómo se denomina por su topografía?
+    opciones:
+      - texto: Diplejía
+        correcta: true
+      - texto: Hemiparesia
+        explicacion: La hemiparesia es la forma unilateral.
+      - texto: Cuadriparesia
+        explicacion: La cuadriparesia compromete los cuatro miembros y el tronco.
+      - texto: Discinesia
+        explicacion: Es un tipo de trastorno motor, no una topografía.
+    explicacion: >
+      La forma bilateral se divide en diplejía (predominio en miembros
+      inferiores) y cuadriparesia (cuatro miembros y tronco).
+    fuente: "Cap. 14, tabla de ejes de clasificación de la parálisis cerebral"
+
+  - id: c14-b09
+    tipo: unica
+    enunciado: >
+      ¿Qué clasifica el GMFCS?
+    opciones:
+      - texto: El desempeño habitual en casa, la escuela y la comunidad
+        correcta: true
+      - texto: La mejor capacidad que el niño muestra en la consulta
+        explicacion: El GMFCS no clasifica la mejor capacidad sino el desempeño habitual.
+      - texto: La calidad del movimiento
+        explicacion: La calidad del movimiento no es lo que distingue los niveles.
+      - texto: El tipo de lesión en la neuroimagen
+        explicacion: La distinción se basa en la necesidad de dispositivos y asistencia, no en el diagnóstico.
+    explicacion: >
+      El GMFCS E&R clasifica el desempeño habitual en cinco niveles, con
+      descripciones por banda de edad, según la necesidad de dispositivos y
+      asistencia.
+    fuente: "Cap. 14, «Clasificación de la función motora gruesa (GMFCS)»"
+
+  - id: c14-b10
+    tipo: unica
+    enunciado: >
+      Los padres de un niño de 3 años con parálisis cerebral, GMFCS nivel V,
+      preguntan si caminará solo. ¿Qué indica el pronóstico del GMFCS?
+    opciones:
+      - texto: Que los niveles IV y V no logran marcha funcional
+        correcta: true
+      - texto: Que caminará con asistencia, como el nivel III
+        explicacion: El nivel III camina con asistencia; el V no logra marcha funcional.
+      - texto: Que el nivel cambia con frecuencia y no permite pronosticar
+        explicacion: El nivel es estable en el tiempo, y eso lo hace pronóstico.
+      - texto: Que alcanzará marcha independiente con terapia intensiva
+        explicacion: Perseguir marcha independiente en un nivel V desplaza trabajo más útil.
+    explicacion: >
+      El nivel es estable: I–II alcanzan marcha independiente, III camina con
+      asistencia, IV–V no logran marcha funcional. En el nivel V los objetivos
+      son confort, control postural, prevención del dolor y comunicación.
+    fuente: "Cap. 14, «El GMFCS predice y guía decisiones»"
+
+  - id: c14-b11
+    tipo: unica
+    enunciado: >
+      En un niño con parálisis cerebral, ¿según qué se programa la radiografía
+      de cadera?
+    opciones:
+      - texto: Según el nivel GMFCS
+        correcta: true
+      - texto: Según la presencia de dolor
+        explicacion: Se pide según el nivel GMFCS, no según el dolor; la luxación se previene antes de que duela.
+      - texto: Solo cuando hay asimetría de pliegues
+        explicacion: La vigilancia es sistemática y depende del nivel.
+      - texto: Una sola vez, al diagnóstico
+        explicacion: En los niveles de mayor riesgo la vigilancia radiológica es periódica o estrecha.
+    explicacion: >
+      A mayor nivel GMFCS, mayor riesgo de luxación. Los programas de
+      vigilancia sistemática previenen la luxación dolorosa.
+    fuente: "Cap. 14, «El GMFCS predice y guía decisiones»"
+
+  - id: c14-b12
+    tipo: unica
+    enunciado: >
+      ¿Qué escala clasifica la función manual en la parálisis cerebral?
+    opciones:
+      - texto: MACS
+        correcta: true
+      - texto: CFCS
+        explicacion: Clasifica la comunicación.
+      - texto: EDACS
+        explicacion: Clasifica la capacidad para comer y beber.
+      - texto: FMS
+        explicacion: Mide la asistencia para caminar a 5, 50 y 500 m.
+    explicacion: >
+      GMFCS (motora gruesa), MACS (función manual), CFCS (comunicación) y
+      EDACS (comer y beber) son escalas ordinales de cinco niveles.
+    fuente: "Cap. 14, «Otras escalas de clasificación funcional»"
+
+  # ── Parálisis cerebral: diagnóstico temprano y seguimiento ─────
+
+  - id: c14-b13
+    tipo: unica
+    enunciado: >
+      Con las herramientas estandarizadas actuales, ¿desde cuándo puede
+      predecirse de forma fiable la parálisis cerebral?
+    opciones:
+      - texto: Antes de los 5 meses de edad corregida
+        correcta: true
+      - texto: Solo entre los 12 y 24 meses
+        explicacion: Ese «periodo silente» es un concepto obsoleto.
+      - texto: Después de los 2 años, cuando el niño camina
+        explicacion: Esperar a esa edad pierde la ventana de plasticidad.
+      - texto: Solo con resonancia, a cualquier edad
+        explicacion: Los hallazgos congruentes de varias herramientas son más exactos que cualquier prueba aislada.
+    explicacion: >
+      Combinando herramientas estandarizadas con la historia clínica, la
+      parálisis cerebral o el alto riesgo se predicen antes de los 5 meses de
+      edad corregida, incluso desde los 3 meses.
+    fuente: "Cap. 14, «Diagnóstico temprano»"
+
+  - id: c14-b14
+    tipo: unica
+    enunciado: >
+      Lactante de 7 meses de edad corregida, nacido a término sin
+      complicaciones, que no usa la mano izquierda. ¿Qué combinación es la más
+      predictiva para detectar parálisis cerebral?
+    opciones:
+      - texto: Resonancia, HINE y Developmental Assessment of Young Children
+        correcta: true
+      - texto: Resonancia y movimientos generales de Prechtl
+        explicacion: Los movimientos generales se usan antes de los 5 meses de edad corregida.
+      - texto: Electromiografía y CK
+        explicacion: Estudian la unidad motora, no la detección de parálisis cerebral.
+      - texto: Solo observación hasta los 12 meses
+        explicacion: Una asimetría con más de 5 meses de edad corregida obliga a evaluar.
+    explicacion: >
+      En el riesgo detectado en el lactante (hito retrasado o asimetría) con más
+      de 5 meses de edad corregida: resonancia (si es segura y factible), HINE
+      y Developmental Assessment of Young Children.
+    fuente: "Cap. 14, tabla de las dos vías de detección temprana"
+
+  - id: c14-b15
+    tipo: unica
+    enunciado: >
+      En la evaluación de los movimientos generales de Prechtl, ¿qué hallazgo
+      es altamente predictivo de parálisis cerebral?
+    opciones:
+      - texto: La ausencia de movimientos fidgety
+        correcta: true
+      - texto: Movimientos writhing entre el término y los 2 meses
+        explicacion: Es un patrón normal.
+      - texto: Movimientos fidgety a los 3–5 meses
+        explicacion: Es un patrón normal.
+      - texto: Un repertorio pobre aislado
+        explicacion: Tiene valor predictivo bajo.
+    explicacion: >
+      La ausencia de fidgety (semanas 9–20) es altamente predictiva de
+      alteración del desarrollo, sobre todo parálisis cerebral, igual que el
+      patrón cramped-synchronized persistente.
+    fuente: "Cap. 14, tabla de patrones de los movimientos generales"
+
+  - id: c14-b16
+    tipo: unica
+    enunciado: >
+      ¿Qué puntaje global del HINE tiene alto valor predictivo de parálisis
+      cerebral a cualquier edad?
+    opciones:
+      - texto: Menor de 40
+        correcta: true
+      - texto: Mayor de 54
+        explicacion: Un valor mayor de 54 entre los 6 y 15 meses predice marcha independiente.
+      - texto: Mayor o igual a 73
+        explicacion: Es un puntaje óptimo a los 9–12 meses.
+      - texto: Menor de 67
+        explicacion: El capítulo da 67 como puntaje óptimo a los 3 meses, no como corte de riesgo.
+    explicacion: >
+      El HINE puntúa de 0 a 78. Un global menor de 40 a cualquier edad, o
+      menor de 52 antes de los 5 meses, tiene alto valor predictivo de
+      parálisis cerebral.
+    fuente: "Cap. 14, «HINE»"
+
+  - id: c14-b17
+    tipo: unica
+    enunciado: >
+      ¿Qué exige el diagnóstico provisional de «alto riesgo de parálisis
+      cerebral»?
+    opciones:
+      - texto: Disfunción motora más neuroimagen anormal o historia clínica de riesgo
+        correcta: true
+      - texto: Solo una historia clínica de riesgo
+        explicacion: La disfunción motora es el criterio esencial.
+      - texto: Neuroimagen anormal sin disfunción motora
+        explicacion: Falta el criterio esencial de disfunción motora.
+      - texto: Confirmación genética
+        explicacion: No forma parte de los criterios.
+    explicacion: >
+      El criterio esencial es la disfunción motora; se suma al menos uno de
+      dos adicionales: neuroimagen anormal o historia clínica de riesgo. Se
+      usa para no perder la ventana terapéutica.
+    fuente: "Cap. 14, «Diagnóstico provisional de alto riesgo de PC»"
+
+  # ── Trauma craneoencefálico ────────────────────────────────────
+
+  - id: c14-b18
+    tipo: unica
+    enunciado: >
+      Escolar con trauma craneoencefálico y Glasgow pediátrico de 11. ¿Cómo se
+      clasifica?
+    opciones:
+      - texto: Moderado
+        correcta: true
+      - texto: Leve
+        explicacion: El leve va de 13 a 15.
+      - texto: Grave
+        explicacion: El grave es menor o igual a 8.
+      - texto: Crítico
+        explicacion: No es una categoría de la escala; se usan leve, moderado y grave.
+    explicacion: >
+      Leve 13–15, moderado 9–12, grave ≤ 8.
+    fuente: "Cap. 14, «Trauma craneoencefálico»"
+
+  - id: c14-b19
+    tipo: unica
+    enunciado: >
+      Tras un trauma craneoencefálico moderado, un niño de 10 años vuelve al
+      colegio; rinde bien la primera hora y en la tercera se distrae y se
+      irrita. ¿Qué lo explica?
+    opciones:
+      - texto: La fatiga cognitiva, que aparece antes que la motora
+        correcta: true
+      - texto: El desinterés por el colegio
+        explicacion: La fatiga cognitiva se confunde con desinterés o mala conducta si nadie la anticipó.
+      - texto: Una epilepsia postraumática de ausencias
+        explicacion: El patrón de rendimiento que cae con las horas es el de la fatiga cognitiva.
+      - texto: Una recuperación completa
+        explicacion: El patrón muestra una secuela que exige reingreso gradual.
+    explicacion: >
+      El reingreso escolar es gradual, con indicaciones escritas al colegio y
+      anticipando que la fatiga cognitiva aparece antes que la motora.
+    fuente: "Cap. 14, «El reingreso escolar es la intervención principal»"
+
+  - id: c14-b20
+    tipo: unica
+    enunciado: >
+      Una niña tuvo un trauma craneoencefálico grave a los 6 años y quedó bien
+      al alta. ¿Qué seguimiento corresponde?
+    opciones:
+      - texto: Reevaluarla en cada cambio de ciclo escolar
+        correcta: true
+      - texto: Darle de alta definitiva si el examen es normal
+        explicacion: Las secuelas pueden hacerse evidentes años después.
+      - texto: Control solo si aparecen convulsiones
+        explicacion: Además de la epilepsia hay secuelas cognitivas, conductuales y del lenguaje.
+      - texto: Neuroimagen anual
+        explicacion: El capítulo indica reevaluación clínica en cada cambio de ciclo escolar.
+    explicacion: >
+      Las secuelas cognitivas, conductuales y del lenguaje pueden aparecer
+      cuando aumentan las exigencias académicas. El niño con trauma moderado o
+      grave se reevalúa en cada cambio de ciclo escolar.
+    fuente: "Cap. 14, «Objetivos por dominio»"
+
+  # ── Mielomeningocele ───────────────────────────────────────────
+
+  - id: c14-b21
+    tipo: unica
+    enunciado: >
+      ¿Qué intervención de salud pública previene en gran medida el
+      mielomeningocele?
+    opciones:
+      - texto: Ácido fólico periconcepcional
+        correcta: true
+      - texto: Sulfato de magnesio antenatal
+        explicacion: Es neuroprotector frente a la parálisis cerebral en el parto pretérmino.
+      - texto: Tamizaje neonatal de talón
+        explicacion: Detecta enfermedades endocrino-metabólicas, no previene defectos del tubo neural.
+      - texto: Corticoides antenatales
+        explicacion: Se usan para la maduración pulmonar fetal.
+    explicacion: >
+      El mielomeningocele es en gran medida prevenible con ácido fólico
+      periconcepcional.
+    fuente: "Cap. 14, «Mielomeningocele (espina bífida)»"
+
+  - id: c14-b22
+    tipo: unica
+    enunciado: >
+      En el mielomeningocele, ¿qué protege el cateterismo intermitente limpio?
+    opciones:
+      - texto: La función renal
+        correcta: true
+      - texto: La válvula de derivación ventricular
+        explicacion: La válvula se vigila por cefalea, vómito y letargia; el cateterismo maneja la vejiga neurógena.
+      - texto: La piel bajo el nivel de la lesión
+        explicacion: La piel se protege con cambios de posición e inspección diaria.
+      - texto: La médula anclada
+        explicacion: El cateterismo no previene el anclaje medular.
+    explicacion: >
+      El cateterismo y el programa intestinal protegen la función renal,
+      principal causa de morbilidad tardía, y favorecen la continencia.
+    fuente: "Cap. 14, «Un compromiso multisistémico»"
+
+  # ── Enfermedades neuromusculares ───────────────────────────────
+
+  - id: c14-b23
+    tipo: unica
+    enunciado: >
+      Niña de 2 años que se sienta sola desde los 9 meses pero nunca ha
+      caminado; tiene debilidad proximal, arreflexia, fasciculaciones en la
+      lengua y está alerta. ¿Qué diagnóstico es el más probable?
+    opciones:
+      - texto: Atrofia muscular espinal tipo 2
+        correcta: true
+      - texto: Atrofia muscular espinal tipo 1
+        explicacion: En el tipo 1 el niño nunca logra sentarse sin apoyo.
+      - texto: Distrofia de Duchenne
+        explicacion: Afecta a varones, con CK muy elevada y pseudohipertrofia, sin fasciculaciones.
+      - texto: Charcot-Marie-Tooth
+        explicacion: Da debilidad distal y pie cavo, de curso lento.
+    explicacion: >
+      El tipo 2 inicia entre los 6 y 18 meses: se sienta pero no camina de
+      forma autónoma. El niño está alerta porque el intelecto se conserva.
+    fuente: "Cap. 14, «Atrofia muscular espinal (AME)»"
+
+  - id: c14-b24
+    tipo: unica
+    enunciado: >
+      En la atrofia muscular espinal, ¿qué modula la gravedad del cuadro?
+    opciones:
+      - texto: El número de copias del gen SMN2
+        correcta: true
+      - texto: El tipo de mutación de la distrofina
+        explicacion: Eso distingue Duchenne de Becker.
+      - texto: La duplicación de PMP22
+        explicacion: Es la causa de CMT1A.
+      - texto: El sexo del paciente
+        explicacion: La herencia es autosómica recesiva.
+    explicacion: >
+      La deleción homocigota de SMN1 causa la enfermedad; el número de copias
+      del gen parálogo SMN2, que produce una fracción pequeña de proteína
+      funcional, modula la gravedad.
+    fuente: "Cap. 14, «Atrofia muscular espinal (AME)»"
+
+  - id: c14-b25
+    tipo: unica
+    enunciado: >
+      Adolescente con esguinces de repetición, pie cavo, dedos en martillo,
+      piernas delgadas distales, arreflexia y marcha en estepaje. ¿Qué estudio
+      orienta el tipo?
+    opciones:
+      - texto: Conducción nerviosa, seguida de panel genético
+        correcta: true
+      - texto: CK sérica, que estará muy elevada
+        explicacion: La CK muy elevada orienta a distrofinopatía; aquí el cuadro es de nervio periférico.
+      - texto: Resonancia cerebral
+        explicacion: El cuadro es periférico y distal.
+      - texto: Prueba genética de SMN1
+        explicacion: Se pide ante sospecha de atrofia muscular espinal.
+    explicacion: >
+      En la enfermedad de Charcot-Marie-Tooth, la conducción nerviosa orienta
+      el tipo (desmielinizante o axonal) y el panel genético lo confirma.
+    fuente: "Cap. 14, «Enfermedad de Charcot-Marie-Tooth (CMT)»"
+
+  - id: c14-b26
+    tipo: unica
+    enunciado: >
+      Un niño con enfermedad de Charcot-Marie-Tooth va a recibir quimioterapia.
+      ¿Qué fármaco puede precipitar un deterioro grave?
+    opciones:
+      - texto: Vincristina
+        correcta: true
+      - texto: Acetaminofén
+        explicacion: No se menciona como neurotóxico.
+      - texto: Corticoides
+        explicacion: Se usan en Duchenne; no son el ejemplo de neurotóxico del capítulo.
+      - texto: Ondansetrón
+        explicacion: No se menciona como neurotóxico.
+    explicacion: >
+      Conviene evitar fármacos neurotóxicos como la vincristina, y revisar toda
+      prescripción nueva a la luz de la enfermedad.
+    fuente: "Cap. 14, «Lo que aporta el médico general»"
+
+  - id: c14-b27
+    tipo: unica
+    enunciado: >
+      La madre de un niño con distrofia de Duchenne pregunta qué ejercicio
+      puede hacer. ¿Qué se recomienda?
+    opciones:
+      - texto: Actividad submáxima y aeróbica, como natación o bicicleta
+        correcta: true
+      - texto: Reposo, para no gastar el músculo
+        explicacion: Se recomienda movimiento regular, no reposo.
+      - texto: Entrenamiento de fuerza intensivo
+        explicacion: El esfuerzo máximo y el trabajo excéntrico pueden agravar el daño del músculo distrófico.
+      - texto: Ejercicio excéntrico hasta la fatiga
+        explicacion: Es precisamente lo que se evita.
+    explicacion: >
+      Movimiento regular sin llegar al agotamiento. Si el niño queda más débil
+      al día siguiente, la carga fue excesiva.
+    fuente: "Cap. 14, «Cuánto ejercicio, y de qué tipo»"
+
+  - id: c14-b28
+    tipo: unica
+    enunciado: >
+      En la atrofia muscular espinal y la distrofia de Duchenne, ¿qué determina
+      sobre todo la supervivencia y las hospitalizaciones?
+    opciones:
+      - texto: La capacidad de toser y de ventilar
+        correcta: true
+      - texto: La edad de pérdida de la marcha
+        explicacion: Lo que decide el pronóstico no es la marcha sino el eje respiratorio.
+      - texto: El grado de escoliosis
+        explicacion: Se vigila, pero el eje respiratorio decide el pronóstico.
+      - texto: La fuerza de prensión
+        explicacion: No es lo que determina la supervivencia.
+    explicacion: >
+      El seguimiento incluye espirometría, asistencia de la tos, ventilación no
+      invasiva nocturna cuando aparece hipoventilación, vacunación y manejo
+      temprano de las infecciones respiratorias.
+    fuente: "Cap. 14, «El eje respiratorio decide el pronóstico»"
+
+  # ── Dolor musculoesquelético ───────────────────────────────────
+
+  - id: c14-b29
+    tipo: unica
+    enunciado: >
+      Niño de 6 años con fiebre y dolor agudo en la rodilla derecha, que está
+      caliente, roja y tumefacta; no deja que se la muevan. ¿Qué se descarta de
+      forma prioritaria?
+    opciones:
+      - texto: Artritis séptica y osteomielitis
+        correcta: true
+      - texto: Dolores de crecimiento
+        explicacion: Son bilaterales, sin signos inflamatorios ni síntomas sistémicos.
+      - texto: Sinovitis transitoria, que no requiere estudio
+        explicacion: La sinovitis transitoria es un diagnóstico de exclusión que solo se sostiene tras descartar la artritis séptica.
+      - texto: Sobrecarga por deporte
+        explicacion: La fiebre y la articulación inflamada obligan a descartar infección.
+    explicacion: >
+      El dolor articular agudo, sobre todo monoarticular, con articulación
+      caliente, roja o tumefacta y rechazo a movilizarla obliga a descartar
+      artritis séptica y osteomielitis.
+    fuente: "Cap. 14, «Presentaciones que obligan a descartar causa grave»"
+
+  - id: c14-b30
+    tipo: unica
+    enunciado: >
+      Niño de 5 años con dolor lumbar verdadero desde hace dos semanas, sin
+      trauma. ¿Cuál es la actitud correcta?
+    opciones:
+      - texto: Descartar discitis, espondilólisis, infección y neoplasia
+        correcta: true
+      - texto: Atribuirlo a causa mecánica, como en el adulto
+        explicacion: En el niño pequeño el dolor lumbar no se atribuye de entrada a causa mecánica.
+      - texto: Tranquilizar, porque el 80 % no llega a un diagnóstico
+        explicacion: Ese dato es de un seguimiento de niños con lumbalgia en general; en el niño pequeño la lumbalgia obliga a descartar causa grave.
+      - texto: Indicar reposo y control en tres meses
+        explicacion: La lumbalgia es rara antes de la edad escolar y obliga a estudiarla.
+    explicacion: >
+      La lumbalgia es rara antes de la edad escolar. En el niño pequeño, el
+      dolor lumbar verdadero obliga a descartar discitis, espondilólisis,
+      infección y neoplasia.
+    fuente: "Cap. 14, «La lumbalgia en el niño: un diferencial propio»"

@@ -1,0 +1,244 @@
+---
+title: "8 · Lesiones neurológicas"
+subtitle: "Trauma raquimedular, ACV, trauma craneoencefálico, ELA, Parkinson y esclerosis múltiple"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 8** del *Manual de Rehabilitación para el Médico General*, de Sandra Milena Castellar Leones y Manuel Felipe Jaramillo López. Este resumen recoge lo esencial; el capítulo completo trae la fórmula de van Middendorp, la descripción de cada instrumento, un caso clínico por entidad y remite a la hoja oficial del examen ASIA (anexo J del libro).
+:::
+
+## Antes de empezar
+
+Son los pacientes que más tiempo pasan en el sistema de salud y los que peor lo atraviesan cuando nadie coordina. Llegan con el diagnóstico hecho y con una pregunta que el especialista rara vez alcanza a responder: qué se puede esperar y qué hay que prevenir. Seis enfermedades distintas comparten los mismos síndromes funcionales, de modo que se aprende un solo razonamiento en vez de seis; y buena parte del daño que acumulan viene de complicaciones evitables.
+
+**Al terminar, usted debe poder:**
+
+- distinguir el curso temporal (agudo o degenerativo) y calibrar las metas de rehabilitación;
+- reconocer los hallazgos y los indicadores pronósticos de trauma raquimedular (ASIA, AIS), ACV (NIHSS, mRS, Brunnstrom), trauma craneoencefálico (GCS, GOAT, Rancho Los Amigos), ELA (ALSFRS-R), Parkinson (Hoehn-Yahr, MDS-UPDRS) y esclerosis múltiple (EDSS);
+- anticipar las complicaciones evitables (espasticidad, hombro doloroso, disfagia, contracturas, úlceras, caídas, broncoaspiración, desacondicionamiento);
+- identificar las situaciones de remisión urgente y las que admiten manejo longitudinal, con el cuidador dentro del plan.
+
+**Lo que no se debe olvidar**
+
+1. Seis entidades, un solo razonamiento: primero los síndromes funcionales compartidos, después la enfermedad que los combina.
+2. El curso temporal calibra la meta: recuperar en lo agudo, conservar y anticipar en lo degenerativo.
+3. La mayor parte de la recuperación tras un ACV ocurre en las primeras **seis a doce semanas**; el tiempo perdido en esa ventana no se recupera después.
+4. Las complicaciones evitables (hombro doloroso, disfagia, contracturas, úlceras) añaden discapacidad a la que produce la lesión.
+5. El cuidador forma parte del plan de tratamiento.
+
+## Curso temporal y pronóstico funcional
+
+Las lesiones agudas (TCE, ACV, TRM) muestran la mayor parte de la recuperación en los **primeros seis meses**; después la curva se aplana. Las degenerativas progresan lenta (Parkinson, formas progresivas de esclerosis múltiple), rápidamente (ELA) o por brotes con secuela acumulativa (esclerosis múltiple recurrente-remitente); en ellas la meta es **mantener la actividad y la participación** y anticipar las decisiones (ayudas técnicas, voluntades anticipadas) al deterioro previsible.
+
+| | Recuperación neurológica | Recuperación funcional |
+|---|---|---|
+| Qué se recupera | El sustrato dañado: edema, penumbra, remielinización, neuroplasticidad | La actividad, con o sin restitución del tejido |
+| Cómo se mide | ASIA, NIHSS, Fugl-Meyer, fuerza por grupo muscular | Barthel, Rankin modificada, velocidad de marcha, SCIM |
+| Ventana | La mayor parte en los primeros tres a seis meses | Sin ventana para la **compensación** (hemicuerpo sano, órtesis, silla, entorno) |
+
+: Recuperación neurológica y funcional {tbl-colwidths="[18,41,41]"}
+
+Las dos se disocian. Un paciente ASIA A a los seis meses rara vez recupera función neurológica y, sin embargo, puede llegar a ser independiente en traslados y silla de ruedas; uno con buena recuperación motora tras un ACV puede seguir dependiente por heminegligencia, falta de acompañante o escaleras en casa. Mientras la ventana neurológica está abierta, el esfuerzo va a la restitución; cuando se cierra, a la compensación y la adaptación. Se puede errar en las dos direcciones: compensar demasiado pronto o insistir en restituir cuando el paciente ya necesita una silla y una casa adaptada.
+
+## Neuroanatomía funcional y síndromes
+
+Una misma vía lesionada produce el mismo déficit, cualquiera que sea la causa. Se razona en tres pasos: dónde está la lesión (examen del capítulo 1), qué función sostenía y si esa función se restituye o se compensa.
+
+| Estructura | Déficit | Objetivo rehabilitador |
+|---|---|---|
+| Haz corticoespinal | Debilidad, pérdida del control selectivo, espasticidad, Babinski | Reentrenar mientras hay plasticidad; después órtesis, ayudas y control de la espasticidad |
+| Vía corticobulbar | Disartria, disfagia (pseudobulbar), labilidad emocional | Tamizar disfagia antes de alimentar; fonoaudiología |
+| Ganglios basales | Rigidez, bradicinesia, temblor, falla de la iniciación | Claves externas, amplitud del movimiento (LSVT-BIG), prevención de caídas |
+| Cerebelo | Ataxia, dismetría, temblor de intención | El síndrome que peor responde: estabilizar, simplificar la tarea, adaptar el entorno |
+| Cordones posteriores | Ataxia sensitiva, Romberg positivo | Aprovechar la visión (iluminación), entrenar equilibrio, prevenir caídas nocturnas |
+| Áreas del lenguaje | Afasia de Broca, Wernicke o mixta | Compromete la comunicación, no la inteligencia; fonoaudiología temprana |
+| Corteza parietal no dominante | Heminegligencia, anosognosia, apraxia | Predictor negativo fuerte tras ACV; exploración del hemiespacio y supervisión |
+| Motoneurona inferior | Debilidad flácida, atrofia, arreflexia | Prevenir retracciones, ortetizar, evitar sobrecargar el músculo denervado |
+
+: Lo que produce la lesión de cada estructura {tbl-colwidths="[22,34,44]"}
+
+De ahí salen los **síndromes funcionales** que la rehabilitación trata en las seis entidades:
+
+| Síndrome | Qué hace el médico general |
+|---|---|
+| Espasticidad | Graduar (Ashworth) y **buscar el estímulo nociceptivo** (uña encarnada, infección urinaria, vejiga llena) antes de escalar fármacos |
+| Disfagia | **Tamizar siempre**: es la complicación que mata (broncoaspiración); consistencias y fonoaudiología |
+| Vejiga e intestino neurógenos | Programa de vaciamiento para prevenir el deterioro renal (primera causa de muerte tardía en lesión medular); nunca sonda permanente por comodidad |
+| Úlceras por presión | Prevenibles, y por tanto indicador de calidad: cambios de posición, superficie, inspección diaria |
+| Dolor | El hombro doloroso se previene con posicionamiento; el dolor central no responde a AINE (capítulo 4) |
+| Deterioro cognitivo, fatiga | Tamizar; distinguir la fatiga de la debilidad y la depresión; dosificar la actividad, no suprimirla |
+| Desacondicionamiento | Se instala en días; movilización temprana |
+
+: Síndromes funcionales {tbl-colwidths="[26,74]"}
+
+## Factores contextuales y cuidador
+
+Cuatro factores cambian el desenlace en la región: el acceso desigual a rehabilitación, las barreras arquitectónicas y de transporte, la informalidad laboral (documentar la limitación con instrumentos estandarizados) y la fragmentación del sistema. El cuidador se evalúa en cada visita: señales de sobrecarga (cansancio, insomnio, irritabilidad, aislamiento, descuido de su salud), preguntas explícitas sobre quién más ayuda, si duerme, si dejó de trabajar y si abandonó lo que hacía por gusto, y criterios de trabajo social (cuidador único con más de 8 horas diarias, enfermedad propia, conflicto familiar, problema económico, riesgo de maltrato). La sobrecarga del cuidador predice de forma independiente institucionalización, rehospitalización y deterioro funcional.
+
+## Trauma raquimedular
+
+### Clasificación ASIA
+
+El examen ASIA (ISNCSCI) define el **nivel neurológico de la lesión** (NLI, el más cefálico entre el sensitivo y el motor) y gradúa la severidad con la escala AIS. Tiene un componente sensitivo (28 dermatomas por lado, tacto ligero y *pinprick*), uno motor (cinco músculos clave por miembro) y uno **anorrectal obligatorio**: sin tacto rectal no se asigna grado AIS. La lesión es completa si faltan la presión anal profunda, la sensibilidad perianal y la contracción anal voluntaria.
+
+| Grado | Definición |
+|:-:|---|
+| A | Completa: sin función motora ni sensitiva en S4–S5 |
+| B | Incompleta sensitiva: sensibilidad sacra preservada, sin función motora útil bajo el nivel |
+| C | Incompleta motora: la mayoría de los músculos clave caudales con fuerza < 3 |
+| D | Incompleta motora: la mayoría de los músculos clave caudales con fuerza ≥ 3 |
+| E | Normal, en paciente con déficit previo documentado |
+
+: Escala AIS {tbl-colwidths="[12,88]"}
+
+El AIS es el factor pronóstico independiente más potente tras un TRM. Una lesión AIS A estable tras el *shock* medular tiene baja probabilidad de convertirse en incompleta; los AIS C que convierten a D tienen probabilidad alta de recuperar marcha, y los AIS D tempranos son en su mayoría caminantes al año. El examen solo tiene valor pronóstico **superado el *shock* medular**, que se reconoce por la reaparición del reflejo bulbocavernoso.
+
+**Regla de van Middendorp.** Con el primer examen confiable (habitualmente en los primeros 15 días) estima la probabilidad de marcha independiente al año. Se toma el mejor lado: edad ≥ 65 años (−10), motor L3 del *quadriceps femoris* y S1 del *triceps surae* (0–5, ×2 cada uno), tacto ligero L3 y S1 (0–2, ×5 cada uno); total de −10 a +40. Lectura: ≥ 25 puntos, probabilidad ≥ 97 % (meta de marcha comunitaria); 13–24, ≈ 55–96 %; 0–12, 4–48 % (metas en transferencias y silla de ruedas); < 0, < 4 %.
+
+| Nivel | Funcionalidad esperada en lesión completa |
+|---|---|
+| C1–C4 | Dependencia completa; C1–C3 con ventilación mecánica permanente |
+| C5 | Flexión de codo ≥ 3; algo de autocuidado con aditamentos |
+| C6 | Extensión del carpo (tenodesis); cateterismo intermitente con adaptaciones |
+| C7 | *Triceps brachii* ≥ 3: transferencias y propulsión de silla en plano |
+| C8–T1 | Función completa de mano; independencia en silla de ruedas |
+| T2–T6 | Marcha solo con órtesis altas y caminador (no funcional) |
+| T6–T12 | Marcha con KAFO y caminador en distancias cortas |
+| L1–S1 | Marcha funcional con KAFO, AFO o sin órtesis según el segmento |
+
+: Pronóstico según el nivel medular {tbl-colwidths="[15,85]"}
+
+**Síndromes incompletos.** *Medular central*: adulto mayor, estenosis cervical e hiperextensión; miembros superiores más débiles que los inferiores. *Brown-Séquard*: fuerza y propiocepción ipsilaterales, dolor y temperatura contralaterales; pronóstico favorable. *Medular anterior*: pérdida motora y termoalgésica con propiocepción preservada; pronóstico desfavorable. *Cono medular y cauda equina*: silla de montar, retención urinaria; **urgencia neuroquirúrgica**.
+
+### Complicaciones específicas
+
+- **Vejiga neurógena:** suprasacra, hiperactividad del detrusor (cateterismo intermitente cada 4–6 h más anticolinérgicos); sacra, vejiga arrefléxica (cateterismo limpio intermitente). Intestino: estimulación digital, supositorio cada 24–48 h, fibra e hidratación.
+- **Úlceras:** cambios de posición cada 2 h en cama y descargas cada 15–30 min en silla; inspección diaria de sacro, isquiones, talones y trocánteres.
+- **Espasticidad:** no toda se trata. Estiramiento y posicionamiento primero; se remite al fisiatra cuando limita marcha, transferencias, aseo o sueño, duele o amenaza con contractura (baclofén, toxina botulínica, fenol, cirugía funcional).
+
+::: {.callout-warning appearance="simple"}
+**Disreflexia autonómica: emergencia médica.** Lesiones por encima de T6. Un estímulo nocivo bajo el nivel (vejiga distendida, fecaloma, úlcera, uña encarnada) produce crisis hipertensiva, cefalea pulsátil, sudoración por encima del nivel, piloerección y bradicardia. Retirar el estímulo (vaciar la vejiga, desimpactar el recto), elevar la cabecera a 90° y solo si no cede, antihipertensivo de acción rápida.
+:::
+
+::: {.callout-important appearance="simple"}
+**TRM crónico con deterioro subagudo** (ascenso del nivel, retención urinaria nueva, cambio abrupto de la espasticidad): descartar siringomielia postraumática, recurrencia tumoral o estímulo nociceptivo. Remisión prioritaria a neurocirugía o fisiatría.
+:::
+
+## Ataque cerebrovascular
+
+El ACV es un déficit súbito de origen vascular que dura más de 24 horas o causa la muerte; la evidencia de infarto en la imagen lo distingue del **AIT**, cuyo riesgo de ACV es de 3–10 % a los dos días y de 9–17 % a los 90 días. En Colombia es la **segunda causa de muerte** y la primera de discapacidad adquirida del adulto; en el registro RES-Q solo un tercio egresó con Rankin 0–2. La hipertensión es el factor modificable más importante y la edad (> 55 años) el no modificable.
+
+### NIHSS y escala de Rankin modificada
+
+El **NIHSS** (0–42): 1–4 leve; 5–15 moderado; 16–20 moderado-severo; 21–42 severo. Al ingreso, ≤ 5 se asocia con egreso a domicilio, 6–13 con rehabilitación hospitalaria y > 13 con cuidado prolongado (una orientación para iniciar trámites, no un pronóstico individual). Cerca del 25 % de los ACV «leves» deja discapacidad a los tres meses.
+
+| mRS | Definición |
+|:-:|---|
+| 0 | Ningún síntoma |
+| 1 | Sin discapacidad significativa a pesar de algunos síntomas |
+| 2 | Discapacidad leve; independiente, pero no realiza todas las actividades previas |
+| 3 | Moderada; necesita algo de ayuda, pero camina sin asistencia |
+| 4 | Moderadamente severa; necesita ayuda para sus necesidades corporales y para caminar |
+| 5 | Severa; encamado, incontinente, cuidado constante |
+| 6 | Muerte |
+
+: Escala de Rankin modificada {tbl-colwidths="[12,88]"}
+
+### Temporalidad de la recuperación
+
+Las fases de **Brunnstrom** dan el orden (flacidez, espasticidad y sinergias, control voluntario progresivo, desaparición de la espasticidad y, rara vez, función normal). El estudio de Copenhague (1.197 pacientes) da el tiempo: el **95 %** completó su recuperación funcional en **12,5 semanas** y el **80 %** alcanzó su mejor función en actividades básicas a las **6 semanas**; los plazos fueron 8,5 semanas en ACV leves, 13 en moderados, 17 en severos y 20 en muy severos. Pasados esos plazos, y aun en los severos más allá de los **cinco meses**, es poco probable una recuperación adicional significativa.
+
+La rehabilitación empieza en la cama del hospital y la remisión a terapia se hace al alta: una espera de dos meses por una autorización consume la mitad de la ventana útil. Iniciar en las primeras 24 horas no mejora desenlaces y puede aumentar la mortalidad; la ventana razonable son las **24–72 horas**. Una fuerza de agarre medible antes de las 4 semanas predice mejor desenlace de la mano; cerca del 80 % recupera la marcha, y **0,85 m/s** es el umbral aproximado de marcha comunitaria.
+
+**Síntomas no motores:** heminegligencia (dibujo del reloj por mitades; predictor de mal pronóstico), afasia, depresión (hasta un tercio), demencia vascular (hasta cerca del 30 % en algunas cohortes) y **hombro doloroso** del lado parético (prevalencia de 22 a 47 %), que se previene con posicionamiento desde el inicio y cabestrillo en bipedestación durante las primeras semanas.
+
+### Prevención secundaria
+
+| Medida | Indicación |
+|---|---|
+| Antihipertensivo | TA ≥ 140/90 mmHg (≥ 130/80 con diabetes) |
+| Estatina de alta intensidad | Todo ACV isquémico, sin umbral de LDL; meta < 55 mg/dL y reducción ≥ 50 % |
+| Endarterectomía | Estenosis carotídea sintomática > 70 % por imagen no invasiva o > 50 % por arteriografía |
+| Clopidogrel más aspirina | 21 días tras ACV menor o AIT de alto riesgo, desde las primeras 24 h; 90 días en estenosis intracraneana de 70–99 % |
+| Anticoagulación | Fibrilación auricular no valvular: anticoagulantes orales directos sobre antagonistas de la vitamina K |
+
+: Prevención secundaria del ACV {tbl-colwidths="[28,72]"}
+
+En el seguimiento: mRS y Barthel cada 3–6 meses el primer año, tamizaje de depresión, riesgo de caídas y sobrecarga del cuidador.
+
+::: {.callout-important appearance="simple"}
+**Deterioro funcional nuevo en un ACV estable:** nuevo evento isquémico, hidrocefalia posthemorragia, infección urinaria o respiratoria, trombosis venosa profunda, depresión mayor, polifarmacia, hombro doloroso, contractura en equino o caída no comunicada.
+:::
+
+## Trauma craneoencefálico
+
+Glasgow: leve 13–15, moderado 9–12, severo ≤ 8. La lesión primaria queda fijada en el impacto; la secundaria (edema, hipoxia, hipotensión, hipertensión intracraneana) es prevenible. En el TCE moderado-severo predominan las deficiencias **cognitivo-conductuales**: el autocuidado se preserva, fallan las tareas complejas, y muchos pacientes «parecen recuperados» pero no se reincorporan.
+
+- **Amnesia postraumática**, medida con el GOAT: el predictor funcional más robusto. Más de 4 semanas se asocia a discapacidad significativa al año; más de 12, a dependencia.
+- **Rancho Los Amigos** (10 niveles): la agitación de los niveles 4–5 se maneja primero sin fármacos; si hacen falta, propranolol o trazodona, evitando benzodiacepinas y antipsicóticos de primera generación. Desde los niveles 6–7, rehabilitación cognitivo-conductual.
+- **MoCA**, preferible al MMSE y al Mini-Cog tras lesión adquirida. Levetiracetam profiláctico la primera semana en el TCE severo.
+
+::: {.callout-important appearance="simple"}
+**TCE leve con síntomas más de cuatro semanas** (cefalea, mareo, dificultad para concentrarse, cambios del ánimo): descartar síndrome posconmocional y ofrecer rehabilitación cognitiva.
+:::
+
+## Esclerosis lateral amiotrófica
+
+Compromiso simultáneo de neurona motora superior e inferior, entre los 55 y 75 años, con sobrevida mediana de 3 a 5 años. Se sigue con el **ALSFRS-R** (12 ítems, 0–48) y la **capacidad vital forzada** sentado y en supino. Peor pronóstico con mayor edad, inicio bulbar, caída rápida del ALSFRS-R, FVC baja y pérdida de peso.
+
+- **Riluzol** prolonga la sobrevida unos 3 meses; ningún tratamiento detiene la enfermedad.
+- **Ventilación no invasiva (BiPAP)** ante FVC < 50 % o hipoventilación nocturna; prolongó la sobrevida una mediana de 205 días en pacientes sin disfunción bulbar grave.
+- **Gastrostomía** ante pérdida de peso > 10 % o disfagia significativa, **antes** de que la FVC baje del 50 %.
+- Órtesis, comunicación aumentativa, manejo de la sialorrea y **cuidado paliativo desde el diagnóstico**, con voluntad anticipada.
+
+## Enfermedad de Parkinson
+
+Bradicinesia, rigidez, temblor de reposo e inestabilidad postural, en general después de los 60 años; los síntomas no motores son con frecuencia los más limitantes. **Hoehn y Yahr:** 1 unilateral; 2 bilateral sin compromiso del equilibrio; 3 con compromiso del equilibrio, independiente; 4 dependiente para algunas actividades, aún camina; 5 en silla o cama. **Caídas recurrentes en los primeros 5 años** sugieren otro diagnóstico (parálisis supranuclear progresiva, atrofia multisistémica).
+
+La levodopa es el fármaco más eficaz. El ejercicio aeróbico y de fuerza de intensidad moderada-alta, 3–5 sesiones semanales, mejora síntomas motores, marcha y ánimo; **LSVT-BIG** trabaja la amplitud y **LSVT-LOUD** el volumen de la voz. El *freezing* se trata con claves visuales (líneas en el piso) y auditivas (metrónomo) y giro amplio; la hipotensión ortostática, con cabecera elevada, medias, sal y líquidos y revisión de hipotensores.
+
+## Esclerosis múltiple
+
+Enfermedad inflamatoria y desmielinizante del SNC, la causa más frecuente de discapacidad neurológica no traumática del adulto joven (mujeres, cerca de 3:1; inicio entre 20 y 40 años). Cerca del 85 % debuta recurrente-remitente y un 10–15 % es primariamente progresiva. La **fatiga** es el síntoma más prevalente; el calor empeora los síntomas (fenómeno de Uhthoff). El **EDSS** va de 0 a 10; entre 4,0 y 7,5 depende sobre todo de la distancia que el paciente camina y de las ayudas que usa.
+
+El neurólogo dirige la terapia modificadora; el brote se trata con corticoide a dosis altas y el médico general lo reconoce, remite y sostiene la adherencia. El ejercicio mejora capacidad funcional, fatiga y movilidad **sin aumentar el riesgo de brotes**. La fatiga se aborda con conservación de energía, ejercicio gradual y manejo del calor, tras descartar depresión, trastornos del sueño, anemia, hipotiroidismo y fármacos.
+
+## Lo mínimo en la consulta de quince minutos
+
+El paciente con secuela neurológica estable llega por otra cosa (tensión, dolor, infección, certificación). El especialista lo ve cada tres o seis meses; el médico general, cada mes.
+
+1. **¿Hay deterioro funcional nuevo?** Una caída de más de 5 puntos en el Barthel obliga a buscar causa (recidiva, infección, fármaco nuevo, depresión, sobrecarga del cuidador). En Parkinson, *freezing*, caídas y fluctuaciones; en ELA, una CVF < 50 % o una disfagia nueva cambian el plan de inmediato.
+2. **¿Se mantiene la prevención secundaria?** Antihipertensivos, anticoagulación y estatina en ACV; úlceras y manejo vesical e intestinal en TRM; BiPAP y nutrición en ELA; prevención de caídas en Parkinson.
+3. **¿El cuidador está saturado?** Preguntarle «¿cómo está usted?»; si hay señales, citarlo y planear el respiro.
+
+**Checklist (5–7 minutos):** Barthel, mRS, una prueba de marcha (FAC o velocidad en cuatro metros) y PHQ-2.
+
+::: {.callout-important appearance="simple"}
+**Remisión prioritaria a neurocirugía o fisiatría:** deterioro neurológico subagudo en una lesión medular crónica. **A fisiatría:** espasticidad que limita marcha, transferencias, aseo o sueño, o que duele y amenaza con contractura. **En las enfermedades progresivas:** el deterioro respiratorio o de la deglución se anticipa; no se espera.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c08-e01}
+Hombre de 24 años, motociclista, con trauma raquimedular hace 14 meses: nivel neurológico C7, AIS B. Vive en casa, asistido por su pareja; la vivienda no tiene rampa y usa una silla de ruedas estándar no adaptada. Hace las transferencias con ayuda, propulsa la silla en plano y no sube escaleras. Consulta por episodios recientes de cefalea y diaforesis al intentar transferirse.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] La primera hipótesis es disreflexia autonómica, porque la lesión está por encima de T6.
+- [ ] Como es AIS B, conserva función motora útil por debajo del nivel y el pronóstico de marcha comunitaria es alto.
+- [x] Hay que buscar el estímulo desencadenante: globo vesical, fecaloma o úlcera por presión.
+- [ ] Ante una crisis, el primer paso es el antihipertensivo de acción rápida, con el paciente acostado.
+- [x] El plan incluye revisar la prescripción de la silla, entrenar transferencias y remitir a trabajo social por las barreras arquitectónicas.
+:::
+
+::: {.respuesta-modelo}
+Cefalea y diaforesis en una lesión C7 sugieren **disreflexia autonómica**, propia de las lesiones por encima de T6. Se busca la causa (globo vesical, fecaloma, úlcera por presión) y, en la crisis, se retira el estímulo y se eleva la cabecera a 90°; el antihipertensivo se reserva para cuando no cede. AIS B significa sensibilidad sacra preservada **sin** función motora útil bajo el nivel. El plan del libro añade revisar la silla (asiento adaptado, basculación), fisioterapia y terapia ocupacional para transferencias, trabajo social para las barreras arquitectónicas e interconsulta a urología por el manejo vesical.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap08-evaluacion.qmd).
+
+{{< quiz cap08 >}}

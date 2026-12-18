@@ -1,0 +1,589 @@
+# Banco de evaluación del capítulo 12 · Ayudas para la movilidad
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 13.
+capitulo: 12
+titulo: Ayudas para la movilidad
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Ayudas técnicas: candidato y conceptos ──────────────────────
+
+  - id: c12-b01
+    tipo: unica
+    enunciado: >
+      ¿Qué maniobra ayuda a decidir si un paciente se beneficia de una ayuda
+      técnica para la marcha?
+    opciones:
+      - texto: Apoyarle uno o ambos miembros superiores mientras camina
+        correcta: true
+      - texto: Medir la fuerza de prensión
+        explicacion: Informa sobre la fuerza, pero no simula el efecto de la ayuda.
+      - texto: Hacer el Romberg con los pies juntos y los ojos cerrados durante 30 s
+        explicacion: No anticipa la respuesta al dispositivo.
+      - texto: Pedirle que camine en puntas
+        explicacion: Explora plantiflexores, no el beneficio de la ayuda.
+    explicacion: >
+      Si la marcha y el equilibrio mejoran de manera evidente con el apoyo del
+      examinador, el paciente probablemente se beneficiará de un dispositivo.
+    fuente: "Cap. 12, «Evaluación previa: ¿es candidato a una ayuda técnica?»"
+
+  - id: c12-b02
+    tipo: unica
+    enunciado: >
+      ¿Por qué un bastón da estabilidad?
+    opciones:
+      - texto: Agrega un punto de apoyo y agranda el polígono de sustentación
+        correcta: true
+      - texto: Baja el centro de masa del paciente y lo desplaza hacia el lado sano
+        explicacion: El bastón no cambia la altura del centro de masa.
+      - texto: Aumenta la fuerza del *gluteus medius*
+        explicacion: Reduce la fuerza que debe generar el *gluteus medius*, no la aumenta.
+      - texto: Descarga el 50 % del peso corporal
+        explicacion: Un bastón descarga 20–25 %.
+    explicacion: >
+      El equilibrio se conserva mientras la proyección del centro de masa cae
+      dentro del polígono de sustentación; todo dispositivo lo agranda.
+    fuente: "Cap. 12, «Tres conceptos que hacen entendible todo lo que sigue»"
+
+  - id: c12-b03
+    tipo: unica
+    enunciado: >
+      ¿Qué fracción del peso corporal descarga un bastón convencional?
+    opciones:
+      - texto: 20–25 %
+        correcta: true
+      - texto: 40–50 %
+        explicacion: Es la descarga de una muleta de antebrazo.
+      - texto: 5 %
+        explicacion: La cifra del libro es mayor.
+      - texto: 75 %
+        explicacion: Ningún bastón descarga esa fracción.
+    explicacion: >
+      Bastón 20–25 %, muleta de antebrazo 40–50 %, caminador todavía más. Lo
+      que se le quita a la pierna se le pone al brazo.
+    fuente: "Cap. 12, «Tres conceptos que hacen entendible todo lo que sigue»"
+
+  - id: c12-b04
+    tipo: unica
+    enunciado: >
+      Un paciente necesita ambos miembros superiores para equilibrarse al
+      caminar. ¿Qué grupo de dispositivos se considera?
+    opciones:
+      - texto: Muletas o caminador
+        correcta: true
+      - texto: Bastón estándar
+        explicacion: El bastón se elige cuando basta un miembro superior.
+      - texto: Bastón de cuatro patas
+        explicacion: Sigue siendo un dispositivo de un solo miembro superior.
+      - texto: Silla de ruedas en todos los casos, porque ya no hay marcha segura
+        explicacion: La silla depende del desempeño, no del número de manos.
+    explicacion: >
+      Un miembro superior → bastón; ambos → muletas o caminador.
+    fuente: "Cap. 12, «Pregunta inicial: ¿uno o dos miembros superiores?»"
+
+  # ── Bastones ────────────────────────────────────────────────────
+
+  - id: c12-b05
+    tipo: unica
+    enunciado: >
+      Un paciente con ataxia sensitiva por neuropatía necesita un punto
+      adicional de contacto, sin descarga. ¿Qué bastón se elige?
+    opciones:
+      - texto: Bastón estándar
+        correcta: true
+      - texto: Bastón de base amplia
+        explicacion: Se indica para descarga importante con un solo miembro superior.
+      - texto: Bastón de cuatro patas
+        explicacion: Se indica para descarga moderada en marcha antiálgica intensa.
+      - texto: Ninguno; la ataxia sensitiva contraindica cualquier tipo de bastón
+        explicacion: La contraindicación es la ataxia cerebelosa moderada o severa.
+    explicacion: >
+      El bastón estándar da equilibrio sin descarga: ataxia vestibular,
+      sensitiva o visual e inestabilidad leve del envejecimiento.
+    fuente: "Cap. 12, tabla de variantes de bastón"
+
+  - id: c12-b06
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la limitación del bastón de cuatro patas?
+    opciones:
+      - texto: Con marcha rápida no apoyan las cuatro patas a la vez
+        correcta: true
+      - texto: No se sostiene de pie por sí solo
+        explicacion: Es una de sus ventajas, porque se sostiene solo.
+      - texto: No permite ninguna descarga
+        explicacion: Permite descarga moderada.
+      - texto: Solo sirve en ataxia cerebelosa moderada o severa con temblor de intención
+        explicacion: La ataxia cerebelosa es una limitación, no su indicación.
+    explicacion: >
+      Exige que las cuatro patas contacten el suelo simultáneamente, lo que es
+      difícil con marcha rápida.
+    fuente: "Cap. 12, «Tipos»"
+
+  - id: c12-b07
+    tipo: unica
+    enunciado: >
+      Un paciente con hemiparesia y compromiso del miembro superior
+      contralateral necesita descarga importante con una sola mano. ¿Qué
+      dispositivo se elige?
+    opciones:
+      - texto: Bastón de base amplia (hemicaminador)
+        correcta: true
+      - texto: Bastón de empuñadura desplazada
+        explicacion: Da descarga ocasional, no importante.
+      - texto: Muletas canadienses
+        explicacion: Exigen dos miembros superiores funcionales.
+      - texto: Caminador estándar
+        explicacion: Exige ambos miembros superiores.
+    explicacion: >
+      El hemicaminador tiene una base más amplia que el bastón de cuatro patas
+      y permite descarga importante con un solo miembro superior.
+    fuente: "Cap. 12, «Tipos»"
+
+  - id: c12-b08
+    tipo: unica
+    enunciado: >
+      ¿En cuál de estos pacientes el bastón no es la respuesta?
+    opciones:
+      - texto: Plexopatía braquial del lado que lo empuñaría
+        correcta: true
+      - texto: Paciente con gonartrosis leve
+        explicacion: Es una indicación del bastón de empuñadura desplazada.
+      - texto: Paciente con ataxia vestibular
+        explicacion: Es una indicación del bastón estándar.
+      - texto: Adulto mayor con inestabilidad leve
+        explicacion: Es una indicación del bastón estándar.
+    explicacion: >
+      La debilidad significativa del miembro superior que va a empuñar el
+      bastón impide la descarga y fatiga al paciente; lo mismo la ataxia
+      cerebelosa moderada o severa, el temblor de gran amplitud y la cognición
+      insuficiente.
+    fuente: "Cap. 12, «Cuándo el bastón no es la respuesta»"
+
+  # ── Muletas ─────────────────────────────────────────────────────
+
+  - id: c12-b09
+    tipo: unica
+    enunciado: >
+      Una estudiante de 19 años con fractura de tibia necesita descarga total
+      durante seis semanas. ¿Qué muletas se prescriben?
+    opciones:
+      - texto: Axilares
+        correcta: true
+      - texto: Canadienses, porque son de uso prolongado
+        explicacion: Las de antebrazo se reservan para uso prolongado o permanente.
+      - texto: Ninguna; necesita silla de ruedas durante todo el periodo de descarga
+        explicacion: La silla se considera si la descarga total exige más distancia de la que permiten las muletas.
+      - texto: Un bastón de cuatro patas
+        explicacion: Permite descarga moderada, no total.
+    explicacion: >
+      Las axilares son económicas y útiles para descarga total transitoria
+      (semanas a 2–3 meses).
+    fuente: "Cap. 12, «¿Axilares o de antebrazo? Tres preguntas»"
+
+  - id: c12-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué patrón de marcha con muletas se enseña primero?
+    opciones:
+      - texto: Cuatro puntos
+        correcta: true
+      - texto: Dos puntos
+        explicacion: Imita la marcha normal pero es menos estable; se progresa a él después.
+      - texto: Oscilante
+        explicacion: No es el que se enseña primero.
+      - texto: Cualquiera, según la preferencia del paciente y su velocidad habitual
+        explicacion: El libro indica empezar por cuatro puntos.
+    explicacion: >
+      El de cuatro puntos es más estable, exige menos coordinación y da
+      confianza; el paciente mayor o con compromiso cognitivo puede quedarse
+      en él toda la vida útil del dispositivo.
+    fuente: "Cap. 12, «Muletas de antebrazo (canadienses o de Lofstrand)»"
+
+  - id: c12-b11
+    tipo: unica
+    enunciado: >
+      Un paciente con síndrome del túnel del carpo severo necesita muletas.
+      ¿Cuáles tolera mejor?
+    opciones:
+      - texto: Axilares
+        correcta: true
+      - texto: Canadienses
+        explicacion: Dependen sobre todo de muñeca y mano.
+      - texto: Ninguna; debe usar un caminador de cuatro ruedas con frenos manuales
+        explicacion: El libro resuelve el caso eligiendo axilares.
+      - texto: Es indiferente
+        explicacion: El tipo de muleta cambia la carga sobre la muñeca.
+    explicacion: >
+      Las axilares se controlan con *triceps brachii* y *latissimus dorsi*; las
+      de antebrazo dependen sobre todo de muñeca y mano.
+    fuente: "Cap. 12, «¿Axilares o de antebrazo? Tres preguntas»"
+
+  - id: c12-b12
+    tipo: unica
+    enunciado: >
+      ¿Qué requisito condiciona la prescripción de muletas canadienses?
+    opciones:
+      - texto: Fuerza adecuada de miembros superiores y buen control de tronco
+        correcta: true
+      - texto: Compromiso unilateral leve
+        explicacion: Ese perfil corresponde al bastón convencional.
+      - texto: Uso transitorio de pocas semanas
+        explicacion: Son para uso prolongado o permanente.
+      - texto: Ausencia de deterioro cognitivo, aunque la fuerza de los brazos esté comprometida
+        explicacion: No es un requisito; dificulta el aprendizaje del patrón.
+    explicacion: >
+      Si la fuerza de los miembros superiores o el control de tronco están
+      comprometidos, se reconsidera hacia un caminador.
+    fuente: "Cap. 12, «¿Bastón convencional o muleta canadiense?»"
+
+  # ── Caminadores y medición ──────────────────────────────────────
+
+  - id: c12-b13
+    tipo: unica
+    enunciado: >
+      Un paciente que requiere descarga de peso recibe un caminador de cuatro
+      ruedas. ¿Qué riesgo tiene?
+    opciones:
+      - texto: Que ruede al apoyar el peso
+        correcta: true
+      - texto: Que no pueda caminar largas distancias
+        explicacion: Es justamente su ventaja.
+      - texto: Que deba levantarlo en cada paso
+        explicacion: Eso ocurre con el caminador estándar.
+      - texto: Ninguno; es el caminador más estable y el indicado cuando se requiere descarga
+        explicacion: El más estable es el estándar.
+    explicacion: >
+      Si el paciente apoya su peso completo, el caminador de cuatro ruedas
+      puede rodar y producir caída; no es para quien requiere descarga.
+    fuente: "Cap. 12, «Caminador de cuatro ruedas»"
+
+  - id: c12-b14
+    tipo: unica
+    enunciado: >
+      Un paciente con enfermedad de Parkinson moderada a severa necesita un
+      caminador. ¿Cuál se indica?
+    opciones:
+      - texto: Caminador con dos ruedas anteriores
+        correcta: true
+      - texto: Caminador estándar
+        explicacion: Exige levantarlo en cada paso y alta carga atencional.
+      - texto: Caminador de cuatro ruedas
+        explicacion: Se indica en Parkinson leve a moderado.
+      - texto: Bastón estándar
+        explicacion: El paciente necesita un caminador.
+    explicacion: >
+      El de dos ruedas anteriores da una marcha más fluida y se indica en
+      marcha frontal, Parkinson moderado a severo y ataxia moderada.
+    fuente: "Cap. 12, «Caminador con dos ruedas anteriores»"
+
+  - id: c12-b15
+    tipo: unica
+    enunciado: >
+      ¿En qué situación no se usa ningún caminador?
+    opciones:
+      - texto: En escaleras
+        correcta: true
+      - texto: En la casa
+        explicacion: Se usa en casa si las puertas y corredores lo permiten.
+      - texto: En la enfermedad de Parkinson
+        explicacion: Hay caminadores indicados en Parkinson.
+      - texto: En la ataxia cerebelosa
+        explicacion: El caminador estándar es la opción en ataxia moderada o severa.
+    explicacion: >
+      Los caminadores no deben usarse en escaleras; puertas de menos de 80 cm o
+      escaleras como única vía los hacen no funcionales.
+    fuente: "Cap. 12, «Caminadores»"
+
+  - id: c12-b16
+    tipo: unica
+    enunciado: >
+      Al medir un bastón, ¿con qué referencia coincide la altura de la
+      empuñadura?
+    opciones:
+      - texto: El trocánter mayor o el pliegue distal de la muñeca con los brazos colgando
+        correcta: true
+      - texto: La cresta ilíaca
+        explicacion: No es la referencia del libro.
+      - texto: El ombligo
+        explicacion: No es la referencia del libro.
+      - texto: La apófisis estiloides del radio con el codo extendido por completo
+        explicacion: El codo queda en flexión de 15–30° al empuñar.
+    explicacion: >
+      Con el bastón empuñado, el codo queda en flexión de 15–30°. Demasiado
+      corto flexiona el tronco; demasiado largo eleva el hombro.
+    fuente: "Cap. 12, «Cómo medir la altura»"
+
+  # ── Sillas de ruedas ────────────────────────────────────────────
+
+  - id: c12-b17
+    tipo: unica
+    enunciado: >
+      Una paciente con enfermedad de Parkinson hace el TUG en 34 s. ¿Qué
+      indica respecto de la movilidad?
+    opciones:
+      - texto: Alteración severa de la movilidad; justifica silla de ruedas
+        correcta: true
+      - texto: Solo riesgo de caídas, sin indicación de silla
+        explicacion: Más de 30 s es umbral de silla de ruedas.
+      - texto: Que debe abandonar la marcha
+        explicacion: La silla complementa; se conserva la marcha domiciliaria.
+      - texto: Un resultado normal para Parkinson
+        explicacion: El umbral de silla no cambia por el diagnóstico.
+    explicacion: >
+      TUG > 30 s indica alteración severa de la movilidad funcional integrada y
+      basta para formular silla, aunque sea de uso parcial.
+    fuente: "Cap. 12, «Cuándo formular una silla de ruedas»"
+
+  - id: c12-b18
+    tipo: unica
+    enunciado: >
+      Un paciente rechaza la silla de ruedas después de una conversación
+      informada. ¿Qué se hace?
+    opciones:
+      - texto: No se impone; se documenta y se reevalúa
+        correcta: true
+      - texto: Se le entrega igualmente para que la tenga en casa
+        explicacion: La decisión se toma con el paciente, no para el paciente.
+      - texto: Se suspende la ayuda de marcha
+        explicacion: No hay razón para retirarla.
+      - texto: Se remite a psiquiatría
+        explicacion: El rechazo informado se acepta.
+    explicacion: >
+      Se plantea como complemento, se negocia un primer uso en una salida que
+      el paciente quiere hacer y se acepta el rechazo informado.
+    fuente: "Cap. 12, «Cuando el paciente rechaza la silla»"
+
+  - id: c12-b19
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas sillas puede formular el médico general?
+    opciones:
+      - texto: Silla estándar con tronco estable
+        correcta: true
+      - texto: Silla con basculación para lesión medular alta
+        explicacion: La formula el equipo interdisciplinario.
+      - texto: Silla motorizada con palanca
+        explicacion: La formula el equipo interdisciplinario.
+      - texto: Silla pediátrica con asiento moldeado
+        explicacion: La formula el equipo interdisciplinario.
+    explicacion: >
+      El médico general formula la silla estándar, la de traslados y la manual
+      ligera de propulsión propia; el resto se deriva.
+    fuente: "Cap. 12, «Qué silla puede formular el médico general»"
+
+  - id: c12-b20
+    tipo: unica
+    enunciado: >
+      Un paciente con demencia avanzada no puede autopropulsarse y se desplaza
+      poco dentro de casa. ¿Qué silla es útil?
+    opciones:
+      - texto: Silla de traslados
+        correcta: true
+      - texto: Silla manual ligera de propulsión propia
+        explicacion: Es para pacientes activos con tronco y miembros superiores funcionales.
+      - texto: Silla motorizada
+        explicacion: Exige evaluación especializada y capacidad de control.
+      - texto: Ninguna, porque no puede autopropulsarse ni usar una silla de forma segura
+        explicacion: La de traslados está pensada para este perfil.
+    explicacion: >
+      La silla de traslados es más liviana, con ruedas traseras pequeñas, y
+      depende del cuidador; sirve para desplazamientos cortos.
+    fuente: "Cap. 12, «Qué silla puede formular el médico general»"
+
+  - id: c12-b21
+    tipo: unica
+    enunciado: >
+      ¿Cómo se calcula el ancho del asiento de una silla estándar?
+    opciones:
+      - texto: Ancho de cadera sentado más 2 cm
+        correcta: true
+      - texto: Ancho de hombros
+        explicacion: La referencia es la cadera sentado.
+      - texto: Ancho de cadera de pie más 10 cm
+        explicacion: Un asiento muy ancho obliga a forzar los hombros.
+      - texto: El ancho estándar de fábrica, que se ajusta después con el cojín
+        explicacion: Una silla genérica es factor de riesgo de úlcera y abandono.
+    explicacion: >
+      Angosto da presión sobre los trocánteres; ancho, propulsión asimétrica y
+      hombros forzados.
+    fuente: "Cap. 12, tabla de dimensiones de la silla"
+
+  - id: c12-b22
+    tipo: unica
+    enunciado: >
+      En un paciente en silla de ruedas, los pies cuelgan sin apoyo en los
+      reposapiés. ¿Qué consecuencia tiene?
+    opciones:
+      - texto: Todo el peso cae sobre los isquiones y el sacro
+        correcta: true
+      - texto: Mejora la propulsión
+        explicacion: Una postura defectuosa empeora la propulsión.
+      - texto: Protege los talones
+        explicacion: El problema es la sobrecarga de isquiones y sacro.
+      - texto: Ninguna, siempre que la silla tenga un cojín de redistribución de presiones
+        explicacion: El cojín no compensa la falta de apoyo de los pies.
+    explicacion: >
+      Los reposapiés sostienen los pies con caderas y rodillas cerca de 90°; si
+      cuelgan, la carga se concentra en isquiones y sacro.
+    fuente: "Cap. 12, «Cómo reconocer, en un minuto, una silla mal adaptada»"
+
+  - id: c12-b23
+    tipo: unica
+    enunciado: >
+      Un usuario con lesión medular, sensibilidad ausente y úlcera previa
+      necesita cojín. ¿Cuál se elige?
+    opciones:
+      - texto: Aire (celdas)
+        correcta: true
+      - texto: Espuma viscoelástica
+        explicacion: Se indica en riesgo bajo a moderado sin úlcera previa.
+      - texto: Gel
+        explicacion: Se indica en riesgo moderado.
+      - texto: Ninguno; bastan los cambios de carga frecuentes que haga el cuidador
+        explicacion: El cojín no es opcional con sensibilidad alterada.
+    explicacion: >
+      El cojín de aire se reserva para riesgo alto: úlcera previa, sensibilidad
+      ausente, lesión medular, malnutrición. Requiere inflado correcto y
+      revisión semanal.
+    fuente: "Cap. 12, tabla de selección del cojín"
+
+  - id: c12-b24
+    tipo: unica
+    enunciado: >
+      ¿Con qué frecuencia hace cambios de carga el usuario de silla con alto
+      riesgo de úlcera?
+    opciones:
+      - texto: Cada 15–30 minutos
+        correcta: true
+      - texto: Cada 2 horas
+        explicacion: Es el intervalo de cambios posturales en cama del paciente crítico.
+      - texto: Una vez por turno
+        explicacion: Es demasiado espaciado.
+      - texto: Solo cuando aparece un enrojecimiento que no desaparece
+        explicacion: Los cambios son preventivos.
+    explicacion: >
+      Se levanta el cuerpo apoyando los brazos o se inclina el tronco; si el
+      paciente no puede, lo hace el cuidador.
+    fuente: "Cap. 12, «Conducta del paciente y del cuidador»"
+
+  # ── Órtesis ─────────────────────────────────────────────────────
+
+  - id: c12-b25
+    tipo: unica
+    enunciado: >
+      ¿Qué sigla en español corresponde a la KAFO de la literatura
+      internacional?
+    opciones:
+      - texto: ORTP
+        correcta: true
+      - texto: OTP
+        explicacion: Corresponde a AFO.
+      - texto: OCRTP
+        explicacion: Corresponde a HKAFO.
+      - texto: OP
+        explicacion: Corresponde a FO.
+    explicacion: >
+      OP = FO, OTP = AFO, ORTP = KAFO, OCRTP = HKAFO. Se nombran por las
+      articulaciones que cruzan.
+    fuente: "Cap. 12, «Qué es y qué no es una órtesis»"
+
+  - id: c12-b26
+    tipo: unica
+    enunciado: >
+      Un paciente con ACV tiene equino dinámico por espasticidad del
+      *gastrocnemius*. ¿Qué órtesis se sugiere?
+    opciones:
+      - texto: OTP con tope de plantiflexión, eventualmente articulada
+        correcta: true
+      - texto: OTP de resorte posterior
+        explicacion: Se indica en el pie caído por lesión del peroneo común.
+      - texto: ORTP con bloqueo de extensión
+        explicacion: Se indica en el genu recurvatum por debilidad del *quadriceps femoris*.
+      - texto: Plantilla con barra metatarsal
+        explicacion: Se indica en el dolor metatarsal.
+    explicacion: >
+      Con el tope de plantiflexión el tobillo se mantiene cercano a la posición
+      neutra y el contacto inicial se hace con el talón.
+    fuente: "Cap. 12, tabla de órtesis según el problema clínico"
+
+  - id: c12-b27
+    tipo: unica
+    enunciado: >
+      ¿Qué fuerza residual necesita un paciente para usar una OTP?
+    opciones:
+      - texto: "*Quadriceps femoris* grado 4 y extensores de cadera al menos grado 3"
+        correcta: true
+      - texto: Fuerza completa de miembros superiores
+        explicacion: Es el requisito adicional de la ORTP bilateral.
+      - texto: Flexores de cadera grado 2
+        explicacion: La ORTP unilateral exige flexores de cadera grado 3 o más.
+      - texto: Ninguna; la OTP sustituye la fuerza proximal que falte en la cadera y la rodilla
+        explicacion: Si el *quadriceps femoris* falla, la rodilla colapsa.
+    explicacion: >
+      Una órtesis funciona si el paciente conserva fuerza en los músculos que
+      el dispositivo no asiste.
+    fuente: "Cap. 12, «Fuerza residual mínima por tipo de órtesis»"
+
+  - id: c12-b28
+    tipo: unica
+    enunciado: >
+      Un paciente camina con ORTP bilaterales a 0,3 m/s. ¿Qué se concluye para
+      las distancias largas?
+    opciones:
+      - texto: La silla de ruedas es más funcional
+        correcta: true
+      - texto: Debe insistir con la órtesis y el entrenamiento hasta superar 1 m/s
+        explicacion: La pregunta es si caminar con la órtesis es eficiente.
+      - texto: Debe cambiar a OTP
+        explicacion: La velocidad baja indica marcha ineficiente, no otra órtesis.
+      - texto: La velocidad no influye en la decisión
+        explicacion: Por debajo de 0,4 m/s la silla es más funcional.
+    explicacion: >
+      Si el O₂ supera el doble del normal o la velocidad cae por debajo de 0,4
+      m/s, la silla es más funcional para distancias largas.
+    fuente: "Cap. 12, «Órtesis o silla de ruedas: cómo decidir»"
+
+  - id: c12-b29
+    tipo: unica
+    enunciado: >
+      Un diabético tiene neuropatía sensitiva y antecedente de úlcera plantar.
+      ¿Con qué frecuencia se revisan sus pies según el IWGDF?
+    opciones:
+      - texto: Cada 1–3 meses
+        correcta: true
+      - texto: Anual
+        explicacion: Corresponde a la categoría 0.
+      - texto: Cada 6–12 meses
+        explicacion: Corresponde a la categoría 1.
+      - texto: Cada 3–6 meses
+        explicacion: Corresponde a la categoría 2.
+    explicacion: >
+      Neuropatía con antecedente de úlcera, amputación o enfermedad renal
+      terminal es categoría 3 (alto riesgo).
+    fuente: "Cap. 12, tabla de estratificación IWGDF"
+
+  - id: c12-b30
+    tipo: unica
+    enunciado: >
+      A las dos semanas de recibir una OTP, un paciente la abandona porque
+      esperaba caminar sin esfuerzo y el dispositivo lo cansa. La piel está
+      sana. ¿Qué se hace?
+    opciones:
+      - texto: Reevaluar la decisión entre órtesis y silla
+        correcta: true
+      - texto: Remitir al ortesista para corrección
+        explicacion: Corresponde al mal ajuste mecánico, que aquí no hay.
+      - texto: Insistir con el dispositivo
+        explicacion: Ante la mala expectativa funcional no se insiste.
+      - texto: Discutir con el paciente el estigma y la percepción de derrota que le causa la órtesis
+        explicacion: Corresponde al rechazo del rol.
+    explicacion: >
+      Mal ajuste → ortesista; mala expectativa funcional → reevaluar órtesis
+      frente a silla; rechazo del rol → discutir el plan.
+    fuente: "Cap. 12, «Detectar fracaso versus mal ajuste»"

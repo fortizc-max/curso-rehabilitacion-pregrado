@@ -1,0 +1,180 @@
+---
+title: "11 · Desacondicionamiento por hospitalización"
+subtitle: "Reposo, debilidad adquirida en UCI y movilización temprana"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 11** del *Manual de Rehabilitación para el Médico General*, de Abel Hernández Arévalo. Este resumen recoge lo esencial; el capítulo completo trae los tres escenarios con sus casos y la tabla de anclas iatrogénicas comentada.
+:::
+
+## Antes de empezar
+
+El desacondicionamiento por hospitalización es el daño que produce el hospital, no la enfermedad. Un paciente que ingresa caminando puede egresar sin poder levantarse de una silla, y eso ocurre en días. Casi todo lo que lo causa es evitable y está en manos de quien pasa la ronda: una sonda que sobra, una orden de reposo que nadie revisó, una dieta absoluta que se prolongó, una interconsulta que se pidió tarde. Las decisiones son pocas y son diarias.
+
+**Al terminar, usted debe poder:**
+
+- reconocer que el desacondicionamiento por hospitalización **no es exclusivo del anciano** y que sus cambios empiezan en las primeras 24 a 48 horas;
+- identificar desde la admisión al paciente en riesgo, con los factores no modificables, modificables e **iatrogénicos**;
+- reconocer la **debilidad adquirida en UCI** y el síndrome poscuidados intensivos, y el papel del paquete ABCDEF;
+- indicar **movilización temprana**, con sus criterios de seguridad y su progresión por etapas;
+- retirar las **anclas iatrogénicas** (sonda, contención, sedación, dieta absoluta, accesos, oxígeno de más) en la ronda diaria;
+- asegurar el aporte proteico del paciente hospitalizado y del crítico;
+- reconocer la excepción del **post-COVID con malestar post-esfuerzo**, donde el ejercicio aeróbico progresivo estándar está contraindicado.
+
+**Lo que no se debe olvidar**
+
+1. Los cambios del reposo empiezan en las primeras 24 a 48 horas y no son exclusivos del anciano: comienzan en la tercera década de la vida.
+2. Lo primero que se pierde es la **fuerza**, y más rápido de lo que la atrofia explica. El paciente puede verse igual al tercer día y no poder levantarse.
+3. Cada catéter es un ancla. Retirar una al día es, habitualmente, la intervención de rehabilitación más efectiva de la jornada.
+4. La movilización se escribe en las órdenes con la concreción de un medicamento; una orden que no dice nada se cumple como reposo absoluto.
+5. Sin el estado funcional de dos semanas antes del ingreso no se puede afirmar que hubo discapacidad *nueva*, ni saber si el paciente volvió a su basal.
+
+## Efectos del reposo
+
+El desacondicionamiento asociado a hospitalización (HAD) es un deterioro multisistémico de la función fisiológica resultante de la inmovilidad prolongada. Es más frecuente en pacientes frágiles, pero aplica a cualquier adulto; lo que cambia con la edad y la reserva previa es cuánto se recupera después (capítulo 10).
+
+**Magnitud:** cerca del **30 %** de los mayores de 70 años hospitalizados por enfermedad aguda egresan con una discapacidad nueva en al menos una actividad básica; el riesgo de discapacidad nueva es **61 veces** mayor que en los no hospitalizados; el adulto mayor pasa el **83 %** del tiempo en cama.
+
+**La cascada de las primeras 48 horas:** pérdida de masa magra de 0,5–1 % por día en la primera semana, con caída aún más veloz de la fuerza; hipotensión ortostática; atelectasias y neumonía hipostática; balance nitrogenado negativo y resistencia a la insulina; úlceras por presión; y trastornos cognitivos que van de la desorientación al delirium.
+
+| Tipo | Factores |
+|---|---|
+| No modificables | Edad avanzada, deterioro cognitivo, dependencia previa, sarcopenia o fragilidad previas, comorbilidad múltiple |
+| Modificables | Desnutrición, depresión, baja actividad física previa, polifarmacia con sedantes o anticolinérgicos |
+| Iatrogénicos | Reposo absoluto innecesario, sondas permanentes, contenciones físicas, dietas restrictivas prolongadas, medicamentos nocturnos que alteran el sueño |
+
+: Factores de riesgo, aditivos {tbl-colwidths="[22,78]"}
+
+Toda hospitalización con estancia esperada **mayor de 48 horas**, en un adulto con cualquiera de estos factores, justifica prescribir movilización desde el primer día.
+
+Fuera del adulto mayor hay tres escenarios con los mismos principios: el crítico de cualquier edad, el adulto joven con hospitalización quirúrgica o postraumática prolongada y el adulto con secuelas tras COVID-19.
+
+## Debilidad adquirida en UCI y síndrome poscuidados intensivos (PICS)
+
+La **debilidad adquirida en UCI** (ICU-AW) es la debilidad generalizada que aparece durante la estancia en UCI sin otra causa identificable. Se presenta en el **33–60 %** de los pacientes con estancia prolongada, sin importar la edad. Se identifica con el **MRC *sum-score*** (capítulo 1): la escala MRC aplicada bilateralmente a seis grupos (abducción del hombro, flexión del codo, extensión de la muñeca, flexión de la cadera, extensión de la rodilla y dorsiflexión del tobillo), con un máximo de 60 puntos. Un puntaje **< 48/60** (promedio de 4/5 en todos los grupos) indica debilidad generalizada y predice ventilación prolongada, fracaso del destete y mayor mortalidad hospitalaria.
+
+El **PICS** es el conjunto de secuelas físicas (debilidad adquirida en UCI), cognitivas (memoria, atención, funciones ejecutivas) y mentales (depresión, ansiedad, estrés postraumático) que persisten meses o años tras el alta. Afecta también a la familia (PICS-F).
+
+**Riesgo desde la admisión:** ventilación mecánica esperada > 7 días, sepsis o falla multiorgánica, sedación profunda o bloqueo neuromuscular, hiperglicemia sostenida e inmovilidad estricta; la edad por sí sola no es decisiva. Con **dos o más** factores al cabo del primer día se solicita fisioterapia desde la hora 24 y se inician medidas pasivas de inmediato.
+
+| Letra | Componente |
+|:-:|---|
+| A | *Assess, prevent and manage pain*: evaluar y manejar el dolor con escalas validadas |
+| B | *Both spontaneous awakening and breathing trials*: interrupción diaria de la sedación y prueba de respiración espontánea |
+| C | *Choice of analgesia and sedation*: preferir analgesia, minimizar sedantes, evitar benzodiacepinas |
+| D | *Delirium*: tamizaje con CAM-ICU o ICDSC; medidas no farmacológicas primero |
+| E | *Early mobility and exercise*: movilización en las primeras 24–72 horas, escalonada según estabilidad |
+| F | *Family engagement and empowerment*: visita y participación activa de la familia |
+
+: Paquete ABCDEF (*ICU Liberation*, SCCM), que reduce delirium, debilidad adquirida en UCI, días de ventilación y mortalidad {tbl-colwidths="[10,90]"}
+
+## Movilización temprana
+
+La movilización comienza en las primeras **24–72 horas**, verificadas las condiciones de seguridad. En el ensayo de Schweickert, la fisioterapia y la terapia ocupacional iniciadas durante la sedación interrumpida duplicaron la probabilidad de recuperar la independencia funcional al alta.
+
+| Sistema | Señal de alarma |
+|---|---|
+| Cardiovascular | Bradicardia o taquicardia extrema; arritmias inestables; hipotensión sintomática o requerimiento creciente de inotrópicos |
+| Respiratorio | SpO₂ < 90 % o trabajo respiratorio elevado pese al soporte; parámetros ventilatorios altos (consultar con UCI) |
+| Neurológico | Estado mental que impide cooperación sin protección de vía aérea; hipertensión endocraneana no controlada |
+| Otros | Sangrado activo; glicemia descontrolada (cetoacidosis o hipoglicemia) |
+
+: Señales que posponen la movilización activa del paciente crítico adulto {tbl-colwidths="[20,80]"}
+
+Estas señales no excluyen toda movilización: el posicionamiento, los cambios posturales y la movilización pasiva se mantienen.
+
+| Etapa | Paciente | Actividades |
+|:-:|---|---|
+| I | Confinado en cama, consciente o sedado | Posicionamiento, prevención de úlceras, movilización pasiva o asistida, sedestación al borde |
+| II | Deambula pero restringido a la habitación | Manejo del ortostatismo, equilibrio de tronco, transferencias, marcha en el cuarto |
+| III | Se desplaza al servicio de rehabilitación | Ejercicio contra resistencia gradual, banda elástica, marcha en banda y escaleras, plano inclinado |
+| IV | Ambulatorio que se reincorpora | Reacondicionamiento aeróbico y reintegro funcional |
+
+: Etapas de la trayectoria hospitalaria {tbl-colwidths="[10,32,58]"}
+
+Dentro de la etapa I, el crítico progresa así: **0** posicionamiento, cambios cada 2 horas y movilización pasiva; **1** activa-asistida en cama; **2** sedestación al borde; **3** bipedestación y transferencia a silla; **4** marcha asistida de pocos pasos. Cada paso exige el anterior tolerado al menos una sesión, y la nota del día consigna la etapa y el objetivo para mañana.
+
+La mayoría de los programas se prescriben con intensidad **insuficiente**. Como referencia: dos sesiones diarias de 30 minutos y fuerza al **70–80 % de 1-RM** (Borg 7–8 en la escala modificada 0–10, capítulo 9), 8–12 repeticiones hasta el fallo, dos o tres veces por semana.
+
+## Síndrome de inmovilización por hospitalización prolongada
+
+Es el escenario más frecuente en los hospitales colombianos de tercer nivel: el politraumatizado joven (fractura de fémur en tracción esquelética varios días antes de la cirugía) y el postquirúrgico de larga estancia (pancreatitis grave, peritonitis, cirugía oncológica abdominal mayor). El desenlace es mejor si la rehabilitación se prescribe pronto; el error frecuente es no prescribirla, dando por sentado que el paciente se recuperará solo.
+
+## Post-COVID con malestar post-esfuerzo
+
+Adulto joven o de mediana edad que, más de doce semanas después de la infección, continúa con fatiga, intolerancia al ejercicio, taquicardia ortostática y disnea. Lo define el **malestar post-esfuerzo** (MPE): agravamiento de los síntomas después del esfuerzo, a veces con horas de retraso, que persiste **más de 24 horas**. La American Heart Association (2025) recomienda, cuando hay MPE, **no** aplicar el entrenamiento aeróbico progresivo estándar y preferir la actividad en posición recumbente, el fortalecimiento de baja intensidad y el entrenamiento autonómico.
+
+::: {.callout-warning appearance="simple"}
+**Desacondicionamiento e intolerancia post-COVID con MPE son cuadros distintos.** En el segundo, el ejercicio aeróbico progresivo puede empeorar al paciente. Antes de prescribir se pregunta: «¿algún esfuerzo físico, mental o emocional le produce un agravamiento de los síntomas que dura más de 24 horas?».
+:::
+
+**Rehabilitación respiratoria.** El programa formal dura 8–12 semanas y combina aeróbico, fuerza, educación, apoyo nutricional y soporte psicológico; sus indicaciones de remisión están en el recuadro de remisión. Al alta, el médico general asegura oximetría en cada visita, vacunación, cesación tabáquica y revisión de la técnica inhalatoria.
+
+## Decisiones diarias del médico general
+
+Dos cosas se hacen una sola vez: **documentar el estado funcional previo** (Barthel y Lawton-Brody referidos a dos semanas antes del ingreso) y **escribir la movilización en las órdenes** con la concreción de un medicamento («sedestación al borde tres veces al día», «deambulación asistida dos veces al día»). Después, tres decisiones cada día.
+
+### Retiro de las anclas iatrogénicas
+
+| Ancla | Riesgo | Pregunta diaria |
+|---|---|---|
+| Sonda vesical | Infección urinaria, fija a la cama, dolor | ¿Hay indicación vigente (retención, balance estricto)? Si no, retirar hoy |
+| Contención física | Delirium, inmovilidad, lesión por presión | ¿Puede sustituirse por vigilancia, presencia familiar o manejo del delirium? |
+| Sedación profunda y benzodiacepinas | Delirium, debilidad adquirida en UCI, depresión respiratoria | ¿Sigue indicada? Despertar diario y suspender benzodiacepinas no imprescindibles |
+| Dieta absoluta prolongada | Pérdida proteica, dependencia, atrofia digestiva | ¿Hay indicación quirúrgica o de protección de vía aérea? Si no, vía oral o enteral |
+| Vías centrales y líneas arteriales | Bacteriemia, trombosis, inmovilidad | ¿Siguen haciendo falta? Acceso periférico cuando sea posible |
+| Oxígeno excesivo | Limita la deambulación, hiperoxia, depresión respiratoria en EPOC | ¿Cuál es la meta de saturación y la fracción mínima? Bajar progresivamente |
+
+: Anclas iatrogénicas {tbl-colwidths="[22,33,45]"}
+
+### Aporte proteico
+
+El hospitalizado adulto necesita **1,2–1,5 g/kg/día** de proteína; el crítico, **1,3 g/kg/día** de base ajustado al peso ideal, por vía enteral de preferencia, escalable a 1,5–2 g/kg/día en catabolismo persistente. En la falla renal aguda con manejo conservador el aporte se reduce y se coordina con nefrología.
+
+### Interconsulta a tiempo
+
+La interconsulta a fisioterapia o fisiatría se abre desde el primer o segundo día con ventilación mecánica prevista o efectiva > 7 días, sedación profunda > 3 días, sepsis o falla multiorgánica, politraumatismo o postquirúrgico de larga estancia, o MRC *sum-score* sospechoso de debilidad adquirida en UCI.
+
+## Lo mínimo en la consulta de quince minutos
+
+**Escenario:** un paciente lleva cinco días en cama; quince minutos junto a la cabecera en la ronda.
+
+1. **Anclas:** para cada una, ¿qué pasa si la retiro hoy?
+2. **Proteína:** se revisa lo que el paciente realmente come, no lo prescrito; si hay brecha, nutrición o suplemento oral.
+3. **Fisioterapia:** en hospitalización geriátrica, post-COVID con MPE o estancia mayor de cinco días, la interconsulta no es opcional.
+
+**En UCI**, cada letra del paquete ABCDEF se documenta como abierta o cerrada en la nota del día; la «E» empieza con ejercicios pasivos en cama desde el día 1 si el paciente está hemodinámicamente estable.
+
+::: {.callout-important appearance="simple"}
+**Remisión a electrodiagnóstico:** debilidad simétrica y proximal que aparece durante la estancia en cuidado intensivo, o que no revierte al movilizar (sospecha de miopatía o polineuropatía del enfermo crítico).
+
+**Remisión a rehabilitación respiratoria:** disnea ≥ 2 en mMRC tras exacerbación de EPOC, oxigenoterapia crónica reciente, disnea limitante post-COVID sin MPE, fibrosis pulmonar progresiva.
+
+**Remisión a clínica de heridas:** úlcera por presión que no cierra pese a la redistribución de carga.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c11-e01}
+Hombre de 28 años que ingresó por dengue grave con extravasación. Estuvo 12 días en UCI, 9 en ventilación mecánica, con sedación profunda y bloqueo neuromuscular intermitente. Sale de UCI sin foco infeccioso, con tetraparesia simétrica proximal, MRC *sum-score* de 36 y dificultad para mantenerse de pie. A los 30 días refiere fatiga incapacitante y dificultad para concentrarse.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] El cuadro corresponde a debilidad adquirida en UCI como componente físico del PICS.
+- [ ] A los 28 años no se espera desacondicionamiento; hay que buscar primero una enfermedad neuromuscular previa.
+- [x] Las interrupciones diarias de sedación, la elección de sedantes con menor riesgo de delirium y la movilización temprana habrían reducido el riesgo.
+- [ ] El MRC *sum-score* de 36 está dentro de lo normal, porque supera la mitad de los 60 puntos.
+- [x] El tratamiento posterior incluye fortalecimiento progresivo, reentrenamiento aeróbico y tamizaje de depresión y de malestar post-esfuerzo.
+:::
+
+::: {.respuesta-modelo}
+Ventilación > 7 días, sedación profunda y bloqueo neuromuscular son factores de riesgo reconocibles desde la admisión, y la edad por sí sola no protege. Un MRC *sum-score* de 36, muy por debajo de 48/60, con debilidad simétrica proximal tras la UCI, define la **debilidad adquirida en UCI**; la fatiga y la dificultad para concentrarse a los 30 días son el componente cognitivo del **PICS**. La aplicación sistemática del paquete ABCDEF habría reducido el riesgo. El tratamiento posterior corresponde al equipo de rehabilitación: fortalecimiento progresivo, reentrenamiento aeróbico y tamizaje de depresión y de malestar post-esfuerzo.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap11-evaluacion.qmd).
+
+{{< quiz cap11 >}}

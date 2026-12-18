@@ -1,0 +1,632 @@
+# Banco de evaluación del capítulo 3 · Epidemiología aplicada a la Medicina Física y Rehabilitación
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 4.
+capitulo: 3
+titulo: Epidemiología aplicada a la Medicina Física y Rehabilitación
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Medidas descriptivas ────────────────────────────────────────
+
+  - id: c03-b01
+    tipo: unica
+    enunciado: >
+      Un estudio de túnel del carpo incluye 200 pacientes y analiza 400 manos
+      como si fueran individuos independientes. ¿Qué consecuencia tiene?
+    opciones:
+      - texto: Infla la muestra aparente y estrecha los intervalos
+        correcta: true
+      - texto: Reduce la sensibilidad de la prueba estudiada
+        explicacion: El problema no es la sensibilidad sino la confusión de la unidad de análisis.
+      - texto: Ninguna, porque cada mano es una observación igualmente válida
+        explicacion: Las dos manos de un paciente no son independientes; confundir las unidades tiene consecuencias.
+      - texto: Ensancha los intervalos de confianza
+        explicacion: Los estrecha, porque el tamaño aparente de la muestra aumenta.
+    explicacion: >
+      La unidad de análisis no siempre coincide con el individuo. Contar manos
+      como si fueran personas infla la muestra aparente y estrecha
+      indebidamente los intervalos de confianza.
+    fuente: "Cap. 3, «De la población al dato»"
+
+  - id: c03-b02
+    tipo: unica
+    enunciado: >
+      Los días de estancia de diez pacientes son 12, 14, 15, 15, 16, 18, 19, 21,
+      24 y 96. ¿Qué resumen describe mejor lo habitual?
+    opciones:
+      - texto: Mediana de 17 días con rango intercuartílico
+        correcta: true
+      - texto: Media de 25 días con desviación estándar
+        explicacion: La media la arrastra el paciente de 96 días; nueve de los diez estuvieron menos que eso.
+      - texto: Moda de 15 días
+        explicacion: La moda no es la medida que el libro recomienda para una distribución asimétrica.
+      - texto: Rango de 84 días
+        explicacion: El rango describe la dispersión, no lo habitual, y depende del valor extremo.
+    explicacion: >
+      En una distribución asimétrica la media se aleja de la mediana y deja de
+      representar al individuo típico; corresponde informar la mediana (17
+      días) con el rango intercuartílico (6 días).
+    fuente: "Cap. 3, «Medidas de tendencia central y de dispersión»"
+
+  - id: c03-b03
+    tipo: unica
+    enunciado: >
+      Un estudio pasa de 100 a 400 pacientes y la desviación estándar de la
+      velocidad de marcha se mantiene en 0,24 m/s. ¿Qué ocurre con el intervalo
+      de confianza del 95 % de la media?
+    opciones:
+      - texto: Se estrecha, porque el error estándar baja de 0,024 a 0,012
+        correcta: true
+      - texto: Se mantiene igual, porque la desviación estándar de la muestra no cambió
+        explicacion: El error estándar depende de la raíz del tamaño de la muestra.
+      - texto: Se ensancha, porque hay más pacientes distintos
+        explicacion: Más pacientes mejoran la precisión de la estimación de la media.
+      - texto: Desaparece la variabilidad entre pacientes
+        explicacion: Aumentar la muestra no reduce la variabilidad entre pacientes; la desviación estándar sigue en 0,24.
+    explicacion: >
+      La desviación estándar describe cuánto varían los pacientes entre sí; el
+      intervalo, la precisión con que se estimó la media. El error estándar es
+      DE/√n, y con 400 pacientes el intervalo pasa de 0,77–0,87 a 0,80–0,84 m/s.
+    fuente: "Cap. 3, «Presentación de los datos»"
+
+  # ── Medidas de frecuencia ───────────────────────────────────────
+
+  - id: c03-b04
+    tipo: unica
+    enunciado: >
+      En una unidad, cuatro pacientes suman 300 personas-día en riesgo y se
+      presentan 3 lesiones por presión nuevas. ¿Cuál es la densidad de
+      incidencia?
+    opciones:
+      - texto: 1 por 100 personas-día
+        correcta: true
+      - texto: 75 %
+        explicacion: Es 3/4, una incidencia acumulada que supone el mismo tiempo de exposición para todos.
+      - texto: 3 por 100 personas-día
+        explicacion: El cociente es 3/300 = 0,01 por persona-día, es decir, 1 por 100.
+      - texto: 1 % de riesgo
+        explicacion: Una tasa no se lee como riesgo, porque no especifica plazo.
+    explicacion: >
+      Densidad de incidencia = casos nuevos / suma de tiempos en riesgo = 3/300
+      = 0,01 por persona-día, o 1 por 100 personas-día. Es una tasa, con
+      unidades y sin límite superior.
+    fuente: "Cap. 3, «Densidad de incidencia y persona-tiempo»"
+
+  - id: c03-b05
+    tipo: unica
+    enunciado: >
+      Un artículo informa que «la incidencia acumulada de una complicación fue
+      del 8 %». ¿Qué le falta a la cifra para tener sentido?
+    opciones:
+      - texto: El período de observación
+        correcta: true
+      - texto: Las unidades de persona-tiempo
+        explicacion: La incidencia acumulada es una proporción; las unidades de persona-tiempo son de la densidad de incidencia.
+      - texto: La prevalencia de la población
+        explicacion: La incidencia acumulada cuenta casos nuevos; la prevalencia no la completa.
+      - texto: El valor predictivo
+        explicacion: Es una medida de pruebas diagnósticas.
+    explicacion: >
+      La incidencia acumulada estima un riesgo y carece de sentido sin declarar
+      el período: no es lo mismo 8 % en tres meses que en diez años.
+    fuente: "Cap. 3, «Incidencia acumulada»"
+
+  - id: c03-b06
+    tipo: unica
+    enunciado: >
+      Aparece un tratamiento que prolonga la supervivencia de una enfermedad sin
+      modificar su incidencia. ¿Qué pasa con la prevalencia?
+    opciones:
+      - texto: Aumenta
+        correcta: true
+      - texto: Disminuye
+        explicacion: Si los pacientes viven más y siguen enfermos, se acumulan más casos.
+      - texto: No cambia, porque la incidencia es la misma
+        explicacion: La prevalencia depende también de la duración de la condición.
+      - texto: No puede saberse sin un estudio de cohortes
+        explicacion: La relación prevalencia ≈ incidencia × duración permite anticiparlo.
+    explicacion: >
+      Prevalencia ≈ densidad de incidencia × duración media. Más supervivencia
+      con la misma incidencia aumenta la prevalencia y, con ella, la demanda de
+      rehabilitación.
+    fuente: "Cap. 3, «Prevalencia, incidencia, duración y mortalidad»"
+
+  - id: c03-b07
+    tipo: unica
+    enunciado: >
+      Para estimar la incidencia de lesiones por presión en una unidad, ¿qué
+      pacientes se excluyen del denominador?
+    opciones:
+      - texto: Los que ya tenían una lesión por presión al ingreso
+        correcta: true
+      - texto: Los que estuvieron hospitalizados menos de una semana
+        explicacion: Aportan su tiempo en riesgo; no se excluyen.
+      - texto: Los que presentaron la lesión durante el estudio
+        explicacion: Son los casos del numerador; aportan tiempo hasta el evento.
+      - texto: Los mayores de 80 años
+        explicacion: La edad no los saca de la población en riesgo.
+    explicacion: >
+      El denominador contiene solo a quienes pueden presentar el evento. Quien
+      ya tenía una lesión al ingreso no es candidato a un caso nuevo.
+    fuente: "Cap. 3, «Denominadores, población en riesgo y temporalidad»"
+
+  - id: c03-b08
+    tipo: unica
+    enunciado: >
+      Una encuesta transversal encuentra asociación entre el uso prolongado del
+      computador y los síntomas de mano. ¿Cuál es su limitación esencial?
+    opciones:
+      - texto: No establece si la exposición precedió a los síntomas
+        correcta: true
+      - texto: No permite calcular prevalencia
+        explicacion: La prevalencia es justamente lo que estima un estudio transversal.
+      - texto: No permite calcular razones de momios
+        explicacion: Se informaron razones de momios ajustadas por regresión logística.
+      - texto: Tiene sesgo de recuerdo por definición
+        explicacion: El sesgo de recuerdo es la vulnerabilidad típica de los casos y controles.
+    explicacion: >
+      El diseño transversal mide exposición y desenlace a la vez: la asociación
+      puede ser real, pero su dirección queda abierta (quienes ya tenían
+      síntomas pudieron cambiar su forma de trabajar).
+    fuente: "Cap. 3, «Denominadores, población en riesgo y temporalidad»"
+
+  # ── Inferencia ──────────────────────────────────────────────────
+
+  - id: c03-b09
+    tipo: unica
+    enunciado: >
+      Un estudio con sesgo de selección incluye diez mil participantes. ¿Qué
+      produce?
+    opciones:
+      - texto: Una estimación precisa de una cifra equivocada
+        correcta: true
+      - texto: Una estimación correcta, porque la muestra grande corrige el sesgo
+        explicacion: El error sistemático no disminuye al aumentar la muestra.
+      - texto: Una estimación imprecisa, con intervalo amplio
+        explicacion: Con diez mil participantes el intervalo será estrecho.
+      - texto: Un resultado sin error aleatorio ni sistemático
+        explicacion: El tamaño reduce el error aleatorio, no el sistemático.
+    explicacion: >
+      El error aleatorio disminuye con el tamaño de la muestra; el sesgo no. Un
+      tamaño grande nunca compensa un diseño defectuoso.
+    fuente: "Cap. 3, «Estimación puntual e intervalo de confianza»"
+
+  - id: c03-b10
+    tipo: unica
+    enunciado: >
+      Un ensayo con miles de participantes informa una diferencia de 0,4 puntos
+      en una escala funcional con p < 0,001. ¿Qué lectura es correcta?
+    opciones:
+      - texto: Puede ser irrelevante, porque el valor p no mide la magnitud del efecto
+        correcta: true
+      - texto: La probabilidad de que la hipótesis nula sea verdadera es menor de 0,1 %
+        explicacion: El valor p no es la probabilidad de que la hipótesis nula sea verdadera.
+      - texto: El resultado se repetirá en el 99,9 % de los estudios
+        explicacion: El valor p no es la probabilidad de replicación.
+      - texto: El efecto es grande, porque p es muy pequeño
+        explicacion: Un valor p muy pequeño puede corresponder a una diferencia clínicamente irrelevante con muestra grande.
+    explicacion: >
+      Con muestra grande, diferencias mínimas alcanzan significación. Una
+      diferencia de 0,4 puntos puede ser inferior al error de medición del
+      propio instrumento.
+    fuente: "Cap. 3, «Hipótesis, valor p y sus límites»"
+
+  # ── Asociación e impacto ────────────────────────────────────────
+
+  - id: c03-b11
+    tipo: unica
+    enunciado: >
+      En una cohorte, 40 de 100 expuestos y 20 de 100 no expuestos presentan el
+      desenlace. ¿Cuál es la razón de momios?
+    opciones:
+      - texto: "2,67"
+        correcta: true
+      - texto: "2,00"
+        explicacion: Es el riesgo relativo, 0,40/0,20.
+      - texto: "0,20"
+        explicacion: Es la diferencia de riesgos.
+      - texto: "5"
+        explicacion: Es el número necesario para dañar, 1/0,20.
+    explicacion: >
+      OR = (a × d)/(b × c) = (40 × 80)/(60 × 20) = 3200/1200 = 2,67. Se aleja más
+      del valor nulo que el riesgo relativo porque el desenlace es frecuente.
+    fuente: "Cap. 3, «Tabla de contingencia de 2 × 2: un ejemplo resuelto»"
+
+  - id: c03-b12
+    tipo: unica
+    enunciado: >
+      Si los riesgos son 2 % en expuestos y 1 % en no expuestos, ¿qué relación
+      guardan la razón de momios y el riesgo relativo?
+    opciones:
+      - texto: Son prácticamente iguales
+        correcta: true
+      - texto: La razón de momios es el doble del riesgo relativo
+        explicacion: Con desenlace raro la OR vale 2,02 y el RR 2,00.
+      - texto: La razón de momios queda por debajo de 1
+        explicacion: Ambas medidas indican más riesgo en los expuestos.
+      - texto: No puede calcularse la razón de momios en una cohorte
+        explicacion: Sí puede; lo que no puede calcularse en casos y controles es el riesgo.
+    explicacion: >
+      Cuanto más frecuente es el desenlace, más se separan OR y RR. Con riesgos
+      de 2 % y 1 %, RR = 2,00 y OR = (0,02/0,98)/(0,01/0,99) = 2,02.
+    fuente: "Cap. 3, «Razón de momios frente a riesgo relativo»"
+
+  - id: c03-b13
+    tipo: unica
+    enunciado: >
+      Un programa reduce las caídas un 40 % en términos relativos. En pacientes
+      con riesgo basal de 2 % al año, ¿cuál es el número necesario a tratar?
+    opciones:
+      - texto: "125"
+        correcta: true
+      - texto: "10"
+        explicacion: Ese sería el NNT con un riesgo basal de 25 %.
+      - texto: "40"
+        explicacion: La reducción relativa no se convierte directamente en NNT.
+      - texto: "2,5"
+        explicacion: Es 1/0,40, el recíproco de la reducción relativa.
+    explicacion: >
+      40 % de un riesgo basal de 2 % evita 0,8 eventos por cada 100 tratados:
+      reducción absoluta 0,008 y NNT = 1/0,008 = 125. La reducción relativa es
+      la misma con riesgo alto o bajo; la absoluta y el NNT no.
+    fuente: "Cap. 3, «Medidas de impacto en intervenciones»"
+
+  - id: c03-b14
+    tipo: unica
+    enunciado: >
+      ¿Qué ocurre si se ajusta por una variable situada en la cadena causal
+      entre la exposición y el desenlace?
+    opciones:
+      - texto: Se elimina el efecto que se quiere estimar
+        correcta: true
+      - texto: Se controla la confusión residual
+        explicacion: La confusión residual por factores no medidos no se elimina con ninguna técnica.
+      - texto: Se obtiene la estimación causal correcta
+        explicacion: Una variable de la cadena causal no es un factor de confusión.
+      - texto: Nada, porque el ajuste no cambia la estimación
+        explicacion: Ajustar por un mediador cambia la estimación y borra el efecto.
+    explicacion: >
+      Un factor de confusión se asocia con la exposición, causa el desenlace y
+      no es consecuencia de la exposición. Una variable de la cadena causal no
+      cumple la última condición, y ajustar por ella elimina el efecto.
+    fuente: "Cap. 3, «Asociación, predicción y causalidad»"
+
+  - id: c03-b15
+    tipo: unica
+    enunciado: >
+      La magnitud de la asociación entre el tiempo desde el ACV y la evolución
+      funcional difiere según la gravedad inicial. ¿Cómo se informa?
+    opciones:
+      - texto: Con estimaciones por estrato de gravedad
+        correcta: true
+      - texto: Con una estimación promedio ajustada por gravedad
+        explicacion: Ante modificación del efecto, el promedio oculta el hallazgo.
+      - texto: Excluyendo a los pacientes graves
+        explicacion: Excluirlos introduce sesgo de selección y pierde el hallazgo.
+      - texto: Como un factor de confusión
+        explicacion: Es modificación del efecto, un fenómeno distinto de la confusión.
+    explicacion: >
+      Hay modificación del efecto cuando la magnitud de la asociación cambia
+      según una tercera variable: no existe un efecto único sino varios, y se
+      presentan por estrato.
+    fuente: "Cap. 3, «Asociación, predicción y causalidad»"
+
+  # ── Pruebas diagnósticas ────────────────────────────────────────
+
+  - id: c03-b16
+    tipo: unica
+    enunciado: >
+      Una prueba da 90 verdaderos positivos, 10 falsos negativos, 30 falsos
+      positivos y 170 verdaderos negativos. ¿Cuál es su sensibilidad?
+    opciones:
+      - texto: 90 %
+        correcta: true
+      - texto: 85 %
+        explicacion: Es la especificidad, 170/200.
+      - texto: 75 %
+        explicacion: Es el valor predictivo positivo, 90/120.
+      - texto: 94 %
+        explicacion: Es aproximadamente el valor predictivo negativo, 170/180.
+    explicacion: >
+      Sensibilidad = VP/(VP + FN) = 90/100 = 90 %: proporción de personas con la
+      condición en quienes la prueba resulta positiva.
+    fuente: "Cap. 3, «Sensibilidad y especificidad»"
+
+  - id: c03-b17
+    tipo: unica
+    enunciado: >
+      El electrodiagnóstico tiene VPP de 78,9 % en una población remitida con
+      prevalencia de 42,4 %. Aplicado a oficinistas con prevalencia de 9,6 %,
+      ¿qué ocurre?
+    opciones:
+      - texto: El VPP cae a cerca del 35 %
+        correcta: true
+      - texto: El VPP se mantiene, porque la prueba es la misma
+        explicacion: Los valores predictivos dependen de la prevalencia.
+      - texto: La sensibilidad cae al 35 %
+        explicacion: La sensibilidad no cambia algebraicamente con la prevalencia.
+      - texto: El VPN cae a cerca del 35 %
+        explicacion: Con menor prevalencia el VPN sube (98,9 %).
+    explicacion: >
+      Al bajar la prevalencia se reduce el grupo que aporta verdaderos positivos
+      y crece el que aporta falsos positivos: casi dos de cada tres positivos
+      serían falsos.
+    fuente: "Cap. 3, «Valores predictivos y efecto de la prevalencia»"
+
+  - id: c03-b18
+    tipo: unica
+    enunciado: >
+      Una prueba tiene sensibilidad de 80 % y especificidad de 90 %. ¿Cuál es su
+      razón de verosimilitud positiva?
+    opciones:
+      - texto: "8"
+        correcta: true
+      - texto: "0,22"
+        explicacion: Es la razón de verosimilitud negativa, 0,20/0,90.
+      - texto: "0,89"
+        explicacion: Es 0,80/0,90, que no corresponde a ninguna razón de verosimilitud.
+      - texto: "1,7"
+        explicacion: No resulta de la fórmula.
+    explicacion: >
+      RV+ = sensibilidad/(1 − especificidad) = 0,80/0,10 = 8. No depende de la
+      prevalencia, y momios preprueba × RV = momios posprueba.
+    fuente: "Cap. 3, «Razones de verosimilitud y probabilidad posprueba»"
+
+  - id: c03-b19
+    tipo: unica
+    enunciado: >
+      En un estudio de exactitud, el estándar de referencia se aplicó sobre
+      todo a quienes tuvieron la prueba índice positiva. ¿Qué sesgo hay y qué
+      produce?
+    opciones:
+      - texto: Sesgo de verificación, que sobreestima la sensibilidad
+        correcta: true
+      - texto: Sesgo de espectro, que subestima la sensibilidad
+        explicacion: El sesgo de espectro compara graves con sanos y exagera el rendimiento.
+      - texto: Sesgo de recuerdo, que atenúa la asociación
+        explicacion: Es propio de los estudios de casos y controles.
+      - texto: Sesgo de verificación, que sobreestima la especificidad
+        explicacion: La especificidad queda subestimada.
+    explicacion: >
+      Si el estándar se aplica preferentemente a los positivos, los falsos
+      negativos quedan sin identificar: la sensibilidad resulta sobreestimada
+      y la especificidad subestimada.
+    fuente: "Cap. 3, «Umbrales de decisión y curvas ROC»"
+
+  - id: c03-b20
+    tipo: unica
+    enunciado: >
+      Una prueba tiene un área bajo la curva ROC de 0,5. ¿Qué significa?
+    opciones:
+      - texto: Que no tiene capacidad discriminativa
+        correcta: true
+      - texto: Que acierta en la mitad de los enfermos y es útil para tamizar
+        explicacion: Un área de 0,5 equivale a clasificar al azar.
+      - texto: Que está bien calibrada
+        explicacion: El área bajo la curva mide discriminación, no calibración.
+      - texto: Que clasifica peor que el azar
+        explicacion: Eso corresponde a un área inferior a 0,5.
+    explicacion: >
+      El área va de 0,5 (sin capacidad discriminativa) a 1 (prueba perfecta);
+      equivale a la probabilidad de que, tomados al azar un enfermo y un sano,
+      la prueba asigne al enfermo el valor más indicativo de enfermedad.
+    fuente: "Cap. 3, «Umbrales de decisión y curvas ROC»"
+
+  - id: c03-b21
+    tipo: unica
+    enunciado: >
+      Un estudiante pregunta cuál es la sensibilidad del índice de Barthel.
+      ¿Qué responde el libro?
+    opciones:
+      - texto: No la tiene por sí mismo, porque mide gravedad en un continuo
+        correcta: true
+      - texto: "Es del 59 %, como la de la maniobra de Phalen"
+        explicacion: Esa cifra corresponde a la maniobra de Phalen, que sí es una prueba diagnóstica.
+      - texto: Es del 100 %, porque detecta toda dependencia
+        explicacion: El Barthel no fue construido para clasificar entre enfermos y sanos.
+      - texto: Depende solo de la prevalencia de discapacidad
+        explicacion: La sensibilidad no depende de la prevalencia; además, el Barthel no tiene sensibilidad por sí mismo.
+    explicacion: >
+      Una escala de gravedad o funcionamiento no tiene, por sí misma,
+      sensibilidad ni especificidad; solo tendría sentido si se especifican la
+      condición objetivo, el umbral y el estándar de referencia. Sus
+      propiedades son fiabilidad, validez, error de medición y capacidad de
+      respuesta.
+    fuente: "Cap. 3, «Prueba diagnóstica frente a instrumento de medición de gravedad»"
+
+  # ── Diseños y sesgos ────────────────────────────────────────────
+
+  - id: c03-b22
+    tipo: unica
+    enunciado: >
+      Se quiere estudiar un desenlace poco frecuente seleccionando personas que
+      lo presentan y personas que no, para reconstruir su exposición. ¿Qué
+      diseño es y cuál es su vulnerabilidad principal?
+    opciones:
+      - texto: Casos y controles; sesgo de recuerdo
+        correcta: true
+      - texto: Cohortes; pérdidas durante el seguimiento
+        explicacion: La cohorte parte de la exposición, no del desenlace.
+      - texto: Transversal; falta de temporalidad
+        explicacion: El transversal mide exposición y desenlace a la vez.
+      - texto: Ensayo clínico; confusión no controlada
+        explicacion: El ensayo asigna la intervención y la aleatorización controla la confusión.
+    explicacion: >
+      Los casos y controles parten del desenlace, son eficientes para
+      desenlaces poco frecuentes y obligan a usar la razón de momios; quien
+      presenta el desenlace puede rememorar su exposición con más intensidad.
+    fuente: "Cap. 3, «Diseños y alcance de cada uno»"
+
+  - id: c03-b23
+    tipo: unica
+    enunciado: >
+      Un estudio encuentra que los países con más consumo de un alimento tienen
+      más artrosis y concluye que quienes lo consumen tienen más riesgo. ¿Qué
+      error comete?
+    opciones:
+      - texto: Falacia ecológica
+        correcta: true
+      - texto: Sesgo de verificación
+        explicacion: Es un sesgo de los estudios de exactitud diagnóstica.
+      - texto: Sesgo de recuerdo
+        explicacion: Aparece en los estudios de casos y controles.
+      - texto: Censura informativa
+        explicacion: Es un problema del análisis de supervivencia.
+    explicacion: >
+      El estudio ecológico mide exposición y desenlace en poblaciones; atribuir
+      al individuo una asociación observada solo entre agregados es la
+      falacia ecológica.
+    fuente: "Cap. 3, «Diseños y alcance de cada uno»"
+
+  - id: c03-b24
+    tipo: unica
+    enunciado: >
+      En una cohorte de rehabilitación, los pacientes con peor evolución dejan
+      de asistir a los controles. ¿Qué efecto tiene sobre la función promedio
+      de los que permanecen?
+    opciones:
+      - texto: Mejora sin que ningún paciente haya mejorado
+        correcta: true
+      - texto: Empeora artificialmente
+        explicacion: Salen los peores, de modo que el promedio sube.
+      - texto: No cambia, porque el promedio se calcula con los presentes
+        explicacion: Justamente por calcularse con los presentes, el promedio resulta demasiado favorable.
+      - texto: Se vuelve más precisa
+        explicacion: Las pérdidas no mejoran la precisión; introducen sesgo.
+    explicacion: >
+      Las pérdidas durante el seguimiento son la debilidad de las cohortes y un
+      sesgo con nombre propio en rehabilitación, donde los pacientes con peor
+      evolución son los que más dejan de asistir.
+    fuente: "Cap. 3, «Diseños y alcance de cada uno»"
+
+  # ── Pronóstico y supervivencia ──────────────────────────────────
+
+  - id: c03-b25
+    tipo: unica
+    enunciado: >
+      En ELA, una demora diagnóstica de un año o menos se asoció con peor
+      supervivencia (HR 3,43). ¿Cómo se interpreta?
+    opciones:
+      - texto: Como marcador de una enfermedad que progresa más rápido
+        correcta: true
+      - texto: Como prueba de que diagnosticar pronto perjudica
+        explicacion: El diagnóstico temprano es consecuencia de una enfermedad rápida, no causa de la mortalidad.
+      - texto: Como factor causal modificable retrasando el diagnóstico
+        explicacion: Confundir un marcador con una causa lleva a intervenir sobre la variable equivocada.
+      - texto: Como un riesgo relativo de morir 3,43 veces mayor a cinco años
+        explicacion: Un HR compara tasas instantáneas, no probabilidades acumuladas a un plazo.
+    explicacion: >
+      La enfermedad que progresa deprisa se diagnostica antes y acorta la
+      supervivencia. La demora diagnóstica funciona como marcador pronóstico de
+      agresividad, no como factor causal modificable.
+    fuente: "Cap. 3, «Factor de riesgo y factor pronóstico»"
+
+  - id: c03-b26
+    tipo: unica
+    enunciado: >
+      Una curva de Kaplan-Meier vale 0,80 tras la semana 5, 0,55 tras la semana
+      8 y 0,45 tras la semana 10. ¿Cuál es la mediana del tiempo hasta el
+      evento?
+    opciones:
+      - texto: 10 semanas
+        correcta: true
+      - texto: 8 semanas
+        explicacion: En la semana 8 la curva todavía está por encima de 0,50.
+      - texto: 5 semanas
+        explicacion: En la semana 5 la curva vale 0,80.
+      - texto: No es estimable
+        explicacion: La curva sí cruza 0,50, de modo que la mediana es estimable.
+    explicacion: >
+      La mediana es el primer momento en que la curva alcanza o cruza 0,50: la
+      semana 10. Si la curva no bajara de 0,50, la mediana se declararía «no
+      alcanzada».
+    fuente: "Cap. 3, «Curva de Kaplan-Meier paso a paso»"
+
+  - id: c03-b27
+    tipo: unica
+    enunciado: >
+      En un estudio de recuperación de la marcha, los pacientes que evolucionan
+      mal abandonan el seguimiento y se censuran. ¿Qué le pasa a la curva de
+      Kaplan-Meier?
+    opciones:
+      - texto: Resulta demasiado optimista
+        correcta: true
+      - texto: Resulta demasiado pesimista
+        explicacion: Al salir los peores, quedan en riesgo los de mejor pronóstico.
+      - texto: No se altera, porque los censurados no producen escalón
+        explicacion: El método exige censura no informativa; si se incumple, la curva se sesga.
+      - texto: Pierde la mediana
+        explicacion: La mediana puede seguir siendo estimable, aunque sesgada.
+    explicacion: >
+      La validez del método depende de la censura no informativa: que los
+      censurados tengan el mismo pronóstico que quienes siguen en observación.
+      Si abandonan porque evolucionan mal, la curva es demasiado optimista.
+    fuente: "Cap. 3, «Tiempo hasta el evento y censura»"
+
+  - id: c03-b28
+    tipo: unica
+    enunciado: >
+      En ELA, el inicio a los 70 años o más tuvo un HR de 3,41 frente al inicio a
+      los 49 años o menos. ¿Qué significa?
+    opciones:
+      - texto: El evento ocurre unas tres veces más rápido por tiempo en riesgo
+        correcta: true
+      - texto: La probabilidad acumulada de morir en los primeros cinco años es el triple
+        explicacion: El HR no es un riesgo relativo a un plazo determinado.
+      - texto: Los pacientes conservan un tercio de su función
+        explicacion: Confunde una medida de supervivencia con una de función.
+      - texto: El 341 % de los pacientes mayores fallece
+        explicacion: El HR es un cociente de tasas, no una proporción.
+    explicacion: >
+      El hazard ratio compara tasas instantáneas del evento entre dos grupos,
+      ajustadas por las demás variables del modelo de Cox. Un HR no es un
+      riesgo relativo.
+    fuente: "Cap. 3, «Riesgo instantáneo, hazard ratio y modelo de Cox»"
+
+  # ── Medición de resultados ──────────────────────────────────────
+
+  - id: c03-b29
+    tipo: unica
+    enunciado: >
+      Sobre los mismos datos, la DMCI de la 6MWT fue −34,5 m por anclaje y
+      61,85 m por distribución. ¿Qué explica la diferencia?
+    opciones:
+      - texto: La distribución mide magnitud estadística, no importancia
+        correcta: true
+      - texto: Uno de los dos cálculos está equivocado
+        explicacion: Los dos enfoques producen valores distintos sobre los mismos datos.
+      - texto: El método de anclaje usa la desviación estándar basal
+        explicacion: Eso lo hacen los métodos de distribución; el anclaje usa un criterio externo.
+      - texto: Los valores de anclaje son siempre mayores en valor absoluto
+        explicacion: En este estudio fueron menores en valor absoluto que los de distribución.
+    explicacion: >
+      El anclaje compara el cambio con un criterio externo (percepción global
+      de cambio); la distribución lo deriva de propiedades estadísticas de la
+      muestra. Elegir uno u otro puede duplicar el umbral.
+    fuente: "Cap. 3, «Diferencia mínima clínicamente importante y sus métodos»"
+
+  - id: c03-b30
+    tipo: unica
+    enunciado: >
+      Un ensayo informa en una escala con MDC₉₅ de 4,16 y DMCI de 5 una
+      diferencia entre grupos de 2,0 puntos (IC 95 % −0,5 a 4,5). ¿Con qué
+      umbral se juzga y qué se concluye?
+    opciones:
+      - texto: Con la DMCI; descarta un beneficio importante
+        correcta: true
+      - texto: Con el MDC; el efecto no es detectable
+        explicacion: El MDC es un umbral para mediciones individuales, no para diferencias entre grupos.
+      - texto: Con la DMCI; es un estudio no concluyente
+        explicacion: Sería no concluyente si el intervalo llegara por encima de 5, por ejemplo hasta 12.
+      - texto: Con el valor p; no hubo diferencia y no se puede decir más
+        explicacion: La lectura informativa está en los extremos del intervalo frente a la DMCI.
+    explicacion: >
+      La diferencia entre grupos se compara con la DMCI. Todo el intervalo,
+      incluido el extremo favorable de 4,5, queda por debajo de 5: el ensayo
+      descarta razonablemente un beneficio clínicamente importante.
+    fuente: "Cap. 3, «Diferencia entre grupos y cambio individual»"

@@ -1,0 +1,630 @@
+# Banco de evaluación del capítulo 2 · Actividades, participación y factores contextuales
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 3.
+capitulo: 2
+titulo: Actividades, participación y factores contextuales
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Marco CIF: desempeño y capacidad ────────────────────────────
+
+  - id: c02-b01
+    tipo: unica
+    enunciado: >
+      ¿Qué define la capacidad en el sentido de la CIF?
+    opciones:
+      - texto: Lo que el paciente puede hacer en un entorno estandarizado y controlado
+        correcta: true
+      - texto: Lo que el paciente realmente hace en su casa
+        explicacion: Eso es el desempeño.
+      - texto: La fuerza y el arco de movimiento del segmento afectado
+        explicacion: Son funciones y estructuras corporales, no actividades.
+      - texto: Lo que el paciente quiere llegar a hacer según sus expectativas y metas personales
+        explicacion: Las expectativas son un factor personal.
+    explicacion: >
+      La capacidad es lo que el paciente puede hacer en un entorno
+      estandarizado (la consulta, una camilla, un pasillo demarcado) y se
+      cuantifica con pruebas físicas y cognitivas que el clínico aplica.
+    fuente: "Cap. 2, «Marco CIF y los dos cualificadores»"
+
+  - id: c02-b02
+    tipo: unica
+    enunciado: >
+      Un paciente sube diez escalones con barandilla en la consulta, pero en su
+      casa nunca sube al segundo piso porque no hay pasamanos. ¿Qué explica la
+      diferencia entre capacidad y desempeño?
+    opciones:
+      - texto: Los factores contextuales
+        correcta: true
+      - texto: La gravedad de la enfermedad
+        explicacion: La enfermedad es la misma en la consulta y en la casa; lo que cambia es el entorno.
+      - texto: Un error en la prueba de consulta
+        explicacion: La capacidad está conservada; la prueba no está errada.
+      - texto: La falta de sensibilidad al cambio de la escala
+        explicacion: La sensibilidad al cambio se refiere al seguimiento en el tiempo, no a esta diferencia.
+    explicacion: >
+      La diferencia entre desempeño y capacidad no la explica la enfermedad sino
+      los factores contextuales; aquí, la ausencia de pasamanos.
+    fuente: "Cap. 2, «Marco CIF y los dos cualificadores»"
+
+  - id: c02-b03
+    tipo: unica
+    enunciado: >
+      Un hombre de 80 años responde que no hay ninguna actividad que haya dejado
+      de hacer. ¿Qué indica el libro ante esa respuesta negativa en un paciente
+      de riesgo?
+    opciones:
+      - texto: Profundizar igualmente, como línea base para el seguimiento
+        correcta: true
+      - texto: No aplicar ningún instrumento adicional
+        explicacion: En el paciente de riesgo la respuesta negativa también justifica profundizar.
+      - texto: Remitir de forma preferente
+        explicacion: Una respuesta negativa no es criterio de remisión.
+      - texto: Repetir la pregunta al cuidador y, si coincide, archivar el caso
+        explicacion: No es la conducta que propone el libro.
+    explicacion: >
+      Una respuesta afirmativa a la pregunta única justifica profundizar. Una
+      negativa en un paciente de riesgo (adulto mayor, secuela neurológica
+      reciente, dolor crónico, polipatología) también, como línea base.
+    fuente: "Cap. 2, «Pregunta única de tamizaje»"
+
+  # ── Niveles de exigencia ────────────────────────────────────────
+
+  - id: c02-b04
+    tipo: unica
+    enunciado: >
+      Según la tabla de niveles del manual, ¿en qué nivel está el MoCA?
+    opciones:
+      - texto: Nivel B, interpretar
+        correcta: true
+      - texto: Nivel A, aplicar
+        explicacion: El instrumento cognitivo de nivel A es el Mini-Cog.
+      - texto: Nivel C, reconocer
+        explicacion: En el nivel C está el MMSE, no el MoCA.
+      - texto: No figura
+        explicacion: Figura en el nivel B.
+    explicacion: >
+      El MoCA es de nivel B: lo aplica otro, y su resultado cambia la conducta.
+      El médico general tamiza con el Mini-Cog (nivel A).
+    fuente: "Cap. 2, tabla «Los tres niveles de exigencia, instrumento por instrumento»"
+
+  - id: c02-b05
+    tipo: unica
+    enunciado: >
+      ¿Qué se exige del estudiante con un instrumento de nivel C, como el
+      ALSFRS-R?
+    opciones:
+      - texto: Saber qué dominio mide y en qué enfermedad aparece
+        correcta: true
+      - texto: Administrarlo y puntuarlo en consulta
+        explicacion: Eso se exige con los instrumentos de nivel A.
+      - texto: Conocer su punto de corte y la decisión clínica que ese resultado cambia
+        explicacion: Eso corresponde al nivel B.
+      - texto: Memorizar sus ítems
+        explicacion: Ni siquiera en el nivel B se estudian los ítems.
+    explicacion: >
+      Los instrumentos de nivel C se leen una vez: basta saber qué dominio miden
+      y en qué enfermedad aparecen, porque llegarán en un informe de
+      subespecialidad. El nivel no mide la importancia clínica del instrumento.
+    fuente: "Cap. 2, «Cómo se usa esta tabla al estudiar»"
+
+  # ── Clinimetría ─────────────────────────────────────────────────
+
+  - id: c02-b06
+    tipo: unica
+    enunciado: >
+      Dos residentes gradúan al mismo paciente con puntajes de Ashworth
+      distintos. ¿Qué propiedad del instrumento muestran?
+    opciones:
+      - texto: Un acuerdo interobservador pobre
+        correcta: true
+      - texto: Una baja sensibilidad al cambio
+        explicacion: La sensibilidad al cambio se refiere a si el puntaje se mueve cuando el paciente mejora.
+      - texto: Una baja especificidad
+        explicacion: La especificidad es una propiedad de las pruebas de tamizaje.
+      - texto: Una validez insuficiente
+        explicacion: La discrepancia entre observadores es un problema de confiabilidad, no de validez.
+    explicacion: >
+      El acuerdo interobservador es la coincidencia entre dos examinadores que
+      evalúan al mismo paciente; se cuantifica con kappa o con el coeficiente
+      de correlación intraclase y se degrada en las escalas que dependen del
+      juicio subjetivo.
+    fuente: "Cap. 2, «Cómo se lee un instrumento: nociones de clinimetría»"
+
+  - id: c02-b07
+    tipo: unica
+    enunciado: >
+      La misma prueba de tamizaje se aplica en una consulta de geriatría y en una
+      de medicina deportiva. ¿Qué propiedad cambia entre ambos escenarios?
+    opciones:
+      - texto: El valor predictivo
+        correcta: true
+      - texto: La sensibilidad
+        explicacion: En principio la sensibilidad no depende de la prevalencia.
+      - texto: La especificidad
+        explicacion: En principio la especificidad no depende de la prevalencia.
+      - texto: La confiabilidad
+        explicacion: La confiabilidad (test-retest, interobservador) se refiere a la repetición del resultado, no a la prevalencia del escenario.
+    explicacion: >
+      El valor predictivo depende de la prevalencia: la misma prueba, con las
+      mismas propiedades, informa mucho más en geriatría que en medicina
+      deportiva.
+    fuente: "Cap. 2, «Cómo se lee un instrumento: nociones de clinimetría»"
+
+  - id: c02-b08
+    tipo: unica
+    enunciado: >
+      En el tamizaje del riesgo de caída, ¿qué propiedad se prefiere y por qué?
+    opciones:
+      - texto: Sensibilidad, porque omitir a un paciente en riesgo cuesta más
+        correcta: true
+      - texto: Especificidad, para no sobrecargar los servicios con falsos positivos
+        explicacion: El libro prefiere la sensibilidad en este tamizaje.
+      - texto: Ninguna, porque las escalas de caída no tienen sensibilidad ni especificidad
+        explicacion: Las pruebas de tamizaje sí las tienen; las que no son las escalas de medición.
+      - texto: Especificidad, porque una prueba específica negativa descarta
+        explicacion: Una prueba específica confirma cuando sale positiva; la que descarta cuando es negativa es la sensible.
+    explicacion: >
+      Toda prueba de tamizaje sacrifica una propiedad en favor de la otra, y la
+      elección es clínica. En caídas se prefiere sensibilidad.
+    fuente: "Cap. 2, «Cómo se lee un instrumento: nociones de clinimetría»"
+
+  # ── WG-SS ───────────────────────────────────────────────────────
+
+  - id: c02-b09
+    tipo: unica
+    enunciado: >
+      Se quiere seguir cada tres meses la discapacidad de un paciente con
+      artritis. ¿Por qué el WG-SS no es la herramienta adecuada?
+    opciones:
+      - texto: Porque no es sensible al cambio
+        correcta: true
+      - texto: Porque tarda demasiado en aplicarse
+        explicacion: Se aplica en menos de 2 minutos.
+      - texto: Porque no está alineado con la CIF
+        explicacion: Su marco de referencia es la CIF.
+      - texto: Porque solo es válido en menores de 18 años
+        explicacion: En menores de 18 años subestima la prevalencia; para ellos existe el CFM.
+    explicacion: >
+      El WG-SS es estadístico y poblacional, categórico (sí/no) y no sensible al
+      cambio. Para la consulta y el seguimiento la herramienta es el WHODAS
+      2.0-12.
+    fuente: "Cap. 2, «Límite del WG-SS»"
+
+  - id: c02-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué herramienta desarrollaron el Washington Group y UNICEF para población
+      pediátrica?
+    opciones:
+      - texto: El Child Functioning Module (CFM)
+        correcta: true
+      - texto: El WHODAS 2.0-12 pediátrico
+        explicacion: El libro no describe una versión pediátrica del WHODAS.
+      - texto: La versión pediátrica del índice de Barthel modificado
+        explicacion: No es una herramienta del Washington Group.
+      - texto: La escala de Lawton-Brody
+        explicacion: Mide actividades instrumentales en adultos.
+    explicacion: >
+      En menores de 18 años el WG-SS subestima la prevalencia; por eso el
+      Washington Group y UNICEF desarrollaron el *Child Functioning Module*.
+    fuente: "Cap. 2, «Cuestionario poblacional: Washington Group Short Set (WG-SS)»"
+
+  # ── WHODAS 2.0-12 ───────────────────────────────────────────────
+
+  - id: c02-b11
+    tipo: unica
+    enunciado: >
+      ¿A qué período y a qué condición se ancla cada pregunta del WHODAS
+      2.0-12?
+    opciones:
+      - texto: A los últimos 30 días y a la condición que declara el paciente
+        correcta: true
+      - texto: A la última semana y al diagnóstico principal de la historia clínica
+        explicacion: El período es de treinta días y la condición la declara el paciente.
+      - texto: Al último año, sin referirse a una condición
+        explicacion: Aplicarlo sin anclar el período ni nombrar la condición desvirtúa la escala.
+      - texto: Al día de la consulta y a todas las enfermedades del paciente
+        explicacion: No es la forma de aplicación del instrumento.
+    explicacion: >
+      El WHODAS pregunta por los últimos treinta días y siempre respecto a una
+      condición de salud declarada. Sin esos anclajes se compromete la
+      comparación longitudinal del puntaje.
+    fuente: "Cap. 2, «Error frecuente con el WHODAS»"
+
+  - id: c02-b12
+    tipo: unica
+    enunciado: >
+      Un paciente trae el resultado del instrumento aplicado en su proceso de
+      certificación de discapacidad. ¿Puede compararse con un WHODAS 2.0-12
+      hecho en consulta?
+    opciones:
+      - texto: "No: es una adaptación no validada"
+        correcta: true
+      - texto: Sí, porque es el mismo cuestionario de la OMS
+        explicacion: Es un instrumento derivado del WHODAS, no el original.
+      - texto: Sí, siempre que se haya aplicado en los últimos treinta días
+        explicacion: El problema no es el período sino que el instrumento es distinto.
+      - texto: Solo si lo aplicó un médico general
+        explicacion: La certificación la realiza un equipo de tres profesionales; aun así, el instrumento no es equivalente.
+    explicacion: >
+      La certificación, regida por la Resolución 1197 de 2024, aplica al adulto
+      un instrumento derivado del WHODAS que no es equivalente al original: sus
+      resultados no son intercambiables con los del WHODAS 2.0-12.
+    fuente: "Cap. 2, «Nota sobre la certificación de discapacidad en Colombia»"
+
+  - id: c02-b13
+    tipo: unica
+    enunciado: >
+      ¿Cómo se distribuyen las doce preguntas del WHODAS 2.0-12?
+    opciones:
+      - texto: Dos preguntas en cada uno de seis dominios
+        correcta: true
+      - texto: Doce dominios, una pregunta por dominio
+        explicacion: Son seis dominios.
+      - texto: Seis de capacidad y seis de desempeño
+        explicacion: Es un cuestionario; mide desempeño y participación, no capacidad.
+      - texto: Cuatro dominios de tres preguntas
+        explicacion: Son seis dominios de dos preguntas.
+    explicacion: >
+      Los doce ítems cubren cognición, movilidad, autocuidado, relaciones
+      interpersonales, actividades de la vida diaria y participación social, con
+      dos preguntas por dominio y cinco niveles de respuesta.
+    fuente: "Cap. 2, «Las doce preguntas en seis dominios»"
+
+  # ── Barthel y Lawton-Brody ──────────────────────────────────────
+
+  - id: c02-b14
+    tipo: unica
+    enunciado: >
+      Un paciente obtiene 75 puntos en el índice de Barthel. Con la
+      categorización de Shah, ¿cómo se interpreta?
+    opciones:
+      - texto: Dependencia moderada
+        correcta: true
+      - texto: Dependencia severa
+        explicacion: La dependencia severa va de 21 a 60.
+      - texto: Dependencia leve
+        explicacion: La dependencia leve va de 91 a 99.
+      - texto: Independencia, porque supera los 70 puntos
+        explicacion: La independencia corresponde solo a 100.
+    explicacion: >
+      Shah: 0–20 dependencia total; 21–60 severa; 61–90 moderada; 91–99 leve;
+      100 independencia. En el seguimiento se mantiene una sola categorización.
+    fuente: "Cap. 2, «Actividades básicas: índice de Barthel»"
+
+  - id: c02-b15
+    tipo: unica
+    enunciado: >
+      Un paciente necesita ayuda para bañarse y trasladarse, pero en su historia
+      figura un Barthel de 100/100. ¿Qué explica la discrepancia?
+    opciones:
+      - texto: Se puntuó lo que podría hacer y no lo que hace
+        correcta: true
+      - texto: El Barthel no incluye el baño ni las transferencias
+        explicacion: Ambas actividades están entre las diez que evalúa.
+      - texto: El Barthel mide participación social y no actividades básicas de la vida diaria
+        explicacion: Mide actividades básicas; la participación la cubre el WHODAS.
+      - texto: Es esperable, porque el Barthel tiene efecto suelo
+        explicacion: El problema descrito es de aplicación, no de efecto suelo.
+    explicacion: >
+      Un Barthel de 100 en un paciente que necesita ayuda es probablemente un
+      Barthel mal aplicado: la escala mide desempeño (lo que el paciente hace),
+      no capacidad.
+    fuente: "Cap. 2, «Error frecuente con el Barthel»"
+
+  - id: c02-b16
+    tipo: unica
+    enunciado: >
+      Una mujer de 74 años es independiente para bañarse, vestirse y comer, pero
+      la familia nota que ya no maneja bien su dinero ni sus medicamentos. ¿Qué
+      instrumento se añade?
+    opciones:
+      - texto: Escala de Lawton-Brody
+        correcta: true
+      - texto: Índice de Barthel
+        explicacion: Mide actividades básicas, que aquí están conservadas.
+      - texto: WG-SS
+        explicacion: Es un instrumento poblacional, no de seguimiento clínico.
+      - texto: Functional Oral Intake Scale (FOIS)
+        explicacion: La FOIS gradúa la ingesta oral.
+    explicacion: >
+      La Lawton-Brody puntúa ocho actividades instrumentales de 0 a 8 y es
+      particularmente sensible para detectar deterioro cognitivo incipiente en
+      el adulto mayor que conserva las actividades básicas.
+    fuente: "Cap. 2, «Árbol de decisión: WHODAS, Barthel o Lawton-Brody»"
+
+  # ── Anamnesis dirigida ──────────────────────────────────────────
+
+  - id: c02-b17
+    tipo: unica
+    enunciado: >
+      Un hombre de 70 años niega caídas en el último año y no se siente
+      inestable, pero dice tener miedo de caerse. ¿Qué corresponde según el
+      algoritmo STEADI?
+    opciones:
+      - texto: Una valoración multifactorial del riesgo de caída
+        correcta: true
+      - texto: Nada por ahora, porque no ha tenido caídas en el último año
+        explicacion: Una respuesta afirmativa a cualquiera de las tres preguntas basta.
+      - texto: Remisión preferente
+        explicacion: El miedo a caer sin caída con fractura o pérdida de conciencia no es criterio de remisión preferente.
+      - texto: Indicar caminador
+        explicacion: La ayuda técnica se decide después de la valoración.
+    explicacion: >
+      Las tres preguntas STEADI son: ¿se ha caído en el último año?, ¿se siente
+      inestable?, ¿tiene miedo de caerse? Una respuesta afirmativa a cualquiera
+      obliga a valoración multifactorial.
+    fuente: "Cap. 2, «Caídas»"
+
+  - id: c02-b18
+    tipo: unica
+    enunciado: >
+      Una paciente refiere dolor 4/10, pero dice que no puede dormir, trabajar
+      ni salir de casa por él. Otro paciente refiere 8/10 sin interferencia.
+      ¿Qué afirmación es correcta?
+    opciones:
+      - texto: La primera puede estar más discapacitada
+        correcta: true
+      - texto: El segundo siempre está más discapacitado por tener más dolor
+        explicacion: La intensidad no mide la interferencia con las actividades.
+      - texto: Ninguno tiene limitación de actividades
+        explicacion: La primera tiene interferencia alta.
+      - texto: La interferencia solo se valora con la escala de McGill
+        explicacion: Se explora con cuatro preguntas dirigidas.
+    explicacion: >
+      La interferencia se explora con cuatro preguntas (¿le impide dormir,
+      trabajar, salir de casa, hacer ejercicio?). Dolor bajo con interferencia
+      alta puede discapacitar más que dolor alto sin interferencia.
+    fuente: "Cap. 2, «Dolor: interferencia con las actividades»"
+
+  - id: c02-b19
+    tipo: unica
+    enunciado: >
+      Una mujer de 81 años tiene incontinencia de urgencia y se levanta tres
+      veces por la noche al baño. ¿Por qué esto importa además en la evaluación
+      de las caídas?
+    opciones:
+      - texto: Es un factor independiente de riesgo de caídas
+        correcta: true
+      - texto: Porque contraindica el TUG
+        explicacion: No hay tal contraindicación en el libro.
+      - texto: Porque obliga a remisión preferente
+        explicacion: La retención urinaria reciente es criterio de remisión, no la incontinencia de urgencia.
+      - texto: No importa; continencia y caídas se manejan por separado
+        explicacion: El libro indica planificarlas juntas.
+    explicacion: >
+      Las carreras al baño en la noche, con pisos resbalosos o mal iluminados,
+      hacen de la incontinencia de urgencia con nicturia un factor
+      independiente de riesgo de caídas; continencia y prevención de caídas se
+      planifican juntas.
+    fuente: "Cap. 2, «Continencia: impacto en actividades y participación»"
+
+  # ── Pruebas de capacidad ────────────────────────────────────────
+
+  - id: c02-b20
+    tipo: unica
+    enunciado: >
+      Un hombre de 76 años camina 4 m a 0,9 m/s. ¿Cómo se gradúa el resultado?
+    opciones:
+      - texto: Riesgo intermedio
+        correcta: true
+      - texto: Buen pronóstico funcional
+        explicacion: Ese rango es por encima de 1,0 m/s.
+      - texto: Fragilidad establecida
+        explicacion: Corresponde a menos de 0,6 m/s.
+      - texto: Indicación de evaluación geriátrica integral por fragilidad
+        explicacion: El corte habitual para fragilidad es menos de 0,8 m/s.
+    explicacion: >
+      Cortes de la velocidad de marcha: > 1,0 m/s buen pronóstico; 0,8–1,0
+      riesgo intermedio; < 0,8 fragilidad y evaluación geriátrica integral;
+      < 0,6 riesgo alto y fragilidad establecida.
+    fuente: "Cap. 2, «Velocidad de marcha en 4 m»"
+
+  - id: c02-b21
+    tipo: unica
+    enunciado: >
+      ¿Qué disminución de la velocidad de marcha en seis meses se considera
+      clínicamente significativa?
+    opciones:
+      - texto: 0,1 m/s o más
+        correcta: true
+      - texto: 0,5 m/s o más
+        explicacion: El libro da un umbral mucho menor.
+      - texto: 0,01 m/s o más
+        explicacion: Es un cambio demasiado pequeño para el umbral que da el libro.
+      - texto: Cualquier caída por debajo de 1,0 m/s
+        explicacion: El criterio es la magnitud de la caída, no un valor absoluto.
+    explicacion: >
+      Una caída de 0,1 m/s o más en seis meses es clínicamente significativa.
+    fuente: "Cap. 2, «Velocidad de marcha en 4 m»"
+
+  - id: c02-b22
+    tipo: unica
+    enunciado: >
+      Una paciente tarda 19 s en levantarse y sentarse cinco veces sin usar las
+      manos. ¿Qué sugiere?
+    opciones:
+      - texto: Debilidad de extensores de cadera y rodilla
+        correcta: true
+      - texto: Un resultado normal
+        explicacion: El corte es de 15 s.
+      - texto: Indicación de silla de ruedas
+        explicacion: Ese corte corresponde al TUG mayor de 30 s.
+      - texto: Desaturación al ejercicio
+        explicacion: La desaturación se evalúa en la 6MWT.
+    explicacion: >
+      Más de 15 s en la prueba de levantarse-sentarse cinco veces sugiere
+      debilidad de extensores de cadera y rodilla y se asocia con riesgo
+      aumentado de caídas. Es uno de los componentes del SPPB.
+    fuente: "Cap. 2, «Levantarse-sentarse cinco veces»"
+
+  - id: c02-b23
+    tipo: unica
+    enunciado: >
+      Una mujer de 79 años no logra sostenerse sobre un pie, con los ojos
+      abiertos, más de 3 s. ¿Qué conducta indica el libro?
+    opciones:
+      - texto: Iniciar un programa de prevención de caídas
+        correcta: true
+      - texto: Repetir la prueba con los ojos cerrados para confirmar
+        explicacion: La prueba se hace con los ojos abiertos.
+      - texto: Ninguna, porque el corte es de 10 s
+        explicacion: El corte del apoyo monopodal es 5 s; 10 s es el del tándem.
+      - texto: Solicitar 6MWT
+        explicacion: No es la conducta que se deriva de esta prueba.
+    explicacion: >
+      No mantener el apoyo monopodal 5 s en el adulto mayor se asocia con riesgo
+      aumentado de caída en los dos años siguientes; el resultado positivo
+      obliga a iniciar programa de prevención.
+    fuente: "Cap. 2, «Tándem y equilibrio en un pie»"
+
+  - id: c02-b24
+    tipo: unica
+    enunciado: >
+      ¿En qué población se validó el punto de corte del SPPB (≤ 8 sugiere
+      fragilidad)?
+    opciones:
+      - texto: Adultos de 65 años o más no institucionalizados
+        correcta: true
+      - texto: Adultos jóvenes con secuela de trauma de miembros inferiores
+        explicacion: En adultos jóvenes el puntaje pierde su significado pronóstico.
+      - texto: Pacientes hospitalizados en cuidado intensivo
+        explicacion: No es la población de validación.
+      - texto: Niños de 5 a 18 años
+        explicacion: No es la población de validación.
+    explicacion: >
+      El SPPB, con equilibrio, velocidad de marcha y levantarse-sentarse (0 a
+      12), se desarrolló y validó en personas de 65 años o más no
+      institucionalizadas.
+    fuente: "Cap. 2, «Batería corta de funcionamiento físico (SPPB)»"
+
+  - id: c02-b25
+    tipo: unica
+    enunciado: >
+      En el reporte de una 6MWT de un paciente con EPOC, la SpO₂ baja de 93 % a
+      87 %. ¿Qué significa?
+    opciones:
+      - texto: Desaturación al ejercicio
+        correcta: true
+      - texto: Un descenso esperable sin significado clínico
+        explicacion: Una caída de 4 puntos o más, o por debajo de 88 %, es desaturación.
+      - texto: Indicación de repetir la prueba en consultorio
+        explicacion: La 6MWT no es una prueba de consultorio.
+      - texto: Un dato que solo interesa si la distancia es menor que la esperada
+        explicacion: La desaturación tiene valor propio, independiente de la distancia.
+    explicacion: >
+      Una caída de la SpO₂ de 4 % o más, o por debajo de 88 %, indica
+      desaturación al ejercicio y obliga a considerar oxígeno suplementario.
+    fuente: "Cap. 2, «Prueba de marcha de 6 minutos (6MWT)»"
+
+  # ── Deglución, cognición y respiración ──────────────────────────
+
+  - id: c02-b26
+    tipo: unica
+    enunciado: >
+      Un paciente con enfermedad de Parkinson avanzada obtiene 5 puntos en el
+      EAT-10. ¿Qué corresponde?
+    opciones:
+      - texto: Sospecha de disfagia que obliga a evaluación formal
+        correcta: true
+      - texto: Nada, porque el corte es 10
+        explicacion: El corte es 3 o más.
+      - texto: Confirmar disfagia sin más pruebas
+        explicacion: El EAT-10 tamiza; tiene limitaciones psicométricas.
+      - texto: Registrar FOIS nivel 1
+        explicacion: El nivel 1 es nada por vía oral; el puntaje del EAT-10 no lo define.
+    explicacion: >
+      Un EAT-10 de 3 o más sugiere disfagia y obliga a evaluación formal. Por
+      sus limitaciones (efecto de piso, redundancia de ítems) se complementa
+      con la prueba de las 3 onzas en pacientes de riesgo.
+    fuente: "Cap. 2, «Cuestionario EAT-10»"
+
+  - id: c02-b27
+    tipo: unica
+    enunciado: >
+      ¿Para qué sirve la escala FOIS?
+    opciones:
+      - texto: Para graduar el nivel de ingesta oral
+        correcta: true
+      - texto: Para tamizar disfagia con agua
+        explicacion: Eso lo hace la prueba de las 3 onzas.
+      - texto: Para medir la capacidad vital
+        explicacion: La capacidad vital se aproxima con la prueba de contar.
+      - texto: Para clasificar la autonomía comunicativa
+        explicacion: Esa es la escala de 0 a 5 de autonomía comunicativa.
+    explicacion: >
+      La FOIS documenta la ingesta oral del nivel 1 (nada por vía oral,
+      dependencia total de sonda) al 7 (vía oral completa sin restricciones);
+      sirve para el estado basal, el seguimiento y la comunicación en el
+      equipo.
+    fuente: "Cap. 2, «Escala FOIS»"
+
+  - id: c02-b28
+    tipo: unica
+    enunciado: >
+      Un hombre de 66 años tuvo un ataque cerebrovascular hace seis meses y su
+      familia nota fallas de memoria leves. ¿Qué prueba cognitiva indica el
+      libro pedir?
+    opciones:
+      - texto: MoCA
+        correcta: true
+      - texto: MMSE
+        explicacion: Explora poco la función ejecutiva, que se afecta primero en el deterioro vascular.
+      - texto: Prueba del reloj aislada
+        explicacion: Sus múltiples sistemas de calificación dificultan comparar resultados.
+      - texto: Ninguna, porque la queja del informante no tiene valor
+        explicacion: La queja del informante tiene más valor predictivo que la del paciente.
+    explicacion: >
+      El MoCA (corte < 26/30) es más sensible al deterioro cognitivo leve y es
+      la prueba de elección tras un ataque cerebrovascular y en el deterioro
+      cognitivo vascular.
+    fuente: "Cap. 2, «Las otras pruebas de tamizaje cognitivo»"
+
+  - id: c02-b29
+    tipo: unica
+    enunciado: >
+      En urgencias, un paciente con debilidad generalizada inspira profundo y cuenta en
+      voz alta hasta 18. ¿Qué capacidad vital aproximada indica?
+    opciones:
+      - texto: Unos 1800 mL
+        correcta: true
+      - texto: Unos 180 mL
+        explicacion: El número se multiplica por 100, no por 10.
+      - texto: Unos 3600 mL
+        explicacion: El número no se multiplica por 200.
+      - texto: La prueba no estima la capacidad vital
+        explicacion: La prueba de contar es una aproximación burda a la capacidad vital.
+    explicacion: >
+      El número alcanzado multiplicado por 100 aproxima la capacidad vital en
+      mililitros. Es útil cuando no hay espirómetro.
+    fuente: "Cap. 2, «Respiración: prueba de contar»"
+
+  # ── Remisión ────────────────────────────────────────────────────
+
+  - id: c02-b30
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos hallazgos exige remisión preferente según el libro?
+    opciones:
+      - texto: Mini-Cog de 2/5 en un paciente sin diagnóstico cognitivo previo
+        correcta: true
+      - texto: TUG de 16 s en un adulto mayor
+        explicacion: Obliga a valoración multifactorial; el criterio de remisión es TUG mayor de 30 s sin causa evidente.
+      - texto: Barthel de 85
+        explicacion: Es dependencia moderada, no criterio de remisión preferente.
+      - texto: Miedo a caerse en un adulto mayor sin caídas en el último año
+        explicacion: Obliga a valoración multifactorial, no a remisión preferente.
+    explicacion: >
+      Criterios de remisión preferente: pérdida brusca de la marcha, disfagia
+      con pérdida de peso o neumonía aspirativa, retención urinaria reciente,
+      deterioro cognitivo rápidamente progresivo, caída con pérdida de
+      conciencia o fractura, velocidad de marcha < 0,8 m/s o TUG > 30 s sin
+      causa clínica evidente, y Mini-Cog ≤ 2/5 sin diagnóstico cognitivo
+      previo.
+    fuente: "Cap. 2, «Criterios de remisión preferente»"

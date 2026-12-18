@@ -1,0 +1,239 @@
+---
+title: "2 · Actividades, participación y factores contextuales"
+subtitle: "Desempeño, capacidad y entorno"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 2** del *Manual de Rehabilitación para el Médico General*, de Juan Camilo Mendoza Pulido. Este resumen recoge lo esencial; el capítulo completo trae los protocolos de cada instrumento y remite a los anexos del libro, donde están el WG-SS, el WHODAS 2.0-12, el Barthel, el Lawton-Brody, el Mini-Cog y el SPPB completos.
+:::
+
+## Antes de empezar
+
+La consulta habitual pregunta qué duele y qué muestra la imagen; casi nunca pregunta si el paciente puede subir a su apartamento o si dejó de salir a la calle. Esa pregunta (qué, de lo que la persona necesita hacer, le impide la enfermedad) define el problema que la rehabilitación trata. Sin ella, dos pacientes con la misma radiografía reciben el mismo plan aunque uno viva solo en un tercer piso sin ascensor. La primera aproximación la hace el médico general: cuando aplica un TUG al adulto mayor, cuando pregunta al paciente con gonartrosis si todavía sube las escaleras de su casa o cuando interroga al cuidador sobre si su familiar con secuela de ataque cerebrovascular sale o no a la calle.
+
+**Al terminar, usted debe poder:**
+
+- distinguir el **desempeño** (lo que el paciente hace) de la **capacidad** (lo que puede hacer en un entorno estandarizado);
+- aplicar el WHODAS 2.0-12 como cuestionario clínico genérico de discapacidad, y el índice de Barthel y la escala de Lawton-Brody para las actividades básicas (ABVD) e instrumentales (AIVD) de la vida diaria;
+- reconocer el WG-SS como herramienta poblacional y como lista mínima de chequeo en consulta;
+- aplicar las pruebas de capacidad de consultorio (velocidad de marcha en 4 m, TUG, levantarse-sentarse cinco veces, tándem, apoyo monopodal) y graduar el riesgo con sus puntos de corte;
+- distinguir los tres niveles de exigencia que el manual asigna a cada instrumento (aplicar, interpretar o reconocer);
+- decidir cuándo añadir WHODAS, Barthel o Lawton-Brody y cuándo remitir.
+
+**Lo que no se debe olvidar**
+
+1. **Desempeño** y **capacidad** no son lo mismo, y la diferencia entre ambos la explican los factores contextuales, no la enfermedad.
+2. Una sola pregunta abierta sobre lo que el paciente dejó de hacer incorpora la dimensión funcional a cualquier consulta.
+3. No se espera lo mismo de todos los instrumentos: unos se **aplican**, otros se **interpretan** y otros solo se **reconocen**.
+4. Un Barthel de 100 no descarta discapacidad: mide actividades básicas, no participación.
+5. El puntaje sirve sobre todo para seguir al **mismo** paciente en el tiempo; comparar entre pacientes o entre examinadores rinde mucho menos.
+
+## Desempeño y capacidad
+
+La Clasificación Internacional del Funcionamiento, de la Discapacidad y de la Salud (CIF) de la OMS organiza el dominio de actividades en torno a dos cualificadores complementarios:
+
+| Cualificador | Definición | Con qué se cuantifica |
+|---|---|---|
+| **Desempeño** | Lo que el paciente *realmente hace* en su vida cotidiana, con sus barreras y facilitadores reales | Cuestionarios y observación: preguntas al paciente o al cuidador, escalas que el clínico diligencia a partir del reporte |
+| **Capacidad** | Lo que el paciente *puede hacer* en un entorno estandarizado y controlado (la consulta, una camilla, un pasillo demarcado) | Pruebas físicas y cognitivas que el clínico aplica directamente |
+
+: Los dos cualificadores de la CIF {tbl-colwidths="[18,42,40]"}
+
+La diferencia entre uno y otro la explican los **factores contextuales**. Ejemplo: un paciente con secuela de ataque cerebrovascular demuestra en consulta que sube diez escalones con barandilla, sin fatiga y bajo supervisión (capacidad conservada); en su casa nunca sube al segundo piso porque no hay pasamanos (desempeño cero).
+
+**Pregunta única de tamizaje**, complementaria al motivo de consulta:
+
+> ¿Hay alguna actividad importante de su vida diaria que ya no puede hacer, o que hace con dificultad, comparado con como estaba antes?
+
+Una respuesta afirmativa justifica profundizar con los instrumentos de este capítulo. Una respuesta negativa en un paciente de riesgo (adulto mayor, secuela neurológica reciente, dolor crónico, polipatología) también, como línea base para el seguimiento.
+
+### Niveles de exigencia
+
+| Nivel | Instrumentos |
+|---|---|
+| **A. Aplicar** (lo ejecuta el estudiante) | Pregunta única de tamizaje funcional; WG-SS; WHODAS 2.0-12; índice de Barthel; Lawton-Brody; Katz; velocidad de marcha en 4 m; TUG; levantarse-sentarse cinco veces; equilibrio en 4 etapas; fuerza de prensión; SPPB; Mini-Cog; 4AT; escala MRC; escala numérica del dolor; escala de coma de Glasgow; DN4; STarT Back; SARC-F; FRAIL; PRISMA-7; mRS; GMFCS |
+| **B. Interpretar** (lo aplica otro; el resultado cambia la conducta) | Ashworth modificada; 6MWT; fenotipo de Fried; algoritmo EWGSOP2; índice de Rockwood; NIHSS; ISNCSCI/AIS en su versión gruesa; clasificación de Padua; Seddon-Sunderland; MoCA; escala de Borg; prueba de los nueve agujeros; DASH y QuickDASH |
+| **C. Reconocer** (lo identifica en un informe) | Fugl-Meyer; ALSFRS-R; MDS-UPDRS; Hoehn-Yahr; EDSS; GOAT; Rancho Los Amigos; Brunnstrom; MACS, CFCS y EDACS; WeeFIM y PEDI; MMSE; Tinetti; Berg; FES-I; CAM; cuestionario de Boston; hoja de trabajo completa del ISNCSCI; Tardieu; HINE; movimientos generales de Prechtl |
+
+: Lo que se espera del estudiante con cada instrumento del manual {tbl-colwidths="[25,75]"}
+
+El nivel indica lo que se exige del estudiante, con independencia de la importancia clínica del instrumento. Los de nivel A hay que saber administrarlos y puntuarlos; los de nivel B se estudian por su punto de corte y por la decisión que cambian; de los de nivel C basta saber qué dominio miden y en qué enfermedad aparecen.
+
+## Nociones de clinimetría
+
+Un instrumento de medición es un aparato de medida, y se le exige lo mismo que a un tensiómetro: que mida lo que dice medir, que repita el resultado y que detecte los cambios que importan. Esas exigencias son sus **propiedades psicométricas** (el capítulo 3 las desarrolla con ejemplos resueltos).
+
+- **Validez:** ¿mide lo que dice medir? La validación en una población autoriza su uso en ella, y no en otra.
+- **Confiabilidad:** ¿repite el resultado? Test-retest y acuerdo interobservador (kappa, correlación intraclase); este último se degrada en escalas de juicio subjetivo, como Ashworth.
+- **Sensibilidad y especificidad:** propiedades de las pruebas de *tamizaje*, no de las escalas de medición. En el tamizaje del riesgo de caída se prefiere sensibilidad.
+- **Valor predictivo:** depende de la prevalencia; la misma prueba informa más en geriatría que en medicina deportiva.
+- **Sensibilidad al cambio:** indispensable para seguir a un paciente, y la que le falta al WG-SS. Va unida al **cambio mínimo importante** (CMI), el cambio que el paciente percibe como mejoría real.
+
+Las escalas no compiten entre sí: cada una interroga un **dominio** distinto de la CIF. Funciones y estructuras corporales: fuerza (MRC), tono (Ashworth), dolor (escala numérica). Actividad: Barthel y Lawton-Brody (desempeño), velocidad de marcha y TUG (capacidad). Participación: WHODAS 2.0-12 en sus dominios de relaciones, actividades vitales y participación social. Factores contextuales: carga del cuidador y entorno domiciliario. Un paciente puede tener un Barthel de 100 y un WHODAS elevado sin contradicción. La pregunta pertinente es qué dominio se necesita medir en ese paciente.
+
+## Evaluación del desempeño
+
+### WG-SS y WHODAS 2.0-12
+
+| | WG-SS | WHODAS 2.0-12 |
+|---|---|---|
+| Pregunta que responde | ¿Quién tiene discapacidad? | ¿Qué tan severa? |
+| Resultado | Categórico (sí/no) | Continuo (0–100) |
+| Sensible al cambio | No | Sí |
+| Uso típico | Censo, prevalencia poblacional | Consulta clínica y seguimiento |
+| Tiempo de aplicación | < 2 min | 5–7 min |
+| Marco de referencia | CIF | CIF |
+
+: Dos herramientas para dos preguntas distintas {tbl-colwidths="[30,35,35]"}
+
+El **Washington Group Short Set on Functioning (WG-SS)** se desarrolló para medir discapacidad en censos; en Colombia el DANE lo incorporó, entre otros, en el Censo de 2018. Son **seis preguntas**, una por dominio (¿tiene dificultad para…?): ver, incluso con anteojos; oír, incluso con audífonos; caminar o subir escaleras; recordar o concentrarse; el autocuidado, como bañarse o vestirse; comunicarse en su idioma habitual. Cada una se responde en cuatro niveles: ninguna dificultad, alguna, mucha, le resulta imposible. El **umbral de discapacidad** es «mucha dificultad» o «le resulta imposible» en al menos un dominio. Se diseñó para población de cinco años en adelante; en menores de 18 años subestima la prevalencia, y para ellos existe el *Child Functioning Module* (CFM).
+
+::: {.callout-note appearance="simple"}
+**Límite del WG-SS.** Su finalidad es estadística y poblacional: no reemplaza la valoración individual y no es sensible al cambio. Aun así, sus seis dominios sirven de lista mínima de chequeo en la anamnesis del adulto mayor, del paciente con secuela neurológica o de cualquier persona con condición crónica.
+:::
+
+El **WHODAS 2.0** lo desarrolló la OMS para operacionalizar el componente de actividades y participación de la CIF. La versión de **doce preguntas** pregunta, en los **últimos treinta días** y para una condición de salud **declarada**, cuánta dificultad ha tenido la persona en actividades como concentrarse, caminar largas distancias, bañarse, mantener amistades, ocuparse del hogar o unirse a actividades comunitarias. Cada ítem tiene cinco niveles (de «ninguna» a «extrema o no puede hacerlo»), con dos preguntas para cada uno de los seis dominios de la CIF: cognición, movilidad, autocuidado, relaciones interpersonales, actividades de la vida diaria y participación social. Es genérico, de uso libre, validado en español y se administra por entrevista o autoaplicado.
+
+::: {.callout-warning appearance="simple"}
+**Error frecuente con el WHODAS.** Aplicarlo sin anclarlo a los últimos treinta días o sin nombrar la condición de salud que el paciente identifica como causa desvirtúa la escala y compromete la comparación longitudinal.
+:::
+
+**Certificación de discapacidad en Colombia.** La rige la **Resolución 1197 de 2024** del Ministerio de Salud y Protección Social. Aplica al adulto un instrumento *derivado* del WHODAS, una adaptación no validada cuyos resultados no son intercambiables con los del WHODAS 2.0-12. La realiza un equipo de tres profesionales del Directorio Nacional de Certificadores de Discapacidad; al médico general le corresponde reconocer al paciente que debe entrar a ese proceso y remitirlo con una descripción funcional ya hecha.
+
+### Índice de Barthel
+
+Cuantifica las ABVD, las tareas mínimas para el autocuidado. Evalúa **diez actividades**: alimentación, baño, vestido, aseo personal, control de esfínter anal, control de esfínter vesical, uso del inodoro, transferencias, deambulación y subir escaleras. El puntaje va de 0 (dependencia total) a 100 (independencia total).
+
+| Puntaje | Interpretación |
+|:-:|---|
+| 0–20 | Dependencia total |
+| 21–60 | Dependencia severa |
+| 61–90 | Dependencia moderada |
+| 91–99 | Dependencia leve |
+| 100 | Independencia |
+
+: Categorización clínica del Barthel (Shah 1989) {tbl-colwidths="[25,75]"}
+
+Existen otras categorizaciones (Granger 1979); en el seguimiento del mismo paciente se mantiene una sola. Un Barthel de «100/100» en un paciente que necesita ayuda para bañarse, vestirse o trasladarse es probablemente un Barthel mal aplicado: la escala mide lo que el paciente **hace** (desempeño), no lo que **podría** hacer.
+
+### Escala de Lawton-Brody
+
+Cuantifica las AIVD, que exigen más capacidad cognitiva y motora: usar el teléfono, hacer compras, preparar comidas, mantener la casa, lavar ropa, usar transporte público, manejar la medicación y manejar dinero. Puntúa los **ocho dominios** de 0 (dependencia total) a 8 (independencia completa) y es particularmente sensible para detectar **deterioro cognitivo incipiente**.
+
+### Anamnesis dirigida por síntoma
+
+Interesa el componente de actividades y participación de cada síntoma (el dolor como función corporal está en el capítulo 4; la continencia, en el capítulo 1; los patrones de marcha, también en el capítulo 1).
+
+- **Marcha.** ¿Camina solo o con ayuda técnica? ¿Cuántas cuadras sin parar? ¿Atraviesa una calle con semáforo en el tiempo permitido? ¿Se cae o teme caerse? La cuantifican el subdominio de movilidad del WHODAS y las *Functional Ambulation Categories* (FAC).
+- **Dolor.** La interferencia se explora con cuatro preguntas: ¿le impide dormir, trabajar, salir de casa, hacer ejercicio? Un paciente con dolor 8/10 sin interferencia conserva la participación; otro con 4/10 e interferencia alta puede estar más discapacitado.
+- **Continencia.** Lo que el paciente deja de hacer por la incontinencia (dormir de corrido, salir, viajar, la vida sexual). Es de las dimensiones más subreportadas y se pregunta de forma explícita. En el adulto mayor, la incontinencia de urgencia con nicturia es un factor independiente de riesgo de caídas, de modo que continencia y prevención de caídas se planifican juntas.
+- **Caídas.** Tres preguntas del algoritmo STEADI del CDC: ¿se ha caído en el último año?, ¿se siente inestable de pie o caminando?, ¿tiene miedo de caerse? Una respuesta afirmativa a cualquiera obliga a una **valoración multifactorial** del riesgo de caída.
+- **Comunicación.** Se clasifica primero la autonomía comunicativa: 0 lenguaje normal; 1 problemas menores sin discapacidad; 2 discapacidad leve sin afectar la autonomía; 3 discapacidad moderada que afecta la autonomía; 4 discapacidad grave, sin comunicación efectiva; 5 mutismo total. Ante sospecha de afasia, test rápido de afasia y, si es positivo, remisión a fonoaudiología.
+- **Deglución y respiración.** Cuatro preguntas: ¿tose o se atora con líquidos o sólidos?, ¿cambia la voz al beber agua («voz húmeda»)?, ¿ha bajado de peso?, ¿ha tenido neumonías recurrentes?
+
+## Evaluación de la capacidad
+
+Algunas pruebas son de consultorio (TUG, velocidad de marcha, levantarse-sentarse, tándem, prueba del reloj, prueba de las 3 onzas); otras requieren un laboratorio o un servicio especializado (6MWT, SPPB con cronometraje completo, MoCA completo), y el médico general debe saber interpretarlas cuando llega el reporte.
+
+### Marcha, movilidad y equilibrio
+
+| Prueba | Procedimiento | Puntos de corte |
+|---|---|---|
+| **Velocidad de marcha en 4 m** («sexto signo vital») | Caminar 4 m a ritmo habitual, con calzado y ayuda técnica usuales; se cronometra entre el primer paso y el cuarto metro; dos intentos, se registra el mejor | > 1,0 m/s: buen pronóstico. 0,8–1,0: riesgo intermedio. **< 0,8**: corte habitual para fragilidad y evaluación geriátrica integral. < 0,6: riesgo alto, fragilidad establecida. Una caída ≥ 0,1 m/s en seis meses es clínicamente significativa |
+| **TUG** | Sentado en silla con respaldo y apoyabrazos; a la voz de «ya» se levanta, camina 3 m, da la vuelta, regresa y se sienta | **> 15 s**: riesgo elevado de caída en comunidad; obliga a valoración multifactorial. **> 30 s**: alteración severa de la movilidad; orienta a indicación de silla de ruedas |
+| **Levantarse-sentarse cinco veces** | Sin usar las manos, desde silla estándar | **> 15 s**: debilidad de extensores de cadera y rodilla y riesgo aumentado de caídas. Variante de 30 s (30-CST) cuando el paciente tolera más actividad |
+| **Tándem** | Talón contra punta, 10 s | No sostenerla o desplazar el pie se asocia con riesgo elevado de caídas |
+| **Apoyo monopodal** | Sobre un pie, ojos abiertos | **No mantenerlo 5 s** en el adulto mayor se asocia con riesgo de caída en los dos años siguientes; obliga a iniciar programa de prevención |
+| **SPPB** | Equilibrio (pies juntos, semitándem, tándem), velocidad de marcha y levantarse-sentarse cinco veces | Puntaje de 0 a 12; **≤ 8** sugiere fragilidad. Validado en personas de 65 años o más no institucionalizadas |
+
+: Pruebas de capacidad de marcha, movilidad y equilibrio {tbl-colwidths="[20,40,40]"}
+
+El TUG integra transferencia, marcha, giro y vuelta a sentarse en un solo desenlace cronometrado. El SPPB aplicado a un adulto joven pierde su significado pronóstico, porque no hay referencias para esa población.
+
+**Prueba de marcha de 6 minutos (6MWT).** Mide la distancia recorrida en seis minutos en un pasillo plano de 30 m, con frecuencia cardíaca, saturación de oxígeno y escala de Borg al inicio y al final. Es la mejor prueba submáxima de capacidad aeróbica funcional, pero no es de consultorio: el médico general no la aplica, la interpreta. Una caída de la SpO₂ **≥ 4 %** o por debajo de **88 %** indica desaturación al ejercicio y obliga a considerar oxígeno suplementario. Se solicita, entre otras indicaciones, ante disnea de esfuerzo no aclarada, en candidatos a rehabilitación cardiopulmonar y en cualquier patología neuromuscular o musculoesquelética que limite la movilidad.
+
+### Deglución
+
+- **Prueba clínica de las 3 onzas.** Se verifica antes que el paciente tose voluntariamente y protruye la lengua; luego bebe sin interrupción **90 mL** de agua. Tos o cambio en el timbre de la voz durante o inmediatamente después indica trastorno deglutorio probable y **contraindica la vía oral** hasta confirmar con cinevideodeglución.
+- **EAT-10.** Diez preguntas, puntaje 0–40, validado en español; **≥ 3** sugiere disfagia. Por sus limitaciones psicométricas se complementa con la prueba de las 3 onzas en pacientes de riesgo.
+- **FOIS.** Gradúa la ingesta oral en siete niveles, del 1 (nada por vía oral, dependencia total de sonda) al 7 (vía oral completa sin restricciones); sirve para el registro basal y el seguimiento.
+
+### Cognición
+
+| Prueba | Duración | Corte | Indicación y limitaciones |
+|---|:-:|:-:|---|
+| **Mini-Cog** | 3 min | ≤ 2/5 | De elección en atención primaria. Tres palabras, reloj a las 11:10 y recuerdo diferido: palabras (0–3) + reloj normal (2) o alterado (0). No gradúa ni sigue la evolución |
+| **MMSE** | 10 min | < 24/30 | Muy sensible a la escolaridad: sobrediagnostica con baja escolaridad y pasa por alto el deterioro leve con alta escolaridad |
+| **MoCA** | 10–15 min | < 26/30 | Más sensible al deterioro cognitivo leve; de elección tras un ataque cerebrovascular. Se suma un punto si la escolaridad es ≤ 12 años |
+| **Prueba del reloj** | 2–3 min | Variable | Función ejecutiva y visuoespacial; múltiples sistemas de calificación |
+| **Queja subjetiva de memoria** | < 1 min | — | La queja del informante tiene más valor predictivo que la del paciente |
+
+: Tamizaje cognitivo en atención primaria y rehabilitación {tbl-colwidths="[20,12,12,56]"}
+
+Se tamiza con Mini-Cog en la consulta general, se pide MoCA ante sospecha de deterioro leve o tras un ataque cerebrovascular, y el MMSE que llega en los informes se interpreta con cautela según la escolaridad. Ninguna diagnostica demencia: un tamizaje positivo abre una evaluación.
+
+### Respiración: prueba de contar
+
+El paciente inspira profundamente y cuenta en voz alta hasta donde alcance. El número alcanzado multiplicado por 100 aproxima la **capacidad vital en mililitros**. Es burda pero útil cuando no hay espirómetro.
+
+## Instrumentos de los informes
+
+Son en su mayoría de nivel C; la NIHSS, el ASIA en su versión gruesa y el DASH son de nivel B, y la escala de Rankin modificada, de nivel A. Ejemplos: FAC, DASH, QuickDASH y cuestionario de Boston (escalas regionales); examen ASIA, con nivel neurológico, severidad A–E y zona de preservación parcial (trauma raquimedular); NIHSS en la fase aguda, Rankin modificada en el seguimiento y Fugl-Meyer en laboratorios de neurorrehabilitación (ataque cerebrovascular); ALSFRS-R (ELA); MDS-UPDRS y Hoehn-Yahr (Parkinson); Glasgow, GOAT y Rancho Los Amigos (lesiones encefálicas adquiridas). Se desarrollan en el capítulo 8.
+
+## Participación, carga del cuidador y entorno
+
+La CIF separa las **limitaciones de actividad** (lo que el paciente no puede hacer) de las **restricciones de participación** (lo que no puede vivir socialmente: trabajar, estudiar, asistir a su iglesia, visitar a sus nietos). La participación se interroga de forma explícita: ¿salió de la casa esta semana?, ¿qué dejó de hacer que antes hacía?, ¿evita actividades por miedo, dolor o dependencia de otra persona? El dominio 6 del WHODAS la cubre en dos ítems.
+
+Factores contextuales que se preguntan:
+
+- **Cuidador principal:** quién es, su disponibilidad, su salud, su carga emocional y económica. Cuatro preguntas detectan la sobrecarga: ¿quién más le ayuda?, ¿está durmiendo?, ¿tuvo que dejar de trabajar?, ¿dejó de hacer cosas que antes hacía por gusto? Un cuidador que responde mal a las cuatro está en riesgo de claudicar.
+- **Vivienda:** tipo, número de escaleras, baño accesible, iluminación, barras de apoyo, alfombras o cables sueltos.
+- **Redes de apoyo y factores personales:** familiares, comunitarias, religiosas; transporte; edad, escolaridad, ocupación previa, expectativas.
+
+Un paciente con buena recuperación motora puede quedar funcionalmente postrado por un entorno hostil; ese desajuste se documenta en esta parte de la evaluación, no en el examen físico.
+
+## Lo mínimo en la consulta de quince minutos
+
+**Tres preguntas ordenan el examen funcional:**
+
+1. **¿Qué hace y qué no hace en su vida cotidiana?** (Desempeño.) Comer, vestirse, bañarse, manejar dinero, usar el transporte, tomar la medicación. Si hay dudas, Barthel para ABVD y Lawton-Brody para AIVD.
+2. **¿Qué puede hacer ahora si se lo pido?** (Capacidad.) Velocidad de marcha en 4 m (< 0,8 m/s, riesgo); TUG (> 15 s, caídas; > 30 s, indicación de silla de ruedas); levantarse-sentarse cinco veces (> 15 s, debilidad de miembros inferiores).
+3. **¿Quién lo acompaña y cómo está esa persona?** (Cuidador y entorno.) Ante señales de agotamiento, dedicarle un espacio propio en una visita posterior.
+
+| Instrumento | Cuándo añadirlo |
+|---|---|
+| WHODAS 2.0-12 | Medida transdiagnóstica de discapacidad para seguimiento longitudinal o reporte al sistema de salud; cualquier condición; 5–7 min |
+| Índice de Barthel | Sospecha de dependencia para ABVD; documentación estandarizada para egreso hospitalario, certificación de discapacidad o seguimiento de rehabilitación |
+| Lawton-Brody | Sospecha de deterioro cognitivo incipiente o pérdida funcional en el adulto mayor que conserva las ABVD |
+
+: Cuándo añadir cada instrumento de desempeño {tbl-colwidths="[25,75]"}
+
+::: {.callout-important appearance="simple"}
+**Remisión preferente**, sin esperar al siguiente control: pérdida brusca de una marcha antes conservada; disfagia con pérdida de peso o neumonía aspirativa; retención urinaria de aparición reciente; deterioro cognitivo rápidamente progresivo (semanas a pocos meses); caída con pérdida de conciencia o con fractura; velocidad de marcha < 0,8 m/s o TUG > 30 s sin causa clínica evidente; Mini-Cog ≤ 2/5 en un paciente sin diagnóstico cognitivo previo.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c02-e01}
+Mujer de 72 años que consulta por dolor lumbar crónico y control de hipertensión. Al preguntarle por su vida diaria responde que «hace todo en casa, pero ya no sale a hacer mercado». Velocidad de marcha en 4 m: 0,7 m/s. TUG: 17 s. Vive sola; su hija vive a 30 minutos.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] La frase sobre el mercado es un dato de desempeño; la velocidad de marcha y el TUG son datos de capacidad.
+- [x] La velocidad de marcha está por debajo del corte habitual de fragilidad y el TUG supera el corte de riesgo de caída en comunidad.
+- [ ] Si su Barthel resulta 100, se descarta la discapacidad y no hace falta más evaluación.
+- [x] Aplicar el WHODAS 2.0-12 en una visita siguiente da una línea base para seguir su discapacidad en el tiempo.
+- [ ] El TUG de 17 s orienta a indicar silla de ruedas.
+:::
+
+::: {.respuesta-modelo}
+Lo que la paciente refiere que hace o dejó de hacer es **desempeño**; lo que demuestra en la consulta, **capacidad**. Una velocidad de 0,7 m/s está por debajo de 0,8 m/s y un TUG de 17 s supera los 15 s. Conclusión: **fragilidad temprana con limitación de la participación**. Un Barthel de 100 no descarta discapacidad, porque mide ABVD y no participación; el corte del TUG para silla de ruedas es > 30 s. Plan: programa de ejercicio supervisado (entrenamiento de fuerza progresivo), WHODAS 2.0-12 en la próxima visita, revisión de la polifarmacia (capítulo 10) y conversación con la hija sobre la red de apoyo. Tiempo total: doce minutos.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap02-evaluacion.qmd).
+
+{{< quiz cap02 >}}

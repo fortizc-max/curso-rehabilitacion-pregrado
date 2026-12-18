@@ -1,0 +1,599 @@
+# Banco de evaluación del capítulo 11 · Desacondicionamiento por hospitalización
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 12.
+capitulo: 11
+titulo: Desacondicionamiento por hospitalización
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Magnitud y fisiopatología ───────────────────────────────────
+
+  - id: c11-b01
+    tipo: unica
+    enunciado: >
+      ¿Qué proporción del tiempo pasa en cama el adulto mayor durante la
+      hospitalización aguda?
+    opciones:
+      - texto: 83 %
+        correcta: true
+      - texto: Alrededor del 50 %, repartido por igual con la silla
+        explicacion: La cifra del libro es mucho mayor.
+      - texto: 30 %
+        explicacion: El 30 % corresponde a los que egresan con discapacidad nueva.
+      - texto: 12 %
+        explicacion: El 12 % es el tiempo en silla.
+    explicacion: >
+      El adulto mayor hospitalizado pasa el 83 % del tiempo en cama y solo el
+      12 % en silla.
+    fuente: "Cap. 11, «La magnitud del problema»"
+
+  - id: c11-b02
+    tipo: unica
+    enunciado: >
+      ¿Cuánto mayor es el riesgo de discapacidad nueva en adultos mayores
+      hospitalizados frente a los no hospitalizados?
+    opciones:
+      - texto: 61 veces
+        correcta: true
+      - texto: 2 veces
+        explicacion: La cifra del libro es mucho mayor.
+      - texto: 10 veces
+        explicacion: La cifra del libro es mucho mayor.
+      - texto: No hay diferencia
+        explicacion: La hospitalización es un factor de riesgo mayor.
+    explicacion: >
+      El riesgo de discapacidad nueva es 61 veces mayor en adultos mayores
+      hospitalizados que en no hospitalizados.
+    fuente: "Cap. 11, «La magnitud del problema»"
+
+  - id: c11-b03
+    tipo: unica
+    enunciado: >
+      ¿Qué velocidad de pérdida de masa magra produce el reposo en la primera
+      semana?
+    opciones:
+      - texto: 0,5–1 % por día
+        correcta: true
+      - texto: 5 % por día
+        explicacion: La cifra del libro es 0,5–1 % por día.
+      - texto: 1 % por semana
+        explicacion: La pérdida es diaria y mayor.
+      - texto: No hay pérdida medible en la primera semana
+        explicacion: La pérdida empieza en las primeras 24 a 48 horas.
+    explicacion: >
+      La masa magra cae 0,5–1 % por día en la primera semana, y la fuerza cae
+      aún más rápido.
+    fuente: "Cap. 11, «La cascada de las primeras 48 horas»"
+
+  - id: c11-b04
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos cambios no forma parte de la cascada de las primeras 48
+      horas de reposo?
+    opciones:
+      - texto: Hipertrofia de fibras tipo I
+        correcta: true
+      - texto: Hipotensión ortostática al pasar a sedestación o bipedestación
+        explicacion: Forma parte de la cascada.
+      - texto: Resistencia a la insulina
+        explicacion: Forma parte de la cascada, con el balance nitrogenado negativo.
+      - texto: Atelectasias y neumonía hipostática
+        explicacion: Forman parte de la cascada.
+    explicacion: >
+      La cascada incluye pérdida de masa magra y de fuerza, hipotensión
+      ortostática, atelectasias, neumonía hipostática, balance nitrogenado
+      negativo, resistencia a la insulina, úlceras por presión y trastornos
+      cognitivos.
+    fuente: "Cap. 11, «La cascada de las primeras 48 horas»"
+
+  - id: c11-b05
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos factores de riesgo de desacondicionamiento es
+      iatrogénico?
+    opciones:
+      - texto: Contenciones físicas
+        correcta: true
+      - texto: Deterioro cognitivo
+        explicacion: Es no modificable.
+      - texto: Desnutrición
+        explicacion: Es modificable, pero no iatrogénico.
+      - texto: Comorbilidad múltiple
+        explicacion: Es no modificable.
+    explicacion: >
+      Iatrogénicos: reposo absoluto innecesario, sondas permanentes,
+      contenciones físicas, dietas restrictivas prolongadas y medicamentos
+      nocturnos que alteran el sueño.
+    fuente: "Cap. 11, «Quién lo va a sufrir»"
+
+  - id: c11-b06
+    tipo: unica
+    enunciado: >
+      Un adulto de 60 años con polifarmacia ingresa con una estancia esperada
+      de cinco días. ¿Cuándo se prescribe la movilización?
+    opciones:
+      - texto: Desde el primer día
+        correcta: true
+      - texto: Al tercer día, si sigue hospitalizado
+        explicacion: El libro indica movilización desde el primer día.
+      - texto: Al alta
+        explicacion: Al alta la pérdida ya ocurrió.
+      - texto: Solo si es mayor de 70 años
+        explicacion: El criterio es la estancia > 48 horas con cualquier factor, no la edad.
+    explicacion: >
+      Toda hospitalización con estancia esperada mayor de 48 horas en un adulto
+      con cualquier factor de riesgo justifica movilización desde el primer
+      día.
+    fuente: "Cap. 11, «Quién lo va a sufrir»"
+
+  # ── Debilidad adquirida en UCI y PICS ───────────────────────────
+
+  - id: c11-b07
+    tipo: unica
+    enunciado: >
+      ¿En qué proporción de pacientes con estancia prolongada en UCI aparece la
+      debilidad adquirida en UCI?
+    opciones:
+      - texto: 33–60 %
+        correcta: true
+      - texto: Menos del 5 %
+        explicacion: La cifra del libro es mucho mayor.
+      - texto: Solo en mayores de 65 años
+        explicacion: Aparece sin importar la edad.
+      - texto: Más del 90 %
+        explicacion: La cifra del libro es 33–60 %.
+    explicacion: >
+      La debilidad adquirida en UCI aparece en el 33–60 % de los pacientes con
+      estancia prolongada, sin importar la edad.
+    fuente: "Cap. 11, «Debilidad adquirida en UCI y síndrome poscuidados intensivos (PICS)»"
+
+  - id: c11-b08
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos grupos musculares no forma parte del MRC *sum-score*?
+    opciones:
+      - texto: Abducción de la cadera
+        correcta: true
+      - texto: Extensión de la muñeca
+        explicacion: Es uno de los tres grupos del miembro superior.
+      - texto: Dorsiflexión del tobillo
+        explicacion: Es uno de los tres grupos del miembro inferior.
+      - texto: Flexión del codo
+        explicacion: Es uno de los tres grupos del miembro superior.
+    explicacion: >
+      Miembro superior: abducción del hombro, flexión del codo, extensión de la
+      muñeca. Miembro inferior: flexión de la cadera, extensión de la rodilla,
+      dorsiflexión del tobillo.
+    fuente: "Cap. 11, «Qué mide exactamente el MRC sum-score»"
+
+  - id: c11-b09
+    tipo: unica
+    enunciado: >
+      ¿Por qué el MRC *sum-score* explora grupos proximales, medios y distales
+      de ambos miembros?
+    opciones:
+      - texto: Para detectar la debilidad difusa de la ICU-AW y distinguirla de un déficit focal
+        correcta: true
+      - texto: Para localizar el nivel de una lesión medular
+        explicacion: El ISNCSCI es el instrumento de nivel medular; el sum-score busca debilidad difusa.
+      - texto: Para medir la espasticidad de los grupos antigravitatorios en el paciente sedado o confuso
+        explicacion: La espasticidad se mide con otras escalas.
+      - texto: Porque son los grupos más fáciles de explorar en el paciente sedado
+        explicacion: Se eligieron por la actividad funcional que sostiene cada uno.
+    explicacion: >
+      Cada grupo sostiene una actividad imprescindible, y la cobertura de tres
+      niveles en ambos miembros permite separar la debilidad difusa de un
+      déficit por lesión nerviosa focal.
+    fuente: "Cap. 11, «Qué mide exactamente el MRC sum-score»"
+
+  - id: c11-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué componentes integra el síndrome poscuidados intensivos (PICS)?
+    opciones:
+      - texto: Secuelas físicas, cognitivas y mentales que persisten meses o años
+        correcta: true
+      - texto: Solo la debilidad adquirida en UCI
+        explicacion: Es el componente físico; hay además cognitivo y mental.
+      - texto: Delirium agudo durante la estancia en UCI
+        explicacion: El PICS persiste después del alta.
+      - texto: Secuelas exclusivas del paciente, sin ningún efecto sobre la familia ni sobre los cuidadores
+        explicacion: También afecta a la familia (PICS-F).
+    explicacion: >
+      Físicas (debilidad adquirida en UCI), cognitivas (memoria, atención,
+      funciones ejecutivas) y mentales (depresión, ansiedad, estrés
+      postraumático); la familia también se afecta (PICS-F).
+    fuente: "Cap. 11, «Debilidad adquirida en UCI y síndrome poscuidados intensivos (PICS)»"
+
+  - id: c11-b11
+    tipo: unica
+    enunciado: >
+      Al final del primer día de UCI, un paciente está en sepsis y con
+      ventilación mecánica que se espera dure más de una semana. ¿Qué se hace?
+    opciones:
+      - texto: Fisioterapia desde la hora 24 y medidas pasivas de inmediato
+        correcta: true
+      - texto: Esperar la estabilización completa antes de pedir fisioterapia
+        explicacion: La ventana para prevenir es corta; no se espera.
+      - texto: Nada, porque la edad no es un factor de riesgo
+        explicacion: La edad sola no es decisiva, pero aquí hay dos factores.
+      - texto: Pedir electromiografía para confirmar la debilidad
+        explicacion: El objetivo es prevenir, no confirmar.
+    explicacion: >
+      Con dos o más factores (ventilación > 7 días, sepsis o falla
+      multiorgánica, sedación profunda o bloqueo, hiperglicemia, inmovilidad)
+      se solicita fisioterapia desde la hora 24.
+    fuente: "Cap. 11, «Quién está en riesgo desde la admisión»"
+
+  - id: c11-b12
+    tipo: unica
+    enunciado: >
+      En el paquete ABCDEF, ¿qué propone la letra C?
+    opciones:
+      - texto: Preferir analgesia, minimizar sedantes y evitar benzodiacepinas
+        correcta: true
+      - texto: Tamizar el delirium con CAM-ICU
+        explicacion: Esa es la D.
+      - texto: Evaluar, prevenir y manejar el dolor con escalas validadas en cada turno
+        explicacion: Esa es la A.
+      - texto: Involucrar a la familia
+        explicacion: Esa es la F.
+    explicacion: >
+      C = *Choice of analgesia and sedation*.
+    fuente: "Cap. 11, «Paquete ABCDEF»"
+
+  - id: c11-b13
+    tipo: unica
+    enunciado: >
+      ¿Qué instrumentos tamizan el delirium en la letra D del paquete ABCDEF?
+    opciones:
+      - texto: CAM-ICU o ICDSC
+        correcta: true
+      - texto: MMSE o MoCA
+        explicacion: Son pruebas cognitivas que no se usan para el delirium en UCI.
+      - texto: Escala de Glasgow
+        explicacion: Mide nivel de conciencia, no delirium.
+      - texto: Escala de Ashworth
+        explicacion: Mide tono muscular.
+    explicacion: >
+      Se tamiza con CAM-ICU o ICDSC y se priorizan las medidas no
+      farmacológicas.
+    fuente: "Cap. 11, «Paquete ABCDEF»"
+
+  # ── Movilización temprana ───────────────────────────────────────
+
+  - id: c11-b14
+    tipo: unica
+    enunciado: >
+      ¿Qué mostró el ensayo de Schweickert?
+    opciones:
+      - texto: La fisioterapia iniciada durante la sedación interrumpida duplicó la probabilidad de independencia al alta
+        correcta: true
+      - texto: La movilización temprana aumentó la mortalidad
+        explicacion: El ensayo mostró beneficio, no daño.
+      - texto: La movilización solo es útil tras la extubación
+        explicacion: Se inició en pacientes en ventilación mecánica.
+      - texto: La terapia ocupacional no añade beneficio a la fisioterapia en pacientes ventilados
+        explicacion: Ambas se iniciaron juntas.
+    explicacion: >
+      Fisioterapia y terapia ocupacional iniciadas durante la sedación
+      interrumpida, en pacientes en ventilación mecánica, aumentan al doble la
+      probabilidad de recuperar la independencia funcional al alta.
+    fuente: "Cap. 11, «Movilización temprana: cuándo y cómo»"
+
+  - id: c11-b15
+    tipo: unica
+    enunciado: >
+      Un paciente de UCI tiene SpO₂ de 87 % pese al soporte. ¿Qué movilización
+      se mantiene?
+    opciones:
+      - texto: Posicionamiento, cambios posturales y movilización pasiva
+        correcta: true
+      - texto: Ninguna, hasta que la saturación se normalice y se retire el soporte ventilatorio
+        explicacion: Las señales de alarma posponen la movilización activa, no toda movilización.
+      - texto: Sedestación al borde de la cama
+        explicacion: Es movilización activa; se pospone.
+      - texto: Marcha asistida corta
+        explicacion: Es movilización activa; se pospone.
+    explicacion: >
+      SpO₂ < 90 % pospone la movilización activa; el posicionamiento, los
+      cambios posturales y la movilización pasiva pueden y deben mantenerse.
+    fuente: "Cap. 11, tabla de señales que posponen la movilización"
+
+  - id: c11-b16
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas señales pospone la movilización activa en el paciente
+      crítico?
+    opciones:
+      - texto: Requerimiento creciente de inotrópicos
+        correcta: true
+      - texto: Estar en ventilación mecánica, aunque los parámetros sean bajos y estables
+        explicacion: La ventilación no impide movilizar; los parámetros altos obligan a consultar con UCI.
+      - texto: Tener más de 70 años
+        explicacion: La edad no es una señal de alarma.
+      - texto: Llevar sonda vesical
+        explicacion: Es un ancla a retirar, no una contraindicación.
+    explicacion: >
+      Cardiovasculares: bradicardia o taquicardia extrema, arritmias inestables,
+      hipotensión sintomática o requerimiento creciente de inotrópicos.
+    fuente: "Cap. 11, tabla de señales que posponen la movilización"
+
+  - id: c11-b17
+    tipo: unica
+    enunciado: >
+      Un paciente deambula pero está restringido a su habitación; trabaja
+      transferencias y equilibrio de tronco. ¿En qué etapa de la trayectoria
+      hospitalaria está?
+    opciones:
+      - texto: Etapa II
+        correcta: true
+      - texto: Etapa I
+        explicacion: En la I está confinado en cama.
+      - texto: Etapa III
+        explicacion: En la III se desplaza al servicio de rehabilitación.
+      - texto: Etapa IV
+        explicacion: En la IV es ambulatorio y se reincorpora.
+    explicacion: >
+      Etapa II: capaz de deambular, restringido a la habitación; manejo del
+      ortostatismo, equilibrio de tronco, transferencias y marcha en el cuarto.
+    fuente: "Cap. 11, «Movilización temprana: cuándo y cómo»"
+
+  - id: c11-b18
+    tipo: unica
+    enunciado: >
+      En la progresión del paciente crítico, ¿qué corresponde a la etapa 3?
+    opciones:
+      - texto: Bipedestación con asistencia y transferencia a silla
+        correcta: true
+      - texto: Sedestación al borde de la cama
+        explicacion: Es la etapa 2.
+      - texto: Marcha asistida de pocos pasos
+        explicacion: Es la etapa 4.
+      - texto: Movilización activa-asistida en cama con ejercicios contra gravedad de los miembros disponibles
+        explicacion: Es la etapa 1.
+    explicacion: >
+      0 posicionamiento y pasiva; 1 activa-asistida; 2 sedestación al borde; 3
+      bipedestación y transferencia a silla; 4 marcha asistida. Cada etapa
+      exige la anterior tolerada al menos una sesión.
+    fuente: "Cap. 11, tabla de progresión en el paciente crítico"
+
+  - id: c11-b19
+    tipo: unica
+    enunciado: >
+      ¿Qué intensidad de fuerza necesita el paciente desacondicionado para que
+      el entrenamiento sea efectivo?
+    opciones:
+      - texto: 70–80 % de 1-RM, 8–12 repeticiones hasta el fallo, dos o tres veces por semana
+        correcta: true
+      - texto: 20–30 % de 1-RM, con muchas repeticiones y sin llegar al fallo, para no fatigarlo
+        explicacion: El error frecuente es justamente la intensidad insuficiente.
+      - texto: Una serie semanal de baja carga
+        explicacion: La frecuencia recomendada es dos o tres veces por semana.
+      - texto: La intensidad no importa si hay continuidad
+        explicacion: La intensidad insuficiente es un error frecuente.
+    explicacion: >
+      La mayoría de los programas se prescriben con intensidad insuficiente.
+      Referencia: dos sesiones diarias de 30 minutos y fuerza al 70–80 % de
+      1-RM (Borg 7–8).
+    fuente: "Cap. 11, «Movilización temprana: cuándo y cómo»"
+
+  # ── Inmovilización y post-COVID ─────────────────────────────────
+
+  - id: c11-b20
+    tipo: unica
+    enunciado: >
+      Un hombre de 25 años estuvo seis días en tracción esquelética por
+      fractura de fémur antes de la cirugía. ¿Qué cuadro se anticipa?
+    opciones:
+      - texto: Síndrome de inmovilización, con pérdida de masa ipsilateral medible al egreso
+        correcta: true
+      - texto: Ninguno, porque a esa edad la recuperación espontánea es completa y no exige rehabilitación
+        explicacion: Dar por sentada la recuperación espontánea es la trampa frecuente.
+      - texto: Debilidad adquirida en UCI
+        explicacion: No estuvo en UCI ni en ventilación.
+      - texto: Malestar post-esfuerzo
+        explicacion: Es propio del post-COVID.
+    explicacion: >
+      El síndrome de inmovilización (*disuse syndrome*) del politraumatizado
+      deja una asimetría que persiste meses si no se rehabilita; el desenlace
+      mejora si la rehabilitación se prescribe pronto.
+    fuente: "Cap. 11, «Síndrome de inmovilización por hospitalización prolongada»"
+
+  - id: c11-b21
+    tipo: unica
+    enunciado: >
+      ¿Qué separa el malestar post-esfuerzo de un simple desacondicionamiento?
+    opciones:
+      - texto: El agravamiento de síntomas tras el esfuerzo, a veces diferido, que persiste más de 24 horas
+        correcta: true
+      - texto: La disnea en reposo
+        explicacion: No es el rasgo que define el MPE.
+      - texto: La taquicardia y la disnea que aparecen durante el ejercicio y ceden al terminarlo
+        explicacion: El MPE se define por lo que ocurre después del esfuerzo.
+      - texto: La pérdida de masa muscular
+        explicacion: Es común al desacondicionamiento.
+    explicacion: >
+      El MPE aparece después del esfuerzo, a veces con horas de retraso, y dura
+      más de 24 horas; cambia la conducta frente al ejercicio aeróbico.
+    fuente: "Cap. 11, «Post-COVID con malestar post-esfuerzo»"
+
+  - id: c11-b22
+    tipo: unica
+    enunciado: >
+      Un paciente con EPOC tiene disnea grado 2 en la escala mMRC tras una
+      hospitalización por exacerbación. ¿Qué indica?
+    opciones:
+      - texto: Remisión a un programa de rehabilitación respiratoria
+        correcta: true
+      - texto: Reposo hasta que la disnea ceda
+        explicacion: El reposo agrava el desacondicionamiento.
+      - texto: Entrenamiento aeróbico progresivo en casa, sin supervisión ni programa formal
+        explicacion: La indicación es un programa formal y estructurado.
+      - texto: Nada, porque el umbral es mMRC 4
+        explicacion: El umbral de remisión es ≥ 2.
+    explicacion: >
+      Disnea ≥ 2 en mMRC tras exacerbación de EPOC es una indicación de
+      remisión. El programa dura 8–12 semanas y combina aeróbico, fuerza,
+      educación, apoyo nutricional y, según disponibilidad, psicológico.
+    fuente: "Cap. 11, «Rehabilitación respiratoria estructurada»"
+
+  - id: c11-b23
+    tipo: unica
+    enunciado: >
+      ¿Qué asegura el médico general al recibir al paciente al alta del programa
+      de rehabilitación respiratoria?
+    opciones:
+      - texto: Oximetría, vacunación, cesación tabáquica y técnica inhalatoria
+        correcta: true
+      - texto: Espirometría mensual
+        explicacion: No es lo que enumera el libro.
+      - texto: Suspensión del ejercicio
+        explicacion: El ejercicio continúa.
+      - texto: Oxígeno domiciliario para todos
+        explicacion: No se indica de forma universal.
+    explicacion: >
+      Oximetría en cada visita, vacunación (influenza, neumococo, COVID-19),
+      cesación tabáquica activa y revisión periódica de la técnica
+      inhalatoria.
+    fuente: "Cap. 11, «Rehabilitación respiratoria estructurada»"
+
+  # ── Decisiones diarias ──────────────────────────────────────────
+
+  - id: c11-b24
+    tipo: unica
+    enunciado: >
+      ¿Cómo se escribe la movilización en las órdenes médicas?
+    opciones:
+      - texto: Con la concreción de un medicamento
+        correcta: true
+      - texto: «Movilizar según tolerancia»
+        explicacion: Una orden vaga se cumple como reposo.
+      - texto: No se escribe; lo decide fisioterapia
+        explicacion: Una orden que no dice nada se cumple como reposo absoluto.
+      - texto: «Reposo relativo»
+        explicacion: No especifica qué ni cuántas veces.
+    explicacion: >
+      Una orden que dice «reposo en cama» por omisión, o que no dice nada, se
+      cumple como reposo absoluto.
+    fuente: "Cap. 11, «Tres decisiones diarias del médico general»"
+
+  - id: c11-b25
+    tipo: unica
+    enunciado: >
+      Un paciente con EPOC recibe oxígeno con una saturación de 99 % y por eso
+      no sale de la cama. ¿Qué se pregunta en la ronda?
+    opciones:
+      - texto: Cuál es la meta de saturación y la fracción mínima para alcanzarla
+        correcta: true
+      - texto: Si se puede aumentar el flujo de oxígeno para movilizarlo con más seguridad durante la terapia
+        explicacion: El exceso de oxígeno ya es un ancla y en EPOC causa depresión respiratoria.
+      - texto: Si necesita una gasometría diaria
+        explicacion: No es la pregunta de decisión del libro.
+      - texto: Si se puede suspender la fisioterapia
+        explicacion: El objetivo es retirar el ancla, no la terapia.
+    explicacion: >
+      El oxígeno excesivo limita la deambulación, produce hiperoxia y en EPOC
+      depresión respiratoria; se baja progresivamente.
+    fuente: "Cap. 11, tabla de anclas iatrogénicas"
+
+  - id: c11-b26
+    tipo: unica
+    enunciado: >
+      ¿Qué aporte proteico de base necesita el paciente crítico?
+    opciones:
+      - texto: 1,3 g/kg/día ajustado al peso ideal
+        correcta: true
+      - texto: 0,8 g/kg/día
+        explicacion: Es la recomendación clásica para la población general.
+      - texto: 3 g/kg/día desde el ingreso, por vía parenteral si no tolera la enteral
+        explicacion: Puede escalarse a 1,5–2 g/kg/día en catabolismo persistente, no a 3.
+      - texto: Ninguno mientras esté en UCI
+        explicacion: Se prefiere la vía enteral con avance progresivo.
+    explicacion: >
+      El hospitalizado adulto necesita 1,2–1,5 g/kg/día; el crítico, 1,3 g/kg/día
+      de base, escalable a 1,5–2 en catabolismo persistente con vigilancia
+      renal.
+    fuente: "Cap. 11, «Asegurar el aporte proteico»"
+
+  - id: c11-b27
+    tipo: unica
+    enunciado: >
+      Un paciente crítico tiene falla renal aguda en manejo conservador. ¿Qué se
+      hace con el aporte proteico?
+    opciones:
+      - texto: Se reduce y se coordina con nefrología
+        correcta: true
+      - texto: Se aumenta a 2 g/kg/día
+        explicacion: En este subgrupo no vale asumir que más proteína siempre es mejor.
+      - texto: Se suspende por completo hasta que se inicie la diálisis
+        explicacion: Se reduce, no se suspende.
+      - texto: No cambia
+        explicacion: La falla renal aguda conservadora es la advertencia obligada.
+    explicacion: >
+      En la falla renal aguda con manejo conservador el aporte se reduce y se
+      coordina con nefrología.
+    fuente: "Cap. 11, «Asegurar el aporte proteico»"
+
+  - id: c11-b28
+    tipo: unica
+    enunciado: >
+      ¿En cuál de estas situaciones se abre la interconsulta a fisioterapia
+      desde el primer o segundo día?
+    opciones:
+      - texto: Sedación profunda de más de 3 días
+        correcta: true
+      - texto: Hospitalización de 24 horas por una crisis hipertensiva
+        explicacion: No está en la lista del libro.
+      - texto: Fiebre de un día sin foco
+        explicacion: No está en la lista del libro.
+      - texto: Cualquier paciente que ya camina
+        explicacion: El criterio es el riesgo, no la marcha actual.
+    explicacion: >
+      Ventilación > 7 días, sedación profunda > 3 días, sepsis o falla
+      multiorgánica, politraumatismo o postquirúrgico de larga estancia y MRC
+      sum-score sospechoso de debilidad adquirida en UCI.
+    fuente: "Cap. 11, «Activar la interconsulta a tiempo»"
+
+  - id: c11-b29
+    tipo: unica
+    enunciado: >
+      En la ronda se revisa el aporte proteico de un paciente. ¿Qué se compara
+      con la meta?
+    opciones:
+      - texto: Lo que realmente está comiendo, no lo prescrito
+        correcta: true
+      - texto: La dieta prescrita
+        explicacion: La prescripción no garantiza la ingesta.
+      - texto: El peso diario y el balance de líquidos de las últimas 24 horas
+        explicacion: No refleja la ingesta proteica de forma inmediata.
+      - texto: La albúmina
+        explicacion: No es lo que propone el libro.
+    explicacion: >
+      Se revisa lo que el paciente realmente come; si hay brecha, se activa
+      nutrición o se inicia suplemento oral.
+    fuente: "Cap. 11, «Lo mínimo en la consulta de quince minutos»"
+
+  - id: c11-b30
+    tipo: unica
+    enunciado: >
+      Un paciente desarrolla debilidad simétrica y proximal durante su estancia
+      en cuidado intensivo, que no revierte al movilizarlo. ¿A dónde se remite?
+    opciones:
+      - texto: A electrodiagnóstico, por sospecha de miopatía o polineuropatía del enfermo crítico
+        correcta: true
+      - texto: A neurocirugía, para resonancia de columna cervical urgente
+        explicacion: El cuadro no sugiere una lesión estructural quirúrgica.
+      - texto: A rehabilitación respiratoria
+        explicacion: Su indicación es la disnea, no la debilidad de miembros.
+      - texto: A clínica de heridas
+        explicacion: Su indicación es la úlcera que no cierra.
+    explicacion: >
+      La debilidad simétrica proximal adquirida en UCI, o que no revierte al
+      movilizar, se remite a electrodiagnóstico.
+    fuente: "Cap. 11, «Lo mínimo en la consulta de quince minutos»"

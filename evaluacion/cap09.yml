@@ -1,0 +1,631 @@
+# Banco de evaluación del capítulo 9 · Prescripción de ejercicio y recuperación funcional
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 10.
+capitulo: 9
+titulo: Prescripción de ejercicio y recuperación funcional
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Equipo y remisión ───────────────────────────────────────────
+
+  - id: c09-b01
+    tipo: unica
+    enunciado: >
+      Un paciente vuelve de un centro de rehabilitación con informes de
+      fisioterapia, terapia ocupacional y psicología, cada uno con objetivos
+      propios, y no sabe cuál es su meta. ¿Qué describe?
+    opciones:
+      - texto: Un trabajo multidisciplinario
+        correcta: true
+      - texto: Un trabajo interdisciplinario
+        explicacion: En el interdisciplinario se acuerda un plan único con objetivos comunes, y el paciente sabe hacia dónde va.
+      - texto: Una remisión incompleta del médico general
+        explicacion: La falta de un objetivo común es un problema del equipo, no de la remisión.
+      - texto: Un programa domiciliario
+        explicacion: Hubo atención institucional por varias disciplinas.
+    explicacion: >
+      En el equipo multidisciplinario cada profesional fija sus propios
+      objetivos y el paciente recibe planes paralelos que nadie integra. La
+      pregunta «¿le dijeron cuál es la meta?» distingue uno de otro.
+    fuente: "Cap. 9, «Multidisciplinario no es lo mismo que interdisciplinario»"
+
+  - id: c09-b02
+    tipo: unica
+    enunciado: >
+      Una paciente de 80 años tose con la comida y ha tenido dos neumonías este
+      año. ¿A qué disciplina se remite?
+    opciones:
+      - texto: Terapia ocupacional
+        explicacion: Trabaja la actividad cotidiana y las adaptaciones; no evalúa la deglución.
+      - texto: Fonoaudiología
+        correcta: true
+      - texto: Fisioterapia respiratoria exclusivamente
+        explicacion: El problema de fondo es la deglución, que evalúa fonoaudiología.
+      - texto: Nutrición, para cambiar la dieta sin evaluación previa
+        explicacion: Nutrición ajusta las consistencias, pero la evaluación de la disfagia es de fonoaudiología.
+    explicacion: >
+      Toda sospecha de disfagia (tos con la comida, voz húmeda, neumonías a
+      repetición) se remite a fonoaudiología, que evalúa, tamiza y recomienda
+      consistencias y vía de alimentación.
+    fuente: "Cap. 9, tabla «El equipo de rehabilitación»"
+
+  - id: c09-b03
+    tipo: unica
+    enunciado: >
+      Un paciente con dolor lumbar crónico trae un informe de 20 sesiones de
+      ultrasonido, TENS y parafina, sin mediciones al inicio ni al final. ¿Qué
+      se concluye?
+    opciones:
+      - texto: Que el programa fue completo y basta con repetirlo
+        explicacion: Un informe compuesto casi solo de agentes pasivos indica que faltó el componente activo.
+      - texto: Que hay que remitir a cirugía porque falló la rehabilitación
+        explicacion: No falló un programa activo; no lo hubo.
+      - texto: Que no hubo ejercicio y que el paciente necesita un programa activo
+        correcta: true
+      - texto: Que el dolor es de origen neuropático
+        explicacion: El contenido del informe no informa sobre el mecanismo del dolor.
+    explicacion: >
+      Un informe de agentes físicos pasivos en un paciente con dolor crónico o
+      déficit funcional indica que no hubo ejercicio, la intervención con
+      evidencia más robusta. Además, un informe serio empieza con evaluación
+      funcional y mide el desenlace con lo mismo al principio y al final.
+    fuente: "Cap. 9, «Cómo leer lo que el paciente trae de vuelta»"
+
+  - id: c09-b04
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas remisiones a fisioterapia contiene un diagnóstico
+      funcional, como pide el capítulo?
+    opciones:
+      - texto: «Terapia física para gonartrosis»
+        explicacion: Una remisión que dice «terapia física» obliga al terapeuta a reconstruir lo que el médico ya sabía.
+      - texto: «Gonartrosis bilateral grado III»
+        explicacion: Es el diagnóstico médico, no el funcional.
+      - texto: «Gonartrosis de rodillas; 10 sesiones de terapia física dos veces por semana»
+        explicacion: Indica número de sesiones, pero no el déficit ni el objetivo.
+      - texto: «Gonartrosis con TUG de 18 s y dos caídas»
+        correcta: true
+    explicacion: >
+      El diagnóstico funcional describe el déficit medido. Una remisión útil
+      lleva además el objetivo, las precauciones y lo que ya se hizo.
+    fuente: "Cap. 9, «Cómo remitir: la información que hace útil una remisión»"
+
+  - id: c09-b05
+    tipo: unica
+    enunciado: >
+      Un paciente con hemiparesia por ACV tiene espasticidad en flexores de los
+      dedos que le impide el aseo de la mano. ¿Cuál es la ruta de remisión?
+    opciones:
+      - texto: Fisiatría primero
+        correcta: true
+      - texto: Fisioterapia directa sin evaluación previa
+        explicacion: La espasticidad candidata a toxina o fenol se resuelve con el fisiatra antes de derivar.
+      - texto: Programa domiciliario de estiramientos solamente
+        explicacion: Una espasticidad que interfiere con el aseo es un disparador de remisión.
+      - texto: Ortesista, para fabricar una férula sin prescripción
+        explicacion: La prescripción del dispositivo es médica; el ortesista fabrica y adapta.
+    explicacion: >
+      La espasticidad clínicamente significativa (limita marcha,
+      transferencias, aseo o sueño) se remite a fisiatría para evaluar toxina
+      botulínica, baclofén, fenol o cirugía funcional antes del programa
+      motor.
+    fuente: "Cap. 9, «Cuándo remitir primero al fisiatra y no directo a fisioterapia»"
+
+  # ── Síntomas persistentes y ciclo de evitación ──────────────────
+
+  - id: c09-b06
+    tipo: unica
+    enunciado: >
+      En el criterio F.I.T. para reconocer los síntomas físicos persistentes,
+      ¿qué significa «Inconsistente»?
+    opciones:
+      - texto: Que el paciente miente sobre sus síntomas
+        explicacion: El enfoque valida la experiencia; los síntomas son reales.
+      - texto: Que fluctúa y no se correlaciona con el daño
+        correcta: true
+      - texto: Que el síntoma no comenzó tras una lesión, una cirugía ni una infección
+        explicacion: Puede haber comenzado tras una lesión; lo que importa es que no lo mantiene una patología en curso.
+      - texto: Que estímulos inocuos lo reactivan
+        explicacion: Esa es la T de *Triggered*.
+    explicacion: >
+      Funcional (no lo mantiene una patología estructural en curso),
+      Inconsistente (fluctúa, no se correlaciona con el daño ni con la carga,
+      cambia con el ánimo o la atención) y *Triggered* (estímulos inocuos lo
+      reactivan).
+    fuente: "Cap. 9, «Criterio F.I.T. para reconocer el cuadro»"
+
+  - id: c09-b07
+    tipo: unica
+    enunciado: >
+      En un paciente con síntomas físicos persistentes, ¿sobre qué factores
+      actúan las decisiones terapéuticas?
+    opciones:
+      - texto: Sobre los predisponentes, como la adversidad temprana
+        explicacion: Los predisponentes ya pasaron.
+      - texto: Sobre los desencadenantes, como la infección inicial
+        explicacion: Los desencadenantes ya pasaron.
+      - texto: Sobre los sostenedores, como la evitación de la actividad por miedo
+        correcta: true
+      - texto: Sobre la lesión estructural en curso
+        explicacion: Por definición, los SFP no representan daño estructural en curso.
+    explicacion: >
+      Las decisiones operan sobre los sostenedores: hipervigilancia somática,
+      búsqueda persistente de una causa biomédica, evitación de la actividad
+      por miedo y conflictos laborales o relacionales.
+    fuente: "Cap. 9, «Predisponentes, desencadenantes y sostenedores»"
+
+  - id: c09-b08
+    tipo: unica
+    enunciado: >
+      Un paciente con diagnóstico de síntomas físicos persistentes refiere un
+      síntoma nuevo, distinto del patrón habitual. ¿Qué indica el capítulo?
+    opciones:
+      - texto: Atribuirlo al mismo cuadro sin examinarlo
+        explicacion: El enfoque no es un atajo para evitar el estudio.
+      - texto: Reevaluar, porque un cambio del patrón sintomático obliga a hacerlo
+        correcta: true
+      - texto: Suspender el programa de ejercicio de forma definitiva
+        explicacion: El cambio de patrón obliga a reevaluar, no a abandonar el tratamiento.
+      - texto: Remitir siempre a psiquiatría
+        explicacion: Salud mental se coordina ante comorbilidad psiquiátrica significativa, no ante todo síntoma nuevo.
+    explicacion: >
+      El enfoque se aplica después de excluir las causas estructurales que
+      cambian la conducta. El clínico se mantiene observante y un cambio del
+      patrón sintomático obliga a reevaluar.
+    fuente: "Cap. 9, «Salvaguardas»"
+
+  - id: c09-b09
+    tipo: unica
+    enunciado: >
+      ¿Cómo se dosifica el ejercicio cuando se usa como exposición gradual al
+      movimiento en un paciente atrapado en el ciclo de evitación?
+    opciones:
+      - texto: Por encima del umbral que dispara el síntoma, para habituarlo pronto al esfuerzo
+        explicacion: La dosis empieza por debajo de ese umbral.
+      - texto: Con la dosis completa de la OMS desde el primer día
+        explicacion: La dosis respeta la capacidad de partida.
+      - texto: Solo cuando el síntoma haya desaparecido por completo
+        explicacion: Esperar sin moverse mantiene el ciclo de evitación.
+      - texto: Por debajo del umbral del síntoma, con avance lento
+        correcta: true
+    explicacion: >
+      La dosis respeta la capacidad de partida: empieza por debajo del umbral
+      que dispara el síntoma y avanza tan lento como sea necesario para que el
+      paciente sienta que mejora sin agravamiento.
+    fuente: "Cap. 9, «Evitación, desacondicionamiento y discapacidad»"
+
+  # ── Actividad física y recomendaciones ──────────────────────────
+
+  - id: c09-b10
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la recomendación de la OMS de actividad aeróbica para el adulto
+      general?
+    opciones:
+      - texto: 150–300 minutos semanales de intensidad moderada
+        correcta: true
+      - texto: 60 minutos diarios de intensidad vigorosa
+        explicacion: Los 60 minutos diarios corresponden a niños y adolescentes, de intensidad moderada a vigorosa.
+      - texto: 30 minutos semanales de intensidad moderada
+        explicacion: Es muy inferior a la recomendación.
+      - texto: 300–500 minutos semanales de intensidad vigorosa
+        explicacion: Para la intensidad vigorosa la recomendación es de 75 a 150 minutos.
+    explicacion: >
+      150–300 min semanales de actividad moderada, o 75–150 de vigorosa, o una
+      combinación equivalente, más al menos dos sesiones semanales de
+      fortalecimiento de los grupos mayores.
+    fuente: "Cap. 9, «Actividad física, ejercicio y por qué importan»"
+
+  - id: c09-b11
+    tipo: unica
+    enunciado: >
+      ¿Qué se añade a la recomendación general en el adulto mayor?
+    opciones:
+      - texto: Natación diaria
+        explicacion: No es lo que añade la OMS.
+      - texto: Actividad multicomponente ≥ 3 días/semana
+        correcta: true
+      - texto: Reducción del aeróbico a la mitad
+        explicacion: La recomendación aeróbica del adulto se mantiene.
+      - texto: Solo estiramientos para evitar lesiones
+        explicacion: La flexibilidad sola no previene caídas ni sarcopenia.
+    explicacion: >
+      En adultos mayores se añade actividad multicomponente que enfatice
+      equilibrio y fuerza funcional, al menos tres días por semana.
+    fuente: "Cap. 9, «Actividad física, ejercicio y por qué importan»"
+
+  - id: c09-b12
+    tipo: unica
+    enunciado: >
+      Un adulto mayor con caídas camina 40 minutos diarios. ¿Qué es correcto
+      sobre su programa?
+    opciones:
+      - texto: La caminata ya previene las caídas
+        explicacion: Caminar no previene caídas; entrenar el equilibrio sí.
+      - texto: Debe sustituir la caminata por flexibilidad
+        explicacion: El problema es la falta de equilibrio y de fuerza, no la caminata.
+      - texto: Le falta entrenamiento de equilibrio y de fuerza
+        correcta: true
+      - texto: Debe aumentar la caminata a 90 minutos
+        explicacion: Más caminata no reemplaza una modalidad distinta.
+    explicacion: >
+      Las modalidades no son intercambiables: caminar no previene caídas,
+      entrenar el equilibrio sí; caminar no revierte la sarcopenia, el trabajo
+      de fuerza sí.
+    fuente: "Cap. 9, «El ejercicio se prescribe como un medicamento»"
+
+  # ── Evaluación previa ───────────────────────────────────────────
+
+  - id: c09-b13
+    tipo: unica
+    enunciado: >
+      Un hombre con hipertensión, sin síntomas, trota tres veces por semana
+      desde hace un año y quiere pasar a intensidad vigorosa. ¿Qué indica el
+      tamizaje preparticipación?
+    opciones:
+      - texto: Aval solo antes de pasar a vigorosa
+        correcta: true
+      - texto: Suspender el ejercicio y no retomarlo hasta obtener el aval médico
+        explicacion: La suspensión corresponde a quien tiene signos o síntomas.
+      - texto: Progresar a vigorosa sin aval
+        explicacion: Eso aplica a quien no tiene enfermedad ni síntomas.
+      - texto: Aval antes de cualquier intensidad
+        explicacion: Eso aplica al sedentario con enfermedad conocida.
+    explicacion: >
+      En quien hace ejercicio regular y tiene enfermedad conocida sin
+      síntomas, puede continuar a intensidad moderada sin aval; necesita aval
+      antes de progresar a vigorosa.
+    fuente: "Cap. 9, tabla «Tamizaje preparticipación»"
+
+  - id: c09-b14
+    tipo: unica
+    enunciado: >
+      ¿Qué dice el capítulo sobre la prueba de esfuerzo en el aval de un
+      individuo asintomático?
+    opciones:
+      - texto: Es obligatoria en todo mayor de 40 años
+        explicacion: El ACSM ya no la recomienda como componente obligatorio en asintomáticos.
+      - texto: Ya no es un componente obligatorio
+        correcta: true
+      - texto: Se reemplaza siempre por arteriografía coronaria o por calcio coronario
+        explicacion: El tipo de evaluación queda a criterio del profesional.
+      - texto: Es obligatoria si la persona hace ejercicio regular
+        explicacion: El ejercicio regular reduce, no aumenta, la necesidad de aval.
+    explicacion: >
+      El ACSM ya no recomienda la prueba de esfuerzo como componente
+      obligatorio del aval en asintomáticos. Se pide cuando el tamizaje lo
+      indica, ante síntomas no aclarados o antes de ejercicio vigoroso en
+      enfermedad cardiovascular conocida.
+    fuente: "Cap. 9, «Cuándo y cómo remitir»"
+
+  # ── Intensidad ──────────────────────────────────────────────────
+
+  - id: c09-b15
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la FCmáx estimada con la fórmula de Tanaka para una mujer de 50
+      años?
+    opciones:
+      - texto: 170 lpm
+        explicacion: Es el resultado de 220 − edad (Fox–Haskell).
+      - texto: 158 lpm
+        explicacion: No corresponde a la fórmula de Tanaka.
+      - texto: 173 lpm
+        correcta: true
+      - texto: 180 lpm
+        explicacion: No corresponde a la fórmula de Tanaka.
+    explicacion: >
+      Tanaka: FCmáx = 208 − 0,7 × edad = 208 − 35 = 173 lpm. Es más precisa
+      que la de Fox–Haskell en la mayoría de los adultos.
+    fuente: "Cap. 9, «Capacidad aeróbica e intensidad del entrenamiento»"
+
+  - id: c09-b16
+    tipo: unica
+    enunciado: >
+      ¿Qué limitación tiene la fórmula de Fox–Haskell (220 − edad)?
+    opciones:
+      - texto: Sobrestima la FCmáx en jóvenes y la subestima en mayores
+        correcta: true
+      - texto: Solo es válida con betabloqueadores
+        explicacion: Con betabloqueadores ninguna fórmula es válida.
+      - texto: Requiere conocer la FC de reposo
+        explicacion: La que usa la FC de reposo es Karvonen.
+      - texto: Subestima en jóvenes y sobrestima en mayores
+        explicacion: El sesgo va en la dirección contraria.
+    explicacion: >
+      La fórmula de Fox–Haskell es sencilla, pero sobrestima en jóvenes y
+      subestima en mayores; la de Tanaka es más precisa.
+    fuente: "Cap. 9, «Capacidad aeróbica e intensidad del entrenamiento»"
+
+  - id: c09-b17
+    tipo: unica
+    enunciado: >
+      Durante el ejercicio, un paciente logra decir una oración completa, pero
+      debe pausar para respirar. Según el *talk test*, ¿en qué intensidad está?
+    opciones:
+      - texto: Ligera
+        explicacion: En la ligera a moderada habla con comodidad.
+      - texto: Cerca del umbral ventilatorio, moderada-alta
+        correcta: true
+      - texto: Máxima
+        explicacion: Si no puede sostener la conversación, la intensidad es vigorosa.
+      - texto: No se puede saber sin frecuencia cardíaca
+        explicacion: El *talk test* es útil precisamente cuando no hay monitor de frecuencia cardíaca.
+    explicacion: >
+      Habla con comodidad: ligera a moderada. Habla con dificultad y pausa
+      para respirar: cerca del umbral ventilatorio. No sostiene la
+      conversación: vigorosa. No lo afectan los fármacos cronotrópicos.
+    fuente: "Cap. 9, «Talk Test (prueba del habla)»"
+
+  - id: c09-b18
+    tipo: unica
+    enunciado: >
+      Un hombre con cardiopatía estable que toma metoprolol va a iniciar
+      ejercicio moderado. ¿Cómo se prescribe la intensidad?
+    opciones:
+      - texto: Al 64–76 % de la FCmáx por Tanaka
+        explicacion: Con betabloqueadores la FCmáx cae 20–30 % y las fórmulas pierden validez.
+      - texto: Por Karvonen, con la FC de reposo
+        explicacion: Karvonen también depende de una FCmáx estimada que no es válida con betabloqueadores.
+      - texto: Por Borg modificada, con objetivo de 4 a 6
+        correcta: true
+      - texto: Por Borg modificada, con objetivo de 9 a 10
+        explicacion: El 9–10 corresponde a la intensidad máxima.
+    explicacion: >
+      Con betabloqueadores se prescribe por esfuerzo percibido con la escala
+      de Borg modificada 0–10: 4–6 para intensidad moderada y 7–8 para
+      vigorosa.
+    fuente: "Cap. 9, tabla «Escala de Borg modificada de esfuerzo percibido»"
+
+  - id: c09-b19
+    tipo: unica
+    enunciado: >
+      En un adulto mayor frágil con varias comorbilidades, ¿qué herramienta
+      propone el capítulo para anclar la prescripción en una medida funcional?
+    opciones:
+      - texto: La prueba de caminata de seis minutos
+        correcta: true
+      - texto: La FCmáx estimada por Fox–Haskell
+        explicacion: En el paciente con múltiples comorbilidades las fórmulas son poco confiables.
+      - texto: La ergoespirometría en todos los casos
+        explicacion: Es una prueba de medicina del deporte para necesidades específicas.
+      - texto: El índice de masa corporal
+        explicacion: No mide la capacidad funcional.
+    explicacion: >
+      La 6MWT es submáxima, segura y reproducible; da la capacidad funcional
+      basal en metros, detecta desaturación y sirve de línea de base para
+      medir la respuesta al programa.
+    fuente: "Cap. 9, «Dónde fallan las fórmulas, y qué hacer entonces»"
+
+  # ── Principio FITT-VP ───────────────────────────────────────────
+
+  - id: c09-b20
+    tipo: unica
+    enunciado: >
+      ¿Cuál es un buen punto de partida para el entrenamiento de fuerza en una
+      persona no entrenada?
+    opciones:
+      - texto: 90 % de 1-RM con 3 repeticiones
+        explicacion: Cargas mayores del 80 % se usan para fuerza máxima, no para empezar.
+      - texto: 60–70 % de 1-RM con 8–12 repeticiones
+        correcta: true
+      - texto: 20 % de 1-RM con 50 repeticiones
+        explicacion: Las cargas ligeras con muchas repeticiones trabajan la resistencia muscular local.
+      - texto: Tres series al fallo desde la primera sesión
+        explicacion: Una sola serie por grupo ya produce mejoras en no entrenados.
+    explicacion: >
+      En no entrenados, 60–70 % de 1-RM con 8–12 repeticiones es un buen punto
+      de partida, y se obtienen mejoras con una sola serie por grupo muscular.
+    fuente: "Cap. 9, «Prescripción de fuerza»"
+
+  - id: c09-b21
+    tipo: unica
+    enunciado: >
+      Según el esquema FITT-VP, ¿cómo se progresa el entrenamiento de
+      equilibrio?
+    opciones:
+      - texto: Aumentando la duración de la sesión
+        explicacion: En el equilibrio se progresa en dificultad, no en duración.
+      - texto: Aumentando la dificultad
+        correcta: true
+      - texto: Añadiendo peso en los tobillos
+        explicacion: No es la progresión que propone la tabla.
+      - texto: Pasando a sesiones diarias de 60 minutos con los ojos abiertos
+        explicacion: La tabla indica 2–3 días por semana, 10–15 minutos.
+    explicacion: >
+      Equilibrio: 2–3 días por semana, 10–15 min, Tai Chi u Otago; la
+      intensidad progresa reduciendo la base de sustentación y el apoyo
+      visual. Se aumenta la dificultad, no la duración.
+    fuente: "Cap. 9, tabla «Esquema FITT-VP base para adulto sano»"
+
+  - id: c09-b22
+    tipo: unica
+    enunciado: >
+      Un paciente completa sin fatiga sus series de fuerza con la carga actual.
+      ¿Cómo se progresa?
+    opciones:
+      - texto: Duplicando la carga
+        explicacion: El incremento es mucho menor.
+      - texto: Subiendo la carga un 5–10 %
+        correcta: true
+      - texto: Aumentando a la vez carga, series y frecuencia
+        explicacion: Se modifica una sola variable a la vez.
+      - texto: Manteniendo la carga indefinidamente
+        explicacion: Sin progresión la prescripción se estanca.
+    explicacion: >
+      La sobrecarga progresiva se logra subiendo la carga un 5–10 % cuando el
+      paciente completa la serie sin fatiga, añadiendo una repetición o una
+      serie, o aumentando la frecuencia semanal.
+    fuente: "Cap. 9, «Progresión»"
+
+  # ── Prescripción por condición ──────────────────────────────────
+
+  - id: c09-b23
+    tipo: unica
+    enunciado: >
+      ¿Qué precaución destaca el capítulo para el ejercicio en el paciente
+      hipertenso?
+    opciones:
+      - texto: Evitar todo trabajo de fuerza
+        explicacion: La fuerza dinámica es aceptable; lo que se evita son los isométricos máximos.
+      - texto: Evitar los isométricos máximos con Valsalva
+        correcta: true
+      - texto: Hacer solo sesiones de menos de 10 minutos
+        explicacion: La tabla indica sesiones de 30 minutos o más.
+      - texto: Ejercitarse solo en ayunas
+        explicacion: No es una precaución que señale el capítulo.
+    explicacion: >
+      En hipertensión: aeróbico moderado 150 min/semana en sesiones de 30 min
+      o más, fuerza dinámica y evitar isométricos máximos con Valsalva. Se
+      espera un descenso de la sistólica de 5–8 mmHg.
+    fuente: "Cap. 9, tabla «Modificaciones de la prescripción según condición clínica»"
+
+  - id: c09-b24
+    tipo: unica
+    enunciado: >
+      Un paciente con diabetes tipo 2 que usa insulina va a hacer ejercicio.
+      ¿Qué precaución indica la tabla de modificaciones?
+    opciones:
+      - texto: Glucemia capilar previa mayor de 100 mg/dL
+        correcta: true
+      - texto: Suspender la insulina el día del ejercicio
+        explicacion: No es la precaución que indica el capítulo.
+      - texto: Hacer solo ejercicio de fuerza
+        explicacion: El núcleo es aeróbico más fuerza.
+      - texto: Glucemia capilar previa menor de 70 mg/dL
+        explicacion: Con glucemia baja el riesgo de hipoglucemia aumenta.
+    explicacion: >
+      Con insulina hay riesgo de hipoglucemia: glucemia capilar previa mayor
+      de 100 mg/dL. El programa combina aeróbico 150 min/semana y fuerza 2–3
+      días/semana, con descenso esperado de la HbA1c de 0,5–0,7 %.
+    fuente: "Cap. 9, tabla «Modificaciones de la prescripción según condición clínica»"
+
+  - id: c09-b25
+    tipo: unica
+    enunciado: >
+      Una paciente con fatiga post-COVID empeora durante días después de cada
+      esfuerzo. ¿Cómo se prescribe el ejercicio?
+    opciones:
+      - texto: Con progresión estándar del 10 % semanal desde 150 minutos
+        explicacion: El inicio en post-COVID con fatiga es muy gradual, por debajo de la dosis estándar.
+      - texto: Con inicio muy gradual, estratificado por tolerancia y sin forzar
+        correcta: true
+      - texto: Con entrenamiento vigoroso para revertir el desacondicionamiento
+        explicacion: El ejercicio mal dosificado empeora el cuadro.
+      - texto: No se prescribe ejercicio en ningún caso
+        explicacion: Se prescribe, con inicio muy gradual.
+    explicacion: >
+      En la fatiga post-COVID el inicio es muy gradual y se estratifica por
+      tolerancia, porque el ejercicio mal dosificado empeora el cuadro
+      (malestar post-esfuerzo).
+    fuente: "Cap. 9, tabla «Modificaciones de la prescripción según condición clínica»"
+
+  # ── Contraindicaciones ──────────────────────────────────────────
+
+  - id: c09-b26
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas situaciones es una contraindicación absoluta para iniciar
+      un programa de ejercicio?
+    opciones:
+      - texto: Hemoglobina de 6,5 g/dL
+        correcta: true
+      - texto: Hemoglobina de 7,5 g/dL
+        explicacion: Entre 7 y 8 g/dL es relativa; se permite actividad ligera con vigilancia.
+      - texto: Presión arterial de 150/95 mmHg
+        explicacion: La hipertensión es contraindicación relativa solo por encima de 180/110 mmHg.
+      - texto: Fractura consolidada del radio distal
+        explicacion: La relativa es la fractura no consolidada en la región que se va a ejercitar.
+    explicacion: >
+      La anemia severa (Hb menor de 7 g/dL) es contraindicación absoluta: el
+      esfuerzo se paga con taquicardia y angina. Se difiere hasta
+      corregirla.
+    fuente: "Cap. 9, «Contraindicaciones para iniciar el programa»"
+
+  - id: c09-b27
+    tipo: unica
+    enunciado: >
+      Un paciente en quimioterapia tiene 35.000 plaquetas/µL. ¿Qué actividad
+      se permite?
+    opciones:
+      - texto: Ninguna hasta que el recuento se normalice
+        explicacion: Por debajo de 20.000 se suspende; entre 20.000 y 50.000 se permite actividad suave.
+      - texto: Aeróbico suave
+        correcta: true
+      - texto: Entrenamiento de fuerza con cargas altas y supervisión
+        explicacion: Con plaquetas entre 20.000 y 50.000 se evita la fuerza contra resistencia.
+      - texto: Deportes de contacto con protección
+        explicacion: Los deportes de contacto se evitan en ese rango.
+    explicacion: >
+      Con trombocitopenia entre 20.000 y 50.000/µL se permite actividad
+      aeróbica suave, pero se evitan el trabajo de fuerza contra resistencia,
+      los deportes de contacto y todo lo que exponga a caídas.
+    fuente: "Cap. 9, «Contraindicaciones para iniciar el programa»"
+
+  # ── Prevención de caídas ────────────────────────────────────────
+
+  - id: c09-b28
+    tipo: unica
+    enunciado: >
+      Una mujer de 70 años con miedo a caer se somete a una valoración
+      objetiva de la marcha. ¿Qué resultado indica riesgo según el capítulo?
+    opciones:
+      - texto: Velocidad de marcha de 1,1 m/s
+        explicacion: El corte es una velocidad menor de 0,8 m/s.
+      - texto: TUG de 10 s
+        explicacion: El corte del TUG es mayor de 15 s.
+      - texto: Velocidad de marcha de 0,7 m/s
+        correcta: true
+      - texto: TUG de 12 s
+        explicacion: El corte del TUG es mayor de 15 s.
+    explicacion: >
+      Para estratificar el riesgo se prefieren la velocidad de la marcha (corte
+      menor de 0,8 m/s) o el TUG (corte mayor de 15 s).
+    fuente: "Cap. 9, «Lo esencial en la consulta del médico general» (caídas)"
+
+  - id: c09-b29
+    tipo: unica
+    enunciado: >
+      Un paciente tiene TA de 140/85 mmHg acostado y 116/78 mmHg al tercer
+      minuto de pie, sin síntomas. ¿Cómo se interpreta?
+    opciones:
+      - texto: Ortostatismo negativo, porque no hay síntomas
+        explicacion: El criterio de presión basta aun sin síntomas.
+      - texto: Ortostatismo positivo
+        correcta: true
+      - texto: Ortostatismo positivo solo si la diastólica también cae
+        explicacion: Basta la caída de la sistólica; la diastólica bajó 7 mmHg, por debajo de su umbral de 10.
+      - texto: No se puede interpretar sin medir al minuto 10
+        explicacion: Se mide al minuto 1 y al 3; la guía WFG extiende al 5.
+    explicacion: >
+      Es positivo con caída de la sistólica de 20 mmHg o más, de la
+      diastólica de 10 mmHg o más, o con síntomas (mareo, debilidad, visión
+      borrosa). Aquí la sistólica bajó 24 mmHg.
+    fuente: "Cap. 9, «Protocolo de ortostatismo»"
+
+  # ── Consulta de quince minutos ──────────────────────────────────
+
+  - id: c09-b30
+    tipo: unica
+    enunciado: >
+      Un adulto con dolor lumbar crónico camina 40 minutos por semana. ¿Qué
+      prioriza el capítulo en la consulta?
+    opciones:
+      - texto: Ajustar la analgesia antes de hablar de ejercicio
+        explicacion: Por debajo del umbral de la OMS, el ejercicio es prioritario sobre el ajuste farmacológico.
+      - texto: Remitir a fisioterapia institucional
+        explicacion: El programa domiciliario con seguimiento basta en la mayoría.
+      - texto: Solicitar resonancia lumbar
+        explicacion: No es lo que prioriza el capítulo en un paciente sin banderas rojas.
+      - texto: La prescripción escrita de ejercicio
+        correcta: true
+    explicacion: >
+      Si el paciente está por debajo del umbral de la OMS (150 min/semana de
+      actividad moderada), la prescripción de ejercicio es prioritaria sobre
+      cualquier ajuste farmacológico.
+    fuente: "Cap. 9, «Tres preguntas que ordenan la visita»"

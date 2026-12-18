@@ -1,0 +1,116 @@
+# Preguntas de práctica del capítulo 3 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 3
+titulo: Epidemiología aplicada a la Medicina Física y Rehabilitación
+preguntas:
+
+  - id: c03-q01
+    tipo: unica
+    enunciado: >
+      Un estudio informa 0,38 casos de esclerosis lateral amiotrófica por
+      100 000 personas-año. ¿Qué medida es?
+    opciones:
+      - texto: Una densidad de incidencia
+        correcta: true
+      - texto: Una prevalencia puntual
+        explicacion: La prevalencia es una proporción sin unidades de tiempo.
+      - texto: Una incidencia acumulada, es decir, un riesgo individual a un año
+        explicacion: El riesgo es adimensional y referido a un período; aquí el tiempo está en el denominador.
+      - texto: Una razón de momios
+        explicacion: La razón de momios compara grupos; no es una medida de frecuencia.
+    explicacion: >
+      Las unidades (personas-año) indican que el tiempo está en el denominador:
+      es una tasa o densidad de incidencia, sin límite superior y con unidades.
+    fuente: "Cap. 3, «Densidad de incidencia y persona-tiempo»"
+
+  - id: c03-q02
+    tipo: unica
+    enunciado: >
+      En una cohorte, 45 de 150 expuestos y 15 de 150 no expuestos presentan el
+      desenlace. ¿Cuál es el riesgo relativo?
+    opciones:
+      - texto: "3,0"
+        correcta: true
+      - texto: "0,20"
+        explicacion: Es la diferencia de riesgos (0,30 − 0,10), no el cociente.
+      - texto: "3,86"
+        explicacion: Es la razón de momios, (45 × 135)/(105 × 15).
+      - texto: "5"
+        explicacion: Es el número necesario para dañar, 1/0,20.
+    explicacion: >
+      Riesgo en expuestos 45/150 = 0,30; en no expuestos 15/150 = 0,10. El
+      riesgo relativo es 0,30/0,10 = 3,0.
+    fuente: "Cap. 3, «Tabla de contingencia de 2 × 2: un ejemplo resuelto»"
+
+  - id: c03-q03
+    tipo: vf
+    enunciado: >
+      Al aplicar una prueba en una población con menor prevalencia, su
+      sensibilidad disminuye por razones algebraicas.
+    respuesta: falso
+    explicacion: >
+      La sensibilidad y la especificidad se calculan dentro de grupos definidos
+      por el estándar de referencia y no dependen algebraicamente de la
+      prevalencia; lo que cambia son los valores predictivos. Sí pueden variar
+      cuando cambia el espectro clínico de los casos.
+    fuente: "Cap. 3, «Sensibilidad y especificidad»"
+
+  - id: c03-q04
+    tipo: unica
+    enunciado: >
+      En un ensayo, el riesgo de caída a un año es 0,20 en el grupo control y
+      0,15 en el grupo intervenido. ¿Cuál es el número necesario a tratar?
+    opciones:
+      - texto: "20"
+        correcta: true
+      - texto: "5"
+        explicacion: Sería 1/0,20, el recíproco del riesgo del control.
+      - texto: "4"
+        explicacion: El NNT es el recíproco de la reducción absoluta, no de la relativa.
+      - texto: "25"
+        explicacion: La reducción relativa es 25 %, pero el NNT no se deriva de ella.
+    explicacion: >
+      Reducción absoluta del riesgo = 0,20 − 0,15 = 0,05; NNT = 1/0,05 = 20:
+      hay que tratar a veinte personas un año para evitar que una presente una
+      caída.
+    fuente: "Cap. 3, «Medidas de impacto en intervenciones»"
+
+  - id: c03-q05
+    tipo: unica
+    enunciado: >
+      Un estudio informa una razón de momios de 1,40 con IC 95 % de 0,90 a 2,20.
+      ¿Qué lectura es correcta?
+    opciones:
+      - texto: Es impreciso y compatible tanto con ausencia de efecto como con un aumento
+        correcta: true
+      - texto: Demuestra que no hay asociación
+        explicacion: Un intervalo que incluye el valor nulo no demuestra ausencia de efecto.
+      - texto: Es significativo, porque la estimación puntual de 1,40 está por encima del valor nulo
+        explicacion: La significación se juzga por el intervalo, y este incluye el 1.
+      - texto: Indica que el riesgo es un 40 % mayor
+        explicacion: Son momios, no riesgos; además, el intervalo incluye el valor nulo.
+    explicacion: >
+      El intervalo se lee por sus extremos. Al incluir el 1 no es
+      estadísticamente significativo, pero un intervalo amplio compatible con un
+      efecto nulo y con uno grande es un resultado ambiguo, no una conclusión
+      negativa.
+    fuente: "Cap. 3, «Estimación puntual e intervalo de confianza»"
+
+  - id: c03-q06
+    tipo: unica
+    enunciado: >
+      Una escala tiene un error estándar de medición de 2 puntos. Un paciente
+      mejora 4 puntos. ¿Qué puede afirmarse?
+    opciones:
+      - texto: No se distingue del error de medición (MDC₉₅ ≈ 5,5)
+        correcta: true
+      - texto: Es un cambio real, porque supera el error estándar de medición
+        explicacion: El umbral no es el error estándar sino el MDC₉₅ = EEM × 1,96 × √2.
+      - texto: Es un cambio real e importante para el paciente
+        explicacion: Ni siquiera supera el cambio mínimo detectable.
+      - texto: Depende solo de la diferencia mínima clínicamente importante
+        explicacion: Primero se compara con el cambio mínimo detectable; si no lo supera, la pregunta por su importancia no se plantea.
+    explicacion: >
+      MDC₉₅ = 2 × 1,96 × 1,414 ≈ 5,54 puntos. Un cambio de 4 puntos queda por
+      debajo y no permite afirmar que el paciente cambió.
+    fuente: "Cap. 3, «Error estándar de medición y cambio mínimo detectable»"

@@ -1,0 +1,620 @@
+# Banco de evaluación del capítulo 1 · Funciones y estructuras corporales
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 2.
+capitulo: 1
+titulo: Funciones y estructuras corporales
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Movilidad articular ─────────────────────────────────────────
+
+  - id: c01-b01
+    tipo: unica
+    enunciado: >
+      Un paciente tiene el hombro limitado en todos los planos, sobre todo en
+      rotación externa, y el examinador tampoco logra movilizarlo pasivamente.
+      ¿Qué sugiere?
+    opciones:
+      - texto: Capsulitis adhesiva
+        correcta: true
+      - texto: Ruptura del manguito rotador
+        explicacion: En la ruptura del manguito el arco pasivo está conservado y falla el activo.
+      - texto: Lesión del nervio axilar
+        explicacion: Una lesión nerviosa limita el activo, no el pasivo.
+      - texto: Simulación
+        explicacion: La simulación limita el activo; el pasivo se moviliza.
+    explicacion: >
+      Activo y pasivo igualmente limitados ubican el problema en la articulación.
+      La pérdida global con predominio de la rotación externa es la del «hombro
+      congelado».
+    fuente: "Cap. 1, tabla de rangos articulares"
+
+  - id: c01-b02
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el signo más precoz de coxartrosis en el examen de la cadera?
+    opciones:
+      - texto: La pérdida de la rotación interna
+        correcta: true
+      - texto: La pérdida de la abducción
+        explicacion: La abducción se pierde más tarde; el hallazgo temprano es la rotación interna.
+      - texto: El signo de Trendelenburg
+        explicacion: El Trendelenburg indica debilidad del *gluteus medius*, no artrosis incipiente.
+      - texto: La pérdida de la flexión
+        explicacion: La flexión se conserva hasta fases avanzadas.
+    explicacion: >
+      La pérdida temprana de la rotación interna es el signo más precoz. Con
+      cadera y rodilla a 90°, si está limitada o duele antes de 20°, aumenta la
+      probabilidad de patología intraarticular aun con radiografía normal.
+    fuente: "Cap. 1, «Movilidad articular»"
+
+  - id: c01-b03
+    tipo: unica
+    enunciado: >
+      Al medir la abducción del hombro, el paciente inclina el tronco y eleva la
+      escápula. ¿Cómo se corrige la medición?
+    opciones:
+      - texto: Fijando la escápula con una mano y deteniendo la medición cuando empieza a moverse
+        correcta: true
+      - texto: Pidiendo al paciente que haga el movimiento más rápido
+        explicacion: La velocidad no impide la compensación del tronco.
+      - texto: Midiendo solo el arco pasivo
+        explicacion: La compensación ocurre también en el pasivo si no se fija el segmento proximal.
+      - texto: Registrando el máximo recorrido alcanzado
+        explicacion: El máximo aparente incluye la compensación y sobreestima el arco real.
+    explicacion: >
+      El error que más falsea un arco es no aislar la articulación. Se fija el
+      segmento proximal y la medición se detiene en el instante en que este
+      empieza a moverse.
+    fuente: "Cap. 1, «Aislar la articulación»"
+
+  # ── Fuerza ──────────────────────────────────────────────────────
+
+  - id: c01-b04
+    tipo: unica
+    enunciado: >
+      Una paciente refiere «debilidad» desde hace meses. La fuerza es 5/5 en
+      todos los grupos y no cae con la repetición. ¿Cómo se clasifica la queja?
+    opciones:
+      - texto: Fatiga
+        correcta: true
+      - texto: Fatigabilidad
+        explicacion: La fatigabilidad es una caída objetiva de la fuerza con la repetición, y aquí no la hay.
+      - texto: Paresia
+        explicacion: La paresia es una pérdida objetiva de fuerza en el examen.
+      - texto: Debilidad proximal
+        explicacion: El examen no muestra debilidad.
+    explicacion: >
+      La fatiga es una sensación subjetiva de cansancio sin pérdida objetiva de
+      fuerza. Aislada casi nunca es un problema neuromuscular y acompaña a la
+      anemia, la depresión o el hipotiroidismo, entre otras.
+    fuente: "Cap. 1, «Cuatro términos que el paciente confunde»"
+
+  - id: c01-b05
+    tipo: unica
+    enunciado: >
+      La abducción del hombro pasa de 5/5 a 3/5 tras veinte repeticiones y se
+      recupera con el reposo. ¿Dónde localiza?
+    opciones:
+      - texto: Unión neuromuscular
+        correcta: true
+      - texto: Músculo
+        explicacion: La miopatía da debilidad proximal simétrica sostenida, no fluctuante con la repetición.
+      - texto: Nervio periférico
+        explicacion: La neuropatía da debilidad distal, no fatigabilidad.
+      - texto: Neurona motora superior
+        explicacion: La lesión piramidal no produce fatigabilidad.
+    explicacion: >
+      La fatigabilidad, caída objetiva y reproducible de la fuerza con la
+      repetición, localiza en la unión neuromuscular (miastenia gravis).
+    fuente: "Cap. 1, «Cuatro términos que el paciente confunde»"
+
+  - id: c01-b06
+    tipo: unica
+    enunciado: >
+      ¿Qué grado MRC corresponde a un músculo que completa el arco solo con la
+      gravedad eliminada, en el plano horizontal?
+    opciones:
+      - texto: "2"
+        correcta: true
+      - texto: "1"
+        explicacion: El grado 1 es una contracción sin movimiento articular.
+      - texto: "3"
+        explicacion: El grado 3 completa el arco contra la gravedad.
+      - texto: "0"
+        explicacion: El grado 0 no tiene contracción.
+    explicacion: >
+      Grado 2: completa el arco eliminando la gravedad, pero no contra ella.
+    fuente: "Cap. 1, tabla de la escala MRC"
+
+  - id: c01-b07
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas notas registra la fuerza como recomienda el capítulo?
+    opciones:
+      - texto: "«Flexión de cadera derecha 3/5»"
+        correcta: true
+      - texto: "«Debilidad leve del miembro inferior derecho»"
+        explicacion: "Es la forma que el capítulo pide no usar: no dice grupo, lado ni grado."
+      - texto: "«Hemiparesia derecha»"
+        explicacion: Nombra un patrón, pero no gradúa ni ubica los grupos débiles.
+      - texto: "«Fuerza disminuida, 4/5»"
+        explicacion: Falta el grupo muscular y el lado.
+    explicacion: >
+      La fuerza se escribe con el grupo muscular, el lado y el grado MRC. El
+      objetivo es localizar, no graduar en abstracto.
+    fuente: "Cap. 1, «Escala MRC»"
+
+  - id: c01-b08
+    tipo: unica
+    enunciado: >
+      ¿Qué valor del *MRC Sum Score* define la debilidad adquirida en la unidad
+      de cuidado intensivo?
+    opciones:
+      - texto: Menos de 48/60
+        correcta: true
+      - texto: Menos de 36/60
+        explicacion: El punto de corte es 48.
+      - texto: Menos de 54/60
+        explicacion: El punto de corte es 48.
+      - texto: Menos de 30/60
+        explicacion: El punto de corte es 48.
+    explicacion: >
+      Seis grupos × dos lados × 5 puntos dan 60. Por debajo de 48/60 se define
+      la debilidad adquirida en la UCI, que predice ventilación prolongada,
+      fracaso del destete y mayor mortalidad.
+    fuente: "Cap. 1, «Fuerza de prensión con dinamómetro JAMAR»"
+
+  - id: c01-b09
+    tipo: unica
+    enunciado: >
+      ¿Cuál de los seis grupos de mayor rendimiento clínico es aquel cuya
+      debilidad más se asocia a caídas?
+    opciones:
+      - texto: Extensores de la rodilla
+        correcta: true
+      - texto: Abductores del hombro
+        explicacion: Sostienen el alcance por encima del hombro, no la bipedestación.
+      - texto: Extensores de la muñeca
+        explicacion: Sostienen la prensión y el apoyo sobre el bastón.
+      - texto: Flexores del codo
+        explicacion: Sostienen llevar la mano a la boca.
+    explicacion: >
+      La extensión de la rodilla (L3–L4) permite levantarse de una silla y
+      sostener el peso en el apoyo; su debilidad es la que más se asocia a
+      caídas.
+    fuente: "Cap. 1, tabla de los seis grupos musculares"
+
+  - id: c01-b10
+    tipo: unica
+    enunciado: >
+      Una mujer de 78 años tiene una fuerza de prensión de 14 kg con el JAMAR.
+      ¿Cómo se interpreta?
+    opciones:
+      - texto: Sugiere fuerza muscular baja y obliga a completar el estudio de sarcopenia
+        correcta: true
+      - texto: Es normal, porque el punto de corte en mujeres es 10 kg
+        explicacion: El punto de corte de EWGSOP2 en mujeres es 16 kg.
+      - texto: Confirma por sí sola el diagnóstico de sarcopenia
+        explicacion: Un valor bajo obliga a completar el algoritmo diagnóstico; no lo cierra.
+      - texto: No se interpreta sin compararla con una medición previa
+        explicacion: La comparación con mediciones previas es lo útil en el joven; en el adulto mayor se usa el punto de corte.
+    explicacion: >
+      EWGSOP2: menos de 27 kg en hombres y menos de 16 kg en mujeres sugiere
+      fuerza baja. Los umbrales se validaron en el adulto mayor; en ella, un
+      valor bajo obliga a completar el estudio de sarcopenia.
+    fuente: "Cap. 1, «Fuerza de prensión con dinamómetro JAMAR»"
+
+  - id: c01-b11
+    tipo: unica
+    enunciado: >
+      En la maniobra de Mingazzini superior, con los ojos cerrados, el brazo
+      derecho desciende y el antebrazo se prona. ¿Qué indica?
+    opciones:
+      - texto: Lesión piramidal sutil del lado izquierdo del encéfalo
+        correcta: true
+      - texto: Pérdida propioceptiva del miembro superior derecho
+        explicacion: La pérdida propioceptiva da ascenso o desvío sin pronación, con movimientos serpenteantes de los dedos.
+      - texto: Debilidad de neurona motora inferior
+        explicacion: Da un descenso brusco y global, sin el patrón de pronación.
+      - texto: Lesión cerebelosa derecha
+        explicacion: El Mingazzini no explora el cerebelo; la dismetría se busca con dedo-nariz.
+    explicacion: >
+      El descenso con pronación (*pronator drift*) indica lesión piramidal
+      contralateral sutil: en la lesión piramidal los supinadores se debilitan
+      antes que los pronadores.
+    fuente: "Cap. 1, «Pruebas funcionales de fuerza global»"
+
+  # ── Trofismo ────────────────────────────────────────────────────
+
+  - id: c01-b12
+    tipo: unica
+    enunciado: >
+      Un hombre de 30 años nota fasciculaciones en los párpados y los gemelos
+      tras una semana de turnos nocturnos y mucho café. Fuerza, trofismo y
+      reflejos normales. ¿Qué indica?
+    opciones:
+      - texto: Fasciculaciones benignas, sin otros signos que las acompañen
+        correcta: true
+      - texto: Enfermedad de motoneurona en fase temprana
+        explicacion: Lo que preocupa es la compañía de atrofia, debilidad e hiperreflexia, que aquí no hay.
+      - texto: Denervación activa
+        explicacion: La fasciculación por sí sola no equivale a denervación activa, término del electrodiagnóstico.
+      - texto: Miopatía inflamatoria
+        explicacion: Las miopatías no producen fasciculaciones.
+    explicacion: >
+      Aislada, la fasciculación es frecuentísima, sobre todo con cafeína, falta
+      de sueño o ejercicio. Preocupa cuando se acompaña de atrofia y debilidad
+      con signos de neurona motora superior.
+    fuente: "Cap. 1, «Fasciculaciones»"
+
+  - id: c01-b13
+    tipo: unica
+    enunciado: >
+      ¿Qué diferencia de perímetro del muslo, medida a la misma altura, se
+      considera significativa?
+    opciones:
+      - texto: 1 cm o más
+        correcta: true
+      - texto: 3 cm o más
+        explicacion: El umbral es 1 cm.
+      - texto: 5 cm o más
+        explicacion: El umbral es 1 cm.
+      - texto: Cualquier diferencia, por pequeña que sea
+        explicacion: "Hay un umbral: 1 cm."
+    explicacion: >
+      Una diferencia de 1 cm o más en muslo o pantorrilla es significativa. El
+      *quadriceps femoris* se mide a 10 y 20 cm por encima del polo superior de
+      la rótula.
+    fuente: "Cap. 1, «Trofismo muscular»"
+
+  - id: c01-b14
+    tipo: unica
+    enunciado: >
+      Atrofia simétrica de las cinturas escapular y pélvica, sin fasciculaciones
+      ni alteración sensitiva. ¿Qué sugiere?
+    opciones:
+      - texto: Miopatía
+        correcta: true
+      - texto: Enfermedad de neurona motora inferior
+        explicacion: Da atrofia asimétrica distal con fasciculaciones.
+      - texto: Neuropatía por atrapamiento
+        explicacion: Da atrofia limitada al territorio de un nervio.
+      - texto: Polineuropatía
+        explicacion: Da atrofia distal simétrica con alteración sensitiva.
+    explicacion: >
+      La distribución orienta: simétrica proximal → miopatía; asimétrica distal
+      con fasciculaciones → neurona motora inferior; un solo territorio →
+      atrapamiento.
+    fuente: "Cap. 1, «Trofismo muscular»"
+
+  # ── Tono ────────────────────────────────────────────────────────
+
+  - id: c01-b15
+    tipo: unica
+    enunciado: >
+      Un estudiante moviliza despacio el tobillo de un paciente con ACV y
+      concluye «tono normal». ¿Cuál es el error más probable?
+    opciones:
+      - texto: No movilizó también rápido; la espasticidad se hace evidente a mayor velocidad
+        correcta: true
+      - texto: No usó la escala de Ashworth
+        explicacion: La escala gradúa, pero el error está en la técnica de movilización.
+      - texto: Debió movilizar con el paciente contrayendo el músculo
+        explicacion: El tono se evalúa con el paciente relajado.
+      - texto: El tono solo se puede evaluar con electromiografía
+        explicacion: El tono se evalúa clínicamente.
+    explicacion: >
+      La espasticidad depende de la velocidad. Movilizar únicamente despacio es
+      el error que más veces hace concluir «tono normal» en un paciente
+      espástico.
+    fuente: "Cap. 1, «Cómo se evalúa el tono, paso a paso»"
+
+  - id: c01-b16
+    tipo: unica
+    enunciado: >
+      Un paciente con lesión medular crónica tiene más espasticidad desde hace
+      dos días, sin causa aparente. ¿Qué se hace primero?
+    opciones:
+      - texto: Buscar un estímulo nociceptivo, como una infección urinaria, una uña encarnada o la vejiga llena
+        correcta: true
+      - texto: Aumentar la dosis del antiespástico
+        explicacion: Antes de ajustar fármacos hay que buscar el estímulo que la está aumentando.
+      - texto: Solicitar una resonancia de urgencia
+        explicacion: Lo primero es buscar los estímulos nocivos banales que aumentan la espasticidad.
+      - texto: Suspender la terapia física
+        explicacion: No aborda la causa del aumento.
+    explicacion: >
+      La espasticidad es dinámica: estímulos nocivos banales la aumentan de un
+      día para otro. Una espasticidad que «empeoró» sin causa aparente necesita
+      que se busque ese estímulo antes que un ajuste de fármacos.
+    fuente: "Cap. 1, «Tono muscular y espasticidad»"
+
+  - id: c01-b17
+    tipo: unica
+    enunciado: >
+      Un informe dice «Ashworth 2 en plantiflexores», y el control del mes
+      siguiente, hecho por otro examinador, dice «Ashworth 1+». ¿Cómo se lee?
+    opciones:
+      - texto: Comparar puntajes de examinadores distintos no informa sobre el cambio
+        correcta: true
+      - texto: La espasticidad mejoró un grado
+        explicacion: La variabilidad entre examinadores es alta; el cambio puede deberse solo a eso.
+      - texto: La espasticidad empeoró
+        explicacion: El 1+ es menor que el 2, y de todos modos no se comparan examinadores distintos.
+      - texto: Uno de los dos informes está equivocado
+        explicacion: Dos examinadores competentes pueden asignar grados distintos al mismo paciente.
+    explicacion: >
+      La escala depende de la velocidad, la posición, la relajación y el punto
+      del enganche, que no están estandarizados. Se comparan los puntajes del
+      mismo examinador a lo largo del tiempo.
+    fuente: "Cap. 1, «La escala de Ashworth parece sencilla y no lo es»"
+
+  - id: c01-b18
+    tipo: unica
+    enunciado: >
+      En la hemiparesia espástica, ¿en qué grupos predomina la espasticidad?
+    opciones:
+      - texto: Flexores del miembro superior y extensores del miembro inferior
+        correcta: true
+      - texto: Extensores del miembro superior y flexores del miembro inferior
+        explicacion: Es la distribución de la debilidad piramidal, no de la espasticidad.
+      - texto: Flexores de los cuatro miembros por igual
+        explicacion: El patrón es distinto en los miembros superior e inferior.
+      - texto: Solo en los músculos distales
+        explicacion: Afecta también a grupos proximales, como los flexores del codo.
+    explicacion: >
+      La espasticidad domina en flexores del miembro superior y extensores del
+      inferior. Examinar solo los extensores del codo o los flexores de la
+      rodilla puede pasarla por alto.
+    fuente: "Cap. 1, «Errores frecuentes al evaluar el tono»"
+
+  # ── Reflejos ────────────────────────────────────────────────────
+
+  - id: c01-b19
+    tipo: unica
+    enunciado: >
+      ¿Qué raíz corresponde al reflejo aquíleo?
+    opciones:
+      - texto: S1
+        correcta: true
+      - texto: L4
+        explicacion: L4 es la raíz principal del reflejo rotuliano.
+      - texto: L5
+        explicacion: L5 no tiene un reflejo osteotendinoso de rutina.
+      - texto: S2–S4
+        explicacion: S2–S4 corresponde al reflejo bulbocavernoso.
+    explicacion: >
+      Aquíleo: S1, nervio tibial. Su abolición asimétrica orienta a
+      radiculopatía S1; la bilateral, a polineuropatía.
+    fuente: "Cap. 1, tabla de reflejos osteotendinosos"
+
+  - id: c01-b20
+    tipo: unica
+    enunciado: >
+      Un paciente con debilidad de miembros inferiores que progresa en días
+      hacia arriba tiene arreflexia generalizada. ¿Qué sugiere?
+    opciones:
+      - texto: Síndrome de Guillain-Barré
+        correcta: true
+      - texto: Mielopatía cervical
+        explicacion: La mielopatía da hiperreflexia, no arreflexia.
+      - texto: Esclerosis lateral amiotrófica
+        explicacion: La ELA combina signos de neurona motora superior e inferior y evoluciona en meses.
+      - texto: Miastenia gravis
+        explicacion: La miastenia da fatigabilidad con reflejos conservados.
+    explicacion: >
+      La debilidad ascendente aguda con arreflexia es el patrón del síndrome de
+      Guillain-Barré, que se remite de urgencia por el riesgo de fallo
+      respiratorio.
+    fuente: "Cap. 1, «Debilidad ascendente aguda con arreflexia»"
+
+  - id: c01-b21
+    tipo: unica
+    enunciado: >
+      Una persona sana de 25 años tiene un Hoffmann bilateral y simétrico, con
+      reflejos globalmente vivos y sin otros signos. ¿Cómo se interpreta?
+    opciones:
+      - texto: Por sí solo no establece mielopatía; puede verse en personas sanas
+        correcta: true
+      - texto: Es el Babinski del miembro superior y confirma lesión piramidal
+        explicacion: "El capítulo pide no llamarlo así: a diferencia del Babinski, aparece en personas sanas."
+      - texto: Indica mielopatía cervical y requiere resonancia urgente
+        explicacion: Gana peso solo si es asimétrico o se acompaña de hiperreflexia, clonus o Babinski.
+      - texto: Indica neuropatía periférica
+        explicacion: El Hoffmann no es un signo de neurona motora inferior.
+    explicacion: >
+      El Hoffmann aparece en un porcentaje apreciable de personas sanas, sobre
+      todo si es bilateral y simétrico. Su valor depende del contexto.
+    fuente: "Cap. 1, «Reflejos patológicos»"
+
+  - id: c01-b22
+    tipo: unica
+    enunciado: >
+      Un paciente con trauma craneoencefálico flexiona cadera, rodilla y tobillo
+      de forma idéntica sin importar dónde ni con qué intensidad se le estimule.
+      ¿Cómo se puntúa en la respuesta motora de Glasgow?
+    opciones:
+      - texto: "No como «retira al dolor»: es una triple flexión, un reflejo espinal"
+        correcta: true
+      - texto: Como «retira al dolor», porque aleja el miembro del estímulo
+        explicacion: Esa confusión infla el puntaje y subestima la gravedad.
+      - texto: Como «localiza el dolor»
+        explicacion: No dirige la respuesta hacia el sitio estimulado.
+      - texto: Como «obedece órdenes»
+        explicacion: Es una respuesta refleja, no voluntaria.
+    explicacion: >
+      La triple flexión es estereotipada y puede existir con la médula aislada
+      del cerebro: no informa sobre la función cortical. Si al cambiar el
+      estímulo la respuesta no cambia, es refleja.
+    fuente: "Cap. 1, «La triple flexión no es retirar el miembro»"
+
+  # ── Sensibilidad ────────────────────────────────────────────────
+
+  - id: c01-b23
+    tipo: unica
+    enunciado: >
+      Tras una herida por arma blanca en la médula torácica izquierda, el
+      paciente tiene debilidad y pérdida de la vibración en el miembro inferior
+      izquierdo, y pérdida del dolor y la temperatura en el derecho. ¿Qué
+      síndrome es?
+    opciones:
+      - texto: Brown-Séquard
+        correcta: true
+      - texto: Cauda equina
+        explicacion: La cauda equina da anestesia en silla de montar y retención urinaria, sin disociación por lados.
+      - texto: Polineuropatía
+        explicacion: La polineuropatía es simétrica y distal.
+      - texto: Siringomielia
+        explicacion: La siringomielia da disociación sensitiva, pero no este patrón cruzado por hemisección.
+    explicacion: >
+      En la hemisección se pierden del mismo lado la propiocepción, la vibración
+      y la fuerza (cordón posterior y haz corticoespinal), y del lado contrario
+      el dolor y la temperatura (espinotalámico, que ya cruzó).
+    fuente: "Cap. 1, «Dos sistemas sensitivos y su disociación»"
+
+  - id: c01-b24
+    tipo: unica
+    enunciado: >
+      ¿Con qué se explora la vibración en el examen sensitivo?
+    opciones:
+      - texto: Diapasón de 128 Hz en el maléolo medial y el primer dedo
+        correcta: true
+      - texto: Diapasón de 512 Hz sobre el esternón
+        explicacion: El capítulo usa el de 128 Hz en el miembro inferior distal.
+      - texto: Una aguja sobre el dorso del pie
+        explicacion: El pinchazo explora el dolor, y siempre con punta roma, nunca con aguja.
+      - texto: Un tubo con agua fría y caliente
+        explicacion: El tubo explora la temperatura.
+    explicacion: >
+      La vibración viaja por los cordones posteriores y se explora con diapasón
+      de 128 Hz. Se altera precozmente en la mielopatía dorsal, la
+      polineuropatía diabética y el déficit de vitamina B12.
+    fuente: "Cap. 1, «Sensibilidad profunda»"
+
+  - id: c01-b25
+    tipo: unica
+    enunciado: >
+      ¿Qué dermatoma corresponde al pulgar?
+    opciones:
+      - texto: C6
+        correcta: true
+      - texto: C5
+        explicacion: C5 es la cara lateral del hombro y del codo.
+      - texto: C7
+        explicacion: C7 es el dedo medio.
+      - texto: C8
+        explicacion: C8 es el meñique.
+    explicacion: >
+      Pulgar = C6, dedo medio = C7, meñique = C8. Dolor cervical irradiado al
+      pulgar con debilidad para flexionar el codo orienta a radiculopatía C6.
+    fuente: "Cap. 1, «Columna cervical» y mapa de dermatomas"
+
+  # ── Localización y patrones ─────────────────────────────────────
+
+  - id: c01-b26
+    tipo: unica
+    enunciado: >
+      ¿Qué conjunto de hallazgos indica lesión de neurona motora inferior?
+    opciones:
+      - texto: Flacidez, atrofia precoz, arreflexia y fasciculaciones
+        correcta: true
+      - texto: Espasticidad, hiperreflexia, clonus y Babinski
+        explicacion: Es el conjunto de la neurona motora superior.
+      - texto: Rigidez en rueda dentada y temblor de reposo
+        explicacion: Es un cuadro extrapiramidal.
+      - texto: Dismetría y temblor de intención
+        explicacion: Es un cuadro cerebeloso.
+    explicacion: >
+      Neurona motora inferior: tono disminuido, atrofia precoz, hiporreflexia o
+      arreflexia, fasciculaciones y distribución por raíz, plexo o nervio.
+    fuente: "Cap. 1, tabla de neurona motora superior e inferior"
+
+  - id: c01-b27
+    tipo: unica
+    enunciado: >
+      Un paciente tiene debilidad de ambos miembros inferiores y una línea
+      horizontal en el tronco por debajo de la cual no siente el pinchazo.
+      ¿Dónde está la lesión?
+    opciones:
+      - texto: En la médula espinal
+        correcta: true
+      - texto: En el encéfalo
+        explicacion: La lesión encefálica respeta la línea media y da hemiparesia.
+      - texto: En los nervios periféricos
+        explicacion: La polineuropatía da un patrón distal en guante y bota, no un borde horizontal en el tronco.
+      - texto: En el músculo
+        explicacion: La miopatía no altera la sensibilidad.
+    explicacion: >
+      El borde horizontal en el tronco es la firma de la médula: lesión a la
+      altura del nivel hallado. Si hay retención urinaria y anestesia en silla
+      de montar, es un síndrome de cauda equina, una urgencia.
+    fuente: "Cap. 1, figura de la distribución del déficit"
+
+  # ── Marcha y pie caído ──────────────────────────────────────────
+
+  - id: c01-b28
+    tipo: unica
+    enunciado: >
+      Un paciente tiene pie caído izquierdo, con debilidad de la inversión del
+      pie y de la abducción de la cadera del mismo lado. ¿Dónde está la lesión?
+    opciones:
+      - texto: Raíz L5
+        correcta: true
+      - texto: Nervio peroneo común en la cabeza del peroné
+        explicacion: El peroneo no inerva el *tibialis posterior* ni el *gluteus medius*, que aquí están débiles.
+      - texto: Raíz S1
+        explicacion: S1 da plantiflexión y reflejo aquíleo.
+      - texto: Nervio femoral
+        explicacion: El femoral inerva el *quadriceps femoris*.
+    explicacion: >
+      La inversión (*tibialis posterior*, por el tibial) y la abducción de cadera
+      (*gluteus medius*, por el glúteo superior) son L5 pero no peroneas. Si
+      fallan junto con la dorsiflexión, la lesión está en la raíz.
+    fuente: "Cap. 1, «Pie caído: peroneo o L5»"
+
+  - id: c01-b29
+    tipo: unica
+    enunciado: >
+      Un paciente con hemiparesia camina con el pie en equino, pero con el
+      tobillo movilizado despacio el examinador alcanza una dorsiflexión
+      razonable. ¿Qué cuadro es?
+    opciones:
+      - texto: Equino dinámico espástico
+        correcta: true
+      - texto: Equino estructural por retracción
+        explicacion: En el estructural el tope aparece también con la movilización lenta y en reposo.
+      - texto: Pie caído por lesión del peroneo
+        explicacion: En el pie caído falla la dorsiflexión activa, no hay equino por hiperactividad del *triceps surae*.
+      - texto: Marcha atáxica sensitiva
+        explicacion: No explica el equino.
+    explicacion: >
+      En el equino dinámico el rango pasivo lento es razonable y la
+      hiperactividad refleja del *triceps surae* lleva el pie a equino al
+      caminar o al movilizar rápido. Se maneja con tratamiento del tono.
+    fuente: "Cap. 1, «Patrones patológicos» de la marcha"
+
+  - id: c01-b30
+    tipo: unica
+    enunciado: >
+      En consulta, un paciente no logra caminar en talones. ¿Qué grupo muscular
+      y qué raíces se sospechan?
+    opciones:
+      - texto: Dorsiflexores del tobillo, L4–L5
+        correcta: true
+      - texto: Plantiflexores del tobillo, S1
+        explicacion: Los plantiflexores se exploran caminando en puntillas.
+      - texto: Cuádriceps, L3–L4
+        explicacion: El cuádriceps se explora al levantarse de una silla.
+      - texto: Glúteo medio, L5
+        explicacion: Su debilidad da marcha de Trendelenburg.
+    explicacion: >
+      Caminar en talones explora los dorsiflexores (L4–L5); en puntillas, los
+      plantiflexores (S1); en tándem, cerebelo, sistema vestibular y
+      mielopatía cervical.
+    fuente: "Cap. 1, «Cómo observar la marcha en consulta»"

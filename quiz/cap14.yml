@@ -1,0 +1,124 @@
+# Preguntas de práctica del capítulo 14 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 14
+titulo: "Habilitación infantil II: patologías discapacitantes"
+preguntas:
+
+  - id: c14-q01
+    tipo: unica
+    enunciado: >
+      Niña de 8 años con parálisis cerebral que camina en el colegio con un
+      caminador posterior y usa silla de ruedas en los paseos largos. ¿Qué
+      nivel GMFCS tiene?
+    opciones:
+      - texto: III
+        correcta: true
+      - texto: II
+        explicacion: El nivel II camina sin dispositivo manual, con limitaciones en distancias largas, terreno irregular y escaleras.
+      - texto: IV
+        explicacion: El nivel IV tiene auto-movilidad limitada; es transportado o usa movilidad motorizada.
+      - texto: I
+        explicacion: El nivel I camina sin restricciones y solo se limita en habilidades avanzadas.
+    explicacion: >
+      El nivel III camina con un dispositivo manual auxiliar y usa silla de
+      ruedas para distancias largas. La distinción entre niveles se basa en la
+      necesidad de dispositivos y asistencia, no en el diagnóstico.
+    fuente: "Cap. 14, «Clasificación de la función motora gruesa (GMFCS)»"
+
+  - id: c14-q02
+    tipo: unica
+    enunciado: >
+      Recién nacido a término con encefalopatía hipóxico-isquémica tras un
+      parto con asfixia. ¿Qué intervención neuroprotectora reduce el riesgo de
+      parálisis cerebral, y en qué plazo?
+    opciones:
+      - texto: Hipotermia terapéutica en las primeras 6 horas de vida
+        correcta: true
+      - texto: Sulfato de magnesio al recién nacido en las primeras 24 horas
+        explicacion: El sulfato de magnesio se administra a la madre con amenaza de parto antes de las 30 semanas.
+      - texto: Corticoides al recién nacido durante la primera semana
+        explicacion: Los corticoides neuroprotectores son antenatales, para la maduración pulmonar fetal.
+      - texto: Hipotermia terapéutica en cualquier momento del primer mes
+        explicacion: La ventana es de 6 horas.
+    explicacion: >
+      La hipotermia terapéutica en las primeras 6 horas, en el recién nacido
+      con asfixia o encefalopatía hipóxico-isquémica, tiene un NNT cercano a 6
+      con alta certeza.
+    fuente: "Cap. 14, «Prevención: la parálisis cerebral se puede reducir»"
+
+  - id: c14-q03
+    tipo: vf
+    enunciado: >
+      En un niño con dolor óseo y cojera, una proteína C reactiva normal
+      descarta la leucemia.
+    respuesta: falso
+    explicacion: >
+      En la leucemia de presentación musculoesquelética la velocidad de
+      sedimentación puede estar solo levemente elevada y la proteína C
+      reactiva con frecuencia es normal. Un laboratorio poco alterado no
+      descarta enfermedad grave.
+    fuente: "Cap. 14, «Por qué el dolor pediátrico no se puede banalizar»"
+
+  - id: c14-q04
+    tipo: unica
+    enunciado: >
+      Lactante de 4 meses llevado a urgencias por somnolencia. Los padres
+      cuentan primero que se cayó del sofá y luego que se golpeó en la bañera.
+      Tiene un hematoma subdural y hemorragias retinianas. ¿Qué debe
+      sospecharse?
+    opciones:
+      - texto: Trauma craneoencefálico abusivo
+        correcta: true
+      - texto: Trauma accidental leve por caída
+        explicacion: Una historia cambiante con hematoma subdural y hemorragias retinianas no encaja con una caída banal.
+      - texto: Fractura craneal evolutiva
+        explicacion: Es una complicación del trauma del lactante que obliga a seguimiento, no explica la historia incongruente.
+      - texto: Malformación de Chiari II
+        explicacion: Se asocia al mielomeningocele, no a hemorragias retinianas.
+    explicacion: >
+      Historia ausente, cambiante o incongruente, hemorragias retinianas y
+      hematoma subdural obligan a considerar el trauma craneoencefálico
+      abusivo. Es una urgencia médica y legal: proteger, estudiar y notificar.
+    fuente: "Cap. 14, «Sospeche trauma no accidental (maltrato)»"
+
+  - id: c14-q05
+    tipo: unica
+    enunciado: >
+      Niña de 9 años con mielomeningocele lumbar bajo, que caminaba con
+      órtesis, consulta por dolor de espalda, pérdida de fuerza en una pierna
+      y escapes urinarios nuevos. ¿Qué se sospecha?
+    opciones:
+      - texto: Médula anclada
+        correcta: true
+      - texto: Desmotivación para la terapia
+        explicacion: "Un niño con mielomeningocele que retrocede en algo que ya hacía no está desmotivado: hay que estudiarlo."
+      - texto: Evolución natural esperable del nivel lumbar bajo
+        explicacion: Cualquier retroceso en algo que ya hacía obliga a descartar médula anclada.
+      - texto: Alergia al látex
+        explicacion: La alergia al látex no explica el deterioro neurológico.
+    explicacion: >
+      Pérdida de fuerza, dolor de espalda, escoliosis que progresa rápido,
+      deterioro de esfínteres o un pie que se deforma obligan a sospechar
+      médula anclada.
+    fuente: "Cap. 14, «Mielomeningocele (espina bífida)»"
+
+  - id: c14-q06
+    tipo: unica
+    enunciado: >
+      Niño de 5 años con dolor en ambas pantorrillas al final de la tarde,
+      algunas noches por semana. Juega y camina normal, el examen es normal y
+      no tiene fiebre ni pérdida de peso. ¿Qué conducta corresponde?
+    opciones:
+      - texto: Explicar y tranquilizar, sin exámenes
+        correcta: true
+      - texto: Hemograma y reactantes de fase aguda
+        explicacion: Con historia clásica y examen normal, los dolores de crecimiento no requieren estudios.
+      - texto: Radiografía de ambas piernas
+        explicacion: No se requieren radiografías cuando la historia es clásica y el examen normal.
+      - texto: Remisión urgente a ortopedia
+        explicacion: No hay ninguna bandera roja.
+    explicacion: >
+      Dolor bilateral, en pantorrillas, vespertino o nocturno, con marcha y
+      examen normales y sin síntomas sistémicos es el perfil de los dolores de
+      crecimiento: la explicación y la tranquilización bastan.
+    fuente: "Cap. 14, «El contraste con lo benigno: los dolores de crecimiento»"

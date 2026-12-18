@@ -1,0 +1,268 @@
+---
+title: "12 · Ayudas para la movilidad"
+subtitle: "Bastones, muletas, caminadores, sillas de ruedas y órtesis"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 12** del *Manual de Rehabilitación para el Médico General*, de Miguel Ángel Gutiérrez Ramírez y Santiago Abril Lombana. Este resumen recoge lo esencial; el capítulo completo trae la geometría de la silla de ruedas, la protección del miembro superior en el autopropulsador y los materiales de las órtesis como material de consulta.
+:::
+
+## Antes de empezar
+
+Un bastón mal medido o una silla mal formulada producen caídas, dolor y úlceras, y son prescripciones que el médico general firma a diario. La consecuencia habitual es un dispositivo abandonado en un rincón, con el paciente igual de limitado y el recurso perdido. Al médico general le corresponde elegir el dispositivo por el problema que resuelve, medirlo bien, reconocer en un minuto una silla mal adaptada y distinguir el fracaso del tratamiento del simple mal ajuste.
+
+**Al terminar, usted debe poder:**
+
+- decidir si el paciente es **candidato** a una ayuda técnica y qué problema debe resolver: base de sustentación, descarga o equilibrio;
+- elegir entre bastón, muletas y caminador, y **medir la altura** correctamente; usar el bastón del lado contrario al miembro afectado;
+- reconocer en un minuto una **silla de ruedas mal adaptada** y saber qué silla puede formular el médico general;
+- enumerar las dimensiones mínimas de ajuste antropométrico y el papel del cojín en la prevención de úlceras por presión;
+- distinguir qué es y qué no es una órtesis, y su función biomecánica;
+- indicar la órtesis según el problema clínico, decidir entre prefabricada y hecha a la medida, y diferenciar el **fracaso** del **mal ajuste**;
+- reconocer cuándo la silla de ruedas es más funcional que insistir en la marcha, y acompañar la prescripción del seguimiento que exige.
+
+**Lo que no se debe olvidar**
+
+1. La ayuda se elige por el problema que resuelve (base de sustentación, descarga o equilibrio), no por costumbre.
+2. El bastón se mide con el paciente de pie y el mango a la altura del pliegue de la muñeca, y se usa del lado **contrario** al miembro afectado.
+3. La muleta axilar se apoya en la mano, nunca en la axila.
+4. Una órtesis que no se usa no sirve: en cada control se revisa el ajuste, el desgaste y la adherencia real.
+5. Prescribir una silla no es reconocer una derrota: por debajo de cierta velocidad de marcha es lo que devuelve autonomía.
+
+## Ayudas técnicas para la marcha
+
+Los trastornos crónicos de la marcha afectan al 8–19 % de los adultos mayores no institucionalizados, y en la mayoría el manejo es la ayuda técnica bien escogida y ajustada. Una ayuda mal seleccionada **aumenta** el riesgo de caída.
+
+### Evaluación del candidato
+
+Antes de prescribir se exploran cognición y juicio, visión, función vestibular, **fuerza de miembros superiores** (hombros y *triceps brachii*), resistencia, entorno y necesidad de descarga. La maniobra más útil: el examinador apoya con sus manos uno o ambos miembros superiores del paciente mientras camina; si la marcha y el equilibrio mejoran de forma evidente, el paciente probablemente se beneficiará de un dispositivo.
+
+### Tres conceptos físicos
+
+- **Polígono de sustentación:** el área delimitada por los puntos de apoyo; hay equilibrio mientras la proyección del centro de masa cae dentro de él. Todo dispositivo agrega un punto de apoyo y agranda el polígono.
+- **Descarga de peso:** fracción del peso transferida al suelo por el miembro superior: bastón 20–25 %, muleta de antebrazo 40–50 %, caminador todavía más. Lo que se le quita a la pierna se le pone al brazo.
+- **Bastón contralateral:** en el apoyo monopodal, el bastón en la mano **opuesta** crea un momento que ayuda al *gluteus medius* a sostener la pelvis y descarga la cadera; del mismo lado, el efecto se pierde.
+
+### Bastones
+
+Un miembro superior necesario para equilibrio o descarga → **bastón**; ambos → **muletas o caminador**. El bastón se sostiene con la mano contralateral al lado afectado y avanza a la vez que el miembro inferior afectado.
+
+| Tipo | Función | Indicación | Limitación |
+|---|---|---|---|
+| Estándar (madera o aluminio) | Equilibrio, sin descarga | Ataxia vestibular, sensitiva o visual; inestabilidad leve del envejecimiento | Necesidad real de descarga |
+| Empuñadura desplazada | Equilibrio y descarga ocasional | Gonartrosis o coxartrosis leves a moderadas | Descarga significativa o caída inminente |
+| Cuatro patas | Base ampliada, descarga moderada, se sostiene solo | Marcha antiálgica intensa, velocidad lenta | Marcha rápida (no apoyan las cuatro patas); ataxia cerebelosa |
+| Base amplia (hemicaminador) | Descarga importante con un solo miembro superior | Hemiparesia con compromiso del miembro superior contralateral | Paciente que puede manejar muleta canadiense |
+
+: Variantes de bastón {tbl-colwidths="[20,24,30,26]"}
+
+El bastón no resuelve, y a veces empeora, cuatro situaciones: **ataxia cerebelosa moderada o severa** (la opción es caminador estándar), **temblor de gran amplitud**, **debilidad significativa del miembro superior que lo empuña** y **función cognitiva insuficiente** para mantener el patrón contralateral.
+
+### Muletas
+
+Las **axilares** sirven para descarga total transitoria (semanas a 2–3 meses); se controlan con *triceps brachii* y *latissimus dorsi* y, mal ajustadas, comprimen las estructuras neurovasculares de la axila. Las de **antebrazo** (canadienses) sirven para uso prolongado o compromiso bilateral (paraparesia, lesión medular incompleta, mielopatías); su banda libera las manos sin perder el dispositivo. Exigen fuerza de miembros superiores y control de tronco, y dependen de muñeca y mano: con artrosis severa de muñeca o síndrome del túnel del carpo se toleran mejor las axilares.
+
+![Bastones canadienses en uso bilateral (del libro): abrazadera de antebrazo, tubos telescópicos, empuñadura a la altura de la apófisis estiloides del cúbito con el codo en flexión de 20–30° y contera de caucho, que se reemplaza cuando pierde relieve.](../figuras/cap12/bastones-canadienses.png){width=40% fig-align="center"}
+
+**Patrones de marcha:** **cuatro puntos** (muleta izquierda, pie derecho, muleta derecha, pie izquierdo), más estable, que se enseña primero; **dos puntos** (cada muleta con el pie opuesto a la vez), más parecido a la marcha normal y menos estable.
+
+### Caminadores
+
+Aumentan la base de apoyo, mejoran la estabilidad lateral y permiten descarga; dificultan maniobrar en puertas, eliminan el balanceo de los brazos, favorecen la postura en flexión y **no se usan en escaleras**.
+
+| Tipo | Características | Indicación |
+|---|---|---|
+| Estándar | El más estable; se levanta en cada paso; exige fuerza de miembros superiores y alta carga atencional | Ataxia cerebelosa moderada a severa |
+| Dos ruedas anteriores | Marcha más fluida, ahorra fuerza, algo menos estable; requiere menos atención | Marcha frontal, Parkinson moderado a severo, ataxia moderada |
+| Cuatro ruedas | Distancias largas con bajo gasto; frenos y asiento; puede rodar si el paciente apoya todo su peso: **no es para descarga** | Parkinson leve a moderado, marcha cautelosa leve, ataxia leve, con cognición preservada |
+
+: Tipos de caminador {tbl-colwidths="[20,48,32]"}
+
+El caminador estándar se descarta si la cognición está marcadamente afectada o si el paciente no demuestra el patrón en tres pasos seguidos en la primera consulta; el de cuatro ruedas, en demencia avanzada (puede soltar los frenos en pendiente). Corredores estrechos, puertas de menos de 80 cm o escaleras como única vía lo hacen no funcional.
+
+### Medición de la altura
+
+| Dispositivo | Medida |
+|---|---|
+| Bastón | De pie, codo en flexión de **15–30°** al empuñar; mango a la altura del **trocánter mayor** o del **pliegue distal de la muñeca** con los brazos colgando |
+| Muleta axilar | Almohadilla **2–3 dedos por debajo de la axila**, nunca apoyada en ella; empuñadura con codo a 30° |
+| Caminador | Empuñadura en el trocánter mayor o el pliegue distal de la muñeca, igual que el bastón |
+
+: Altura de las ayudas {tbl-colwidths="[20,80]"}
+
+**Errores frecuentes:** bastón del mismo lado del miembro afectado; bastón demasiado corto (el paciente flexiona el tronco) o demasiado largo (eleva el hombro); muleta axilar apoyada en la axila (neuropatía axilar y radial); caminador de cuatro ruedas en paciente que requiere descarga; caminador en escaleras.
+
+### Árbol de decisión
+
+| Decisión | Resultado |
+|---|---|
+| 1. ¿Necesita ayuda técnica? (maniobra del examinador) | No → educación y ejercicio; sí → siguiente |
+| 2. ¿Cuántos miembros superiores funcionales? | Uno → bastón; dos → muletas o caminador |
+| 3A. Con uno, ¿requiere descarga? | Sí → bastón de base amplia o de cuatro patas; no → bastón estándar o de empuñadura desplazada |
+| 3B. Con dos, ¿requiere descarga importante o total? | Sí → muletas axilares o caminador estándar; no → muletas canadienses o caminador con ruedas |
+| 4. ¿Tiene fuerza y resistencia de miembros superiores? | Sí → proceder; no → replantear (silla complementaria o sustitutiva) |
+| 5. ¿Entorno y entrenamiento? | Ajustar al hogar y prescribir una sesión de fisioterapia para entrenar la marcha |
+
+: Prescripción de la ayuda técnica de marcha {tbl-colwidths="[45,55]"}
+
+## Sillas de ruedas
+
+### Silla mal adaptada: seis comprobaciones en un minuto
+
+1. **Cojín.** Una silla sin cojín de redistribución de presiones es una úlcera en curso; es el hallazgo más frecuente y el más grave.
+2. **Ancho del asiento.** Debe caber una mano de canto (2–3 cm) entre la cadera y cada lateral. Si sobra, el paciente se ladea y abre los hombros para alcanzar los aros; si falta, hay presión sobre los trocánteres.
+3. **Profundidad.** Dos o tres dedos entre el borde del asiento y el hueco poplíteo. Demasiado profundo comprime detrás de la rodilla; demasiado corto concentra el peso en los isquiones.
+4. **Pies apoyados**, con caderas y rodillas cerca de 90°. Si cuelgan, el peso cae sobre isquiones y sacro.
+5. **Postura.** Si se desliza hacia adelante o se inclina a un lado, la silla no le sirve.
+6. **Piel** del sacro, los isquiones y los trocánteres: un enrojecimiento que no desaparece a los 30 minutos de aliviar la presión ya es una úlcera categoría I.
+
+Cualquiera de los seis hallazgos justifica la remisión al fisiatra o al servicio de rehabilitación antes de que aparezca la complicación.
+
+### Indicación de silla de ruedas
+
+La decisión depende del **desempeño**, no de la enfermedad de base. Cualquiera de tres umbrales la justifica, aunque sea de uso parcial y se conserve la marcha domiciliaria:
+
+- **velocidad de marcha en 4 m < 0,6 m/s** (marcha no funcional comunitaria; no cruza una intersección antes de que cambie el semáforo);
+- **TUG > 30 s** o incapacidad para completarlo;
+- **distancia caminable insuficiente** para las actividades del día.
+
+También la indican la patología que impide la marcha asistida, la disnea o fatiga con esfuerzo mínimo, el riesgo elevado de caída con todas las ayudas probadas y la descarga total transitoria por más distancia de la que permiten las muletas. La silla **complementa** las ayudas de marcha.
+
+Si el paciente la rechaza, se plantea como complemento para los desplazamientos largos y se negocia un primer uso en una salida que quiere hacer; el rechazo informado no se impone: se documenta y se reevalúa.
+
+### Sillas al alcance del médico general
+
+- **Estándar:** marco de acero o aluminio, aros de empuje, delanteras giratorias, apoyabrazos removibles; para el paciente con tronco estable y control postural conservado.
+- **De traslados:** más liviana, ruedas traseras pequeñas, depende del cuidador; desplazamientos cortos en pacientes que no se autopropulsan.
+- **Manual ligera de propulsión propia:** < 15 kg, eje ajustable, para pacientes activos con tronco y miembros superiores funcionales (paraplejía baja, amputación bilateral con prótesis); si requiere ajuste fino del eje y del cojín, se remite al fisiatra antes de la entrega.
+
+La silla con basculación o reclinación, el asiento moldeado, la propulsión motorizada, las sillas pediátricas y las de lesión medular alta se formulan en el equipo interdisciplinario. Una silla genérica entregada «a ojo» es factor de riesgo de úlcera y de abandono.
+
+| Dimensión | Medida o ajuste | Qué evita |
+|---|---|---|
+| Ancho del asiento | Ancho de cadera sentado + 2 cm | Presión en trocánteres (angosto); propulsión asimétrica y hombros forzados (ancho) |
+| Profundidad | 2–3 cm libres entre el borde anterior y el hueco poplíteo | Compresión poplítea; sobrecarga isquiática |
+| Altura del asiento | Pies planos en reposapiés, cadera y rodilla a 90° | Postura defectuosa, mala propulsión |
+| Altura del respaldo | Bajo el borde inferior de la escápula en autopropulsadores activos; hasta hombros o región cervical si falla el control de tronco | Limitación del balanceo de brazos; falla del soporte de tronco |
+| Cojín | Espuma viscoelástica, gel o aire, dimensionado al asiento; no es opcional en uso prolongado o sensibilidad alterada | Úlcera por presión |
+| Frenos y reposapiés | Frenos accesibles sentado; reposapiés ajustables y removibles | Caída en la transferencia; lesión del pie |
+
+: Seis dimensiones de la silla estándar (paciente sentado, con su ropa y su cojín) {tbl-colwidths="[20,45,35]"}
+
+### Cojín y úlceras por presión
+
+| Material | Indicación | Limitaciones |
+|---|---|---|
+| Espuma viscoelástica | Riesgo bajo a moderado, sin úlcera previa, sensibilidad parcial; bajo costo | Pierde propiedades; revisar cada 6–12 meses |
+| Gel o gel con espuma | Riesgo moderado, desplazamiento o roce frecuente, transferencias laterales | Más pesado; el gel migra |
+| Aire (celdas) | Riesgo alto: úlcera previa, sensibilidad ausente, lesión medular, malnutrición | Inflado correcto; los pinchazos lo invalidan; revisión semanal |
+
+: Selección orientativa del cojín {tbl-colwidths="[22,45,33]"}
+
+Las zonas de mayor riesgo en sedente son tuberosidades isquiáticas, sacro, coxis y trocánteres. El paciente o el cuidador inspecciona la piel a diario y hace **cambios de carga cada 15–30 minutos** en alto riesgo. La prescripción se acompaña de entrenamiento del cuidador en transferencias, ajuste del entorno (puertas ≥ 80 cm, rampas, baño accesible) y revisión de cojín, llantas, frenos y ajuste al menos una vez al año.
+
+::: {.callout-important appearance="simple"}
+**Remisión a fisiatría o clínica de heridas:** úlcera categoría II o mayor en zona de sedestación; categoría I que no resuelve en 7 días pese a redistribuir la carga; recurrencia en el mismo punto; paciente con lesión medular o sensibilidad ausente sin cojín de aire ni evaluación interdisciplinaria.
+
+**Remisión al fisiatra antes de entregar la silla:** compromiso del control de tronco que requiere asiento moldeado, basculación o reclinación; lesión medular cervical o torácica alta; riesgo elevado de úlcera; paciente joven activo candidato a silla liviana con ajustes finos; necesidad de propulsión motorizada; niños y adolescentes.
+:::
+
+## Órtesis del miembro inferior
+
+Una **órtesis** es un dispositivo externo que asiste, alinea o protege un segmento; la prótesis reemplaza una parte ausente. El médico prescribe; el ortesista fabrica y ajusta. Se nombran por las articulaciones que cruzan: **OP** (pie; FO), **OTP** (tobillo y pie; AFO), **ORTP** (rodilla, tobillo y pie; KAFO) y **OCRTP** (con cadera; HKAFO). Es **rígida** si inmoviliza, **flexible** si asiste y **articulada** si controla parcialmente el movimiento.
+
+La indicación funcional la reconoce el médico general; la prescripción específica es del equipo fisiatra-terapeuta-ortesista.
+
+La órtesis **prefabricada** basta cuando el problema es simple, como asistir la dorsiflexión en un pie caído por lesión del peroneo común; la **hecha a la medida** controla mejor cuando hay que controlar varios planos, con obesidad o con anatomía atípica.
+
+![OTP prefabricada de resorte posterior (del libro): segmento tibial que termina dos o tres dedos por debajo de la cabeza del peroné para no comprimir el nervio peroneo común, plataforma plantar y cinturón supramaleolar. El resorte almacena energía en el contacto inicial y la libera para mantener la dorsiflexión en la oscilación.](../figuras/cap12/otp-resorte-posterior.png){width=35% fig-align="center"}
+
+| Problema | Órtesis sugerida |
+|---|---|
+| Pie caído (peroneo común) | OTP de resorte posterior en polipropileno termoformada |
+| Espasticidad del *gastrocnemius* con equino dinámico (ACV) | OTP con tope de plantiflexión, eventualmente articulada |
+| Inestabilidad medial-lateral del tobillo | OTP sólida o tipo bota corta |
+| Genu recurvatum por debilidad del *quadriceps femoris* | ORTP con bloqueo de extensión o dinámica |
+| Lesión medular L1–L2 con marcha funcional pretendida | ORTP bilateral más ayudas externas |
+| Pie cavo o plano sintomático | Plantilla con soporte de arco |
+| Deformidad o dolor metatarsal | Plantilla con barra o almohadilla metatarsal |
+| Pie diabético con neuropatía | Plantilla de descarga; bota de descarga total en úlcera activa |
+
+: Órtesis según el problema clínico {tbl-colwidths="[50,50]"}
+
+| Categoría IWGDF | Hallazgos | Revisión |
+|---|---|---|
+| 0 (muy bajo) | Sin neuropatía sensitiva ni enfermedad arterial periférica | Anual |
+| 1 (bajo) | Neuropatía sensitiva o deformidad | Cada 6–12 meses |
+| 2 (moderado) | Neuropatía con enfermedad arterial periférica o con deformidad | Cada 3–6 meses |
+| 3 (alto) | Neuropatía con antecedente de úlcera, amputación o enfermedad renal terminal | Cada 1–3 meses |
+
+: Estratificación del pie diabético {tbl-colwidths="[20,58,22]"}
+
+Desde la categoría 1 se justifica calzado terapéutico con plantilla de descarga; desde la 2, además, seguimiento por podología o servicio de pie diabético.
+
+**Fuerza residual mínima:** la OTP necesita *quadriceps femoris* grado 4 y extensores de cadera al menos grado 3; la ORTP unilateral, flexores de cadera grado 3 o más y control de tronco; la ORTP bilateral, además fuerza completa de miembros superiores.
+
+### Órtesis o silla de ruedas
+
+Se pregunta si es **eficiente** caminar con la órtesis. Si el O₂ de la marcha asistida supera el doble del normal o la velocidad cae por debajo de **0,4 m/s**, la silla es más funcional para distancias largas; caídas reiteradas sin poder levantarse solo apoyan el cambio; y la decisión depende de lo que el paciente necesita hacer. La marcha normal ronda 80 m/min; con OTP bilateral, unos 23 m/min, y con ORTP bilateral, unos 18 m/min. En lesiones L1–L2 la decisión más frecuente es combinada: ORTP en casa, silla en la comunidad. Sin una meta funcional clara, la órtesis no se prescribe todavía.
+
+### Adaptación, fracaso y seguimiento
+
+**Adaptación:** intervalos de 15–30 minutos la primera semana (sin carga y luego con carga intermitente), incremento gradual la segunda y tiempo completo después; en cada cambio se busca enrojecimiento que no resuelve en 20–30 minutos.
+
+| Mensaje | Signos | Conducta |
+|---|---|---|
+| Mal ajuste mecánico | Eritema o herida focal, desgaste asimétrico de la suela, pinzamiento reproducible | Ortesista para corrección |
+| Mala expectativa funcional | Esperaba marcha sin esfuerzo; el dispositivo es lento y cansa | Reevaluar órtesis frente a silla |
+| Rechazo del rol | Percibe la órtesis como estigma o derrota | Discutir el plan, no el dispositivo |
+
+: Abandono de la órtesis en las primeras semanas {tbl-colwidths="[24,46,30]"}
+
+**Seguimiento:** revisión a los 7–10 días (piel, puntos de presión, primer ajuste), a las 4 semanas (horas de uso real, dolor nuevo, marcha alcanzada) y cada 6 meses mientras se use. La entrega se acompaña de 4–6 sesiones de fisioterapia y de la enseñanza al cuidador para colocar y retirar la órtesis e inspeccionar la piel.
+
+::: {.callout-warning appearance="simple"}
+**Precauciones:** lesión por presión con sensibilidad alterada o desnutrición; atrofia por uso prolongado de órtesis estáticas; pérdida del estímulo propioceptivo; neuropraxia por compresión (peroneo común en la cabeza del peroné; plexo braquial en la axila con muletas axilares); paciente que no puede poner y quitar la órtesis o sin red de apoyo.
+:::
+
+## Lo mínimo en la consulta de quince minutos
+
+**Escenario:** un paciente que se cae, o que llega a control con una férula que no está usando.
+
+1. **¿Uno o dos miembros superiores disponibles?** Uno → bastón; dos con limitación bilateral → muletas o caminador.
+2. **¿Descarga o solo equilibrio?** Equilibrio → bastón estándar; descarga parcial → muleta canadiense o caminador; descarga total → silla de ruedas o muletas axilares con adiestramiento.
+3. **¿Silla complementaria o sustitutiva?** Marcha residual limitada por distancia o fatiga → complementaria; marcha no funcional o riesgo de caída constante → sustitutiva, con énfasis en transferencias.
+4. **¿Órtesis prefabricada o a la medida?** Prefabricada si la indicación es transitoria o estable y estandarizada (OTP en pie caído, férula de muñeca en STC); a la medida si hay deformidad, asimetría significativa o requerimientos específicos (ORTP, órtesis correctora pediátrica).
+5. **¿Quién entrena el uso?** Fisioterapia para las ayudas de marcha; ortesista para las órtesis a medida; el médico general verifica uso y tolerancia a los 7–14 días.
+
+::: {.callout-important appearance="simple"}
+**Remisión para órtesis o prótesis:** pie caído de cualquier causa con compromiso de la marcha; deformidad en flexión de muñeca, dedos o tobillo que compromete el aseo o la posición funcional; inestabilidad articular postraumática o posquirúrgica; amputación, donde la remisión temprana cambia el desenlace.
+
+**Remisión a clínica de heridas o fisiatría:** las úlceras de sedestación señaladas en la sección de sillas.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c12-e01}
+Hombre de 24 años con lesión medular T12 incompleta tras una caída de altura. Fuerza completa en miembros superiores; flexores de cadera grado 3 a la derecha y grado 2 a la izquierda. Tras tres meses de rehabilitación se le prescriben ORTP bilaterales para deambulación domiciliaria y una silla de ruedas manual para los desplazamientos fuera de casa. A las cinco semanas consulta por una lesión eritematosa que no resuelve en el isquion izquierdo, donde apoya el borde proximal de la órtesis; hay desgaste asimétrico de la suela y dolor puntual reproducible.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] Es un mal ajuste mecánico, y la conducta es remitir al ortesista para corrección.
+- [ ] Es un fracaso del plan, y hay que retirar las órtesis y dejar solo la silla.
+- [x] Mientras se corrige, se suspende temporalmente el uso prolongado de la órtesis.
+- [ ] La silla de ruedas sobra si el paciente logra caminar con las ORTP dentro de la casa.
+- [x] La combinación de ORTP en casa y silla en la calle respeta el costo energético de su marcha.
+:::
+
+::: {.respuesta-modelo}
+Eritema focal, desgaste asimétrico de la suela y dolor puntual reproducible son los signos del **mal ajuste mecánico**: se remite al ortesista y se suspende temporalmente el uso prolongado, sin cambiar el plan. Con ORTP bilateral la marcha ronda los 18 m/min, y la decisión **combinada** (órtesis en casa, silla en la comunidad) es la más frecuente en lesiones de este nivel. A los seis meses, en el libro, el paciente camina en casa con las ORTP y un caminador y usa la silla en la calle.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap12-evaluacion.qmd).
+
+{{< quiz cap12 >}}

@@ -1,0 +1,121 @@
+# Preguntas de práctica del capítulo 5 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 5
+titulo: Dolor cervical, dolor lumbar y radiculopatías
+preguntas:
+
+  - id: c05-q01
+    tipo: unica
+    enunciado: >
+      Un paciente tiene dolor eléctrico que baja por la cara lateral de la
+      pierna hasta el dorso del pie. El examen de fuerza, sensibilidad y
+      reflejos es normal. ¿En qué categoría está?
+    opciones:
+      - texto: Dolor radicular sin radiculopatía
+        correcta: true
+      - texto: Radiculopatía dolorosa
+        explicacion: La radiculopatía exige déficit neurológico objetivo (hipoestesia, debilidad o alteración de reflejos), y aquí el examen es normal.
+      - texto: Dolor referido somático
+        explicacion: El referido somático es sordo, no dermatómico, y rara vez pasa de la rodilla.
+      - texto: Dolor nociplástico regional
+        explicacion: El dolor eléctrico con distribución neuroanatómica plausible orienta a origen radicular.
+    explicacion: >
+      El dolor radicular sin radiculopatía es lancinante o eléctrico, irradia
+      en territorios que recuerdan los dermatomas y, por definición, cursa con
+      examen neurológico normal. El diferenciador con la radiculopatía es el
+      déficit objetivo, no la imagen.
+    fuente: "Cap. 5, «Tres categorías con manejo distinto»"
+
+  - id: c05-q02
+    tipo: unica
+    enunciado: >
+      La maniobra de Spurling es negativa en un paciente con dolor cervical
+      irradiado al brazo. ¿Qué se concluye?
+    opciones:
+      - texto: No descarta una radiculopatía cervical
+        correcta: true
+      - texto: Descarta la radiculopatía cervical
+        explicacion: Su sensibilidad es baja (≈ 30 %); un resultado negativo no descarta.
+      - texto: Confirma que el dolor es referido somático
+        explicacion: Una prueba negativa de baja sensibilidad no confirma otra categoría.
+      - texto: Obliga a pedir resonancia
+        explicacion: La resonancia rara vez está indicada en el primer nivel y no reemplaza el examen neurológico.
+    explicacion: >
+      Spurling tiene baja sensibilidad (≈ 30 %) y alta especificidad (> 90 %):
+      positiva aumenta mucho la probabilidad; negativa no la descarta.
+    fuente: "Cap. 5, «Maniobra de Spurling»"
+
+  - id: c05-q03
+    tipo: unica
+    enunciado: >
+      Un hombre de 50 años con dolor lumbar irradiado tiene debilidad de la
+      plantiflexión, hipoestesia en el borde lateral del pie y aquíleo ausente
+      solo del lado afectado. ¿Qué raíz está comprometida?
+    opciones:
+      - texto: S1
+        correcta: true
+      - texto: L5
+        explicacion: En L5 los reflejos aquíleo y rotuliano son normales y la debilidad es dorsiflexora.
+      - texto: L4
+        explicacion: L4 da debilidad del *quadriceps femoris* e hiporreflexia rotuliana.
+      - texto: L3
+        explicacion: No corresponde a plantiflexión ni al reflejo aquíleo.
+    explicacion: >
+      S1: debilidad plantiflexora, hipoestesia del borde lateral del pie y
+      arreflexia aquílea unilateral, hallazgo muy específico.
+    fuente: "Cap. 5, «Hallazgos específicos por raíz lumbar»"
+
+  - id: c05-q04
+    tipo: vf
+    enunciado: >
+      Si el Lasègue reproduce solo dolor en la cara posterior del muslo a los
+      50°, la prueba se considera positiva.
+    respuesta: falso
+    explicacion: >
+      El Lasègue es positivo cuando reproduce dolor radicular, irradiado por
+      debajo de la rodilla en territorio L5 o S1, entre 30 y 70°. El dolor
+      puramente lumbar o en la cara posterior del muslo corresponde a los
+      isquiotibiales.
+    fuente: "Cap. 5, «Maniobras de tensión radicular»"
+
+  - id: c05-q05
+    tipo: unica
+    enunciado: >
+      Un paciente con lumbalgia de dos semanas tiene en el STarT Back un total
+      de 6 y una subescala de distrés de 4. ¿Qué riesgo tiene y qué conducta
+      corresponde?
+    opciones:
+      - texto: Alto; manejo cognitivo-conductual sumado
+        correcta: true
+      - texto: Medio; fisioterapia activa
+        explicacion: El riesgo medio exige subescala de distrés de 3 o menos.
+      - texto: Bajo; educar y dejar ir
+        explicacion: El riesgo bajo corresponde a un total de 0–3.
+      - texto: Alto; resonancia y remisión a neurocirugía
+        explicacion: El STarT Back mide riesgo psicosocial de cronificación, no indica imagen ni cirugía.
+    explicacion: >
+      Subescala de distrés ≥ 4 define el riesgo alto, que se beneficia de un
+      abordaje con componente cognitivo-conductual antes de que el cuadro se
+      cronifique.
+    fuente: "Cap. 5, «Cuestionario STarT Back»"
+
+  - id: c05-q06
+    tipo: unica
+    enunciado: >
+      Una mujer de 66 años con dolor cervical refiere que camina con pasos
+      cortos e inestables y que le cuesta abotonarse. Tiene reflejos rotulianos
+      exaltados y Babinski. ¿Qué debe sospecharse?
+    opciones:
+      - texto: Mielopatía cervical
+        correcta: true
+      - texto: Radiculopatía C8
+        explicacion: Una radiculopatía no produce hiperreflexia ni Babinski en los miembros inferiores.
+      - texto: Dolor referido somático cervical
+        explicacion: El referido somático no se acompaña de signos de neurona motora superior.
+      - texto: Polineuropatía
+        explicacion: La polineuropatía da hiporreflexia, no hiperreflexia ni Babinski.
+    explicacion: >
+      Trastorno de la marcha, pérdida de destreza fina y signos de neurona
+      motora superior en los miembros inferiores son la mielopatía cervical:
+      nivel de preocupación alto, con remisión a neurocirugía.
+    fuente: "Cap. 5, «Mielopatía cervical»"

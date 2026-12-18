@@ -1,0 +1,120 @@
+# Preguntas de práctica del capítulo 6 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 6
+titulo: Problemas frecuentes en consulta
+preguntas:
+
+  - id: c06-q01
+    tipo: unica
+    enunciado: >
+      Una mujer con parestesias nocturnas en los tres primeros dedos lleva
+      cuatro semanas con férula nocturna. Al examen tiene atrofia tenar. ¿Qué
+      implica ese hallazgo?
+    opciones:
+      - texto: "Saca a la paciente del manejo conservador: se estudia y se remite"
+        correcta: true
+      - texto: "Basta con añadir uso diurno de la férula"
+        explicacion: "La férula diurna es una opción en el STC leve a moderado sin signos de severidad, no ante atrofia tenar."
+      - texto: "Indica infiltración con corticoide como siguiente paso"
+        explicacion: "La infiltración se considera solo si no hay signos de severidad; la atrofia tenar es uno de ellos."
+      - texto: "Obliga a esperar las 6 a 8 semanas antes de decidir"
+        explicacion: "La reevaluación a las 6 a 8 semanas aplica al cuadro leve o moderado sin déficit motor ni atrofia."
+    explicacion: >
+      Déficit motor, atrofia tenar o hipoestesia persistente son los hallazgos
+      que sacan al paciente del manejo conservador. La atrofia tenar es un
+      hallazgo tardío y muy sugestivo de enfermedad severa.
+    fuente: "Cap. 6, «Cuándo el manejo deja de ser conservador»"
+
+  - id: c06-q02
+    tipo: unica
+    enunciado: >
+      Una madre lactante tiene dolor en la cara radial de la muñeca, con
+      Finkelstein positivo. La ortesis *spica* no la ha aliviado. ¿Cuál es el
+      tratamiento conservador más eficaz?
+    opciones:
+      - texto: "Infiltración con corticoide, sola o combinada con la ortesis"
+        correcta: true
+      - texto: "Ejercicio excéntrico de los extensores del carpo"
+        explicacion: "El ejercicio excéntrico es el tratamiento de la epicondilitis, no de De Quervain."
+      - texto: "Ondas de choque"
+        explicacion: "El capítulo no las propone para De Quervain."
+      - texto: "Liberación quirúrgica del primer compartimento como siguiente paso"
+        explicacion: "La cirugía se reserva para los refractarios al manejo conservador, que incluye la infiltración."
+    explicacion: >
+      A diferencia de otras tendinopatías, en De Quervain la infiltración con
+      corticoide es el tratamiento conservador más eficaz, no un último
+      recurso.
+    fuente: "Cap. 6, «Tenosinovitis de De Quervain»"
+
+  - id: c06-q03
+    tipo: vf
+    enunciado: >
+      En la epicondilitis lateral, la infiltración con corticoide se recomienda
+      de rutina porque mejora los resultados a largo plazo.
+    respuesta: falso
+    explicacion: >
+      Alivia a corto plazo pero empeora los resultados a largo plazo, con más
+      recurrencia; no se recomienda de rutina. El tratamiento es el control de
+      la carga y el ejercicio excéntrico o progresivo.
+    fuente: "Cap. 6, «Epicondilitis lateral y medial»"
+
+  - id: c06-q04
+    tipo: unica
+    enunciado: >
+      Un hombre obeso refiere ardor en la cara anterolateral del muslo
+      izquierdo. Al examen tiene debilidad del *quadriceps femoris* y reflejo
+      rotuliano disminuido de ese lado. ¿Qué se concluye?
+    opciones:
+      - texto: "No es una meralgia parestésica; se piensa en radiculopatía L2–L3"
+        correcta: true
+      - texto: "Es una meralgia parestésica por la obesidad"
+        explicacion: "La meralgia es puramente sensitiva: no da debilidad ni alteración del reflejo rotuliano."
+      - texto: "Es una coxartrosis con dolor referido"
+        explicacion: "La coxartrosis da dolor inguinal y pérdida de la rotación interna, no déficit motor ni reflejo."
+      - texto: "Basta con aflojar el cinturón y controlar en un mes"
+        explicacion: "Esa es la conducta de la meralgia; el déficit motor obliga a otro diagnóstico."
+    explicacion: >
+      La meralgia es una mononeuropatía puramente sensitiva del femorocutáneo
+      lateral. Si hay debilidad del *quadriceps femoris* o el reflejo rotuliano
+      está alterado, no es meralgia.
+    fuente: "Cap. 6, «Meralgia parestésica»"
+
+  - id: c06-q05
+    tipo: unica
+    enunciado: >
+      Un hombre de 60 años consulta por dolor de rodilla derecha al caminar. La
+      rodilla no tiene derrame, crepitación ni dolor en la interlínea. ¿Qué se
+      explora a continuación?
+    opciones:
+      - texto: "La cadera, en particular la rotación interna pasiva"
+        correcta: true
+      - texto: "Se pide resonancia de rodilla"
+        explicacion: "La resonancia no es de primera línea en atención primaria y no explica un dolor sin hallazgos en la rodilla."
+      - texto: "La prueba de Lachman"
+        explicacion: "Lachman explora el cruzado anterior tras un trauma por desaceleración; no aplica aquí."
+      - texto: "Nada más; se trata como gonartrosis"
+        explicacion: "Sin hallazgos en la rodilla, el diagnóstico de gonartrosis queda sin sustento."
+    explicacion: >
+      La irradiación de la coxartrosis a la rodilla es frecuente y engaña: un
+      dolor de rodilla sin hallazgos en la rodilla obliga a examinar la cadera.
+    fuente: "Cap. 6, «Coxartrosis»"
+
+  - id: c06-q06
+    tipo: unica
+    enunciado: >
+      En el tamizaje de polineuropatía de un paciente con diabetes tipo 2,
+      ¿qué identifica el pie en riesgo de ulceración?
+    opciones:
+      - texto: "La pérdida de la sensibilidad protectora con el monofilamento de 10 g"
+        correcta: true
+      - texto: "La ausencia de la onda F en la neuroconducción"
+        explicacion: "El electrodiagnóstico no es necesario en el cuadro distal simétrico típico."
+      - texto: "La abolición del reflejo rotuliano"
+        explicacion: "El reflejo que se examina en el tamizaje es el aquíleo, y ninguno de los dos define la sensibilidad protectora."
+      - texto: "La presencia de dolor nocturno"
+        explicacion: "El dolor es un síntoma de la polineuropatía, pero no define el riesgo de úlcera."
+    explicacion: >
+      El examen combina monofilamento de 10 g (sensibilidad protectora),
+      diapasón de 128 Hz, *pinprick* y reflejo aquíleo. La pérdida de la
+      sensibilidad protectora identifica el pie en riesgo.
+    fuente: "Cap. 6, «Polineuropatía diabética»"

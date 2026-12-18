@@ -1,0 +1,40 @@
+---
+title: "Curso de Rehabilitación para el Médico General"
+subtitle: "Departamento de Medicina Física y Rehabilitación · Facultad de Medicina · Universidad Nacional de Colombia"
+toc: false
+---
+
+Este curso es una versión breve e interactiva del libro *Manual de Rehabilitación para el Médico General. Material de estudio para la rotación de pregrado* (Ortiz Corredor F, Hernández Arévalo A, editores; Universidad Nacional de Colombia, Facultad de Medicina; en proceso de publicación). Cada capítulo del curso resume el capítulo homónimo del libro; las cifras, las tablas y los criterios vienen de él, y el crédito es de sus autores.
+
+## Cómo funciona
+
+1. **Lea el resumen** del capítulo. Al final hay preguntas de práctica con la explicación de cada respuesta; no cuentan para la nota.
+2. **Presente la evaluación**: 10 preguntas sorteadas de un banco, 15 minutos. Se califica de 0 a 5.
+3. **Con 3,5 o más se abre el capítulo siguiente.** Si no alcanza, repase y vuelva a intentarlo: cada intento trae preguntas distintas.
+
+Los capítulos se abren en orden. Su avance queda guardado en este navegador; si cambia de computador o borra los datos del navegador, el candado vuelve a empezar.
+
+## Capítulos
+
+<!-- TABLA -->
+| Cap. | Capítulo | Estado |
+|:-:|---|---|
+| 1 | [Funciones y estructuras corporales: anatomía y examen físico](capitulos/cap01-funciones-estructuras.qmd) | **Disponible** |
+| 2 | [Evaluación de actividades, participación y factores contextuales](capitulos/cap02-actividades.qmd) | **Disponible** |
+| 3 | [Epidemiología aplicada a la Medicina Física y Rehabilitación](capitulos/cap03-epidemiologia.qmd) | **Disponible** |
+| 4 | [Dolor](capitulos/cap04-dolor.qmd) | **Disponible** |
+| 5 | [Dolor cervical, dolor lumbar y radiculopatías](capitulos/cap05-lumbalgia.qmd) | **Disponible** |
+| 6 | [Problemas frecuentes en consulta](capitulos/cap06-problemas-frecuentes.qmd) | **Disponible** |
+| 7 | [Electrodiagnóstico aplicado](capitulos/cap07-electrodiagnostico.qmd) | **Disponible** |
+| 8 | [Rehabilitación de lesiones neurológicas](capitulos/cap08-lesiones-neurologicas.qmd) | **Disponible** |
+| 9 | [Prescripción de ejercicio y recuperación funcional](capitulos/cap09-ejercicio.qmd) | **Disponible** |
+| 10 | [Rehabilitación del adulto mayor](capitulos/cap10-adulto-mayor.qmd) | **Disponible** |
+| 11 | [Desacondicionamiento por hospitalización](capitulos/cap11-desacondicionamiento.qmd) | **Disponible** |
+| 12 | [Ayudas para la movilidad](capitulos/cap12-ayudas-movilidad.qmd) | **Disponible** |
+| 13 | [Habilitación infantil I: desarrollo, evaluación y tamizaje](capitulos/cap13-habilitacion-infantil-1.qmd) | **Disponible** |
+| 14 | [Habilitación infantil II: patologías discapacitantes](capitulos/cap14-habilitacion-infantil-2.qmd) | **Disponible** |
+<!-- /TABLA -->
+
+::: {.callout-note appearance="simple"}
+El curso es material de estudio y no reemplaza la lectura del libro ni el criterio clínico. El *Manual* será de distribución gratuita.
+:::

@@ -1,0 +1,628 @@
+# Banco de evaluación del capítulo 6 · Problemas frecuentes en consulta
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 7.
+capitulo: 6
+titulo: Problemas frecuentes en consulta
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Manguito rotador ────────────────────────────────────────────
+
+  - id: c06-b01
+    tipo: unica
+    enunciado: >
+      Un hombre de 50 años, pintor, tiene dolor lateral del hombro desde hace
+      un mes, sin trauma, sin debilidad marcada y sin banderas rojas. ¿Qué se
+      hace con la imagen?
+    opciones:
+      - texto: "No se pide imagen inicial"
+        correcta: true
+      - texto: "Resonancia para descartar ruptura parcial"
+        explicacion: "La resonancia se reserva para caracterización anatómica, planeación quirúrgica o cuando la ecografía no resuelve."
+      - texto: "Ecografía para confirmar la tendinopatía antes de iniciar el ejercicio"
+        explicacion: "En el cuadro típico la imagen temprana identifica hallazgos incidentales y favorece el sobrediagnóstico."
+      - texto: "Radiografía de rutina en todo dolor de hombro"
+        explicacion: "La radiografía es útil ante sospecha de fractura, luxación, artrosis o tendinopatía calcificada."
+    explicacion: >
+      En el cuadro típico, atraumático, sin banderas rojas y sin debilidad
+      marcada, no se recomienda imagen inicial para confirmar la tendinopatía
+      del manguito.
+    fuente: "Cap. 6, «Síndrome de manguito rotador», Imágenes"
+
+  - id: c06-b02
+    tipo: unica
+    enunciado: >
+      En el estudio poblacional FIMAGE, con resonancia de ambos hombros en
+      adultos de 41 a 76 años, ¿qué proporción tenía alguna alteración del
+      manguito?
+    opciones:
+      - texto: "98,7 %"
+        correcta: true
+      - texto: "25 %"
+        explicacion: "El 25 % corresponde solo a la tendinopatía."
+      - texto: "62 %"
+        explicacion: "El 62 % corresponde a la ruptura parcial."
+      - texto: "11 %"
+        explicacion: "El 11 % corresponde a la ruptura completa."
+    explicacion: >
+      El 98,7 % tenía alguna alteración, presente en el 96 % de los hombros sin
+      síntomas y en el 98 % de los dolorosos. Un informe de tendinopatía o
+      ruptura parcial después de los 40 años no explica por sí solo el dolor.
+    fuente: "Cap. 6, «Síndrome de manguito rotador», Imágenes"
+
+  - id: c06-b03
+    tipo: unica
+    enunciado: >
+      Cuando hace falta imagen en un trastorno del manguito rotador, ¿cuál es la
+      primera opción razonable?
+    opciones:
+      - texto: "La ecografía"
+        correcta: true
+      - texto: "La resonancia magnética"
+        explicacion: "Se reserva para mejor caracterización anatómica, planeación quirúrgica o cuando la ecografía no resuelve."
+      - texto: "La tomografía"
+        explicacion: "El capítulo no la propone para el manguito."
+      - texto: "La radiografía simple"
+        explicacion: "La radiografía no confirma los trastornos del manguito; se pide por fractura, luxación, artrosis o calcificación."
+    explicacion: >
+      La ecografía es primera opción por disponibilidad, costo y rendimiento
+      similar a la resonancia para confirmar los trastornos del manguito.
+    fuente: "Cap. 6, «Síndrome de manguito rotador», Imágenes"
+
+  - id: c06-b04
+    tipo: unica
+    enunciado: >
+      En la tendinopatía del manguito no calcificada, ¿qué lugar tienen la onda
+      de choque y el ultrasonido terapéutico?
+    opciones:
+      - texto: "Ninguna de las dos está indicada"
+        correcta: true
+      - texto: "Ambas son coadyuvantes de primera línea"
+        explicacion: "La onda de choque se considera solo en la tendinopatía calcificada y el ultrasonido terapéutico no se recomienda."
+      - texto: "La onda de choque sí; el ultrasonido terapéutico no"
+        explicacion: "La onda de choque no se indica en la forma no calcificada."
+      - texto: "El ultrasonido terapéutico como complemento rutinario"
+        explicacion: "No se recomienda como tratamiento aislado ni como complemento rutinario."
+    explicacion: >
+      La onda de choque puede considerarse en la tendinopatía calcificada, pero
+      no en la no calcificada; el ultrasonido terapéutico no se recomienda. El
+      eje es el ejercicio terapéutico.
+    fuente: "Cap. 6, «Síndrome de manguito rotador», Manejo inicial"
+
+  - id: c06-b05
+    tipo: unica
+    enunciado: >
+      Un hombre de 58 años se cae sobre el hombro derecho y desde entonces no
+      logra elevar el brazo. ¿Cuál es la conducta?
+    opciones:
+      - texto: "Imagen y remisión prioritaria"
+        correcta: true
+      - texto: "Manejo conservador de 6 a 12 semanas y reevaluar"
+        explicacion: "El manejo conservador aplica al cuadro atraumático, sin incapacidad súbita para elevar el brazo."
+      - texto: "Infiltración subacromial para permitir el ejercicio"
+        explicacion: "La infiltración no se plantea antes de descartar lesión estructural aguda."
+      - texto: "Acetaminofén y control en un mes"
+        explicacion: "La incapacidad súbita para elevar el brazo tras trauma no admite espera."
+    explicacion: >
+      Una caída, luxación o la incapacidad súbita para elevar el brazo obligan a
+      descartar ruptura aguda, fractura o luxación, con imagen y remisión
+      prioritaria.
+    fuente: "Cap. 6, «Síndrome de manguito rotador», Anamnesis dirigida"
+
+  # ── Epicondilitis y De Quervain ─────────────────────────────────
+
+  - id: c06-b06
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el hallazgo histológico de la epicondilitis lateral?
+    opciones:
+      - texto: "Displasia angiofibroblástica"
+        correcta: true
+      - texto: "Infiltrado neutrofílico agudo de la inserción"
+        explicacion: "Pese al nombre, no es un proceso inflamatorio."
+      - texto: "Calcificación de la inserción extensora"
+        explicacion: "No es el hallazgo que describe el capítulo."
+      - texto: "Sinovitis del compartimento radiocapitelar"
+        explicacion: "La lesión está en la inserción tendinosa, no en la sinovial."
+    explicacion: >
+      La epicondilitis es una lesión degenerativa de la inserción del *extensor
+      carpi radialis brevis*; la ausencia de inflamación explica la eficacia
+      limitada de los AINE.
+    fuente: "Cap. 6, «Epicondilitis lateral y medial»"
+
+  - id: c06-b07
+    tipo: unica
+    enunciado: >
+      El examinador palpa el epicóndilo lateral mientras prona pasivamente el
+      antebrazo, flexiona la muñeca y extiende el codo. ¿Qué prueba es?
+    opciones:
+      - texto: "Mill"
+        correcta: true
+      - texto: "Maudsley"
+        explicacion: "Maudsley es la extensión resistida del tercer dedo."
+      - texto: "Cozen"
+        explicacion: "Cozen es la extensión resistida del carpo."
+      - texto: "Finkelstein"
+        explicacion: "Finkelstein explora el primer compartimento extensor de la muñeca."
+    explicacion: >
+      La prueba de Mill reproduce el dolor del epicóndilo lateral con
+      maniobras pasivas: pronación, flexión de la muñeca y extensión del codo.
+    fuente: "Cap. 6, «Epicondilitis lateral y medial», Examen"
+
+  - id: c06-b08
+    tipo: unica
+    enunciado: >
+      Un golfista con epicondilitis medial refiere además parestesias en el
+      quinto dedo. ¿Qué se sospecha?
+    opciones:
+      - texto: "Neuropatía cubital asociada"
+        correcta: true
+      - texto: "Síndrome del túnel del carpo"
+        explicacion: "El quinto dedo es territorio cubital, no del mediano."
+      - texto: "Evolución habitual de la epicondilitis"
+        explicacion: "Una epicondilitis no complicada no da parestesias en el quinto dedo."
+      - texto: "Tenosinovitis de De Quervain"
+        explicacion: "De Quervain da dolor en la cara radial de la muñeca."
+    explicacion: >
+      La neuropatía cubital coexiste con la epicondilitis medial con frecuencia
+      mucho mayor que en la población general (53 % en la serie de Gabel y
+      Morrey); es la forma tipo II de su clasificación y justifica remitir.
+    fuente: "Cap. 6, «Epicondilitis lateral y medial»"
+
+  - id: c06-b09
+    tipo: unica
+    enunciado: >
+      ¿Qué tendones están comprometidos en la tenosinovitis de De Quervain?
+    opciones:
+      - texto: "*Abductor pollicis longus* y *extensor pollicis brevis*"
+        correcta: true
+      - texto: "*Extensor pollicis longus* y *extensor indicis*"
+        explicacion: "No pasan por el primer compartimento extensor."
+      - texto: "*Flexor carpi radialis* y *palmaris longus*"
+        explicacion: "Son flexores de la cara volar."
+      - texto: "*Extensor carpi radialis brevis* y *longus*"
+        explicacion: "El *extensor carpi radialis brevis* es el de la epicondilitis lateral."
+    explicacion: >
+      De Quervain es la inflamación del *abductor pollicis longus* y del
+      *extensor pollicis brevis* a su paso por el primer compartimento
+      extensor.
+    fuente: "Cap. 6, «Tenosinovitis de De Quervain»"
+
+  # ── Túnel del carpo ─────────────────────────────────────────────
+
+  - id: c06-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué patrón de síntomas aumenta la sospecha de síndrome del túnel del
+      carpo?
+    opciones:
+      - texto: "Parestesias nocturnas en los tres primeros dedos"
+        correcta: true
+      - texto: "Parestesias en el quinto dedo y el borde cubital de la mano"
+        explicacion: "El compromiso del quinto dedo orienta a neuropatía cubital o radiculopatía C8."
+      - texto: "Dolor en la cara radial de la muñeca al desviarla hacia cubital"
+        explicacion: "Es el cuadro de De Quervain."
+      - texto: "Parestesias en el dorso de la mano tras dormir con el brazo colgando"
+        explicacion: "Es el cuadro de la compresión del nervio radial."
+    explicacion: >
+      Es típico que las parestesias del mediano predominen en la noche,
+      despierten al paciente y mejoren al sacudir la mano, sobre todo cuando
+      respetan el quinto dedo.
+    fuente: "Cap. 6, «Síndrome del túnel del carpo», Anamnesis dirigida"
+
+  - id: c06-b11
+    tipo: unica
+    enunciado: >
+      ¿En qué consiste la prueba de Durkan?
+    opciones:
+      - texto: "Compresión sostenida del túnel del carpo, unos 30 s"
+        correcta: true
+      - texto: "Flexión máxima de ambas muñecas durante 30 a 60 segundos"
+        explicacion: "Es la prueba de Phalen."
+      - texto: "Percusión sobre la cara volar de la muñeca"
+        explicacion: "Es el signo de Tinel."
+      - texto: "Desviación cubital de la muñeca con el pulgar dentro del puño"
+        explicacion: "Es la prueba de Eichhoff, para De Quervain."
+    explicacion: >
+      Durkan es la compresión carpal sostenida unos 30 segundos; es positiva si
+      reproduce los síntomas típicos. Es la maniobra elegida para el túnel del
+      carpo en la consulta breve.
+    fuente: "Cap. 6, «Síndrome del túnel del carpo», Examen físico"
+
+  - id: c06-b12
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la primera intervención en el síndrome del túnel del carpo leve
+      a moderado sin signos de severidad?
+    opciones:
+      - texto: "Férula de muñeca en posición neutra, de uso nocturno"
+        correcta: true
+      - texto: "Infiltración con corticoide"
+        explicacion: "Puede considerarse si persiste pese a la férula; no es la primera intervención."
+      - texto: "AINE durante un mes"
+        explicacion: "Los AINE no modifican la compresión ni sustituyen la férula."
+      - texto: "Férula con la muñeca en extensión de 30°"
+        explicacion: "La férula busca evitar la flexión o extensión sostenida: va en posición neutra."
+    explicacion: >
+      La férula neutra, preferiblemente antebraquiopalmar y nocturna, evita las
+      posiciones que aumentan la presión en el túnel durante el sueño. Se
+      reevalúa a las 6 a 8 semanas.
+    fuente: "Cap. 6, «Manejo inicial desde atención primaria»"
+
+  - id: c06-b13
+    tipo: unica
+    enunciado: >
+      Un paciente con STC tiene en la neuroconducción un grado moderado de
+      Padua. Con el cambio de su actividad laboral y la férula mejora de forma
+      clara. ¿Qué conducta admite el capítulo?
+    opciones:
+      - texto: "Seguir de forma conservadora y controlarlo"
+        correcta: true
+      - texto: "Descompresión inmediata, porque el grado moderado es siempre quirúrgico"
+        explicacion: "La indicación general es quirúrgica, pero el moderado que mejora admite seguimiento conservador."
+      - texto: "Repetir el estudio cada mes hasta que se normalice"
+        explicacion: "El capítulo no propone esa conducta."
+      - texto: "Infiltraciones repetidas para consolidar la mejoría"
+        explicacion: "No es la conducta descrita."
+    explicacion: >
+      En el grado moderado la indicación general es quirúrgica, con un matiz:
+      si mejora con el cambio de la actividad laboral y la férula, puede
+      seguirse de forma conservadora. Si no mejora, la descompresión es la
+      conducta.
+    fuente: "Cap. 6, «Cuándo el manejo deja de ser conservador»"
+
+  - id: c06-b14
+    tipo: unica
+    enunciado: >
+      Una mujer de 70 años tiene un STC de grado extremo, con respuestas motora
+      y sensitiva ausentes. ¿Qué se recomienda?
+    opciones:
+      - texto: "Manejo quirúrgico"
+        correcta: true
+      - texto: "Manejo conservador, porque ya no hay nada que ganar"
+        explicacion: "Que las respuestas estén ausentes no significa que no haya nada que ganar."
+      - texto: "Férula nocturna y reevaluación en 6 a 8 semanas"
+        explicacion: "Ese esquema es para el STC leve o moderado."
+      - texto: "Infiltración con corticoide como alternativa a la cirugía"
+        explicacion: "La infiltración no se indica ante signos de severidad."
+    explicacion: >
+      En los grados severo y extremo el manejo quirúrgico es siempre
+      preferible: detiene la progresión, alivia el dolor y la parestesia
+      nocturna y deja abierta una recuperación parcial.
+    fuente: "Cap. 6, «Cuándo el manejo deja de ser conservador»"
+
+  - id: c06-b15
+    tipo: unica
+    enunciado: >
+      ¿En qué situación está indicada la neuroconducción en un paciente con
+      sospecha de túnel del carpo?
+    opciones:
+      - texto: "Síntomas en el quinto dedo con dolor cervical irradiado"
+        correcta: true
+      - texto: "Cuadro típico leve, sin déficit motor ni atrofia"
+        explicacion: "En ese caso el diagnóstico inicial puede ser clínico."
+      - texto: "Phalen positivo aislado"
+        explicacion: "Las maniobras no diagnostican por sí solas, pero un Phalen positivo no es indicación de estudio."
+      - texto: "Antes de formular la férula nocturna"
+        explicacion: "La férula se inicia con el diagnóstico clínico."
+    explicacion: >
+      El estudio se pide ante síntomas atípicos, duda diagnóstica, sospecha de
+      radiculopatía, polineuropatía u otro atrapamiento, déficit motor, atrofia
+      tenar, falla del manejo conservador o consideración de cirugía.
+    fuente: "Cap. 6, «Confirmación diagnóstica»"
+
+  - id: c06-b16
+    tipo: unica
+    enunciado: >
+      Una mujer en el tercer trimestre de embarazo tiene un STC leve. ¿Cuál es
+      la conducta?
+    opciones:
+      - texto: "Férula nocturna y seguimiento posparto"
+        correcta: true
+      - texto: "Descompresión antes del parto"
+        explicacion: "El STC leve se maneja de forma conservadora; muchos casos mejoran tras el parto."
+      - texto: "Electrodiagnóstico inmediato"
+        explicacion: "El cuadro típico leve no requiere estudio inmediato."
+      - texto: "Corticoides orales"
+        explicacion: "No se recomiendan como manejo inicial rutinario."
+    explicacion: >
+      En el embarazo se indica férula nocturna y seguimiento posparto, dado que
+      muchos casos mejoran tras el parto; la persistencia posparto es motivo de
+      remisión.
+    fuente: "Cap. 6, «Manejo inicial desde atención primaria»"
+
+  # ── Nervios proximales ──────────────────────────────────────────
+
+  - id: c06-b17
+    tipo: unica
+    enunciado: >
+      Un voleibolista tiene atrofia aislada del *infraspinatus*, sin dolor.
+      ¿Dónde está la lesión más probable?
+    opciones:
+      - texto: "Nervio supraescapular en la escotadura espinoglenoidea"
+        correcta: true
+      - texto: "Nervio supraescapular en la escotadura supraescapular"
+        explicacion: "Ese sitio da dolor de hombro y debilidad."
+      - texto: "Nervio axilar"
+        explicacion: "El axilar da debilidad del *deltoideus* e hipoestesia lateral del hombro."
+      - texto: "Nervio torácico largo"
+        explicacion: "Da escápula alada medial por debilidad del *serratus anterior*."
+    explicacion: >
+      El atrapamiento en la espinoglenoidea produce atrofia aislada del
+      *infraspinatus*, sin dolor; es típico en deportes de lanzamiento.
+    fuente: "Cap. 6, «Lesiones de los nervios proximales del miembro superior»"
+
+  - id: c06-b18
+    tipo: unica
+    enunciado: >
+      Tras una biopsia ganglionar cervical, un paciente presenta hombro caído,
+      debilidad para la abducción del brazo y escápula alada lateral. ¿Qué
+      nervio se lesionó?
+    opciones:
+      - texto: "Accesorio"
+        correcta: true
+      - texto: "Torácico largo"
+        explicacion: "Su lesión da escápula alada medial."
+      - texto: "Dorsal de la escápula"
+        explicacion: "Da dolor interescapular y atrofia del *rhomboideus*."
+      - texto: "Supraescapular"
+        explicacion: "Da debilidad del *supraspinatus* e *infraspinatus*, no escápula alada."
+    explicacion: >
+      El nervio accesorio es lesionable durante biopsias ganglionares
+      cervicales y se manifiesta con hombro caído, debilidad para la abducción
+      y escápula alada lateral.
+    fuente: "Cap. 6, «Lesiones de los nervios proximales del miembro superior»"
+
+  - id: c06-b19
+    tipo: unica
+    enunciado: >
+      Un hombre despierta con mano caída tras dormir con el brazo colgando de
+      una silla después de beber. ¿Qué hallazgo se espera?
+    opciones:
+      - texto: "Extensión del codo y reflejo tricipital conservados"
+        correcta: true
+      - texto: "Reflejo tricipital abolido"
+        explicacion: "Las ramas del tríceps salen proximales al sitio de compresión; el reflejo se conserva."
+      - texto: "Hipoestesia del quinto dedo"
+        explicacion: "Es territorio cubital."
+      - texto: "Debilidad de la supinación"
+        explicacion: "La supinación está preservada en la parálisis del sábado por la noche."
+    explicacion: >
+      La compresión del radial en el canal de torsión da mano caída con
+      extensión del codo, supinación y reflejo tricipital preservados. El
+      capítulo la presenta como neurapraxia con recuperación en semanas a pocos
+      meses.
+    fuente: "Cap. 6, «Lesiones de los nervios proximales del miembro superior»"
+
+  # ── Cadera y rodilla ────────────────────────────────────────────
+
+  - id: c06-b20
+    tipo: unica
+    enunciado: >
+      Un paciente tiene dolor de cadera de localización lateral y glútea. ¿A qué
+      orienta?
+    opciones:
+      - texto: "Causa extraarticular, como la tendinopatía glútea"
+        correcta: true
+      - texto: "Patología intraarticular de cadera"
+        explicacion: "El dolor intraarticular es inguinal o anterior."
+      - texto: "Radiculopatía lumbar con dolor referido a la cadera"
+        explicacion: "La radiculopatía se proyecta por debajo de la rodilla o con parestesias."
+      - texto: "Coxartrosis avanzada"
+        explicacion: "La coxartrosis da dolor inguinal o en la cara anterior del muslo, no lateral."
+    explicacion: >
+      Dolor inguinal o anterior → intraarticular; lateral o glúteo →
+      extraarticular (tendinopatía glútea, bursitis trocantérica); por debajo
+      de la rodilla o con parestesias → radiculopatía.
+    fuente: "Cap. 6, «Examen del miembro inferior», Cadera"
+
+  - id: c06-b21
+    tipo: unica
+    enunciado: >
+      En la prueba de FABER, el paciente refiere dolor en el glúteo y la región
+      sacroilíaca. ¿Qué sugiere?
+    opciones:
+      - texto: "Sacroileítis"
+        correcta: true
+      - texto: "Patología intraarticular de cadera"
+        explicacion: "La patología intraarticular da dolor inguinal en el FABER."
+      - texto: "Meralgia parestésica"
+        explicacion: "La meralgia da disestesia anterolateral del muslo, no dolor provocado por el FABER."
+      - texto: "Lesión meniscal"
+        explicacion: "El FABER explora cadera y sacroilíaca."
+    explicacion: >
+      FABER (flexión, abducción y rotación externa): dolor inguinal →
+      patología intraarticular de cadera; dolor glúteo o sacroilíaco →
+      sacroileítis.
+    fuente: "Cap. 6, «Examen del miembro inferior», Cadera"
+
+  - id: c06-b22
+    tipo: unica
+    enunciado: >
+      Una deportista sufre una desaceleración brusca con dolor y derrame de
+      rodilla. ¿Qué prueba es la más sensible para la lesión que se sospecha?
+    opciones:
+      - texto: "Lachman"
+        correcta: true
+      - texto: "McMurray"
+        explicacion: "Explora el menisco y su sensibilidad es modesta."
+      - texto: "Cajón posterior"
+        explicacion: "Explora el cruzado posterior."
+      - texto: "Estrés en valgo"
+        explicacion: "Explora el colateral medial, que se lesiona con el trauma en valgo."
+    explicacion: >
+      La desaceleración brusca orienta al cruzado anterior; el Lachman (flexión
+      de 20–30°, tracción anterior de la tibia) es la prueba más sensible.
+    fuente: "Cap. 6, «Examen del miembro inferior», Rodilla"
+
+  - id: c06-b23
+    tipo: unica
+    enunciado: >
+      Un hombre de 55 años tiene una lesión meniscal degenerativa con dolor,
+      sin bloqueo mecánico. ¿Cuál es el manejo inicial?
+    opciones:
+      - texto: "Rehabilitación con ejercicio"
+        correcta: true
+      - texto: "Meniscectomía artroscópica parcial"
+        explicacion: "El ejercicio no es inferior a la meniscectomía en este cuadro (ensayo ESCAPE)."
+      - texto: "Resonancia y remisión ortopédica"
+        explicacion: "La remisión ortopédica se reserva para el bloqueo mecánico verdadero."
+      - texto: "Reposo hasta que ceda el dolor"
+        explicacion: "La progresión del ejercicio, no el reposo, mejora el cuadro."
+    explicacion: >
+      En la lesión meniscal degenerativa, salvo bloqueo mecánico verdadero, el
+      manejo inicial es rehabilitador, no quirúrgico.
+    fuente: "Cap. 6, «Tratamiento de la rodilla: primero el ejercicio»"
+
+  # ── Artrosis, meralgia y peroneos ───────────────────────────────
+
+  - id: c06-b24
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la queja funcional más característica de la coxartrosis?
+    opciones:
+      - texto: "Dificultad para ponerse zapatos y medias"
+        correcta: true
+      - texto: "Dificultad para peinarse"
+        explicacion: "Es una queja del hombro."
+      - texto: "Dificultad para bajar escaleras y levantarse de una silla baja"
+        explicacion: "Es una de las quejas que definen la discapacidad en la gonartrosis."
+      - texto: "Caída de objetos de la mano"
+        explicacion: "Es una queja del túnel del carpo."
+    explicacion: >
+      La dificultad para ponerse zapatos y medias es la queja funcional más
+      característica de la coxartrosis y la que conviene preguntar
+      directamente.
+    fuente: "Cap. 6, «Coxartrosis»"
+
+  - id: c06-b25
+    tipo: unica
+    enunciado: >
+      Una mujer de 62 años con gonartrosis teme que el ejercicio «desgaste más»
+      la rodilla. ¿Qué dice la evidencia del capítulo?
+    opciones:
+      - texto: "La fuerza de alta intensidad es segura (ensayo START)"
+        correcta: true
+      - texto: "Solo es seguro el ejercicio en piscina"
+        explicacion: "El capítulo no hace esa restricción."
+      - texto: "El ejercicio es seguro, pero su efecto es inferior al de los AINE"
+        explicacion: "Su efecto es comparable al de los AINE y sin sus riesgos."
+      - texto: "Se prefiere reposo relativo mientras haya dolor"
+        explicacion: "El ejercicio es la piedra angular del tratamiento."
+    explicacion: >
+      El fortalecimiento del *quadriceps femoris* y de la cadera, con aeróbico
+      de bajo impacto, reduce el dolor con efecto comparable al de los AINE; el
+      ensayo START mostró que la fuerza de alta intensidad es segura.
+    fuente: "Cap. 6, «Gonartrosis»"
+
+  - id: c06-b26
+    tipo: unica
+    enunciado: >
+      Un corredor tiene dolor lateral del tobillo tres meses después de un
+      esguince por inversión. Duele por detrás del maléolo lateral y con la
+      eversión resistida. ¿Qué estudio es de elección para ver los tendones?
+    opciones:
+      - texto: "Ecografía"
+        correcta: true
+      - texto: "Resonancia magnética"
+        explicacion: "La ecografía, a diferencia de la resonancia, permite demostrar la subluxación con el pie en movimiento."
+      - texto: "Radiografía simple"
+        explicacion: "Descarta fractura y valora el retropié, pero no muestra los tendones."
+      - texto: "Electromiografía"
+        explicacion: "No evalúa tendones."
+    explicacion: >
+      En la tendinopatía de los peroneos la ecografía es dinámica, muestra el
+      engrosamiento y la tenosinovitis y permite demostrar la subluxación.
+    fuente: "Cap. 6, «Tendinopatía de los peroneos»"
+
+  # ── Polineuropatía diabética ────────────────────────────────────
+
+  - id: c06-b27
+    tipo: unica
+    enunciado: >
+      Según el ensayo OPTION-DM, ¿qué hacer con un paciente con dolor
+      neuropático diabético que responde de forma parcial a un fármaco de
+      primera línea?
+    opciones:
+      - texto: "Combinar dos de las clases de primera línea"
+        correcta: true
+      - texto: "Cambiar a un opioide"
+        explicacion: "El capítulo no propone opioides para el dolor neuropático diabético."
+      - texto: "Suspender y declarar fracaso terapéutico"
+        explicacion: "Se titula hasta la dosis eficaz o máxima tolerada antes de declarar un fracaso."
+      - texto: "Solicitar electrodiagnóstico antes de seguir"
+        explicacion: "El estudio no está indicado en el cuadro típico."
+    explicacion: >
+      Gabapentinoides, duloxetina y amitriptilina tienen eficacia similar; en la
+      respuesta parcial, combinar dos de ellos mejora el control con buena
+      tolerancia.
+    fuente: "Cap. 6, «Dolor neuropático: tratamiento farmacológico»"
+
+  - id: c06-b28
+    tipo: unica
+    enunciado: >
+      Un paciente diabético de 50 años tiene capsulitis adhesiva. ¿Qué
+      precaución específica señala el capítulo?
+    opciones:
+      - texto: "No infiltrar de manera repetida con corticoide"
+        correcta: true
+      - texto: "Evitar el ejercicio terapéutico"
+        explicacion: "El ejercicio es primera línea también en el diabético."
+      - texto: "Preferir opioides a los AINE"
+        explicacion: "Se privilegian las medidas no farmacológicas y los AINE en cursos cortos."
+      - texto: "Inmovilizar el hombro con cabestrillo hasta que ceda el dolor"
+        explicacion: "No es una recomendación del capítulo."
+    explicacion: >
+      El descontrol glicémico tras la infiltración es predecible y puede
+      precipitar descompensaciones; se prefieren educación, ejercicio,
+      férulas y manejo ergonómico.
+    fuente: "Cap. 6, «Dolor musculoesquelético del paciente diabético»"
+
+  # ── Tratamiento conservador, SDRC y consulta breve ──────────────
+
+  - id: c06-b29
+    tipo: unica
+    enunciado: >
+      Tras una fractura distal del radio, una paciente tiene dolor
+      desproporcionado con alodinia, cambios de color y temperatura y edema.
+      ¿Qué conducta corresponde?
+    opciones:
+      - texto: "Remisión temprana al fisiatra o al servicio de dolor"
+        correcta: true
+      - texto: "Esperar seis meses de evolución antes de plantear el diagnóstico"
+        explicacion: "El reconocimiento precoz mejora el pronóstico."
+      - texto: "Electrodiagnóstico para confirmar"
+        explicacion: "Es una entidad de diagnóstico clínico."
+      - texto: "Inmovilización prolongada"
+        explicacion: "La posinmovilización es justamente un contexto de aparición."
+    explicacion: >
+      La sospecha de síndrome doloroso regional complejo (criterios de
+      Budapest) obliga a remisión temprana: permite iniciar pronto la terapia
+      física activa, la desensibilización y el tratamiento multimodal.
+    fuente: "Cap. 6, «Síndrome doloroso regional complejo (SDRC)»"
+
+  - id: c06-b30
+    tipo: unica
+    enunciado: >
+      Un paciente tiene dolor crónico mecánico del codo sin déficit ni banderas
+      rojas. ¿Qué plan corresponde en la consulta breve?
+    opciones:
+      - texto: "AINE, ortesis, fisioterapia activa y control en 4–6 semanas"
+        correcta: true
+      - texto: "Opioide débil como primera línea, reposo absoluto y control en tres meses"
+        explicacion: "Nunca opioides como primera línea en dolor mecánico crónico."
+      - texto: "Resonancia antes de definir el tratamiento"
+        explicacion: "La resonancia no es de primera línea en atención primaria."
+      - texto: "Remisión a ortopedia"
+        explicacion: "La remisión se reserva para trauma con lesión estructural o falla del manejo conservador."
+    explicacion: >
+      El escenario 4 (dolor crónico mecánico sin déficit) cierra con
+      diagnóstico positivo, educación y un plan en cuatro líneas: AINE en ciclo
+      corto si hay componente inflamatorio, ortesis si aplica, fisioterapia con
+      ejercicio activo y control en 4–6 semanas.
+    fuente: "Cap. 6, «Lo mínimo en la consulta de quince minutos»"

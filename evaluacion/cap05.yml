@@ -1,0 +1,634 @@
+# Banco de evaluación del capítulo 5 · Dolor cervical, dolor lumbar y radiculopatías
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo siguiente.
+capitulo: 5
+titulo: Dolor cervical, dolor lumbar y radiculopatías
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Marco común ─────────────────────────────────────────────────
+
+  - id: c05-b01
+    tipo: unica
+    enunciado: >
+      ¿Qué término recomienda el grupo NeuPSIG de la IASP en lugar de
+      «ciática»?
+    opciones:
+      - texto: Lumbociatalgia
+        explicacion: Es una variante del mismo término impreciso.
+      - texto: Dolor de pierna relacionado con la columna
+        correcta: true
+      - texto: Radiculopatía lumbar
+        explicacion: La radiculopatía es solo una de las tres categorías y exige déficit objetivo.
+      - texto: Síndrome del piriforme
+        explicacion: No es el término paraguas que propone el capítulo.
+    explicacion: >
+      «Ciática» y «cervicobraquialgia» aluden a un nervio que rara vez es el
+      origen del dolor y se usan sin definición consistente. NeuPSIG propone
+      «dolor de pierna (o de brazo) relacionado con la columna» como paraguas.
+    fuente: "Cap. 5, «Marco común: el dolor relacionado con la columna»"
+
+  - id: c05-b02
+    tipo: unica
+    enunciado: >
+      Un paciente tiene dolor sordo y profundo en el glúteo y la cara posterior
+      del muslo, en un área difícil de localizar, que no pasa de la rodilla. El
+      examen neurológico es normal. ¿Qué categoría es la más probable?
+    opciones:
+      - texto: Radiculopatía dolorosa S1
+        explicacion: No hay déficit objetivo ni dolor que pase de la rodilla.
+      - texto: Dolor radicular sin radiculopatía
+        explicacion: El dolor radicular es lancinante o eléctrico e irradia en territorio de tipo dermatómico.
+      - texto: Dolor referido somático
+        correcta: true
+      - texto: Mielopatía lumbar
+        explicacion: No existe esa entidad en el capítulo; la mielopatía es cervical.
+    explicacion: >
+      El dolor referido somático es nociceptivo, sordo, profundo y opresivo, en
+      un área amplia que no sigue un dermatoma (glúteo y muslo en lo lumbar), y
+      rara vez se extiende por debajo de la rodilla. No es neuropático.
+    fuente: "Cap. 5, «Tres categorías con manejo distinto»"
+
+  - id: c05-b03
+    tipo: unica
+    enunciado: >
+      ¿Cuál de las tres categorías del dolor relacionado con la columna clasifica
+      la CIE-11 como dolor neuropático?
+    opciones:
+      - texto: Solo la radiculopatía dolorosa
+        correcta: true
+      - texto: El dolor radicular, con o sin radiculopatía
+        explicacion: El dolor radicular sin radiculopatía no se clasifica como neuropático en la CIE-11.
+      - texto: Las tres
+        explicacion: El dolor referido somático es nociceptivo.
+      - texto: Ninguna
+        explicacion: La radiculopatía dolorosa sí se clasifica como dolor neuropático periférico crónico.
+    explicacion: >
+      La radiculopatía dolorosa, dolor radicular con déficit neurológico
+      objetivo, es la única que la CIE-11 clasifica como dolor neuropático,
+      dentro del dolor neuropático periférico crónico.
+    fuente: "Cap. 5, «Radiculopatía dolorosa»"
+
+  - id: c05-b04
+    tipo: unica
+    enunciado: >
+      Un paciente tiene dolor eléctrico en territorio L5 con hipoestesia en el
+      dorso del pie, y la resonancia muestra compresión de la raíz L5 del lado
+      y a nivel correctos. ¿Qué grado de certeza de dolor neuropático tiene?
+    opciones:
+      - texto: Posible
+        explicacion: Ya hay signos sensitivos objetivos y un test confirmatorio.
+      - texto: Probable
+        explicacion: "Se queda corto: además de los signos hay un test que confirma la lesión."
+      - texto: Definido
+        correcta: true
+      - texto: No aplica sin electromiografía
+        explicacion: La imagen con compresión concordante también es un test confirmatorio.
+    explicacion: >
+      Posible: historia y distribución plausibles. Probable: más signos
+      sensitivos objetivos en la misma distribución. Definido: más un test que
+      confirma la lesión (imagen con compresión a nivel y lado correctos o
+      electromiografía con denervación concordante).
+    fuente: "Cap. 5, «Sistema de gradación del dolor neuropático»"
+
+  - id: c05-b05
+    tipo: unica
+    enunciado: >
+      En el primer nivel de atención, ¿qué grado de certeza basta para
+      considerar el manejo orientado a dolor neuropático?
+    opciones:
+      - texto: Posible
+        explicacion: El capítulo pide al menos un grado más.
+      - texto: Definido, siempre con electromiografía
+        explicacion: En el primer nivel rara vez se dispone del test confirmatorio o no está indicado.
+      - texto: Probable
+        correcta: true
+      - texto: Ninguno; siempre se remite
+        explicacion: El capítulo permite el manejo en el primer nivel cuando el beneficio supera el riesgo.
+    explicacion: >
+      Alcanzar el grado de probable basta para considerar el manejo orientado a
+      dolor neuropático cuando el beneficio esperado supere el riesgo. La
+      evidencia de los neuromoduladores es escasa y la decisión es cautelosa y
+      compartida.
+    fuente: "Cap. 5, «Sistema de gradación del dolor neuropático»"
+
+  # ── Niveles de preocupación ─────────────────────────────────────
+
+  - id: c05-b06
+    tipo: unica
+    enunciado: >
+      Un paciente con radiculopatía L5 tiene dorsiflexión del tobillo 3/5.
+      ¿Qué nivel de preocupación tiene y qué conducta corresponde?
+    opciones:
+      - texto: Bajo; manejo conservador con red de seguridad
+        explicacion: Hay déficit motor severo; el nivel bajo exige ausencia de déficit.
+      - texto: Moderado-alto; remisión en dos semanas
+        explicacion: MRC ≤ 3/5 ya es déficit severo.
+      - texto: Alto; remisión de emergencia en menos de 24 horas
+        correcta: true
+      - texto: Bajo-moderado; repetir el examen en un mes
+        explicacion: El déficit severo no se observa durante un mes.
+    explicacion: >
+      El nivel alto (rojo) incluye déficit neurológico severo (MRC ≤ 3/5),
+      afectación de varias raíces, signos de mielopatía o banderas rojas de
+      patología grave, y obliga a remitir a urgencias en menos de 24 horas.
+    fuente: "Cap. 5, «Niveles de preocupación (IFOMPT)»"
+
+  - id: c05-b07
+    tipo: unica
+    enunciado: >
+      Una paciente con radiculopatía C6 tenía flexión del codo 4/5 y en el
+      control, cinco días después, la debilidad empeoró. ¿Qué corresponde?
+    opciones:
+      - texto: Remisión urgente, en pocos días
+        correcta: true
+      - texto: Mantener el manejo conservador sin cambios
+        explicacion: La debilidad que empeora es criterio de remisión urgente.
+      - texto: Aumentar el AINE y controlar en seis semanas
+        explicacion: El déficit progresivo no se maneja con más analgesia.
+      - texto: Pedir radiografía cervical y esperar el resultado
+        explicacion: La radiografía no estudia la raíz; el déficit progresivo obliga a remitir.
+    explicacion: >
+      En los niveles amarillo y naranja el manejo conservador continúa con
+      vigilancia, pero hay remisión urgente (fisiatría, neurocirugía o medicina
+      interna en pocos días, hasta dos semanas) si el déficit progresa rápido,
+      la debilidad empeora o se compromete más de una raíz.
+    fuente: "Cap. 5, «Niveles de preocupación (IFOMPT)»"
+
+  - id: c05-b08
+    tipo: unica
+    enunciado: >
+      ¿Qué limitación de la resonancia en el dolor relacionado con la columna
+      señala el capítulo?
+    opciones:
+      - texto: No muestra las raíces nerviosas
+        explicacion: La resonancia es el estudio de las partes blandas, incluida la raíz.
+      - texto: Tiene cerca del 30 % de falsos positivos y falsos negativos y depende de la posición
+        correcta: true
+      - texto: Solo sirve con contraste
+        explicacion: En la radiculopatía candidata a procedimiento se pide sin contraste.
+      - texto: Es menos sensible que la radiografía para la infección
+        explicacion: Es el estudio de mayor rendimiento para la infección.
+    explicacion: >
+      La resonancia muestra cerca del 30 % de falsos positivos y falsos
+      negativos y depende de la posición del paciente: rara vez está indicada
+      en el primer nivel y no reemplaza al examen neurológico.
+    fuente: "Cap. 5, «Dos cautelas que ahorran errores»"
+
+  # ── Dolor cervical ──────────────────────────────────────────────
+
+  - id: c05-b09
+    tipo: unica
+    enunciado: >
+      Un paciente con dolor cervical irradiado tiene hipoestesia del tercer
+      dedo y de la cara dorsal del antebrazo, con reflejo tricipital
+      disminuido. ¿Qué raíces se comprometen?
+    opciones:
+      - texto: C5–C6
+        explicacion: C5–C6 da hipoestesia de la cara lateral del brazo y del pulgar, con reflejo bicipital.
+      - texto: C8–T1
+        explicacion: C8–T1 da hipoestesia del meñique y del borde cubital del antebrazo.
+      - texto: C3–C4
+        explicacion: No corresponde a esa distribución.
+      - texto: C6–C7
+        correcta: true
+    explicacion: >
+      C6–C7: *biceps brachii*, *flexor carpi radialis* y *triceps brachii*;
+      reflejo tricipital; hipoestesia del tercer dedo y de la cara dorsal del
+      antebrazo.
+    fuente: "Cap. 5, «Distribución típica por raíz»"
+
+  - id: c05-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué músculos se examinan para las raíces C8–T1?
+    opciones:
+      - texto: "*Abductor digiti minimi*, *abductor pollicis brevis* e *interossei*"
+        correcta: true
+      - texto: "*Deltoideus* y *biceps brachii*"
+        explicacion: Son los músculos clave de C5–C6.
+      - texto: "*Triceps brachii* y *flexor carpi radialis*"
+        explicacion: Corresponden a C6–C7.
+      - texto: "*Trapezius* y *levator scapulae*"
+        explicacion: No figuran en la distribución por raíz del capítulo.
+    explicacion: >
+      C8–T1: *abductor digiti minimi*, *abductor pollicis brevis* e
+      *interossei*, con hipoestesia del meñique y del borde cubital del
+      antebrazo.
+    fuente: "Cap. 5, «Distribución típica por raíz»"
+
+  - id: c05-b11
+    tipo: unica
+    enunciado: >
+      ¿Cómo se realiza la maniobra de Spurling?
+    opciones:
+      - texto: Tracción manual de la cabeza con el paciente sentado
+        explicacion: Esa es la distracción cervical, que alivia el dolor radicular.
+      - texto: Compresión axial con la cabeza en posición neutra
+        explicacion: Esa es la compresión de Jackson.
+      - texto: Inclinación y leve extensión con rotación hacia el lado sintomático, más compresión axial suave
+        correcta: true
+      - texto: Abducción del hombro a 90° con extensión del codo y la muñeca
+        explicacion: Son componentes del ULNT1.
+    explicacion: >
+      Con el paciente sentado, inclinación hacia el lado sintomático con leve
+      extensión y rotación hacia ese lado, y compresión axial suave. Es
+      positiva si reproduce el dolor irradiado en el territorio sospechado.
+    fuente: "Cap. 5, «Maniobra de Spurling»"
+
+  - id: c05-b12
+    tipo: unica
+    enunciado: >
+      ¿Qué hallazgo de la anamnesis orienta a radiculopatía cervical y no solo a
+      dolor radicular sin radiculopatía?
+    opciones:
+      - texto: Dolor eléctrico que irradia al antebrazo
+        explicacion: Es compatible con dolor radicular sin radiculopatía.
+      - texto: Parestesias en la mano
+        explicacion: Pueden existir en el dolor radicular sin déficit.
+      - texto: Dolor que mejora al volver a la posición neutra
+        explicacion: Es característico del dolor referido somático.
+      - texto: Tendencia a soltar objetos y dificultad para abrochar botones
+        correcta: true
+    explicacion: >
+      En la radiculopatía se suman fatiga o debilidad al sostener actividades,
+      dificultad para abrochar botones, tendencia a soltar objetos y síntomas
+      sensitivos persistentes en una distribución estable.
+    fuente: "Cap. 5, «Anamnesis dirigida»"
+
+  - id: c05-b13
+    tipo: unica
+    enunciado: >
+      Un paciente con dolor cervical de nivel de preocupación bajo inicia
+      manejo conservador. ¿Cuánto dura el programa de ejercicio con mejor
+      respaldo?
+    opciones:
+      - texto: Una a dos semanas
+        explicacion: Es más corto que el respaldado.
+      - texto: 6 a 12 semanas, estructurado
+        correcta: true
+      - texto: Seis meses de reposo relativo y luego ejercicio
+        explicacion: El capítulo no indica reposo.
+      - texto: Una sola sesión educativa
+        explicacion: La educación es necesaria, pero el ejercicio estructurado tiene más respaldo.
+    explicacion: >
+      Ejercicio cervical específico (flexores profundos), escapular y aeróbico
+      general; los programas estructurados de 6–12 semanas tienen el mejor
+      respaldo.
+    fuente: "Cap. 5, «Manejo conservador»"
+
+  - id: c05-b14
+    tipo: unica
+    enunciado: >
+      En la consulta por dolor cervical, ¿qué pregunta reemplaza a «¿el dolor
+      pasa de la rodilla?»?
+    opciones:
+      - texto: «¿Pasa del codo?»
+        correcta: true
+      - texto: «¿Pasa del hombro?»
+        explicacion: El referido somático cervical ya llega al hombro y al brazo proximal.
+      - texto: «¿Le duele al girar la cabeza?»
+        explicacion: No separa lo radicular de lo axial.
+      - texto: «¿Le duele en la noche?»
+        explicacion: Es una pregunta de bandera roja, no de irradiación.
+    explicacion: >
+      El dolor que baja por debajo del codo en territorio dermatómico orienta a
+      radiculopatía cervical; el que se queda en el cuello y el trapecio, a
+      dolor mecánico axial.
+    fuente: "Cap. 5, «Qué cambia si el dolor es cervical»"
+
+  # ── Lumbalgia: definición y banderas ────────────────────────────
+
+  - id: c05-b15
+    tipo: unica
+    enunciado: >
+      Un paciente tiene lumbalgia inespecífica desde hace ocho semanas. ¿Cómo se
+      clasifica?
+    opciones:
+      - texto: Aguda
+        explicacion: La aguda dura menos de 6 semanas.
+      - texto: Subaguda
+        correcta: true
+      - texto: Crónica
+        explicacion: La crónica dura más de 12 semanas.
+      - texto: Persistente
+        explicacion: No es una de las categorías del capítulo.
+    explicacion: >
+      Aguda, menos de 6 semanas; subaguda, entre 6 y 12; crónica, más de 12.
+    fuente: "Cap. 5, «Definición y clasificación»"
+
+  - id: c05-b16
+    tipo: unica
+    enunciado: >
+      Entre los pacientes con lumbalgia en atención primaria, ¿cuál es la causa
+      específica más frecuente?
+    opciones:
+      - texto: Tumor o metástasis
+        explicacion: Representa alrededor del 0,7 %.
+      - texto: Infección
+        explicacion: Representa alrededor del 0,01 %.
+      - texto: Enfermedad visceral
+        explicacion: Representa alrededor del 2 %.
+      - texto: Fractura por compresión
+        correcta: true
+    explicacion: >
+      Las causas específicas suman menos del 10 %: fractura por compresión ≈ 4 %,
+      estenosis del canal ≈ 3 %, enfermedad visceral ≈ 2 %, tumor ≈ 0,7 % e
+      infección ≈ 0,01 %.
+    fuente: "Cap. 5, «Definición y clasificación»"
+
+  - id: c05-b17
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la única bandera roja del dolor lumbar con razón de verosimilitud
+      alta por sí sola, que obliga a imagen aunque esté aislada?
+    opciones:
+      - texto: Edad mayor de 50 años
+        explicacion: Se interpreta en combinación con otras banderas.
+      - texto: Dolor nocturno persistente
+        explicacion: Se interpreta en combinación.
+      - texto: Antecedente personal de cáncer
+        correcta: true
+      - texto: Dolor que no mejora con el reposo
+        explicacion: Se interpreta en combinación.
+    explicacion: >
+      Tomadas aisladamente, la mayoría de las banderas tiene baja exactitud.
+      El antecedente de cáncer es la excepción: obliga a imagen (resonancia).
+    fuente: "Cap. 5, tabla «Banderas rojas del dolor lumbar»"
+
+  - id: c05-b18
+    tipo: unica
+    enunciado: >
+      En un hombre con lumbalgia, ¿qué síntoma de cauda equina hay que preguntar
+      de forma explícita porque el paciente no lo reporta espontáneamente?
+    opciones:
+      - texto: La fiebre
+        explicacion: No es un síntoma de cauda equina.
+      - texto: La alteración sexual de aparición reciente
+        correcta: true
+      - texto: El dolor al toser
+        explicacion: No figura entre las banderas de cauda equina del capítulo.
+      - texto: La rigidez matinal
+        explicacion: Orienta a espondiloartritis.
+    explicacion: >
+      Disfunción reciente de esfínteres, anestesia en silla de montar,
+      alteración sexual reciente (disfunción eréctil súbita, hipoestesia
+      genital) y debilidad progresiva bilateral sugieren cauda equina, urgencia
+      quirúrgica. La alteración sexual hay que preguntarla.
+    fuente: "Cap. 5, tabla «Banderas rojas del dolor lumbar»"
+
+  - id: c05-b19
+    tipo: unica
+    enunciado: >
+      Un hombre de 28 años tiene dolor lumbar de seis meses, de inicio
+      insidioso, que mejora con el ejercicio y no con el reposo, lo despierta
+      en la noche y mejora al levantarse. Tuvo una uveítis. ¿Qué se sospecha?
+    opciones:
+      - texto: Espondiloartritis axial
+        correcta: true
+      - texto: Hernia discal L5–S1
+        explicacion: El dolor de patrón inflamatorio con uveítis no orienta a hernia.
+      - texto: Lumbalgia inespecífica crónica
+        explicacion: El patrón inflamatorio y la uveítis son una bandera roja específica.
+      - texto: Fractura por compresión
+        explicacion: No hay trauma, osteoporosis ni esteroides.
+    explicacion: >
+      Inicio antes de los 45 años, dolor inflamatorio de más de 3 meses,
+      respuesta llamativa a los AINE y uveítis, psoriasis o enfermedad
+      inflamatoria intestinal orientan a espondiloartritis axial: remisión a
+      reumatología y radiografía de sacroilíacas.
+    fuente: "Cap. 5, tabla «Banderas rojas del dolor lumbar»"
+
+  - id: c05-b20
+    tipo: unica
+    enunciado: >
+      Un paciente con lumbalgia tiene una demanda laboral en curso y lleva
+      cuatro meses de incapacidad. ¿Qué tipo de bandera es?
+    opciones:
+      - texto: Azul
+        explicacion: Las azules son percepciones del paciente sobre su trabajo, no hechos objetivos.
+      - texto: Amarilla
+        explicacion: Las amarillas son factores psicológicos del paciente.
+      - texto: Negra
+        correcta: true
+      - texto: Naranja
+        explicacion: Las naranjas son psicopatología franca.
+    explicacion: >
+      Las banderas negras son barreras objetivas del sistema, del entorno y de
+      la normativa (litigio, incapacidad prolongada, incentivos económicos);
+      no dependen del paciente y son las más difíciles de mover desde la
+      consulta.
+    fuente: "Cap. 5, tabla «Las banderas de colores en el dolor lumbar»"
+
+  - id: c05-b21
+    tipo: unica
+    enunciado: >
+      ¿Qué banderas tienen el mayor rendimiento en atención primaria para
+      predecir la cronificación de la lumbalgia?
+    opciones:
+      - texto: Las rojas
+        explicacion: Buscan la enfermedad grave, que es rara.
+      - texto: Las negras
+        explicacion: Son barreras objetivas difíciles de mover desde la consulta.
+      - texto: Las naranjas
+        explicacion: Indican psicopatología que exige remisión a salud mental.
+      - texto: Las amarillas
+        correcta: true
+    explicacion: >
+      Las amarillas (catastrofización, kinesiofobia, creencia de que dolor es
+      daño, ánimo depresivo, pasividad) predicen la cronificación mejor que la
+      imagen, se detectan con preguntas simples y son modificables con
+      educación y exposición gradual al movimiento.
+    fuente: "Cap. 5, «Las otras banderas: el modelo biopsicosocial»"
+
+  # ── Examen lumbar ───────────────────────────────────────────────
+
+  - id: c05-b22
+    tipo: unica
+    enunciado: >
+      Un paciente con hernia L4–L5 tiene debilidad de la dorsiflexión del
+      tobillo y del primer dedo. ¿Cómo están los reflejos esperados?
+    opciones:
+      - texto: Aquíleo abolido y rotuliano normal
+        explicacion: La arreflexia aquílea es propia de S1.
+      - texto: Rotuliano abolido y aquíleo normal
+        explicacion: La hiporreflexia rotuliana es propia de L4.
+      - texto: Aquíleo y rotuliano normales
+        correcta: true
+      - texto: Ambos exaltados
+        explicacion: La hiperreflexia sugiere neurona motora superior, no radiculopatía.
+    explicacion: >
+      L5: debilidad dorsiflexora del tobillo y del *extensor hallucis longus*,
+      hipoestesia de la cara lateral de la pierna y el dorso del pie, con
+      reflejos aquíleo y rotuliano normales.
+    fuente: "Cap. 5, «Hallazgos específicos por raíz lumbar»"
+
+  - id: c05-b23
+    tipo: unica
+    enunciado: >
+      Al elevar la pierna sana de un paciente con dolor radicular izquierdo, a
+      los 40° se reproduce el dolor en la pierna izquierda. ¿Qué indica?
+    opciones:
+      - texto: Es muy específico de hernia discal central con irritación radicular severa
+        correcta: true
+      - texto: Es un hallazgo inespecífico sin valor
+        explicacion: El Lasègue cruzado es muy específico.
+      - texto: Sugiere radiculopatía alta L2–L4
+        explicacion: Para las raíces altas se usa el estiramiento femoral.
+      - texto: Indica contractura de los isquiotibiales
+        explicacion: La contractura da dolor en la cara posterior del muslo homolateral.
+    explicacion: >
+      En el Lasègue cruzado se eleva la pierna no afectada; si reproduce el
+      dolor en la sintomática a los 40°, es muy específico de hernia discal
+      central con irritación radicular severa.
+    fuente: "Cap. 5, «Maniobras de tensión radicular»"
+
+  - id: c05-b24
+    tipo: unica
+    enunciado: >
+      Un paciente con dolor en la cara anterior del muslo hace sospechar una
+      radiculopatía L3. ¿Qué maniobra está indicada?
+    opciones:
+      - texto: Lasègue
+        explicacion: Explora sobre todo L5 y S1.
+      - texto: Bragard
+        explicacion: Sensibiliza el Lasègue, que explora L5 y S1.
+      - texto: Spurling
+        explicacion: Es una maniobra cervical.
+      - texto: Estiramiento femoral (Wassermann)
+        correcta: true
+    explicacion: >
+      Para las radiculopatías altas (L2–L4), más raras, se extiende la cadera
+      con la rodilla flexionada en prono o lateral; reproduce dolor en la cara
+      anterior del muslo.
+    fuente: "Cap. 5, «Maniobras de tensión radicular»"
+
+  - id: c05-b25
+    tipo: unica
+    enunciado: >
+      Un hombre de 60 años nota que arrastra el pie derecho desde hace un mes.
+      Tiene dorsiflexión 2/5 y nunca tuvo dolor lumbar ni en la pierna. ¿Cómo
+      se interpreta la ausencia de dolor?
+    opciones:
+      - texto: Confirma la radiculopatía L5, que es indolora
+        explicacion: El dolor incapacitante previo es lo que apoya la lesión radicular.
+      - texto: Amplía el diferencial a peroneo, neurinoma, neurona motora o neoplasia intrarraquídea
+        correcta: true
+      - texto: Descarta cualquier causa neurológica
+        explicacion: La debilidad 2/5 es un déficit neurológico objetivo.
+      - texto: Indica un origen nociplástico
+        explicacion: El dolor nociplástico no produce debilidad real.
+    explicacion: >
+      La parálisis dorsiflexora aislada sin dolor previo amplía el diagnóstico
+      diferencial: atrapamiento del peroneo en la cabeza del peroné, neurinoma
+      del ciático, enfermedad de neurona motora o neoplasia intrarraquídea.
+    fuente: "Cap. 5, «Hallazgos específicos por raíz lumbar»"
+
+  # ── Imágenes ────────────────────────────────────────────────────
+
+  - id: c05-b26
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la prevalencia aproximada de protrusión discal en resonancia en
+      personas asintomáticas de 50 años?
+    opciones:
+      - texto: 10 %
+        explicacion: Es mucho menor que la descrita.
+      - texto: 30 %
+        explicacion: Corresponde a los 20 años.
+      - texto: 60 %
+        correcta: true
+      - texto: 84 %
+        explicacion: Corresponde a los 80 años.
+    explicacion: >
+      La protrusión discal en asintomáticos pasa del 30 % a los 20 años al
+      60 % a los 50 y al 84 % a los 80. Los hallazgos degenerativos son
+      ubicuos y no explican el dolor por sí solos.
+    fuente: "Cap. 5, «Imágenes»"
+
+  - id: c05-b27
+    tipo: unica
+    enunciado: >
+      Una mujer de 74 años con osteoporosis y uso prolongado de prednisona
+      tiene dolor lumbar agudo tras una caída leve. ¿Qué estudio se pide
+      primero?
+    opciones:
+      - texto: Radiografía simple
+        correcta: true
+      - texto: Resonancia con contraste
+        explicacion: Se reserva para sospecha de cáncer o infección.
+      - texto: Ninguno, por ser lumbalgia aguda
+        explicacion: Hay banderas rojas de fractura por compresión.
+      - texto: Gammagrafía ósea
+        explicacion: No figura en la tabla de selección del capítulo.
+    explicacion: >
+      Ante sospecha de fractura por compresión, la radiografía simple es el
+      primer estudio; si es negativa y la sospecha persiste, o hay que datar la
+      fractura, se escala a resonancia.
+    fuente: "Cap. 5, tabla «Selección del estudio de imagen en dolor lumbar»"
+
+  - id: c05-b28
+    tipo: unica
+    enunciado: >
+      Un paciente con radiculopatía S1 de ocho semanas, con déficit, no es
+      candidato a cirugía ni a infiltración. ¿Se pide resonancia?
+    opciones:
+      - texto: Sí, con contraste, para ver la raíz
+        explicacion: El contraste se reserva para cáncer o infección, y aquí no hay indicación de imagen.
+      - texto: Sí, para explicarle el dolor al paciente
+        explicacion: La imagen se pide para planear un procedimiento, no para explicar el dolor.
+      - texto: No, porque su resultado no cambiaría la conducta
+        correcta: true
+      - texto: Sí, cada seis meses para seguir la hernia
+        explicacion: No hay indicación de seguimiento por imagen.
+    explicacion: >
+      En la radiculopatía persistente con déficit se pide resonancia sin
+      contraste solo si el paciente es candidato a cirugía o intervencionismo.
+      La imagen se pide cuando su resultado va a cambiar lo que se hace.
+    fuente: "Cap. 5, tabla «Selección del estudio de imagen en dolor lumbar»"
+
+  # ── Tratamiento y STarT Back ────────────────────────────────────
+
+  - id: c05-b29
+    tipo: unica
+    enunciado: >
+      En la lumbalgia aguda inespecífica, ¿qué medida tiene respaldo?
+    opciones:
+      - texto: Reposo en cama por cinco días
+        explicacion: El reposo en cama está contraindicado.
+      - texto: Acetaminofén en monoterapia como primera línea
+        explicacion: Su evidencia de eficacia en lumbalgia aguda es limitada.
+      - texto: Relajantes musculares por varios meses
+        explicacion: Prescribirlos por períodos prolongados está entre lo que no se debe hacer.
+      - texto: Calor superficial
+        correcta: true
+    explicacion: >
+      Las guías recomiendan educación, mantener la actividad, volver al trabajo
+      pronto, AINE en ciclos cortos (en general no más de 5–7 días) y calor
+      superficial, con eficacia pequeña pero consistente.
+    fuente: "Cap. 5, «Lumbalgia aguda inespecífica»"
+
+  - id: c05-b30
+    tipo: unica
+    enunciado: >
+      En el ensayo original del STarT Back, ¿qué proporción de pacientes de
+      alto riesgo tuvo dolor incapacitante persistente?
+    opciones:
+      - texto: 22 %
+        explicacion: Corresponde al grupo de bajo riesgo.
+      - texto: 62 %
+        explicacion: Corresponde al grupo de riesgo medio.
+      - texto: 80 %
+        correcta: true
+      - texto: 95 %
+        explicacion: No es la cifra del capítulo.
+    explicacion: >
+      El dolor incapacitante persistente fue del 22 % en bajo riesgo, 62 % en
+      medio y 80 % en alto. Adaptar el tratamiento al riesgo mejora los
+      desenlaces y ahorra costos.
+    fuente: "Cap. 5, «Cuestionario STarT Back»"

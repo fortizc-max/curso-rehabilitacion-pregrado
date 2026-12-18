@@ -1,0 +1,242 @@
+---
+title: "9 · Ejercicio y recuperación funcional"
+subtitle: "Prescripción de ejercicio, prevención de caídas y remisión"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 9** del *Manual de Rehabilitación para el Médico General*, de Catalina Pallejá López y Nixon Calambas. Este resumen recoge lo esencial; el capítulo completo trae el detalle de la prescripción aeróbica, de fuerza y de flexibilidad, los recursos de apoyo (AHA, VIVIFRAIL) y el desarrollo de la prevención de caídas (anexo H del libro).
+:::
+
+## Antes de empezar
+
+El ejercicio es la intervención con mayor efecto sobre la función en casi todos los cuadros del manual, y la que se prescribe peor: sin dosis, sin progresión y sin escribirla. «Haga ejercicio» no es una prescripción, igual que «tome analgésicos» no lo es. Este capítulo enseña a escribirla con la precisión de un medicamento, a adaptarla a la enfermedad de base y a reconocer cuándo detenerla; y explica por qué el reposo prolongado es el mecanismo por el que un síntoma acaba convertido en discapacidad.
+
+**Al terminar, usted debe poder:**
+
+- reconocer los síntomas físicos persistentes (SFP), afirmar el diagnóstico de forma positiva y orientar la conducta;
+- identificar el ciclo evitación → desacondicionamiento → discapacidad y usar el ejercicio como exposición gradual al movimiento;
+- prescribir con el esquema FITT y adaptarlo a las condiciones clínicas más frecuentes;
+- calcular la intensidad por frecuencia cardíaca (Tanaka, Karvonen) y por esfuerzo percibido (Borg modificada 0–10);
+- estructurar una sesión y reconocer las banderas para detenerla;
+- tamizar y estratificar el riesgo de caídas e indicar las cuatro intervenciones con mayor evidencia;
+- decidir cuándo basta un programa domiciliario y cuándo se requiere fisioterapia institucional o fisiatría.
+
+**Lo que no se debe olvidar**
+
+1. El ciclo evitación → desacondicionamiento → discapacidad explica buena parte de la consulta; el ejercicio funciona como exposición gradual al movimiento.
+2. El ejercicio se prescribe con dosis escrita, como un medicamento: frecuencia, intensidad, tiempo, tipo, volumen y progresión.
+3. Se modifica **una sola variable a la vez**, en incrementos de alrededor del **10 % por semana**.
+4. La intensidad se vigila por frecuencia cardíaca o por esfuerzo percibido; con **betabloqueadores**, la frecuencia deja de ser guía y se usa Borg.
+5. Preguntar **«¿se ha caído en los últimos doce meses?»** es una de las intervenciones más rentables de la consulta.
+
+## Médico general y equipo de rehabilitación
+
+La mayor parte del tratamiento de un paciente con una condición rehabilitable pasa por el médico general: evalúa, prescribe analgesia y ejercicio, educa, decide la remisión y coordina el cuidado a largo plazo. Cuatro principios sostienen esa postura: marco biopsicosocial, orientación a la recuperación funcional (la meta es la actividad y la participación, no la imagen normal), decisión compartida y resolver la mayor parte, remitiendo lo que excede.
+
+| Disciplina | Qué hace | Cuándo remitir |
+|---|---|---|
+| Fisiatría | Diagnostica la discapacidad, define objetivos, maneja la espasticidad, formula órtesis, prótesis y sillas, coordina el equipo | Discapacidad neurológica establecida, espasticidad que interfiere, dispositivos complejos, falta de respuesta al manejo conservador |
+| Fisioterapia | Fuerza, arcos, equilibrio, marcha, transferencias, dosificación del ejercicio | Déficit de fuerza, equilibrio o marcha; dolor que no cede; riesgo de caída; postoperatorio |
+| Terapia ocupacional | Actividades de la vida diaria, adaptación del entorno, ayudas técnicas, mano funcional | Dependencia en actividades básicas o instrumentales; secuela de la mano; adaptar la casa o el trabajo |
+| Fonoaudiología | Comunicación y **disfagia** | **Toda sospecha de disfagia** (tos con la comida, voz húmeda, neumonías a repetición); afasia o disartria |
+| Psicología y neuropsicología | Ánimo, catastrofización, afrontamiento; funciones cognitivas tras lesión cerebral | Depresión o ansiedad que bloquean el programa; miedo al movimiento; déficit cognitivo tras TCE o ACV |
+| Trabajo social | Red de apoyo, cuidador, vivienda, trámites, retorno laboral | Paciente solo o con cuidador sobrecargado; barreras económicas; sospecha de maltrato |
+
+: El equipo de rehabilitación {tbl-colwidths="[18,42,40]"}
+
+En el equipo **multidisciplinario** cada profesional fija sus propios objetivos y el paciente recibe planes paralelos; en el **interdisciplinario** se acuerda un plan único con objetivos comunes. La pregunta que lo distingue, al paciente que vuelve de un centro de rehabilitación: «¿le dijeron cuál es la meta?».
+
+**Una remisión útil lleva cuatro elementos:** el diagnóstico funcional («gonartrosis bilateral con debilidad de *quadriceps femoris*, TUG de 18 s y dos caídas en el último año», no «gonartrosis»), el objetivo («que suba los ocho escalones de su casa»), las precauciones (carga permitida, riesgo cardiovascular, anticoagulación) y lo que ya se hizo. Un informe de vuelta compuesto solo de agentes físicos pasivos (ultrasonido, TENS, parafina, láser), sin evaluación funcional ni programa para la casa, indica que no hubo ejercicio.
+
+## Síntomas físicos persistentes
+
+Fatiga, dolor, cefalea, niebla cognitiva, mareo o síntomas digestivos que persisten semanas o meses sin alteración estructural identificable. Incluyen la fibromialgia, el síndrome de fatiga crónica, el síndrome post-COVID, el intestino irritable y los trastornos neurológicos funcionales; **no representan daño estructural en curso** y se interpretan como una amplificación de las señales internas por el sistema nervioso central.
+
+- **Tres niveles de factores.** Los *predisponentes* (sexo, adversidad temprana, rasgos de personalidad) y los *desencadenantes* (infección, lesión, cirugía, estrés agudo) ya pasaron; el tratamiento actúa sobre los *sostenedores*: hipervigilancia somática, búsqueda persistente de una causa biomédica, **evitación de la actividad por miedo**, conflictos laborales o relacionales.
+- **Criterio F.I.T.** *Funcional* (no lo mantiene una patología estructural en curso), *Inconsistente* (fluctúa, no se correlaciona con el daño ni con la carga, cambia con el ánimo) y *Triggered* (estímulos inocuos lo reactivan).
+- **Conducción de la consulta.** Escuchar y evaluar; **afirmar** el diagnóstico de forma positiva (los síntomas son reales y comunes, hay una explicación y la mayoría mejora), en lugar de «no le encontramos nada»; explicar el mecanismo (un sistema de alarma que se quedó encendido) y reintroducir la actividad de forma gradual.
+
+::: {.callout-warning appearance="simple"}
+**Salvaguarda.** Este enfoque se aplica después de excluir razonablemente las causas estructurales que cambian la conducta, no como atajo para evitar el estudio. Un cambio del patrón sintomático obliga a reevaluar.
+:::
+
+## Ciclo evitación, desacondicionamiento y discapacidad
+
+El paciente con síntomas persistentes, dolor crónico, secuela neurológica u osteoartritis avanzada entra con frecuencia en un ciclo: síntoma persistente → miedo al movimiento (kinesiofobia, catastrofismo) → evitación de actividades → desacondicionamiento (fuerza, capacidad aeróbica, equilibrio) → pérdida de roles y participación → más síntoma. El ejercicio prescrito rompe el ciclo como **exposición gradual al movimiento**: empieza por debajo del umbral que dispara el síntoma y avanza tan lento como haga falta para que el paciente mejore sin agravamiento. En consulta se explica con un dibujo y dos frases: el reposo prolongado mantiene el círculo; volver al movimiento de manera gradual es la salida.
+
+## Actividad física y ejercicio
+
+La *actividad física* es cualquier movimiento corporal que aumenta el gasto energético; el *ejercicio* es actividad física repetida, planificada, estructurada y con un propósito, que el médico prescribe con dosis. Las modalidades no son intercambiables: caminar no previene caídas, entrenar el equilibrio sí; caminar no revierte la sarcopenia, el trabajo de fuerza sí.
+
+| Población | Recomendación de la OMS |
+|---|---|
+| Adulto | **150–300 min/semana** de aeróbico moderado, o 75–150 min de vigoroso, más fortalecimiento **≥ 2 días/semana** |
+| Adulto mayor | Lo anterior, más actividad multicomponente con equilibrio y fuerza funcional **≥ 3 días/semana** |
+| Niños y adolescentes (5–17 años) | ≥ 60 min diarios en promedio de actividad moderada a vigorosa; fortalecimiento muscular y óseo ≥ 3 días/semana |
+| Embarazo y posparto | La recomendación del adulto, sin contraindicación obstétrica |
+| Condiciones crónicas y discapacidad | La misma dosis del adulto, adaptada a la capacidad; hay beneficio aun sin alcanzarla |
+
+: Recomendaciones de actividad física {tbl-colwidths="[28,72]"}
+
+Cualquier actividad cuenta, algo es mejor que nada y se limita el tiempo sedentario. La barrera principal es la **adherencia**: una prescripción que no contempla cómo el paciente la va a sostener está incompleta.
+
+## Evaluación previa al programa
+
+El tamizaje preparticipación del ACSM reemplazó la antigua clasificación en tres categorías de riesgo. Se apoya en tres variables: el nivel actual de actividad (al menos moderada, 30 min, 3 o más días por semana, durante los últimos tres meses), los **signos o síntomas** de enfermedad cardiovascular, metabólica o renal (dolor torácico, disnea desproporcionada, síncope con el ejercicio, ortopnea, edema, palpitaciones, claudicación, soplo) y la intensidad deseada.
+
+| Situación | No hace ejercicio regular | Hace ejercicio regular |
+|---|---|---|
+| Sin enfermedad ni síntomas | Sin aval; iniciar ligera a moderada y progresar | Continuar y progresar sin aval |
+| Enfermedad conocida sin síntomas | Aval antes de cualquier intensidad | Moderada sin aval; aval antes de pasar a vigorosa |
+| Con signos o síntomas | Aval obligatorio antes de iniciar | Suspender y obtener aval antes de retomar |
+
+: Tamizaje preparticipación {tbl-colwidths="[28,36,36]"}
+
+El ACSM ya no considera la prueba de esfuerzo un componente obligatorio del aval en asintomáticos.
+
+## Intensidad
+
+**Frecuencia cardíaca máxima.** Fox–Haskell: 220 − edad (sobrestima en jóvenes, subestima en mayores). Tanaka: **208 − 0,7 × edad**, más precisa. **Karvonen** usa la reserva de frecuencia cardíaca: FC objetivo = FC reposo + % intensidad × (FCmáx − FC reposo).
+
+| Paciente de 45 años (FCmáx 176 lpm) | FC de reposo | % FCmáx (64–76 %) | Karvonen (40–59 % HRR) |
+|---|:-:|:-:|:-:|
+| Deportista | 52 lpm | 113–134 lpm | 102–125 lpm |
+| Sedentario | 78 lpm | 113–134 lpm | 117–136 lpm |
+
+: Ejemplo del libro: misma intensidad moderada por dos métodos {tbl-colwidths="[34,18,24,24]"}
+
+Karvonen individualiza el objetivo y es preferible cuando se dispone de la FC de reposo. Las fórmulas tienen una dispersión de ± 10–12 lpm y no sirven con **betabloqueadores** (la FCmáx cae 20–30 %), fibrilación auricular, marcapasos o neuropatía autonómica diabética. En esos pacientes se prescribe por **percepción del esfuerzo** y se ancla el programa en una medida funcional: la **prueba de caminata de seis minutos** (submáxima, segura, reproducible) o, cuando el tamizaje lo indica, la prueba de esfuerzo, que mide la FCmáx real y el umbral de isquemia.
+
+**Talk test.** Si habla con comodidad, la intensidad es ligera a moderada; si debe pausar para respirar, está cerca del umbral ventilatorio; si no puede sostener la conversación, es vigorosa. No lo afectan los cronotrópicos.
+
+| Intensidad | % HRR | % FCmáx | MET adulto joven | Borg 6–20 | Borg modificada 0–10 |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Ligera | 30–39 | 57–63 | 2,0–2,9 | 9–11 | 2–3 |
+| Moderada | 40–59 | 64–76 | 3,0–5,9 | 12–13 | 4–6 |
+| Vigorosa | 60–89 | 77–95 | 6,0–8,7 | 14–17 | 7–8 |
+| Casi máxima a máxima | ≥ 90 | ≥ 96 | ≥ 8,8 | ≥ 18 | 9–10 |
+
+: Equivalencia entre métodos de intensidad aeróbica (ACSM) y escala de Borg modificada {tbl-colwidths="[22,13,13,18,16,18]"}
+
+## Principio FITT-VP
+
+| Componente | Frecuencia | Intensidad | Tiempo | Tipo | Progresión |
+|---|---|---|---|---|---|
+| Aeróbico | 3–5 días/sem | Moderada (64–76 % FCmáx) o vigorosa (77–95 %) | 30–60 min moderado; 20–60 vigoroso | Caminata, bicicleta, natación | Primero el tiempo, después la intensidad |
+| Fuerza | 2–3 días/sem por grupo | 60–80 % de 1-RM; 8–12 repeticiones | 1–3 series, 8–10 ejercicios | Grupos mayores; máquinas, bandas, peso corporal | Primero repeticiones, después carga |
+| Equilibrio | 2–3 días/sem | Reducir base de sustentación y apoyo visual | 10–15 min | Tai Chi, Otago | Aumentar la dificultad, no la duración |
+| Flexibilidad | Diaria o casi diaria | Hasta tensión, nunca dolor | 15–30 s por grupo, 2–4 repeticiones | Estiramiento estático | Aumentar el tiempo de sostén |
+
+: Esquema FITT-VP para el adulto sano {tbl-colwidths="[13,15,22,17,18,15]"}
+
+**Volumen:** 500–1.000 MET-minutos por semana (unos 150 min de actividad moderada o 75 de vigorosa). **Fuerza:** en no entrenados, 60–70 % de 1-RM con 8–12 repeticiones, y una serie por grupo ya produce mejoras; prioridad a los ejercicios multiarticulares. **Flexibilidad:** el estiramiento dinámico va en el calentamiento; el estático, el balístico y la FNP, como programa aparte.
+
+**Progresión:** «comenzar bajo e ir lento», con cerca del 10 % por semana en una sola variable; en fuerza, subir la carga 5–10 % cuando el paciente completa la serie sin fatiga. Si termina la semana más adolorido o cansado que al empezar, la progresión fue demasiado rápida. En el sedentario es legítimo empezar por debajo de la dosis terapéutica (diez minutos de caminata que se cumplen), porque el mayor beneficio relativo lo obtiene quien pasa de cero a poco; la adherencia se trabaja anclando el ejercicio a una rutina existente y revisando lo hecho en cada consulta.
+
+## Prescripción por condición clínica
+
+| Condición | Núcleo del programa | Precaución | Beneficio |
+|---|---|---|---|
+| Hipertensión | Aeróbico 150 min/sem moderado, sesiones ≥ 30 min | Fuerza dinámica; evitar isométricos máximos con Valsalva | ↓ TA sistólica 5–8 mmHg |
+| Diabetes tipo 2 | Aeróbico 150 min/sem **más** fuerza 2–3 días/sem | Con insulina, glucemia capilar previa > 100 mg/dL | ↓ HbA1c 0,5–0,7 % |
+| Post-ACV | Movilización a las 24–72 h; control motor, equilibrio, marcha | No en las primeras 24 h; aeróbico de baja intensidad a 60–75 % FCmáx | Marcha y autonomía |
+| Osteoartritis de rodilla y cadera | **Fuerza** de *quadriceps femoris* y glúteos; aeróbico de bajo impacto | Evitar impacto alto en fase dolorosa | ↓ dolor y ↑ función, comparable a los AINE |
+| Dolor lumbar crónico | Cualquier programa sostenido | La adherencia importa más que la modalidad | Primera línea |
+| Fibromialgia | Aeróbico desde 5–10 min hasta 20–30; fuerza liviana | La sobrecarga inicial genera abandono | ↓ dolor y fatiga |
+| Adulto mayor frágil, sarcopenia | **Fuerza progresiva** y equilibrio | Proteína 1,2–1,5 g/kg/día como parte de la prescripción | ↓ caídas, ↑ independencia |
+| Parkinson | Aeróbico moderado-alto; equilibrio; marcha | Riesgo de caída durante la sesión | ↑ calidad de vida |
+| Post-COVID con fatiga | Inicio **muy** gradual, según tolerancia | **El ejercicio mal dosificado empeora el cuadro** (malestar post-esfuerzo) | No forzar |
+| Enfermedades neuromusculares | Aeróbico y fuerza **submáximos** | Evitar el excéntrico de alta intensidad; remitir a fisiatría | Mantener función |
+| Obesidad | Aeróbico 200–300 min/sem; fuerza como adyuvante | Sin dieta no hay pérdida de peso | 5–10 % del peso (con dieta) |
+
+: Modificaciones por condición clínica {tbl-colwidths="[20,30,30,20]"}
+
+## Sesión, banderas y contraindicaciones
+
+Toda sesión tiene **calentamiento** (5–10 min), **fase central** (20–40 min) y **enfriamiento** (5–10 min), que previene la hipotensión post-esfuerzo.
+
+::: {.callout-important appearance="simple"}
+**Banderas para detener la sesión y consultar:** dolor torácico opresivo o irradiado, disnea desproporcionada, mareo o presíncope, palpitaciones nuevas, dolor musculoesquelético agudo, hipoglucemia sintomática o caída inexplicada del rendimiento habitual.
+:::
+
+| Absolutas | Relativas (iniciar con precaución y supervisión) |
+|---|---|
+| Infarto en los últimos 5–7 días sin evaluación cardiológica; angina inestable | TAS > 180 o TAD > 110 mmHg |
+| Tromboembolismo pulmonar o TVP activa | Arritmia no controlada con repercusión hemodinámica |
+| Infección aguda con fiebre > 38 °C | Fractura no consolidada en la región a ejercitar |
+| Dolor severo no controlado | Hemoglobina de 7 a 8 g/dL: solo actividad ligera |
+| Falla cardíaca descompensada, crisis hiperglucémica, EPOC con SpO₂ < 88 % en reposo | Plaquetas de 20.000 a 50.000/µL: aeróbico suave, sin fuerza contra resistencia ni contacto |
+| Hemoglobina < 7 g/dL; plaquetas < 20.000/µL | Hipoglucemia no controlada; osteoporosis muy severa con fractura reciente |
+
+: Contraindicaciones para iniciar el programa {tbl-colwidths="[50,50]"}
+
+Las cifras hematológicas coinciden con los umbrales transfusionales de uso corriente. En la enfermedad cardiovascular estable el entrenamiento de fuerza no está contraindicado (AHA): cargas moderadas y respiración continua sin Valsalva. Para el adulto mayor frágil, **VIVIFRAIL** asigna una cartilla gratuita de ejercicios según la capacidad funcional.
+
+## Prevención de caídas
+
+Una de cada tres personas mayores de 65 años cae al menos una vez al año, y una de cada dos después de los 80; la fractura de cadera tiene 20–30 % de mortalidad al primer año. El riesgo se extiende al paciente joven con discapacidad motora (TRM, ACV, esclerosis múltiple, parálisis cerebral, ataxias).
+
+- **Tamizar:** «¿se ha caído en los últimos doce meses?». Una respuesta afirmativa, la inestabilidad o el miedo a caer obligan a medir la marcha: velocidad **< 0,8 m/s** o TUG **> 15 s**.
+- **Estratificar:** *bajo* (sin caídas o una caída no grave, sin alteración de marcha o equilibrio): educación y reevaluación anual. *Intermedio* (caída no grave con problemas de marcha o equilibrio): ejercicio dirigido de fuerza y equilibrio. *Alto* (caída con lesión, ≥ 2 caídas en 12 meses, fragilidad, incapacidad de levantarse solo en una hora o sospecha de síncope): valoración multifactorial e intervención multidominio.
+- **Intervenir:** (1) ejercicio multicomponente de equilibrio y fuerza de miembros inferiores, ≥ 3 sesiones semanales, mínimo 12 semanas; (2) revisión y desprescripción de fármacos que aumentan el riesgo (benzodiacepinas, antidepresivos sedantes, antipsicóticos, opioides, antihipertensivos que producen ortostatismo, hipoglucemiantes, anticolinérgicos); (3) manejo de la hipotensión ortostática, estudiando como síncope las caídas inexplicadas; (4) entorno, calzado y ayudas técnicas.
+- **Riesgo óseo:** en el adulto mayor con caída se evalúa el riesgo de fractura.
+
+**Protocolo de ortostatismo:** acostado al menos 5 min, TA y FC; de pie, al minuto 1 y al 3 (la guía WFG extiende al 5). Es positivo con caída de la sistólica ≥ 20 mmHg, de la diastólica ≥ 10 mmHg o síntomas.
+
+## Remisión
+
+Cuatro disparadores concentran casi todas las remisiones al especialista: **espasticidad** clínicamente significativa, indicación de **órtesis o prótesis**, **silla de ruedas adaptada** (la estándar la formula el médico general) y **dolor complejo** o de difícil control.
+
+| Programa institucional de fisioterapia | Programa domiciliario desde la consulta |
+|---|---|
+| Postoperatorio musculoesquelético con protocolo | Adulto sedentario sin patología (la fisioterapia no sustituye al gimnasio) |
+| Fase subaguda de ACV, TCE o lesión medular | Lumbalgia aguda inespecífica en mejoría |
+| Reentrenamiento motor específico | Dolor crónico en paciente motivado y adherente |
+| Déficit persistente más allá de 4–6 semanas de manejo adecuado | Paciente con programa activo que solo requiere ajustes |
+| Rehabilitación cardíaca, pulmonar u oncológica; modalidades que requieren equipo | Baja probabilidad de beneficio (demencia avanzada, falta de adherencia documentada) |
+
+: Fisioterapia institucional o programa domiciliario {tbl-colwidths="[50,50]"}
+
+Se remite **primero al fisiatra** cuando hay espasticidad candidata a toxina o fenol, una órtesis que condiciona la fisioterapia, dolor complejo, comorbilidad compleja (cardiopatía descompensada, EPOC con desaturación, anticoagulación, osteoporosis severa) o un plan multidisciplinario que requiere coordinación. La remisión (media página) agrega restricciones, comorbilidades, medicación, frecuencia y duración propuestas (p. ej., 3 sesiones por semana durante 8 semanas) y los datos del remitente.
+
+**Educación terapéutica.** Se acuerdan metas medibles (subir las escaleras de la casa, cargar al nieto) y se comprueba la comprensión pidiendo al paciente que explique con sus palabras lo que va a hacer en casa. El cuidador recibe entrenamiento en transferencias y cambios de posición cada 2 horas en el postrado.
+
+## Lo mínimo en la consulta de quince minutos
+
+Paciente prototipo: adulto con dolor crónico musculoesquelético no oncológico.
+
+1. **¿Qué dolor?** Localización, intensidad, duración, banderas rojas; agudo postraumático u oncológico frente a crónico no oncológico (capítulo 4).
+2. **¿Qué nivel de actividad?** «En una semana habitual, ¿cuántos minutos camina o se ejercita?». Por debajo de 150 min/semana, la prescripción de ejercicio es prioritaria sobre cualquier ajuste farmacológico.
+3. **¿Programa supervisado o domiciliario?** El domiciliario con seguimiento mensual basta en la mayoría.
+
+**Receta operativa:** educación (3–5 min: el dolor crónico no equivale a daño persistente, el reposo prolongado empeora, el ejercicio es analgesia); prescripción FITT escrita (aeróbico moderado 30–40 min, 3–5 veces por semana, más fuerza progresiva 2–3 veces por semana); analgesia según el mecanismo y el territorio (AINE en ciclo corto en patrón lumbar regional, no en el adulto mayor); control a las 4–6 semanas.
+
+::: {.callout-important appearance="simple"}
+**Remisión.** Espasticidad clínicamente significativa, indicación de órtesis o prótesis, silla de ruedas adaptada y dolor complejo o de difícil control. Una remisión que dice «terapia física» es una remisión perdida: diagnóstico funcional, objetivo, precauciones y lo que ya se hizo.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c09-e01}
+Mujer de 73 años con hipertensión (amlodipino, enalapril), diabetes tipo 2 (metformina), gonartrosis bilateral sintomática y SAHOS leve. Consulta porque le duelen las rodillas y ya no puede ir a misa. IMC 28; una caída en los últimos 6 meses, sin lesión; TUG 19 s; velocidad de marcha 0,72 m/s. TA 136/82 sentada y 124/78 de pie; glucemia 118 mg/dL.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] El riesgo de caída es intermedio: una caída no grave con alteración de la marcha.
+- [ ] La prueba de ortostatismo es positiva, porque la sistólica baja al ponerse de pie.
+- [x] Una prescripción adecuada incluye aeróbico de bajo impacto, 20 min/día, 5 días/semana, con Borg modificado 4–5, y fortalecimiento de *quadriceps femoris* y glúteos.
+- [ ] Como tiene diabetes y riesgo de caída, se aplaza el ejercicio hasta la valoración por fisiatría.
+- [x] Se remite a fisiatría si no mejora en 8 semanas o ante una nueva caída.
+:::
+
+::: {.respuesta-modelo}
+La velocidad de marcha (< 0,8 m/s) y el TUG (> 15 s) están alterados y hubo una caída no grave: **riesgo intermedio**, que indica un programa dirigido de fuerza y equilibrio. La sistólica baja 12 mmHg, por debajo del umbral de 20, y no hay síntomas: el ortostatismo es negativo. Con metformina y glucemia de 118 mg/dL no hay riesgo de hipoglucemia, de modo que no hay contraindicación. El plan del libro: educación sobre gonartrosis y ejercicio; bicicleta estática o caminata en plano 20 min/día, 5 días/semana, Borg 4–5; sentadillas con apoyo, 3 series de 10, dos veces por semana; equilibrio monopodal con apoyo; revisar las alfombras; control en 4 semanas y remisión a fisiatría si no mejora en 8 semanas o ante una nueva caída.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap09-evaluacion.qmd).
+
+{{< quiz cap09 >}}

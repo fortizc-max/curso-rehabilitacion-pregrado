@@ -1,0 +1,271 @@
+---
+title: "10 · Rehabilitación del adulto mayor"
+subtitle: "Función, fragilidad, sarcopenia, delirium y caídas"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 10** del *Manual de Rehabilitación para el Médico General*, de Juan Diego Monsalve Toro, Manuel Felipe Jaramillo López y Juan Camilo Ibarra Jurado. Este resumen recoge lo esencial; el capítulo completo trae los dos casos comparados de la Valoración Geriátrica Integral, la escala clínica de fragilidad comentada y los protocolos de la SPPB, el Lawton-Brody, el Mini-Cog y la prevención de caídas (anexos A, B, L y H del libro).
+:::
+
+## Antes de empezar
+
+La población colombiana envejece rápido, y el adulto mayor llega a la consulta por otra cosa: por la presión, por la rodilla, por el control de la diabetes. Su desenlace depende de su función, y la función no se pregunta. Un anciano que camina lento, que perdió fuerza de prensión o que se cayó el año pasado carga un riesgo que ninguna cifra de laboratorio muestra. Medirlo toma cinco minutos.
+
+**Al terminar, usted debe poder:**
+
+- documentar la **capacidad funcional** como un signo vital más y reconocer el valor de la Valoración Geriátrica Integral frente a la historia clínica convencional;
+- aplicar las pruebas de desempeño físico de consultorio (velocidad de marcha, TUG, levantarse-sentarse, equilibrio, SPPB, prensión) con sus puntos de corte;
+- distinguir **fragilidad, sarcopenia y dinapenia**, que llevan a intervenciones distintas;
+- tamizar la fragilidad con FRAIL y PRISMA-7, y la sarcopenia con SARC-F y el algoritmo EWGSOP2;
+- reconocer el **delirium**, incluida su forma hipoactiva, buscar la causa fuera del cerebro y prevenirlo con medidas no farmacológicas;
+- estratificar el riesgo de caídas y actuar sobre los factores modificables, incluida la revisión de la medicación;
+- prescribir ejercicio multicomponente y aporte proteico, y reconocer lo que **no** se debe hacer.
+
+**Lo que no se debe olvidar**
+
+1. La capacidad funcional previa es el mejor predictor del desenlace de cualquier hospitalización o programa: se documenta como un signo vital.
+2. Fragilidad, sarcopenia y dinapenia no son sinónimos, y confundirlas lleva a intervenciones equivocadas.
+3. La fragilidad es la última ventana en que la intervención revierte la trayectoria; la discapacidad establecida rara vez lo hace.
+4. El delirium que más se pasa por alto es el **hipoactivo**, y es el de peor pronóstico.
+5. Revisar la medicación es, con frecuencia, la intervención más rentable de toda la valoración.
+
+## Síndromes geriátricos en cascada
+
+Cuatro síndromes geriátricos forman una misma cascada: **fragilidad**, **sarcopenia**, **desacondicionamiento asociado a hospitalización** y **caídas**. La sarcopenia debilita, la hospitalización produce desacondicionamiento y las caídas precipitan más sarcopenia y más hospitalización. El ejercicio es la intervención con mayor evidencia sobre los cuatro.
+
+## Valoración Geriátrica Integral
+
+La **Valoración Geriátrica Integral** (VGI) es un proceso diagnóstico multidimensional: la historia convencional busca la enfermedad; la VGI busca la capacidad de la persona para seguir viviendo su vida, y de ella sale un plan de cuidado coordinado. Aplicada y ejecutada, mejora la supervivencia y la permanencia en casa.
+
+| Dominio | Contenido |
+|---|---|
+| Clínico | Comorbilidad, **polifarmacia**, nutrición, dolor, continencia, visión y audición |
+| Funcional | Actividades básicas e instrumentales, marcha, equilibrio, riesgo de caída |
+| Cognitivo y afectivo | Deterioro cognitivo y depresión, que se manifiestan como pérdida funcional |
+| Social | Con quién vive, quién lo cuida, red de apoyo, recursos |
+| Ambiental | Escaleras, iluminación, baño, alfombras, pasamanos |
+
+: Los cinco dominios de la VGI {tbl-colwidths="[22,78]"}
+
+Ante un adulto mayor, la pregunta de apertura es «¿qué puede hacer, con quién cuenta y dónde vive?». Dos pacientes con la misma enfermedad pueden recibir planes opuestos según esas respuestas.
+
+## Evaluación funcional como signo vital geriátrico
+
+En una cohorte de mayores de 70 años ingresados por enfermedad médica, el **35 %** egresó con peor desempeño en las actividades básicas que dos semanas antes del ingreso (63 % en los de 90 años o más). El estado funcional se documenta siempre referido a **dos semanas antes del ingreso**: sin esa línea de base no se puede definir discapacidad *nueva*.
+
+### Actividades de la vida diaria
+
+- **Índice de Katz:** seis actividades básicas (6 = independencia; ≤ 2 = alteración severa). La pérdida ocurre en orden inverso al desarrollo: primero el baño, por último la alimentación.
+- **Índice de Barthel:** 0–100; **≤ 85** ya indica dependencia clínicamente relevante.
+- **Escala de Lawton-Brody:** actividades instrumentales; más sensible al deterioro temprano que el Katz (anexo B del libro).
+
+### Pruebas de desempeño físico
+
+| Prueba | Técnica | Punto de corte |
+|---|---|---|
+| Velocidad de marcha en 4 m | Paso confortable, promedio de dos intentos | **≤ 0,8 m/s**: discapacidad funcional; < 0,6 m/s: riesgo de caída de 61 % |
+| TUG | Levantarse, caminar, girar y sentarse (capítulo 2) | **> 15 s** en comunidad: riesgo de caídas; > 30 s: indicación de silla de ruedas (capítulo 12) |
+| Levantarse-sentarse cinco veces | Sin usar las manos | **> 15 s**: debilidad de extensores de cadera y rodilla; fragilidad y riesgo de caídas |
+| Equilibrio en 4 etapas | 10 s en pies juntos, semitándem, tándem y monopodálico | No tolerar el tándem 10 s; monopodálico < 6,5 s (riesgo de 45 %) |
+| Fuerza de prensión | Dinamómetro JAMAR, mejor de tres intentos | **< 27 kg** en hombres y **< 16 kg** en mujeres (EWGSOP2) |
+| Nueve agujeros (*9-Hole Peg Test*) | Colocar y retirar nueve clavijas con cada mano | > 21 s (dominante) o > 25 s (no dominante) |
+
+: Pruebas de consultorio en menos de cinco minutos {tbl-colwidths="[22,38,40]"}
+
+La velocidad de marcha es el predictor único más robusto en geriatría.
+
+### Batería corta de rendimiento físico (SPPB)
+
+La SPPB integra equilibrio, velocidad de marcha en 4 m y levantarse cinco veces de la silla; cada dominio vale 0–4 y la suma va de 0 a 12 (protocolo en el anexo A del libro).
+
+Un puntaje **≤ 8** sugiere fragilidad y limitación funcional; un cambio de **1 punto** es clínicamente sustancial. Un SPPB bajo predice mortalidad, hospitalización, institucionalización, caídas, fractura de cadera y **deterioro funcional incidente**: identifica al paciente que todavía no es dependiente pero va camino de serlo. El programa Vivifrail usa ese puntaje para asignar una ruta de ejercicio multicomponente.
+
+### Tamizaje cognitivo breve
+
+Se empieza por la **queja del informante**, que predice más que la del propio paciente. En la **fluidez verbal semántica**, menos de **10 animales** en un minuto justifica evaluación cognitiva formal. Se tamiza con el **Mini-Cog** (anexo L del libro: tres minutos, poco sesgado por la escolaridad); el **MoCA** se pide ante sospecha de deterioro *leve* o tras un ACV; el **MMSE** se interpreta con cautela, porque sobrediagnostica con baja escolaridad. Un tamizaje positivo abre una evaluación y obliga a descartar tres causas reversibles: **delirium, depresión y fármacos** (anticolinérgicos, benzodiacepinas, opioides).
+
+## Fragilidad, sarcopenia y dinapenia
+
+| | Sarcopenia | Dinapenia | Fragilidad |
+|---|---|---|---|
+| Naturaleza | Enfermedad muscular | Pérdida de fuerza por la edad | Síndrome multidimensional |
+| Criterio primario | Fuerza baja + cantidad o calidad muscular baja | Fuerza baja con masa que puede estar conservada | 3 de 5 criterios de Fried o índice de déficits |
+| Tamizaje en consulta | SARC-F | Dinamometría de prensión | FRAIL |
+| Tratamiento principal | Ejercicio de fuerza + nutrición proteica | Ejercicio de fuerza (predominio neuromuscular) | Multicomponente: ejercicio, nutrición, comorbilidad y polifarmacia |
+
+: Comparación operativa de los tres conceptos {tbl-colwidths="[19,27,27,27]"}
+
+Las tres coexisten con frecuencia: la evaluación empieza por lo común a todas (prensión, velocidad de marcha, SPPB, peso) y después se clasifica.
+
+## Fragilidad
+
+### Cuatro términos previos
+
+- **Capacidad funcional:** lo que la persona puede hacer hoy.
+- **Reserva funcional:** la distancia entre la capacidad actual y el umbral por debajo del cual aparece la dependencia; el ejercicio es la intervención con más evidencia para reconstruirla.
+- **Trayectoria funcional:** la curva de la capacidad en el tiempo, en escalera descendente: cada evento agudo produce una caída brusca y una recuperación *incompleta*.
+- **Discapacidad:** la pérdida establecida de la independencia.
+
+La trayectoria va de la **robustez** (reserva conservada) a la **fragilidad** (reserva agotada, aún independiente) por envejecimiento, sedentarismo y enfermedad, y de la fragilidad a la **discapacidad** por un evento agudo. Solo desde la fragilidad la trayectoria se revierte con ejercicio y nutrición; desde la discapacidad la vuelta es excepcional. El desacondicionamiento asociado a hospitalización (capítulo 11) es uno de los eventos que producen el escalón.
+
+### Fenotipo de Fried y acumulación de déficits
+
+El **fenotipo de Fried**, modelo físico útil para la prevención, exige tres o más de cinco criterios: pérdida de peso involuntaria (≈ 4,5 kg o 5 % en un año), agotamiento autopercibido, prensión en el quintil más bajo, lentitud en el quintil más lento para 15 pies (≈ 4,6 m) y gasto energético en el quintil más bajo. Uno o dos criterios = **prefrágil**; ninguno = **robusto**. Los tres últimos son quintiles de la cohorte original; los cortes absolutos que circulan vienen de consensos posteriores.
+
+La **acumulación de déficits de Rockwood** es multidimensional y útil para estratificar el riesgo global. Su versión clínica, la **escala clínica de fragilidad (CFS)**, tiene 9 niveles y se aplica en menos de un minuto: de 1 (en forma) a 9 (terminalmente enfermo); el nivel 4 es vulnerable sin dependencia, el **5** necesita ayuda en las actividades instrumentales (transporte, finanzas, medicación) y el **6**, también en las básicas (baño, vestido).
+
+### Tamizaje breve: FRAIL y PRISMA-7
+
+**FRAIL** pregunta por fatiga, resistencia (subir un piso sin pausas), deambulación (100 m sin pausas), enfermedades (cinco o más) y pérdida de peso (> 5 % en seis meses). Dos respuestas afirmativas indican prefragilidad; tres o más, fragilidad. Frente al fenotipo de Fried tiene sensibilidad del 100 % y especificidad del 58 %: descarta con confianza y, si es positivo, se confirma con Fried.
+
+**PRISMA-7**, para urgencias o consulta breve: más de 85 años; sexo masculino; problema de salud que impide la actividad habitual; necesita ayuda regular; problema de salud que obliga a permanecer en casa; no cuenta con alguien cercano en caso de necesidad (el «no» suma); usa bastón, caminador o silla de ruedas. **Tres o más** positivas sugieren fragilidad. Predice el ingreso a UCI y la mortalidad a 28 días en urgencias.
+
+En la encuesta SABE Colombia 2015, el 15,2 % de los adultos mayores en comunidad eran frágiles y el 55,8 % en hogares geriátricos.
+
+## Sarcopenia
+
+El consenso EWGSOP2 define la sarcopenia como una enfermedad muscular (*muscle failure*): baja **fuerza** como criterio primario (el consenso de 2010 partía de la masa), baja cantidad o calidad muscular como confirmación y bajo rendimiento físico como marcador de severidad.
+
+| Paso | Criterio |
+|---|---|
+| **Encontrar** (*find*) | SARC-F o sospecha clínica: caídas, debilidad, marcha lenta, dificultad para levantarse, pérdida de peso muscular |
+| **Evaluar** (*assess*): sarcopenia **probable** | Prensión < 27 kg (hombres) o < 16 kg (mujeres), o levantarse cinco veces > 15 s |
+| **Confirmar** (*confirm*): sarcopenia **confirmada** | Masa muscular apendicular por DEXA < 20 kg (hombres) o < 15 kg (mujeres), o índice por talla < 7,0 kg/m² (hombres) y < 5,5 kg/m² (mujeres) |
+| **Severidad** (*severity*): sarcopenia **severa** | Velocidad ≤ 0,8 m/s, SPPB ≤ 8, TUG ≥ 20 s, o no completar 400 m (o ≥ 6 min) |
+
+: Algoritmo EWGSOP2 (FACS) {tbl-colwidths="[32,68]"}
+
+El médico general no necesita DEXA: con dinamometría y la prueba de levantarse cinco veces identifica la **sarcopenia probable**, que ya justifica intervenir con ejercicio de fuerza y nutrición proteica.
+
+El **SARC-F** (fuerza, asistencia para caminar, levantarse, subir escaleras, caídas; 0–2 cada ítem) sugiere sarcopenia con **≥ 4** y obliga a confirmar con dinamometría o la prueba de levantarse de la silla.
+
+### Sarcopenia primaria y secundaria
+
+La sarcopenia es **primaria** si no hay otra causa que el envejecimiento, y **secundaria** si coexiste con enfermedad sistémica inflamatoria, inactividad o nutrición inadecuada. La distinción tiene dos consecuencias:
+
+- **Búsqueda etiológica:** no hay «sarcopenia por la edad» hasta descartar neoplasia oculta, insuficiencia cardíaca o renal, enfermedad inflamatoria, hipertiroidismo, malabsorción y depresión con anorexia.
+- **Tratamiento:** en la primaria, ejercicio de fuerza progresiva y aporte proteico son el tratamiento; en la secundaria son insuficientes sin tratar la causa; en la variante por inactividad, lo decisivo es movilizar al paciente.
+
+En la **obesidad sarcopénica** el índice de masa corporal engaña; la prensión y la velocidad de marcha muestran el problema.
+
+## Dinapenia
+
+La dinapenia (Clark y Manini, 2008) es la pérdida de fuerza asociada a la edad, considerada aparte de la masa: los cambios de masa explican menos del 5 % de la varianza de los cambios de fuerza. Su origen es predominantemente **neural** (menor impulso supraespinal, denervación de fibras tipo II con reinervación por motoneuronas lentas). Lo que se mide es la **fuerza**; el tratamiento es **ejercicio de fuerza progresivo en carga**; el **suplemento proteico sin entrenamiento** no la resuelve.
+
+## Delirium
+
+Es una alteración **aguda** de la atención y de la conciencia, que **fluctúa** a lo largo del día y es secundaria a una causa orgánica; la demencia se instala en años. Para reconocerlo se pregunta a la familia cómo estaba el paciente la semana anterior.
+
+La forma que más se pasa por alto es el **delirium hipoactivo**, el enfermo tranquilo y somnoliento que se interpreta como «decaído»: la más frecuente en el anciano y la de peor pronóstico. Se tamiza con el **4AT** (alerta, orientación, atención, cambio agudo o fluctuante).
+
+La causa rara vez está en el cerebro: infección, **medicamentos** (anticolinérgicos, benzodiacepinas, opioides, antihistamínicos sedantes, o su suspensión brusca), dolor, retención urinaria, estreñimiento, deshidratación, trastornos metabólicos, hipoxemia y anemia. Se revisan la sonda, la vejiga, el intestino, la fórmula médica y el dolor antes que la tomografía de cráneo.
+
+::: {.callout-tip appearance="simple"}
+**Prevención no farmacológica:** movilizar temprano; ciclo de sueño y vigilia; reorientar con reloj, calendario y un familiar; hidratación; devolver **gafas y audífono**; retirar cuanto antes sondas y contenciones (la contención física agrava el delirium). La terapia **no se suspende**: se adapta. Los antipsicóticos no acortan el cuadro y se reservan para la agitación severa, en la dosis más baja y por el menor tiempo.
+:::
+
+## Caídas
+
+La síntesis operativa está en el capítulo 9 y el desarrollo completo en el anexo H del libro, basado en las *World Guidelines for Falls Prevention and Management for Older Adults*.
+
+| Riesgo | Criterios | Conducta |
+|---|---|---|
+| Bajo | Sin caídas en 12 meses y sin alteración de marcha o equilibrio | Educación y reevaluación anual |
+| Intermedio | Una caída no grave con problemas de marcha o equilibrio | Programa de fuerza y equilibrio (Otago, Tai Chi o equivalente), revisión ocular y de calzado |
+| Alto | Caída con lesión, ≥ 2 caídas en 12 meses, fragilidad documentada, incapacidad de levantarse del suelo o sospecha de síncope | Valoración multifactorial e intervención multidominio: ejercicio, revisión farmacológica, entorno, comorbilidad |
+
+: Algoritmo WFG en tres niveles {tbl-colwidths="[13,47,40]"}
+
+### Fractura por fragilidad
+
+Es la que ocurre tras un trauma de baja energía (caída desde la propia altura o menos) en cadera, vértebra, antebrazo distal, húmero proximal o pelvis.
+
+- **Evento centinela:** en el adulto mayor, una fractura de muñeca tras un tropiezo es osteoporosis hasta que se demuestre lo contrario (se descartan osteomalacia, hiperparatiroidismo y mieloma).
+- **Predice la siguiente**, con riesgo máximo en los dos años posteriores; cerrar la brecha de tratamiento antirresortivo corresponde al médico general.
+- **Tratamiento doble:** el hueso (calcio, vitamina D, antirresortivos u osteoformadores) y la caída.
+
+## Tratamiento integrado
+
+Ejercicio y nutrición son la base del manejo de fragilidad, sarcopenia, desacondicionamiento y caídas, no de todos los síndromes geriátricos. La prescripción detallada está en el capítulo 9.
+
+| Componente | Prescripción |
+|---|---|
+| Aeróbico | 3–5 días/semana, intensidad moderada, 30 min (caminar, bicicleta estática, natación) |
+| Fuerza | 2–3 días/semana, 8–10 grupos mayores, 10–15 repeticiones, 1–3 series |
+| Equilibrio | 2–3 días/semana (Tai Chi, Otago, ejercicios específicos) |
+| Flexibilidad | Diaria o casi diaria |
+
+: Ejercicio multicomponente (FITT) {tbl-colwidths="[22,78]"}
+
+**Adulto mayor desacondicionado o sarcopénico.** Se inicia con 10–15 repeticiones al 50–60 % de 1 RM (Borg 5–6 en la escala modificada 0–10, capítulo 9), priorizando la resistencia; tolerada la carga, se progresa a 70–80 % de 1 RM (Borg 7–8), 8–12 repeticiones a fallo, 2–3 veces por semana. Grupos prioritarios: **extensores de cadera y rodilla**, **estabilizadores de escápula, aductores de hombro y extensores de codo** (para manejar bastón, caminador o muletas, capítulo 12) y **plantiflexores**, que son además los que más se retraen en el paciente postrado.
+
+### Contraindicaciones del entrenamiento estructurado
+
+Angina inestable, falla cardíaca terminal, arritmia inestable, presión > 200/110 mmHg, aneurisma, hemorragia intracerebral o retiniana reciente, enfermedad sistémica aguda no controlada y demencia grave, entre otras. Se añaden dos condiciones hematológicas:
+
+**Hemoglobina:** < 8 g/dL se difiere el ejercicio estructurado; 8–10 g/dL, intensidad ligera sin aeróbico exigente, vigilando disnea, palpitaciones y mareo; > 10 g/dL, sin restricción. **Plaquetas:** < 20.000/µL, solo movilización pasiva y actividades de la vida diaria; 20.000–50.000/µL, intensidad ligera sin resistencia progresiva, sin Valsalva y sin riesgo de caída; > 50.000/µL, programa habitual.
+
+Una contraindicación temporal suspende el **entrenamiento estructurado**, no la movilización: el paciente sigue saliendo de la cama, sentándose y caminando hasta el baño.
+
+### Nutrición y vitamina D
+
+Proteína de **1,2–1,5 g/kg/día** (frente a 0,8 de la recomendación clásica), rica en leucina, acoplada al ejercicio y con al menos unos **30 g en cada una** de las tres comidas principales; las cenas tipo «galletas con café» no alcanzan ese umbral.
+
+**Vitamina D:** 800 UI/día con déficit demostrado (25-OH-vitamina D < 30 ng/mL) o en hogares geriátricos; no se respalda la suplementación universal.
+
+::: {.callout-warning appearance="simple"}
+**Lo que no se hace:**
+
+- prescribir testosterona, hormona del crecimiento o IGF-1 para sarcopenia o fragilidad;
+- suspender la actividad física para «descansar» a un adulto mayor frágil tras una hospitalización;
+- asumir que la pérdida de peso involuntaria es «normal» en el envejecimiento: siempre obliga a estudio;
+- prescribir entrenamiento aeróbico progresivo estándar en el adulto con post-COVID y malestar post-esfuerzo (capítulo 11).
+:::
+
+## Lo mínimo en la consulta de quince minutos
+
+El adulto mayor llega por otra cosa. El mínimo oportunista se organiza con las **cinco M** de la *American Geriatrics Society*: **Mente**, **Movilidad**, **Medicamentos**, **Multicomplejidad** y **lo que más importa al paciente**.
+
+**Cinco preguntas** (menos de tres minutos, al paciente o al acompañante):
+
+1. ¿Se ha caído en el último año?
+2. ¿Ha perdido peso sin proponérselo en los últimos meses?
+3. ¿Necesita ayuda para tomar sus medicamentos, manejar el dinero o usar el transporte?
+4. ¿En las últimas dos semanas se ha sentido decaído, deprimido o sin esperanza, o ha perdido el interés en hacer las cosas? (equivale al PHQ-2)
+5. ¿Hay alguien que pueda ayudarle si se enferma o tiene una urgencia?
+
+**Tres observaciones** (menos de dos minutos): verlo caminar de la sala de espera al consultorio; **Get Up and Go** cualitativo (levantarse sin manos, caminar tres metros, girar, sentarse); y presión arterial acostado o sentado y de pie: una caída **≥ 20 mmHg sistólica o ≥ 10 mmHg diastólica** al minuto 1 o 3 predice caídas y obliga a revisar los antihipertensivos.
+
+**Regla de los tres síes y dos noes:** tres respuestas de riesgo o dos signos de alarma motora (marcha lenta o vacilante, no se levanta sin manos, no completa el Get Up and Go) indican una valoración geriátrica más larga y un plan de prevención.
+
+::: {.callout-important appearance="simple"}
+**No esperan al siguiente control:** caída con fractura o con pérdida de conciencia; delirium que no cede al retirar la causa.
+
+**Remisión programada:** pérdida funcional reciente no explicada por la enfermedad de base; velocidad de marcha < 0,8 m/s con deterioro documentado frente al año anterior; pérdida de peso no intencional; sarcopenia confirmada con dinamometría o con la prueba de levantarse de la silla. La lentitud para caminar nunca se atribuye a «la edad».
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c10-e01}
+Mujer de 80 años que consulta por dolor mecánico de la rodilla derecha y control de hipertensión; vive con su hija. Entró a la consulta caminando lento, del brazo de la hija. Toma losartán, hidroclorotiazida 25 mg, ibuprofeno «cuando le duele», alprazolam «para dormir», omeprazol y calcio. Se cayó dos veces en el último año, perdió 3 kg en seis meses sin proponérselo, la hija le organiza el pastillero y desde la última caída no quiere salir. Presión acostada 135/80; al minuto 1 de pie, 110/70 con mareo. En el Get Up and Go necesita las manos para levantarse y gira en varios pasos. La prensión se siente débil.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] Tiene hipotensión ortostática, y la hidroclorotiazida es un fármaco que se revisa por ese motivo.
+- [ ] La conducta prioritaria es una radiografía de rodilla, porque el motivo de consulta es la gonalgia.
+- [x] El ibuprofeno y el alprazolam son fármacos potencialmente inapropiados que conviene retirar, el segundo con titulación gradual.
+- [ ] Con la prensión débil se confirma la sarcopenia y no hace falta otra medición.
+- [x] Se cita a una evaluación geriátrica ampliada (FRAIL, Lawton-Brody, Mini-Cog, dinamometría, revisión de medicamentos) y se remite a fisiatría para fortalecimiento, equilibrio y reentrenamiento de la marcha.
+:::
+
+::: {.respuesta-modelo}
+La caída de 25 mmHg en la sistólica con mareo es una **hipotensión ortostática** iatrogénica; el libro reduce la hidroclorotiazida a la mitad. Se suspende el ibuprofeno (AINE tópico y acetaminofén según necesidad) y se retira el alprazolam de forma gradual. Caídas, pérdida de peso, dependencia para la medicación, ánimo bajo y Get Up and Go alterado dan alta probabilidad de **fragilidad y sarcopenia**, pendientes de confirmar con FRAIL y dinamometría. El plan incluye la cita ampliada, la interconsulta a fisiatría, la participación de la hija y la meta que la paciente define: volver a salir a misa y bañarse sin ayuda.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap10-evaluacion.qmd).
+
+{{< quiz cap10 >}}

@@ -1,0 +1,275 @@
+---
+title: "1 · Funciones y estructuras corporales"
+subtitle: "Anatomía y examen físico"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 1** del *Manual de Rehabilitación para el Médico General*, de Miguel Ángel Gutiérrez Ramírez. Este resumen recoge lo esencial; el capítulo completo trae el examen región por región, las figuras anatómicas y el atlas de fuerza muscular (anexo C).
+:::
+
+## Antes de empezar
+
+El examen físico no necesita equipo costoso y, bien hecho, resuelve la mayoría de las preguntas que después se intentan contestar con imágenes. Un examen que **localiza** convierte un síntoma en un diagnóstico topográfico, y eso cambia la remisión, el estudio que se pide y el tratamiento.
+
+**Al terminar, usted debe poder:**
+
+- conducir un examen musculoesquelético y neurológico estructurado: escala MRC, escala de Ashworth, reflejos, sensibilidad por dermatomas y observación de la marcha;
+- localizar la lesión con esos hallazgos: neurona motora superior, neurona motora inferior, miopatía, neuropatía focal, ataxia sensitiva o cerebelosa;
+- diferenciar la debilidad verdadera de la limitación por dolor, de la fatiga y de la disfunción articular;
+- decidir cuándo remitir.
+
+**Lo que no se debe olvidar**
+
+1. La comparación entre el arco **activo** y el **pasivo** separa el problema articular del neuromuscular.
+2. Un reflejo abolido y uno exaltado no son dos grados de lo mismo: apuntan a localizaciones **opuestas**.
+3. La **asimetría** vale más que el valor absoluto, y un reflejo no se declara ausente sin maniobra de refuerzo.
+4. Confundir la debilidad verdadera con el dolor, la fatiga o la disfunción articular cambia el diagnóstico.
+5. El objetivo es **localizar**, no graduar: se escribe «flexión de cadera derecha 3/5», nunca «debilidad leve».
+
+## Movilidad articular
+
+Se explora primero el movimiento **activo** (lo ejecuta el paciente), después el **pasivo** (lo moviliza el examinador con el paciente relajado), y se compara con el lado contralateral.
+
+| Hallazgo | Dónde está el problema | Ejemplos |
+|---|---|---|
+| Pasivo conservado, activo limitado | Unidad neuromuscular o tendinosa | Paresia, ruptura del manguito rotador, mano caída por lesión radial, pie caído |
+| Activo y pasivo igualmente limitados | La articulación misma | Artrosis avanzada, capsulitis adhesiva, retracción capsular |
+
+: Activo frente a pasivo {tbl-colwidths="[30,30,40]"}
+
+El error técnico que más falsea un arco es **no aislar la articulación**: el tronco y la escápula compensan la abducción del hombro, y la pelvis disimula la limitación de la cadera. Se fija con una mano el segmento proximal y la medición se detiene en el instante en que ese segmento empieza a moverse.
+
+**Mínimo a explorar en toda consulta** (menos de un minuto):
+
+- **Hombro:** rotación interna (hasta qué vértebra alcanza el pulgar por detrás de la espalda).
+- **Cadera:** rotación interna y externa pasivas. Con cadera y rodilla a 90°, una rotación interna limitada o dolorosa antes de 20° aumenta la probabilidad de patología intraarticular (coxartrosis incipiente, entre otras), aun con radiografía normal. La pérdida temprana de la rotación interna es el signo más precoz de coxartrosis.
+- **Tobillo:** dorsiflexión y plantiflexión pasivas con la rodilla extendida, para detectar el equino.
+
+## Fuerza muscular
+
+### Debilidad, fatiga, fatigabilidad y disnea
+
+| Término | Qué es | Qué localiza |
+|---|---|---|
+| **Debilidad (paresia)** | Pérdida *objetiva* de fuerza: el segmento cede contra resistencia. Es un signo. | Su distribución localiza la lesión |
+| **Fatiga** | Sensación *subjetiva* de cansancio, con fuerza normal. Es un síntoma. | Anemia, depresión, hipotiroidismo, insuficiencia cardíaca, cáncer; casi nunca es neuromuscular si está aislada |
+| **Fatigabilidad** | Caída *objetiva y reproducible* de la fuerza con la repetición, que se recupera con el reposo. Es un signo. | Unión neuromuscular (miastenia gravis) |
+| **Disnea** | Dificultad respiratoria que el paciente llama «debilidad». | Limitación cardiopulmonar o, a la inversa, debilidad diafragmática (ortopnea) |
+
+: Debilidad, fatiga, fatigabilidad y disnea {tbl-colwidths="[18,47,35]"}
+
+### Escala MRC
+
+| Grado | Definición |
+|:-:|---|
+| 0 | No hay contracción visible ni palpable |
+| 1 | Contracción visible o palpable, sin movimiento articular |
+| 2 | Completa el arco *eliminando* la gravedad, no contra ella |
+| 3 | Completa **todo** el arco contra la gravedad, pero cede ante cualquier resistencia |
+| 4 | Vence la gravedad y una resistencia, pero con menos fuerza que el lado contralateral o que la esperada |
+| 5 | Fuerza normal: vence la resistencia máxima del examinador |
+
+: Escala del *Medical Research Council* (MRC) {tbl-colwidths="[10,90]"}
+
+Un movimiento que vence la gravedad solo en parte del arco no alcanza el grado 3. Los modificadores 4−, 4 y 4+ no pertenecen a la escala original y su reproducibilidad entre examinadores es menor. La dificultad práctica está en separar el grado 5 del 4; para eso se explora cada grupo en posiciones de ventaja y de desventaja del brazo de palanca (anexo C del libro).
+
+### Los seis grupos de mayor rendimiento
+
+| Grupo muscular | Raíz dominante | Actividad que sostiene |
+|---|:-:|---|
+| Abducción del hombro | C5 | Alcanzar por encima del hombro: peinarse, vestirse |
+| Flexión del codo | C5–C6 | Llevar la mano a la boca |
+| Extensión de la muñeca | C6–C7 | Estabiliza la mano para el puño y la pinza; apoyo sobre bastón y caminador |
+| Flexión de la cadera | L2–L3 | Avanzar el miembro en el balanceo; subir escaleras |
+| Extensión de la rodilla | L3–L4 | Levantarse de una silla; es el grupo cuya debilidad más se asocia a caídas |
+| Dorsiflexión del tobillo | L4–L5 | Despejar el pie en el balanceo; su debilidad produce pie caído y estepaje |
+
+: Los seis grupos del *MRC Sum Score* {tbl-colwidths="[28,17,55]"}
+
+Puntuados en ambos lados forman el **MRC Sum Score** (6 grupos × 2 lados × 5 puntos = 60). Por debajo de **48/60** define la debilidad adquirida en la unidad de cuidado intensivo (capítulo 11).
+
+### Fuerza de prensión y pruebas globales
+
+El **dinamómetro JAMAR** da una medida cuantitativa: paciente sentado, codo a 90°, antebrazo neutro, tres intentos por mano, se registra el mejor. Puntos de corte de EWGSOP2 para fuerza baja: **< 27 kg en hombres** y **< 16 kg en mujeres**. Se validaron en el **adulto mayor**; en el joven importa la asimetría entre manos o la caída respecto de una medición previa.
+
+En la **maniobra de Mingazzini superior** (brazos extendidos, ojos cerrados), el descenso con **pronación** indica lesión piramidal contralateral sutil; el ascenso o desvío con movimientos serpenteantes de los dedos indica pérdida propioceptiva. Levantarse de una silla sin usar las manos explora la fuerza proximal del miembro inferior.
+
+## Trofismo y fasciculaciones
+
+La **distribución** de la atrofia orienta: simétrica proximal → miopatía; asimétrica distal con fasciculaciones → enfermedad de neurona motora inferior; limitada a un nervio → neuropatía por atrapamiento. Una diferencia de perímetro **≥ 1 cm** en muslo o pantorrilla es significativa.
+
+La **fasciculación** es la contracción espontánea y visible de una unidad motora. Aislada es frecuentísima y benigna (párpados, gemelos, con cafeína o falta de sueño). Se vuelve preocupante por su compañía: fasciculaciones con atrofia y debilidad, junto con hiperreflexia o espasticidad, obligan a considerar enfermedad de motoneurona. Se buscan con el músculo relajado, luz tangencial y al menos 30 s de observación; en la lengua, dentro de la boca y sin protruirla.
+
+## Tono y espasticidad
+
+El **tono** es la resistencia al estiramiento pasivo con el paciente relajado. La **espasticidad** es un aumento del tono **dependiente de la velocidad**, con hiperreflexia, parte del síndrome de neurona motora superior. Es dinámica: estímulos nocivos banales (uña encarnada, infección urinaria, vejiga llena) la aumentan de un día para otro. No siempre se trata: la espasticidad extensora del miembro inferior puede ser el soporte que permite ponerse de pie.
+
+**Cómo se evalúa:** paciente relajado; segmento tomado por encima y por debajo de la articulación; movilización **primero lenta y después rápida**; comparación con el lado opuesto. Movilizar solo despacio es el error que más veces hace concluir «tono normal» en un paciente espástico.
+
+| Término | Qué siente el examinador | Dónde localiza |
+|---|---|---|
+| **Espasticidad** | Resistencia dependiente de la velocidad, enganche que cede («navaja»). Predomina en flexores del miembro superior y extensores del inferior | Neurona motora superior: ACV, lesión medular, parálisis cerebral |
+| **Rigidez** | Resistencia uniforme en todo el arco, independiente de la velocidad («tubo de plomo»; «rueda dentada» con temblor) | Ganglios basales: enfermedad de Parkinson |
+| **Distonía** | Contracciones sostenidas que producen posturas anormales y repetidas, que empeoran con la acción | Ganglios basales |
+| **Hipotonía / flacidez** | Resistencia disminuida o ausente; el segmento «cae» | Neurona motora inferior, músculo, cerebelo; fase aguda (*shock* medular o ACV agudo) antes de la espasticidad |
+| **Retracción** | Tope firme y constante que no cede | Partes blandas, no neurológico |
+
+: Alteraciones del tono {tbl-colwidths="[18,47,35]"}
+
+La **escala de Ashworth modificada** (0, 1, 1+, 2, 3, 4) mide la resistencia que percibe el examinador, que mezcla un componente neural y otro mecánico; depende de la velocidad, la posición y la relajación, y dos examinadores pueden asignar grados distintos al mismo paciente. **El objetivo no es graduar, es leer**: comparar puntajes de examinadores distintos no informa; comparar los del mismo examinador a lo largo del tiempo, sí. En la nota importa si el tono está aumentado, si limita el rango pasivo y si interfiere con una actividad concreta.
+
+## Reflejos
+
+El reflejo miotático es un arco de **una sola sinapsis** en uno o dos segmentos medulares. Si se interrumpe cualquier eslabón (nervio, raíz, asta anterior), el reflejo **desaparece**: neurona motora inferior. Si se pierde el freno del haz corticoespinal, el reflejo se **exagera**, se difunde y puede haber clonus: neurona motora superior.
+
+**Técnica:** martillo con peso, sostenido por el extremo del mango, golpe seco desde la muñeca sobre el **tendón**, paciente relajado, misma fuerza a cada lado. Antes de declarar un reflejo ausente se hace la **maniobra de refuerzo de Jendrassik** (entrelazar los dedos y tirar, para los miembros inferiores; apretar los dientes, para los superiores).
+
+| Reflejo | Raíz | Nervio | Valor clínico |
+|---|:-:|---|---|
+| Bicipital | C5–**C6** | Musculocutáneo | Flexión del codo |
+| Estilorradial | **C5**–C6 | Radial | Su inversión (flexión de los dedos) indica lesión medular C5–C6 |
+| Tricipital | **C7** | Radial | Extensión del codo |
+| Pectoral | C5–T1 | Pectorales | Su exaltación es signo temprano de mielopatía cervical alta |
+| Rotuliano | L2–**L4** | Femoral | Extensión de la rodilla |
+| Aductor | L2–L4 | Obturador | La respuesta **cruzada** indica lesión piramidal |
+| Aquíleo | **S1** | Tibial | Abolición asimétrica → radiculopatía S1; bilateral → polineuropatía |
+
+: Reflejos osteotendinosos (graduación: 0 ausente, + disminuido, ++ normal, +++ vivo, ++++ con clonus) {tbl-colwidths="[17,12,20,51]"}
+
+Hay personas sanas con reflejos vivos simétricos. Lo que orienta es la **simetría** y el conjunto con la fuerza, el tono y la sensibilidad.
+
+**Reflejos patológicos:**
+
+- **Babinski:** extensión del primer dedo con abanico de los demás al estimular el borde lateral de la planta. Indica lesión piramidal. Sus sucedáneos (Chaddock, el más sensible; Oppenheim; Gordon) tienen el mismo significado.
+- **Hoffmann:** flexión del pulgar al percutir la uña del dedo medio. Aparece en personas sanas, sobre todo si es bilateral y simétrico; gana peso cuando es asimétrico o se acompaña de hiperreflexia, clonus o Babinski.
+- **Clonus:** unas pocas sacudidas agotables pueden verse en personas ansiosas; el clonus **sostenido** es siempre patológico.
+
+::: {.callout-warning appearance="simple"}
+**La triple flexión no es «retira al dolor».** Es un reflejo espinal estereotipado, idéntico cada vez, que puede estar presente con la médula aislada del cerebro. Contarla como «retira» infla la escala de Glasgow. Si al cambiar el sitio y la intensidad del estímulo la respuesta es siempre la misma, es refleja; si el paciente localiza o gradúa la retirada, hay función supraespinal.
+:::
+
+## Sensibilidad
+
+Dos sistemas se exploran por separado:
+
+| Sistema | Modalidades | Maniobra |
+|---|---|---|
+| Cordones posteriores | Tacto fino, vibración, propiocepción | Algodón, diapasón de **128 Hz** en maléolo medial y primer dedo, movimiento pasivo del primer dedo con ojos cerrados |
+| Haz espinotalámico lateral (contralateral) | Dolor, temperatura | Punta roma (nunca aguja), tubo frío y caliente |
+
+: Sistemas sensitivos {tbl-colwidths="[28,30,42]"}
+
+Pueden lesionarse por separado (**disociación sensitiva**). En el **síndrome de Brown-Séquard** se pierden, del mismo lado de la hemisección, la propiocepción, la vibración y la fuerza; del lado contrario, el dolor y la temperatura, desde algunos segmentos por debajo del nivel.
+
+![Mapa de dermatomas (del libro). Puntos clave: C5 hombro lateral, C6 pulgar, C7 dedo medio, C8 meñique, T4 pezón, T10 ombligo, L3 rodilla anterior, L5 dorso del pie, S1 borde lateral del pie y talón.](../figuras/cap01/dermatomas.png){width=70% fig-align="center"}
+
+Al buscar una hipoestesia no se explora solo «el guante y la bota»: en el paciente con riesgo de úlcera importan las prominencias óseas (talón, cabezas de los metatarsianos, sacro), y una hipoestesia que no sigue el patrón esperado es un dato (nervio, raíz, nivel medular o hemicuerpo). El borde se delimita desplazándose **desde la zona anestésica hacia la sana**.
+
+## Localización: neurona motora superior o inferior
+
+| | Neurona motora superior | Neurona motora inferior |
+|---|---|---|
+| Tono | Aumentado (espasticidad) | Disminuido (flacidez) |
+| Trofismo | Conservado (atrofia tardía por desuso) | Atrofia precoz |
+| Reflejos | Hiperreflexia | Hiporreflexia o arreflexia |
+| Babinski | Presente | Ausente |
+| Fasciculaciones | Ausentes | Presentes |
+| Patrón | Hemiparesia, paraparesia, cuadriparesia | Por raíz, plexo o nervio |
+
+: Neurona motora superior frente a inferior {tbl-colwidths="[20,40,40]"}
+
+La esclerosis lateral amiotrófica combina signos de las dos. **La distribución del déficit es el dato con mayor poder localizador del examen neurológico**:
+
+![Distribución del déficit y lo que localiza (del libro): (1) hemiparesia faciobraquiocrural → encéfalo contralateral; (2) paraparesia con nivel sensitivo horizontal → médula; (3) proximal simétrica → músculo; (4) distal simétrica en guante y bota → polineuropatía; (5) territorio de un nervio → lesión focal (aquí, peroneo común); (6) tetraparesia → médula cervical, Guillain-Barré o enfermedad neuromuscular difusa.](../figuras/cap01/distribucion-deficit.png){width=100%}
+
+**Patrones que hay que reconocer:**
+
+- **Debilidad proximal simétrica**, sin déficit sensitivo: miopatías (distrofias, miositis, estatinas, corticoides, tiroides). Dificultad para peinarse, levantarse de una silla baja o subir escaleras.
+- **Debilidad distal simétrica crónica**: polineuropatías. En casos incipientes, dificultad para caminar en puntas (S1) y en talones (L4–L5); arreflexia aquílea precoz.
+- **Debilidad fluctuante con fatigabilidad**, proximal y craneal (ptosis, diplopía): miastenia gravis.
+- **Debilidad ascendente aguda con arreflexia**: síndrome de Guillain-Barré, a menudo tras una infección respiratoria o gastrointestinal.
+- **Paraparesia con nivel sensitivo**: lesión medular. Con retención urinaria y anestesia en silla de montar: **síndrome de cauda equina, urgencia**.
+
+## Coordinación, equilibrio y marcha
+
+La regla que ordena el examen: la inestabilidad que **empeora notablemente al cerrar los ojos** es propioceptiva (o vestibular bilateral); la que **ya existe con los ojos abiertos** es cerebelosa o vestibular. El Romberg positivo demuestra dependencia excesiva de la visión y no distingue por sí solo entre lo propioceptivo y lo vestibular. La dismetría y el temblor de intención en dedo-nariz y talón-rodilla sugieren lesión cerebelosa ipsilateral.
+
+La marcha se observa en al menos **10 metros**, más tres maniobras: **talones** (dorsiflexores, L4–L5), **puntillas** (plantiflexores, S1) y **tándem** (cerebelo, sistema vestibular, mielopatía cervical). El apoyo ocupa alrededor del 60 % del ciclo y el balanceo el resto; el paciente inestable alarga el doble apoyo.
+
+Tres cuadros comparten el aspecto de «pie que no sube» y se manejan distinto:
+
+| Cuadro | Rango pasivo | Manejo |
+|---|---|---|
+| **Pie caído** (peroneo común, L5) | Conservado; falla la dorsiflexión activa. Marcha en estepaje | Órtesis y tratamiento de la causa |
+| **Equino estructural** | Limitado también en reposo (retracción del *triceps surae* o de la cápsula) | Elongación o cirugía |
+| **Equino dinámico espástico** | Razonable si se moviliza lento; equino al caminar o al movilizar rápido | Tratamiento del tono |
+
+: Pie caído y equino {tbl-colwidths="[28,42,30]"}
+
+**¿Pie caído peroneo o L5?** La inversión depende del *tibialis posterior* (L5, nervio tibial) y la abducción de cadera del *gluteus medius* (L5, glúteo superior). Pie caído con inversión y abducción conservadas → nervio peroneo; si alguna falla → raíz L5.
+
+Otros patrones: **hemiparético** (circunducción y equino), **parkinsoniano** (pasos cortos, festinación), **atáxico cerebeloso** (base ancha), **atáxico sensitivo** (mira los pies, Romberg positivo), **Trendelenburg** (caída de la cadera contralateral por debilidad del *gluteus medius*), **antiálgico** (apoyo acortado del lado doloroso).
+
+## Músculo, raíz y nervio
+
+| Movimiento | Músculo | Raíz predominante | Nervio |
+|---|---|:-:|---|
+| Abducción del hombro | *Deltoideus* | C5 | Axilar |
+| Flexión del codo | *Biceps brachii*, *brachialis* | C5 | Musculocutáneo |
+| Extensión del codo | *Triceps brachii* | C7 | Radial |
+| Extensión de la muñeca | *Extensor carpi radialis* | C6 | Radial |
+| Flexión de los dedos | *Flexor digitorum profundus* | C8 | Mediano y cubital |
+| Abducción del pulgar | *Abductor pollicis brevis* | T1 | Mediano |
+| Abducción del 5.º dedo | *Abductor digiti minimi* | T1 | Cubital |
+| Flexión de la cadera | *Psoas major*, *iliacus* | L2 | Plexo lumbar y femoral |
+| Extensión de la rodilla | *Quadriceps femoris* | L3 | Femoral |
+| Abducción de la cadera | *Gluteus medius* | L5 | Glúteo superior |
+| Dorsiflexión del tobillo | *Tibialis anterior* | L4 | Peroneo profundo |
+| Extensión del primer dedo | *Extensor hallucis longus* | L5 | Peroneo profundo |
+| Plantiflexión | *Gastrocnemius*, *soleus* | S1 | Tibial |
+
+: La tabla que se debe saber de memoria al final de la rotación {tbl-colwidths="[28,32,15,25]"}
+
+Debilidad distribuida por raíz → radiculopatía; por nervio → neuropatía por atrapamiento. La radiculopatía que más produce pie caído es **L5**, aunque la raíz predominante del *tibialis anterior* en la convención del ISNCSCI sea L4.
+
+## Lo mínimo en la consulta de quince minutos
+
+**Tres preguntas ordenan el examen:**
+
+1. **¿Hay déficit motor, sensitivo o reflejo?** Un movimiento por raíz, tacto y dolor en dermatomas clave (C5–C8, L4, L5, S1), reflejos bicipital, tricipital, rotuliano y aquíleo.
+2. **¿El patrón es central o periférico?** Piramidal con hiperreflexia y Babinski → neurona motora superior. Por raíz o nervio con hiporreflexia y atrofia → neurona motora inferior. Proximal simétrico → miopatía. Fatigabilidad → unión neuromuscular.
+3. **¿Hay banderas rojas?** Progresión rápida, compromiso respiratorio o bulbar, retención urinaria o de esfínteres, caídas recurrentes.
+
+**Examen mínimo (unos diez minutos):** inspección de pie y caminando, talones y puntillas (1 min) · pares craneales orientados a función (1) · fuerza MRC, un movimiento por raíz (3) · tono y trofismo (1) · reflejos y Babinski (1) · tacto y dolor en dermatomas clave (1) · dedo-nariz, talón-rodilla, Romberg (1) · maniobras especiales según la queja (1–2).
+
+::: {.callout-important appearance="simple"}
+**Remisión urgente:** retención urinaria con anestesia en silla de montar (cauda equina); debilidad ascendente con arreflexia (riesgo de fallo respiratorio); déficit de neurona motora superior de instalación súbita (posible ACV).
+
+**Remisión prioritaria:** déficit motor que progresa en días o semanas; patrón de neurona motora superior de instalación subaguda; fasciculaciones con atrofia en más de una región; toda debilidad verdadera que no encaje en ningún patrón.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c01-e01}
+Mujer de 62 años, hipertensa, con debilidad del miembro inferior derecho desde hace tres semanas y dos caídas. Marcha hemiparética leve con equino dinámico derecho; *deltoideus* y *biceps brachii* 5/5; *quadriceps femoris* 4/5 derecho, dorsiflexores 3/5 y plantiflexores 4/5 derechos; reflejos rotuliano y aquíleo 3+ derechos; Babinski derecho positivo; sensibilidad conservada; Ashworth 1+ en gemelos derechos.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] El patrón es de neurona motora superior en el hemicuerpo derecho, con predominio crural.
+- [ ] Los músculos débiles corresponden a L4–S1, de modo que la hipótesis principal es una radiculopatía lumbar.
+- [x] Los reflejos vivos y el Babinski descartan la lectura radicular del cuadro.
+- [ ] Como la sensibilidad está conservada, puede manejarse de forma ambulatoria con terapia física.
+- [x] La conducta es remitir de forma urgente para neuroimagen.
+:::
+
+::: {.respuesta-modelo}
+Reflejos vivos, Babinski y espasticidad incipiente con debilidad que respeta el miembro superior configuran un patrón de **neurona motora superior con predominio crural**. Una lesión de las raíces L4–S1 daría reflejos disminuidos, no un Babinski. El predominio crural sugiere el territorio de la arteria cerebral anterior izquierda, pero es una hipótesis que la neuroimagen debe confirmar (un tumor, un hematoma subdural o una lesión medular cervical alta pueden dar un cuadro parecido). Conducta: **remisión urgente para neuroimagen**, no aplazable.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap01-evaluacion.qmd).
+
+{{< quiz cap01 >}}

@@ -1,0 +1,238 @@
+---
+title: "7 · Electrodiagnóstico aplicado"
+subtitle: "Solicitud, alcance y lectura del informe"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 7** del *Manual de Rehabilitación para el Médico General*, de Fernando Ortiz Corredor, Catalina Pallejá López y Pastor Leonardo Jurado Escobar. Este resumen recoge lo esencial; el capítulo completo trae los montajes de la neuroconducción, los algoritmos de la debilidad y de la atrofia del primer interóseo dorsal, y dos informes comentados paso a paso.
+:::
+
+## Antes de empezar
+
+El médico general no hace ni interpreta el estudio, pero sí decide si se pide y qué se hace con el resultado, y ahí se pierde mucho: se solicitan estudios que no van a cambiar nada, se descartan diagnósticos por un informe normal y se leen conclusiones electrofisiológicas como si fueran diagnósticos clínicos. Al médico que remite le corresponden tres cosas: saber cuándo el estudio cambia la conducta, qué preguntas puede responder y cómo leer el informe para integrarlo a la historia clínica.
+
+**Al terminar, usted debe poder:**
+
+- decidir **cuándo solicitar** un estudio electrodiagnóstico y cuándo no: se pide si el resultado va a cambiar la conducta;
+- reconocer **qué preguntas responde** el estudio, sus limitaciones y sus falsos negativos;
+- **leer un informe** e integrarlo a la historia clínica con el algoritmo de cinco pasos;
+- reconocer las señales del informe (CMAP, SNAP, potenciales de unidad motora, onda F, reflejo H) y qué estructura evalúa cada una;
+- interpretar la graduación de severidad del túnel del carpo y la conducta de cada grado;
+- reconocer el patrón de la radiculopatía, la polineuropatía y la lesión traumática del nervio periférico;
+- situar el **ultrasonido neuromuscular** como complemento.
+
+**Lo que no se debe olvidar**
+
+1. El estudio se pide cuando su resultado va a cambiar la conducta. En una polineuropatía distal simétrica que la clínica ya explica, no.
+2. Una respuesta sensitiva **normal** en un paciente con hipoestesia orienta a lesión preganglionar: es lo que separa la radiculopatía de la neuropatía.
+3. La conclusión del informe es *electrofisiológica*, no clínica, y se lee contra la pregunta que motivó el estudio.
+4. Una neuroconducción normal no descarta un atrapamiento leve: si la clínica es típica, se amplía el estudio.
+5. El electrodiagnóstico dice cuánta función se perdió; el ultrasonido, por qué. Se complementan.
+
+## Bases conceptuales
+
+La **unidad motora** (una motoneurona del asta anterior y todas las fibras musculares que inerva) es la pieza elemental del sistema. La pérdida axonal, la desmielinización, el fallo de la transmisión sináptica o la lesión del músculo alteran su comportamiento eléctrico de modos reconocibles.
+
+### Neuroconducción
+
+Se estimula un nervio en uno o más puntos y se registra la respuesta: sobre el músculo en la neuroconducción **motora** (el CMAP), sobre el trayecto del nervio en la **sensitiva** (el SNAP).
+
+| Parámetro | Qué mide | Cuándo se altera |
+|---|---|---|
+| Latencia distal | Tiempo entre el estímulo y el inicio de la respuesta | Se prolonga cuando la mielina está alterada en el segmento |
+| Amplitud | Marcador *indirecto* del número de axones funcionantes y de fibras activadas | Cae con la pérdida axonal, pero también con la dispersión temporal, el bloqueo de conducción, la posición de los electrodos y la temperatura |
+| Velocidad de conducción | Se calcula entre dos puntos de estímulo | Disminuye en la desmielinización |
+
+: Parámetros de la neuroconducción {tbl-colwidths="[22,38,40]"}
+
+Como regla de partida, las amplitudes reducidas orientan a pérdida axonal y la velocidad de conducción desproporcionadamente disminuida, a desmielinización. Ningún parámetro se interpreta aislado, y el informe habla de un patrón *predominantemente axonal, desmielinizante o mixto*. Lo que se recupera rápido (en semanas) es el **bloqueo** por desmielinización focal; la lesión axonal no es sinónimo de irreversible: su recuperación depende de cuántos axones se perdieron, de la continuidad del nervio, de la distancia hasta el músculo y del tiempo transcurrido.
+
+### Respuestas tardías
+
+**Onda F.** No es un reflejo: el impulso viaja también en sentido antidrómico hasta el asta anterior, una fracción de motoneuronas lo devuelve y la respuesta recorre todo el trayecto motor. Rinde en las **polineuropatías desmielinizantes**: en el Guillain-Barré temprano, la prolongación o la ausencia de ondas F puede ser el *único* hallazgo, porque la desmielinización empieza en las raíces. Es poco sensible en la radiculopatía, porque la lesión de una sola raíz se diluye entre las varias que inervan cada músculo.
+
+**Reflejo H.** Sí es un reflejo verdadero, equivalente electrofisiológico del aquíleo: un estímulo submáximo del tibial en el hueco poplíteo excita las fibras Ia y la respuesta vuelve al *soleus*, de modo que explora el arco S1 completo. Se interpreta la **diferencia entre los dos lados**: ausente o prolongado de un solo lado, en un paciente con dolor lumbar irradiado, apoya el compromiso de S1. Dos limitaciones: no es específico de la raíz (se pierde en forma bilateral en la polineuropatía y se altera en la neuropatía del ciático) y **no fecha la lesión**.
+
+| Señal | Qué evalúa | Qué significa que esté alterada |
+|---|---|---|
+| **CMAP** | Axones motores, unión neuromuscular y músculo, distal al estímulo | Amplitud baja: pérdida axonal, bloqueo o enfermedad muscular. Latencia y velocidad alteradas: desmielinización |
+| **SNAP** | Axones sensitivos *distales al ganglio* de la raíz dorsal | Anormal: lesión posganglionar (nervio, plexo). **Normal** pese a hipoestesia: lesión preganglionar (radiculopatía) |
+| **PUM** (potencial de unidad motora) | Morfología y reclutamiento | Grandes y polifásicos con reclutamiento reducido: neurógeno. Pequeños y breves con reclutamiento temprano: miopático |
+| **Onda F** | Todo el trayecto motor, incluida la raíz | Prolongada o ausente: compromiso proximal, sobre todo desmielinizante |
+| **Reflejo H** | Arco reflejo S1 completo | De un solo lado: compromiso de S1. Bilateral: polineuropatía |
+| **Blink reflex** | Arco trigémino-facial y tronco (R1 pontina, R2 bulbar) | Localiza la lesión en parálisis facial, neuropatía trigeminal, Miller Fisher |
+
+: Las seis señales del informe {tbl-colwidths="[20,35,45]"}
+
+### Electromiografía con aguja
+
+| Dominio | Lectura |
+|---|---|
+| Actividad de inserción | Prolongada con la membrana inestable (denervación reciente, algunas miopatías); reducida si el músculo fue sustituido por fibrosis o grasa |
+| Actividad espontánea en reposo | Los **potenciales de fibrilación** y las ondas agudas positivas constituyen la **denervación activa**. En las miopatías inflamatorias los potenciales de fibrilación reflejan necrosis de fibras, no denervación neurógena |
+| Morfología de la unidad motora | Grandes y polifásicas: reinervación crónica neurogénica; pequeñas y de duración corta: miopatía |
+| Reclutamiento | Reducido (pocas unidades a alta frecuencia): neurogénico; precoz (muchas unidades ante un esfuerzo mínimo): miopático |
+
+: Cuatro dominios de la electromiografía con aguja {tbl-colwidths="[28,72]"}
+
+«Denervación activa» induce a error: significa que hay fibras denervadas, *no* que la causa siga actuando. Puede persistir meses después de que el daño se detuvo; habla de un proceso reciente o no reinervado. Es el hallazgo más útil que el médico general busca en un informe.
+
+### Ultrasonido neuromuscular
+
+El electrodiagnóstico mide **cómo funciona** el nervio y gradúa la severidad, pero no ve la **causa anatómica**; el ultrasonido muestra la anatomía y la causa, pero no dice cuánta función se perdió. El único dato que separa de forma consistente el nervio sano del enfermo es el **área de sección transversal**; un nervio engrosado indica que algo le ocurre, no qué le ocurre. Para el mediano a la entrada del túnel del carpo, el corte más citado en adultos es **> 10 mm²**, que depende de la técnica y de los valores del propio laboratorio. Es operador-dependiente.
+
+Cambia la conducta en dos situaciones: la **causa anatómica** de una mononeuropatía confirmada (ganglión, lipoma, tumor, mediano bífido, arteria mediana persistente, luxación del cubital) y la **lesión traumática**, donde distingue si el nervio conserva continuidad o está seccionado *antes* que el electrodiagnóstico. En el túnel del carpo clínico con neuroconducción normal, un nervio engrosado confirma (especificidad 93–100 %), pero uno normal no descarta (sensibilidad 27–73 %). En las radiculopatías aporta poco: el estudio es la aguja y la imagen que decide es la resonancia.
+
+## Indicaciones y limitaciones
+
+Indicaciones de **alta utilidad**: túnel del carpo (confirma, gradúa, orienta la cirugía), radiculopatía cervical o lumbosacra y sospecha de enfermedad de motoneurona. De **utilidad selectiva**: cubital en el codo, polineuropatía (axonal o desmielinizante, formas tratables como la CIDP) y debilidad de causa no clara.
+
+| Situación clínica | Conducta |
+|---|---|
+| STC típico leve, sin atrofia ni déficit motor | **No pedir.** Férula nocturna y ergonomía 6–8 semanas |
+| STC persistente > 6–8 semanas, déficit motor o atrofia tenar | **Pedir** para confirmar, graduar (Padua) y orientar la cirugía |
+| Lumbalgia mecánica sin déficit ni banderas rojas | **No pedir** |
+| Lumbalgia con déficit motor, sospecha de radiculopatía activa o discordancia con la imagen | **Pedir** |
+| Debilidad objetiva sin etiología evidente; atrofia sin antecedente compresivo | **Pedir** |
+| Síntomas neuromusculares progresivos | **Pedir** de forma prioritaria; ante sospecha de Guillain-Barré, urgencias antes |
+| Fibromialgia, dolor miofascial, dolor crónico sin signos neurológicos | **No pedir** |
+| Tamizaje en asintomáticos o síntomas inespecíficos | **No pedir** |
+
+: Pedir o no pedir electromiografía {tbl-colwidths="[55,45]"}
+
+En la **polineuropatía distal simétrica** que la clínica ya explica (el diabético con parestesias en calcetín), el estudio cambió el diagnóstico o el manejo en **dos de 368 pacientes** de una serie retrospectiva. Rinde ante inicio agudo, asimetría, predominio motor o autonómico, curso rápidamente progresivo, o síntomas persistentes con estudio inicial normal. Ese estudio inicial es de laboratorio: hemograma, perfil metabólico completo, glucemia en ayunas, TSH, vitamina B~12~ y electroforesis de proteínas séricas con inmunofijación.
+
+**Falsos negativos comunes:**
+
+- **Atrapamientos leves:** la neuroconducción puede ser normal en un STC mínimo o un cubital incipiente.
+- **Neuropatía de fibra pequeña:** el estudio evalúa fibras gruesas mielinizadas; una neuropatía con dolor urente y tacto y propiocepción preservados puede tener un estudio *completamente normal*. La biopsia de piel y las pruebas autonómicas aportan la evidencia objetiva.
+- **Radiculopatía sin pérdida axonal:** puede no mostrar denervación.
+- **Miopatía leve:** la creatina quinasa, la biopsia o la genética confirman.
+
+La temperatura baja de la extremidad prolonga latencias y disminuye velocidades, simulando desmielinización. Los valores de referencia varían entre laboratorios: cuenta el patrón y la diferencia con el lado contralateral. Ante la duda con un informe, discutirlo con el electromiografista es más útil que repetir el estudio.
+
+## Síndrome del túnel del carpo
+
+Es la primera causa de remisión a los laboratorios de electrofisiología. La prolongación de la latencia sensitiva del mediano es una prueba de especificidad alta pero sensibilidad limitada; las **pruebas comparativas mediano-cubital** en un mismo dedo aumentan la sensibilidad. La latencia motora se prolonga en grados moderados; la amplitud motora cae en los severos.
+
+| Grado (Padua) | Criterio electrofisiológico | Conducta |
+|---|---|---|
+| Negativo | Todas las pruebas normales, incluidas las comparativas | Conservadora |
+| Mínimo | Pruebas estándar normales y al menos una comparativa alterada | Conservadora |
+| Leve | Velocidad de conducción sensitiva dedo-muñeca disminuida, latencia motora distal normal | Conservadora: férula nocturna neutra, modificación de la actividad, control a las 6–8 semanas |
+| Moderado | Conducción sensitiva dedo-muñeca alterada **y** latencia motora distal anormal | Indicación general **quirúrgica**; si mejora con el cambio de actividad laboral y la férula, puede seguirse de forma conservadora |
+| Severo | Sin respuesta sensitiva, latencia motora distal anormal | **Quirúrgica, siempre preferible** |
+| Extremo | Sin respuesta motora tenar ni sensitiva | **Quirúrgica**: la descompresión detiene la progresión, alivia el dolor y la parestesia nocturna y deja abierta una recuperación parcial |
+
+: Graduación de Padua y conducta {tbl-colwidths="[14,46,40]"}
+
+La escala se construye sobre latencias y ausencia de respuestas, **no sobre amplitudes**: la pérdida axonal (amplitud motora baja, denervación en el *abductor pollicis brevis*) se valora aparte y pesa en la decisión quirúrgica. Si la neuroconducción del mediano es claramente normal en un paciente con parestesias persistentes, el estudio no se cierra ahí, se amplía.
+
+## Radiculopatías
+
+La radiculopatía es una lesión **proximal al ganglio** de la raíz dorsal: las neuroconducciones sensitivas permanecen normales aun en casos severos, porque el soma de las fibras sensitivas está en el ganglio y no hay degeneración walleriana distal. Es el principal hallazgo que la separa de la plexopatía y de la neuropatía. La información diagnóstica viene de la **aguja**: denervación activa (potenciales de fibrilación, ondas agudas positivas) en músculos de la misma raíz pero de nervios distintos. La actividad espontánea paraespinal apoya el origen radicular, pero falta a menudo en radiculopatías reales y aparece tras cirugía de columna.
+
+- **Cervical:** la evaluación inicial es clínica; el estudio se reserva para el déficit objetivo, las banderas rojas o la falta de respuesta. En la **mielopatía cervical pura** el estudio es típicamente *normal*; el diagnóstico es clínico y de resonancia.
+- **Lumbosacra:** la hernia posterolateral contacta la raíz que desciende, de modo que una hernia L4–L5 produce con mayor frecuencia radiculopatía **L5**, no L4. El reflejo H es la herramienta más sensible para S1. Un aquíleo claramente abolido de un solo lado, confirmado con refuerzo, apoya con fuerza el compromiso de S1, pero no es diagnóstico por sí solo.
+
+Con clínica clara y resonancia concordante, el estudio aporta poco. Cambia el manejo en cuadros atípicos o discordantes con la imagen, sospecha de diagnóstico alternativo (ELA, polineuropatía, plexopatía), decisiones quirúrgicas límite, documentación laboral y seguimiento posoperatorio con déficit residual.
+
+## Polineuropatías
+
+Prevalencia del 1 al 7 % en la población general, mayor después de los 50 años. La diabetes es la causa más frecuente (afecta al 25–50 % de los diabéticos); en el diferencial están la quimioterapia, las hereditarias, el alcoholismo, las intoxicaciones, las inflamatorias (Guillain-Barré, CIDP) y la lepra. Tras un estudio completo, **el 25 a 46 % queda idiopática**.
+
+En la polineuropatía diabética el estudio tiene tres papeles: confirmar el patrón axonal sensitivomotor distal, descartar atrapamientos sobreimpuestos (túnel del carpo, cubital) y detectar formas atípicas. La primera anomalía es la **disminución de la amplitud de los potenciales sensitivos** en los miembros inferiores. El tamizaje es clínico (monofilamento de 10 g, diapasón de 128 Hz, reflejos aquilianos), no electromiográfico. El tratamiento del dolor neuropático alivia el síntoma pero **no devuelve la sensibilidad**, y conviene decirlo desde el principio.
+
+::: {.callout-important appearance="simple"}
+**Guillain-Barré:** debilidad ascendente rápidamente progresiva con arreflexia y riesgo de fallo respiratorio. Remisión **inmediata a urgencias**; en la fase temprana las ondas F pueden ser el primer hallazgo.
+
+**Remisión al especialista:** debilidad que fluctúa o no se recupera (causa inflamatoria tratable), neuropatía progresiva con pérdida de peso o adenopatías (paraneoplásica), compromiso motor importante o asimetría marcada. La **CIDP** se sospecha ante debilidad progresiva o recurrente, proximal *y* distal, con arreflexia y síntomas sensitivos, de **al menos ocho semanas**; es tratable.
+:::
+
+## Lesiones del nervio periférico
+
+| Seddon | Sunderland | Qué se conserva y qué se espera |
+|---|---|---|
+| Neurapraxia | I | Axón íntegro; bloqueo focal. Recuperación completa en semanas |
+| Axonotmesis | II | Se pierde el axón con las envolturas intactas: recuperación buena, a la velocidad del crecimiento axonal |
+| | III | Se pierde además el endoneuro: recuperación incompleta |
+| | IV | Solo persiste el epineuro (neuroma en continuidad): recuperación útil improbable sin cirugía |
+| Neurotmesis | V | Sección completa: reparación quirúrgica |
+
+: Seddon y Sunderland {tbl-colwidths="[18,14,68]"}
+
+La actividad espontánea tarda en aparecer tras un trauma, porque depende de que avance la degeneración walleriana y de la distancia entre la lesión y el músculo. El estudio rinde más a las **3 a 4 semanas** para cuantificar la pérdida axonal; antes ya puede localizar la lesión y demostrar un **bloqueo de conducción**, el hallazgo de mejor pronóstico.
+
+::: {.callout-warning appearance="simple"}
+Esperar a las tres semanas es razonable en la lesión cerrada sin indicación quirúrgica inmediata. **No lo es cuando se sospecha sección del nervio o una lesión anatómica grave**: la remisión a cirugía de nervio periférico no se aplaza para hacer un estudio, y el ultrasonido resuelve antes la pregunta de la continuidad.
+:::
+
+**Atrapamientos frecuentes.** *Cubital en el codo*, el segundo más frecuente: parestesias en cuarto y quinto dedos, debilidad de la abducción del quinto dedo; lo sostiene la velocidad de conducción focalmente disminuida o el bloqueo al atravesar el codo. *Radial en el canal de torsión*: la severidad va del bloqueo puro a la pérdida axonal, y el pronóstico se establece con el estudio. *Peroneo común en la cabeza del peroné*: compresión prolongada o pérdida de peso; pie caído sin dolor radicular.
+
+## Enfermedad de motoneurona
+
+La ELA combina signos de neurona motora superior e inferior; la sospecha es la pareja **atrofia más fasciculaciones** sin dolor radicular ni déficit sensitivo. Las fasciculaciones aisladas no diagnostican nada. Los criterios de **Gold Coast** (2020), recomendados hoy, eliminan las categorías de certeza de El Escorial y Awaji: hay ELA si existe (a) deterioro motor progresivo, (b) signos de neurona motora superior e inferior en al menos **una** región, o de neurona motora inferior en al menos **dos**, y (c) exclusión de otros procesos. Un paciente con deterioro progresivo y signos mixtos en un solo territorio ya cumple criterios; postergar la remisión a neurología a la espera de que el cuadro «se complete» es un error.
+
+## Patrones clínicos integrados
+
+| Patrón clínico | Diferenciales | Lo que discrimina el estudio |
+|---|---|---|
+| Mano caída | Radial en el canal de torsión; C7; cordón posterior del plexo | Extensores carpianos solos o también el *triceps brachii*; bloqueo en el segmento espiral |
+| Pie caído | Peroneo en la cabeza del peroné; L5; ciático proximal; ELA temprana | *Tibialis anterior* aislado (peroneo) frente a miotomo L5 completo (*tibialis posterior*, *gluteus medius*, paraespinales) |
+| Atrofia tenar | STC severo o extremo; C8–T1; plexo inferior; ELA | Bloqueo focal del mediano en la muñeca frente a denervación en otros músculos C8–T1 o fasciculaciones difusas |
+| Atrofia del *interosseus primus* | Cubital en el codo; C8; ELA | *Abductor pollicis brevis* respetado → cubital; también atrófico, con dolor cervicobraquial y SNAP normales → C8; signos de neurona motora superior sin déficit sensitivo → ELA |
+| Debilidad proximal simétrica | Miopatía; miastenia gravis; polimialgia reumática; desacondicionamiento | Patrón miopático; decremento > 10 % en la estimulación repetitiva en la miastenia. Polimialgia y desacondicionamiento: estudio normal |
+
+: Patrones clínicos que llegan al laboratorio {tbl-colwidths="[20,35,45]"}
+
+En el enfoque de la debilidad, dos preguntas abren las rutas: ¿está alterada la sensibilidad? y ¿predominan los signos de neurona motora superior, inferior o ambos? Con sensibilidad normal, el problema es más probable en la motoneurona o el músculo; con sensibilidad alterada, en la raíz, el nervio o la vía larga. Si solo hay signos de neurona motora superior, el estudio periférico es **normal** y la orientación viene de la neuroimagen.
+
+## Lectura del informe
+
+Un informe tiene **resumen clínico**, **tablas de neuroconducción**, **hallazgos electromiográficos** por músculo y **conclusión**, que es un diagnóstico electrofisiológico, no clínico. Cinco pasos lo traducen en una decisión:
+
+1. **¿Cuál fue mi pregunta clínica?** Sin ella el informe es indescifrable.
+2. **¿El resumen clínico del laboratorio coincide con lo que vi?** Si no, se habla con el electromiografista.
+3. **¿La conclusión confirma, descarta o cambia el diagnóstico?**
+4. **¿Qué tan severa es la alteración?** La graduación cualitativa (leve, moderada, severa) se usa directamente.
+5. **¿Qué cambia en mi conducta?** Intensificar el manejo conservador, remitir para cirugía, ampliar el estudio etiológico, control electrodiagnóstico en 3–6 meses o cerrar el seguimiento.
+
+## Lo mínimo en la consulta de quince minutos
+
+**Tres preguntas:** ¿los síntomas respetan un territorio anatómico? ¿Hay déficit motor o atrofia? ¿Cuánto llevan y qué se ha hecho ya?
+
+**Examen mínimo:** territorio sensitivo comprometido, fuerza de los músculos clave de ese territorio, reflejos y una maniobra provocativa dirigida a la hipótesis.
+
+**Solicitud del estudio:** solo si la respuesta va a cambiar la conducta (duda de localización, déficit motor, decisión quirúrgica, sospecha de enfermedad de motoneurona, documentación objetiva). **Si trae informe:** los cinco pasos, la conclusión antes que las tablas.
+
+**Errores a evitar:** tomar la conclusión como diagnóstico clínico, repetir un estudio normal sin nueva pregunta, o descartar un atrapamiento leve por una neuroconducción normal.
+
+::: {.callout-important appearance="simple"}
+**Remisión:** déficit motor progresivo, sospecha de enfermedad de motoneurona, debilidad de causa no aclarada o discordancia entre el informe y la clínica. **Urgencias:** sospecha de Guillain-Barré.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c07-e01}
+Hombre de 48 años, conductor de carga, con dolor lumbar irradiado a la cara lateral del muslo, cara anterolateral de la pierna y dorso del pie derecho desde hace 8 semanas. Tropieza con la punta del pie derecho. Lasègue positivo a 50° derecho, dorsiflexión del tobillo y extensión del primer dedo 4/5, aquíleo conservado, sin alteración esfinteriana. La resonancia muestra una protrusión L4–L5 derecha que contacta la raíz L5. Las neuroconducciones, incluidas las sensitivas (sural, peroneo superficial) y el reflejo H, son normales y simétricas. La aguja muestra potenciales de fibrilación y ondas agudas positivas en *tibialis anterior*, *extensor hallucis longus*, *peroneus longus*, *tibialis posterior*, *gluteus medius*, *tensor fasciae latae* y paraespinales lumbares bajos derechos; *gastrocnemius medialis* y *quadriceps femoris* normales.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] Las neuroconducciones sensitivas normales son la firma de una lesión preganglionar.
+- [ ] La denervación del *tibialis anterior* y del *extensor hallucis longus* basta para separar la radiculopatía de una neuropatía peronea.
+- [x] La denervación del *tibialis posterior* y del *gluteus medius* excluye una neuropatía peronea en la cabeza del peroné.
+- [ ] La denervación activa indica que la compresión sigue progresando en este momento.
+- [x] Si la debilidad progresa hacia 3/5 o aparecen banderas rojas, se remite a neurocirugía.
+:::
+
+::: {.respuesta-modelo}
+El informe concluye **radiculopatía L5 derecha, activa, de severidad moderada**. Las neuroconducciones sensitivas normales y la denervación paraespinal sitúan la lesión proximal al ganglio y descartan polineuropatía y plexopatía. El *tibialis anterior* y el *extensor hallucis longus* son L5 *y* peroneos, de modo que estarían denervados en ambos diagnósticos; los que deciden son el *tibialis posterior* (L5, nervio tibial) y el *gluteus medius* con el *tensor fasciae latae* (L5, glúteo superior), fuera del territorio peroneo. Los potenciales de fibrilación demuestran fibras denervadas, no que la compresión siga actuando: indican un proceso reciente. Conducta: manejo del dolor radicular, fisioterapia con fortalecimiento de dorsiflexores, infiltración epidural selectiva L5 si el dolor es invalidante y **remisión a neurocirugía** si la debilidad progresa hacia 3/5 o aparecen banderas rojas.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap07-evaluacion.qmd).
+
+{{< quiz cap07 >}}

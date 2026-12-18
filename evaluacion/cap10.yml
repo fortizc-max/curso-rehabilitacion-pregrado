@@ -1,0 +1,605 @@
+# Banco de evaluación del capítulo 10 · Rehabilitación del adulto mayor
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 11.
+capitulo: 10
+titulo: Rehabilitación del adulto mayor
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Valoración Geriátrica Integral y función ────────────────────
+
+  - id: c10-b01
+    tipo: unica
+    enunciado: >
+      ¿En qué se diferencia la Valoración Geriátrica Integral de la historia
+      clínica convencional?
+    opciones:
+      - texto: Busca la capacidad de la persona para seguir viviendo su vida y produce un plan de cuidado coordinado
+        correcta: true
+      - texto: Es una escala única y abreviada que reemplaza el examen físico en el adulto mayor
+        explicacion: Es un proceso diagnóstico multidimensional, no una escala más.
+      - texto: Se limita al dominio funcional
+        explicacion: Explora cinco dominios (clínico, funcional, cognitivo-afectivo, social y ambiental).
+      - texto: Busca la enfermedad con mayor detalle de laboratorio
+        explicacion: Esa es la lógica de la historia convencional.
+    explicacion: >
+      La historia convencional busca la enfermedad; la VGI busca la capacidad
+      de la persona e identifica los problemas, muchos no médicos, que la
+      amenazan. Aplicada y ejecutada, mejora la supervivencia y la permanencia
+      en casa.
+    fuente: "Cap. 10, «El punto de partida: la Valoración Geriátrica Integral»"
+
+  - id: c10-b02
+    tipo: unica
+    enunciado: >
+      ¿Qué intervención de la VGI es, con frecuencia, la más rentable?
+    opciones:
+      - texto: La revisión de la medicación
+        correcta: true
+      - texto: La densitometría ósea
+        explicacion: No forma parte del núcleo de la VGI ni se señala como la más rentable.
+      - texto: La neuroimagen
+        explicacion: No es parte de la VGI.
+      - texto: La medición rutinaria del índice de Katz en cada control
+        explicacion: Es un instrumento del dominio funcional, no una intervención.
+    explicacion: >
+      Dentro del dominio clínico, la revisión de la polifarmacia es con
+      frecuencia la intervención más rentable de toda la valoración.
+    fuente: "Cap. 10, «El punto de partida: la Valoración Geriátrica Integral»"
+
+  - id: c10-b03
+    tipo: unica
+    enunciado: >
+      Un paciente tiene un índice de Barthel de 85. ¿Cómo se interpreta?
+    opciones:
+      - texto: Ya indica dependencia clínicamente relevante
+        correcta: true
+      - texto: Independencia completa
+        explicacion: La independencia completa es 100; ≤ 85 ya es dependencia relevante.
+      - texto: Dependencia total
+        explicacion: El Barthel va de 0 a 100; 85 está lejos del extremo inferior.
+      - texto: No es interpretable sin el Katz
+        explicacion: El Barthel se interpreta por sí mismo.
+    explicacion: >
+      El Barthel pondera las actividades básicas de 0 a 100; un puntaje ≤ 85
+      ya indica dependencia clínicamente relevante.
+    fuente: "Cap. 10, «Independencia: actividades básicas (ABVD) e instrumentales (AIVD)»"
+
+  - id: c10-b04
+    tipo: unica
+    enunciado: >
+      Según el índice de Katz, ¿en qué orden se pierden las actividades
+      básicas?
+    opciones:
+      - texto: En orden inverso al desarrollo, primero el baño y por último la alimentación
+        correcta: true
+      - texto: Primero la alimentación y por último el baño
+        explicacion: Es el orden contrario; la alimentación es la última en perderse.
+      - texto: Primero la continencia
+        explicacion: La primera en perderse es el baño.
+      - texto: Sin un patrón fijo, según la enfermedad que motive la dependencia
+        explicacion: El Katz tiene un patrón clínicamente útil.
+    explicacion: >
+      La pérdida funcional ocurre en orden inverso al desarrollo: primero el
+      baño, por último la alimentación.
+    fuente: "Cap. 10, «Independencia: actividades básicas (ABVD) e instrumentales (AIVD)»"
+
+  - id: c10-b05
+    tipo: unica
+    enunciado: >
+      Al ingreso hospitalario de un adulto mayor, ¿a qué momento se refiere el
+      estado funcional que se documenta?
+    opciones:
+      - texto: A dos semanas antes del ingreso
+        correcta: true
+      - texto: Al día del ingreso
+        explicacion: El día del ingreso ya refleja la enfermedad aguda.
+      - texto: A un año antes del ingreso
+        explicacion: El libro fija la línea de base en dos semanas antes.
+      - texto: Al momento del alta
+        explicacion: Sin línea de base previa no se puede definir discapacidad nueva.
+    explicacion: >
+      Sin la línea de base de dos semanas antes del ingreso no se puede definir
+      discapacidad nueva asociada a la hospitalización. En una cohorte de
+      mayores de 70 años, el 35 % egresó peor que esa línea de base.
+    fuente: "Cap. 10, «Evaluación funcional como signo vital geriátrico»"
+
+  # ── Pruebas de desempeño ────────────────────────────────────────
+
+  - id: c10-b06
+    tipo: unica
+    enunciado: >
+      Una mujer de 76 años que vive en comunidad hace el TUG en 18 s. ¿Qué
+      indica?
+    opciones:
+      - texto: Riesgo de caídas
+        correcta: true
+      - texto: Indicación de silla de ruedas
+        explicacion: Ese umbral es > 30 s.
+      - texto: Sarcopenia severa
+        explicacion: El corte de severidad de EWGSOP2 con el TUG es ≥ 20 s, y además exige sarcopenia confirmada.
+      - texto: Un resultado normal
+        explicacion: Más de 15 s en comunidad ya marca riesgo de caídas.
+    explicacion: >
+      En comunidad, un TUG > 15 s indica riesgo de caídas; > 30 s orienta a la
+      indicación de silla de ruedas.
+    fuente: "Cap. 10, «Pruebas de desempeño físico»"
+
+  - id: c10-b07
+    tipo: unica
+    enunciado: >
+      Un paciente tarda 19 s en levantarse y sentarse cinco veces sin usar las
+      manos. ¿Qué sugiere?
+    opciones:
+      - texto: Debilidad de extensores de cadera y rodilla
+        correcta: true
+      - texto: Ataxia cerebelosa con alteración del control del tronco
+        explicacion: La prueba explora la fuerza de los extensores, no la coordinación.
+      - texto: Un resultado normal para la edad
+        explicacion: El corte es > 15 s.
+      - texto: Debilidad de los dorsiflexores del tobillo
+        explicacion: Levantarse de la silla depende de los extensores de cadera y rodilla.
+    explicacion: >
+      Más de 15 s sugiere debilidad de extensores de cadera y rodilla y es punto
+      de corte de fragilidad, de riesgo de caídas y de sarcopenia probable.
+    fuente: "Cap. 10, «Pruebas de desempeño físico»"
+
+  - id: c10-b08
+    tipo: unica
+    enunciado: >
+      En la prueba de equilibrio en 4 etapas, ¿qué hallazgo indica riesgo de
+      caída?
+    opciones:
+      - texto: No tolerar 10 s en tándem
+        correcta: true
+      - texto: No tolerar 30 s con los pies juntos
+        explicacion: Cada posición se sostiene 10 s; el criterio de riesgo es el tándem.
+      - texto: Sostener el monopodálico más de 6,5 s
+        explicacion: Es al revés; el monopodálico < 6,5 s eleva el riesgo a 45 %.
+      - texto: Necesitar abrir los brazos en semitándem
+        explicacion: No es el criterio que da el libro.
+    explicacion: >
+      Se sostiene 10 s cada posición: pies juntos, semitándem, tándem y
+      monopodálico. No tolerar el tándem 10 s indica riesgo de caída, y el
+      monopodálico < 6,5 s lo eleva a 45 %.
+    fuente: "Cap. 10, «Pruebas de desempeño físico»"
+
+  - id: c10-b09
+    tipo: unica
+    enunciado: >
+      Tras un ACV, un paciente tarda 28 s con la mano no dominante en la prueba
+      de los nueve agujeros. ¿Cómo se interpreta?
+    opciones:
+      - texto: Limitación funcional de la mano, porque supera 25 s en la no dominante
+        correcta: true
+      - texto: Normal, porque el corte de la prueba es 30 s para ambas manos por igual
+        explicacion: Los cortes son > 21 s en la dominante y > 25 s en la no dominante.
+      - texto: Riesgo de caídas
+        explicacion: Mide la destreza fina de la mano, no el equilibrio.
+      - texto: No es interpretable sin comparar con un dinamómetro
+        explicacion: Se compara una mano contra la otra, no con la prensión.
+    explicacion: >
+      Es la única prueba de la batería que mide la mano; útil en ACV, artritis
+      inflamatoria o neuropatía. Se compara siempre una mano con la otra.
+    fuente: "Cap. 10, tabla de biomarcadores de capacidad"
+
+  - id: c10-b10
+    tipo: unica
+    enunciado: >
+      Un adulto mayor autónomo, sin quejas, obtiene 7 puntos en la SPPB. ¿Qué
+      se concluye?
+    opciones:
+      - texto: Tiene una trayectoria descendente con ventana de intervención abierta
+        correcta: true
+      - texto: Es un paciente sano, porque no tiene dependencia
+        explicacion: El SPPB identifica a quien todavía no es dependiente pero va camino de serlo.
+      - texto: Tiene discapacidad establecida
+        explicacion: Es autónomo; la SPPB baja predice el deterioro futuro.
+      - texto: La prueba no es válida en un paciente que no tiene quejas funcionales ni caídas
+        explicacion: Su valor está justamente en detectar el riesgo antes de la queja.
+    explicacion: >
+      Un puntaje ≤ 8 sugiere fragilidad y predice mortalidad, hospitalización,
+      caídas, fractura de cadera y deterioro funcional incidente.
+    fuente: "Cap. 10, «El SPPB no solo describe fragilidad: pronostica»"
+
+  - id: c10-b11
+    tipo: unica
+    enunciado: >
+      ¿Qué cambio en la SPPB se considera clínicamente sustancial?
+    opciones:
+      - texto: 1 punto
+        correcta: true
+      - texto: 3 puntos
+        explicacion: Basta un punto.
+      - texto: 4 puntos
+        explicacion: Basta un punto.
+      - texto: Solo el paso de ≤ 8 a > 8
+        explicacion: Cualquier cambio de un punto se considera sustancial.
+    explicacion: >
+      La SPPB suma equilibrio, velocidad de marcha y levantarse de la silla (0–4
+      cada uno, total 0–12); un cambio de 1 punto es clínicamente sustancial.
+    fuente: "Cap. 10, «Batería corta de rendimiento físico (SPPB)»"
+
+  # ── Tamizaje cognitivo ──────────────────────────────────────────
+
+  - id: c10-b12
+    tipo: unica
+    enunciado: >
+      Una mujer de 72 años nombra 8 animales en un minuto. ¿Qué conducta
+      corresponde?
+    opciones:
+      - texto: Evaluación cognitiva formal
+        correcta: true
+      - texto: Diagnóstico de demencia
+        explicacion: Un tamizaje positivo abre una evaluación; no diagnostica demencia.
+      - texto: Ninguna; es normal para la edad
+        explicacion: Menos de 10 animales por minuto justifica evaluación formal.
+      - texto: Repetir la prueba en un año
+        explicacion: El resultado ya justifica evaluar.
+    explicacion: >
+      En una muestra latinoamericana de mayores de 65 años el promedio fue
+      14,8 ± 5,0, con fuerte dependencia de la escolaridad; < 10 justifica una
+      evaluación cognitiva formal.
+    fuente: "Cap. 10, «Tamizaje cognitivo breve»"
+
+  - id: c10-b13
+    tipo: unica
+    enunciado: >
+      Un paciente tuvo un ataque cerebrovascular y se sospecha deterioro
+      cognitivo leve. ¿Qué prueba pide?
+    opciones:
+      - texto: MoCA
+        correcta: true
+      - texto: MMSE
+        explicacion: El MMSE falla en el deterioro leve y en alta escolaridad.
+      - texto: Índice de Katz
+        explicacion: Mide actividades básicas, no cognición.
+      - texto: SARC-F
+        explicacion: Tamiza sarcopenia.
+    explicacion: >
+      El MoCA se pide cuando la sospecha es de deterioro cognitivo leve, donde
+      el MMSE falla, o tras un ataque cerebrovascular.
+    fuente: "Cap. 10, «Con qué tamizar, y qué pedir después»"
+
+  - id: c10-b14
+    tipo: unica
+    enunciado: >
+      Antes de atribuir a una demencia un tamizaje cognitivo alterado, ¿qué
+      causas reversibles se descartan?
+    opciones:
+      - texto: Delirium, depresión y fármacos
+        correcta: true
+      - texto: Hipotiroidismo, anemia, sordera y déficit de vitamina B12
+        explicacion: El libro señala tres causas concretas, y estas no son las que nombra.
+      - texto: Sarcopenia, dinapenia y fragilidad
+        explicacion: Son síndromes físicos, no imitadores de demencia.
+      - texto: Ninguna; un tamizaje positivo confirma demencia
+        explicacion: Ninguna prueba de tamizaje diagnostica demencia.
+    explicacion: >
+      Delirium, depresión y fármacos (anticolinérgicos, benzodiacepinas,
+      opioides) imitan la demencia, son frecuentes y se tratan.
+    fuente: "Cap. 10, «Con qué tamizar, y qué pedir después»"
+
+  # ── Fragilidad ──────────────────────────────────────────────────
+
+  - id: c10-b15
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la definición de reserva funcional?
+    opciones:
+      - texto: La distancia entre la capacidad actual y el umbral por debajo del cual aparece la dependencia
+        correcta: true
+      - texto: Lo que la persona puede hacer hoy
+        explicacion: Esa es la capacidad funcional.
+      - texto: La curva que describe la capacidad funcional de la persona a lo largo del tiempo y sus caídas
+        explicacion: Esa es la trayectoria funcional.
+      - texto: La pérdida establecida de la independencia
+        explicacion: Esa es la discapacidad.
+    explicacion: >
+      La reserva es el margen para absorber una agresión sin perder autonomía.
+      No se mide directamente; el ejercicio es la intervención con más
+      evidencia para reconstruirla.
+    fuente: "Cap. 10, «Cuatro términos previos»"
+
+  - id: c10-b16
+    tipo: unica
+    enunciado: >
+      Un paciente cumple dos de los cinco criterios del fenotipo de Fried.
+      ¿Cómo se clasifica?
+    opciones:
+      - texto: Prefrágil
+        correcta: true
+      - texto: Frágil
+        explicacion: La fragilidad exige tres o más criterios.
+      - texto: Robusto
+        explicacion: Robusto es no cumplir ninguno.
+      - texto: Discapacitado
+        explicacion: El fenotipo no clasifica discapacidad.
+    explicacion: >
+      Tres o más criterios = frágil; uno o dos = prefrágil; ninguno = robusto.
+    fuente: "Cap. 10, «Dos enfoques complementarios»"
+
+  - id: c10-b17
+    tipo: unica
+    enunciado: >
+      ¿De dónde proceden los puntos de corte de debilidad, lentitud y actividad
+      física del fenotipo de Fried original?
+    opciones:
+      - texto: Del quintil inferior de la distribución de la cohorte original
+        correcta: true
+      - texto: De la prensión < 27 kg en hombres y < 16 kg en mujeres
+        explicacion: Esos valores absolutos vienen de consensos posteriores, no del artículo de Fried.
+      - texto: De la velocidad de marcha < 0,8 m/s
+        explicacion: También es un corte de consensos posteriores.
+      - texto: De un porcentaje por debajo del valor esperado para cada individuo
+        explicacion: Son cortes referidos a una población, no a un individuo.
+    explicacion: >
+      Debilidad, lentitud y actividad física baja se definieron como el
+      quintil inferior de la cohorte, estratificado (por sexo e IMC, por sexo y
+      talla).
+    fuente: "Cap. 10, «Dos enfoques complementarios»"
+
+  - id: c10-b18
+    tipo: unica
+    enunciado: >
+      En la escala clínica de fragilidad de Rockwood, un paciente necesita
+      ayuda para el transporte, las finanzas y la medicación, pero no para el
+      baño ni el vestido. ¿Qué nivel tiene?
+    opciones:
+      - texto: 5, levemente frágil
+        correcta: true
+      - texto: 4, vulnerable
+        explicacion: El vulnerable no tiene dependencia franca.
+      - texto: 6, moderadamente frágil
+        explicacion: El nivel 6 necesita ayuda también en actividades básicas.
+      - texto: 7, severamente frágil
+        explicacion: El nivel 7 depende para el autocuidado.
+    explicacion: >
+      El nivel 5 necesita ayuda en las actividades instrumentales; el 6, en
+      todas las exteriores y en las básicas.
+    fuente: "Cap. 10, tabla de la escala clínica de fragilidad"
+
+  - id: c10-b19
+    tipo: unica
+    enunciado: >
+      En urgencias, un hombre de 87 años usa caminador y necesita ayuda regular
+      de su hija. ¿Cuántos puntos suma en la PRISMA-7 y qué indica?
+    opciones:
+      - texto: Cuatro; sugiere fragilidad y obliga a una evaluación más extensa
+        correcta: true
+      - texto: Dos; no sugiere fragilidad
+        explicacion: Suman la edad > 85, el sexo masculino, la ayuda regular y el caminador.
+      - texto: Tres; descarta fragilidad
+        explicacion: Tres o más sugieren fragilidad; no la descartan.
+      - texto: La PRISMA-7 no se usa en urgencias
+        explicacion: Es la herramienta de elección cuando no hay tiempo para FRAIL o Fried, como en urgencias.
+    explicacion: >
+      Edad > 85, sexo masculino, ayuda regular y uso de caminador suman cuatro.
+      Tres o más respuestas positivas sugieren fragilidad.
+    fuente: "Cap. 10, «PRISMA-7: tamizaje rápido en urgencias y atención primaria»"
+
+  - id: c10-b20
+    tipo: unica
+    enunciado: >
+      El cuestionario FRAIL tiene sensibilidad del 100 % y especificidad del
+      58 % frente al fenotipo de Fried. ¿Qué implica?
+    opciones:
+      - texto: Descarta fragilidad con confianza, y un positivo se confirma con Fried
+        correcta: true
+      - texto: Un positivo confirma fragilidad sin más pruebas
+        explicacion: Con especificidad del 58 % hay muchos falsos positivos.
+      - texto: Un negativo obliga a aplicar Fried
+        explicacion: Con sensibilidad del 100 % un negativo descarta.
+      - texto: No sirve como tamizaje, porque su especificidad es demasiado baja para la consulta
+        explicacion: Es la herramienta de tamizaje más práctica en consulta.
+    explicacion: >
+      Alta sensibilidad descarta; baja especificidad obliga a confirmar los
+      positivos con el fenotipo de Fried.
+    fuente: "Cap. 10, «Cuestionario FRAIL»"
+
+  # ── Sarcopenia y dinapenia ──────────────────────────────────────
+
+  - id: c10-b21
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el criterio primario de sarcopenia en el consenso EWGSOP2?
+    opciones:
+      - texto: Baja fuerza muscular
+        correcta: true
+      - texto: Baja masa muscular
+        explicacion: Era el criterio de entrada del primer consenso (2010); en EWGSOP2 es confirmatorio.
+      - texto: Bajo rendimiento físico
+        explicacion: Es el marcador de severidad.
+      - texto: Pérdida de peso
+        explicacion: Es un dato de sospecha, no el criterio primario.
+    explicacion: >
+      EWGSOP2 hizo de la fuerza el principal indicador porque predice mejor que
+      la masa caídas, fracturas, hospitalización y mortalidad.
+    fuente: "Cap. 10, «Sarcopenia»"
+
+  - id: c10-b22
+    tipo: unica
+    enunciado: >
+      Un hombre con prensión de 22 kg tiene por DEXA una masa muscular
+      apendicular de 18 kg; camina a 1,0 m/s y su SPPB es 10. ¿Cómo se
+      clasifica?
+    opciones:
+      - texto: Sarcopenia confirmada, no severa
+        correcta: true
+      - texto: Sarcopenia probable
+        explicacion: La masa apendicular < 20 kg en hombres ya la confirma.
+      - texto: Sarcopenia severa
+        explicacion: La severidad exige bajo rendimiento físico, que aquí no hay.
+      - texto: Dinapenia sin sarcopenia, porque la masa muscular por DEXA no se usa para confirmar
+        explicacion: Hay fuerza baja con masa baja demostrada.
+    explicacion: >
+      Fuerza < 27 kg (probable) más masa apendicular < 20 kg (confirmada). Sería
+      severa con velocidad ≤ 0,8 m/s, SPPB ≤ 8, TUG ≥ 20 s o no completar 400 m.
+    fuente: "Cap. 10, «Algoritmo diagnóstico EWGSOP2»"
+
+  - id: c10-b23
+    tipo: unica
+    enunciado: >
+      Un paciente de 68 años tiene pérdida de masa y fuerza muscular. ¿Cuál es
+      la primera pregunta?
+    opciones:
+      - texto: De qué enfermedad es secundaria, hasta que se demuestre lo contrario
+        correcta: true
+      - texto: Cuánto ejercicio prescribir
+        explicacion: El ejercicio es necesario, pero en la secundaria es insuficiente si no se trata la causa.
+      - texto: Qué dosis de testosterona iniciar
+        explicacion: El libro desaconseja la testosterona para sarcopenia.
+      - texto: Ninguna; a los 68 años la pérdida de masa y fuerza es una sarcopenia primaria por la edad
+        explicacion: Etiquetar como primaria una secundaria equivale a perder el diagnóstico de base.
+    explicacion: >
+      Se descartan neoplasia oculta, insuficiencia cardíaca o renal,
+      enfermedad inflamatoria, hipertiroidismo, malabsorción y depresión con
+      anorexia antes de llamarla «sarcopenia por la edad».
+    fuente: "Cap. 10, «Por qué la distinción no es académica»"
+
+  - id: c10-b24
+    tipo: unica
+    enunciado: >
+      En la obesidad sarcopénica, ¿qué datos muestran el problema?
+    opciones:
+      - texto: La prensión y la velocidad de marcha
+        correcta: true
+      - texto: El índice de masa corporal
+        explicacion: En estos pacientes el IMC engaña.
+      - texto: El perímetro abdominal y el índice cintura-cadera
+        explicacion: No es el dato que propone el libro.
+      - texto: La albúmina sérica
+        explicacion: No mide fuerza ni desempeño.
+    explicacion: >
+      La obesidad sarcopénica combina sobrecarga mecánica, debilidad e
+      infiltración grasa intramuscular; la prensión y la velocidad de marcha la
+      ponen en evidencia.
+    fuente: "Cap. 10, «Sarcopenia y obesidad»"
+
+  - id: c10-b25
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el origen predominante de la dinapenia?
+    opciones:
+      - texto: Neural, con menor impulso supraespinal y remodelación de las unidades motoras
+        correcta: true
+      - texto: Pérdida de masa muscular por atrofia de las fibras de los músculos proximales
+        explicacion: Los cambios de masa explican menos del 5 % de la varianza de los cambios de fuerza.
+      - texto: Infiltración grasa del músculo
+        explicacion: Es un rasgo de la obesidad sarcopénica, no el origen de la dinapenia.
+      - texto: Déficit proteico
+        explicacion: Por eso el suplemento sin entrenamiento no la resuelve.
+    explicacion: >
+      Reducción del impulso supraespinal, denervación de fibras tipo II con
+      reinervación parcial por motoneuronas lentas y conducción periférica más
+      lenta.
+    fuente: "Cap. 10, «Dinapenia»"
+
+  # ── Delirium y caídas ───────────────────────────────────────────
+
+  - id: c10-b26
+    tipo: unica
+    enunciado: >
+      Un anciano hospitalizado con delirium tiene sonda vesical y contención
+      física. ¿Qué se hace con la contención?
+    opciones:
+      - texto: Se retira cuanto antes, porque agrava el delirium
+        correcta: true
+      - texto: Se mantiene hasta que ceda el delirium
+        explicacion: La contención no previene el delirium; lo agrava.
+      - texto: Se reemplaza por un antipsicótico a dosis plena hasta el alta hospitalaria
+        explicacion: Los antipsicóticos se reservan para la agitación severa, en la dosis más baja.
+      - texto: Se mantiene y se suspende la terapia física
+        explicacion: La terapia no se suspende; se adapta.
+    explicacion: >
+      Sondas, catéteres y contenciones se retiran cuanto antes; la prevención
+      incluye movilización temprana, ciclo de sueño, reorientación, gafas y
+      audífono.
+    fuente: "Cap. 10, «Prevenirlo es rehabilitación, y es lo que más funciona»"
+
+  - id: c10-b27
+    tipo: unica
+    enunciado: >
+      Ante un delirium en un paciente mayor hospitalizado, ¿qué se revisa
+      primero?
+    opciones:
+      - texto: La sonda, la vejiga, el intestino, la fórmula médica y el dolor
+        correcta: true
+      - texto: Una tomografía de cráneo
+        explicacion: La causa rara vez está en el cerebro; la tomografía va después.
+      - texto: Un electroencefalograma y una punción lumbar para descartar encefalitis
+        explicacion: No es lo primero que propone el libro.
+      - texto: Una prueba de MoCA
+        explicacion: El MoCA no se aplica en el cuadro agudo para buscar la causa.
+    explicacion: >
+      Infección, medicamentos (incluida la suspensión brusca), dolor,
+      retención urinaria, estreñimiento, deshidratación, trastornos
+      metabólicos, hipoxemia y anemia son las causas que más rinde revisar.
+    fuente: "Cap. 10, «Buscar la causa, que casi nunca es el cerebro»"
+
+  - id: c10-b28
+    tipo: unica
+    enunciado: >
+      Una mujer de 74 años se fractura la muñeca al tropezar en la calle. ¿Qué
+      implica?
+    opciones:
+      - texto: Tiene osteoporosis hasta que se demuestre lo contrario y obliga a estudiarla
+        correcta: true
+      - texto: Es una fractura traumática sin implicaciones óseas
+        explicacion: Un trauma de baja energía en esa localización es una fractura por fragilidad.
+      - texto: Basta con la reducción ortopédica
+        explicacion: La mayoría sale sin tratamiento antirresortivo; cerrar esa brecha corresponde al médico general.
+      - texto: El riesgo de otra fractura es máximo a partir de los cinco años del evento inicial
+        explicacion: El riesgo es máximo en los dos años siguientes.
+    explicacion: >
+      La fractura por fragilidad es un evento centinela; se descartan además
+      osteomalacia, hiperparatiroidismo y mieloma, y se tratan a la vez el
+      hueso y la caída.
+    fuente: "Cap. 10, «El hueso que recibe la caída»"
+
+  # ── Tratamiento y consulta mínima ───────────────────────────────
+
+  - id: c10-b29
+    tipo: unica
+    enunciado: >
+      Un adulto mayor desacondicionado tiene hemoglobina de 9 g/dL. ¿Qué
+      ejercicio puede hacer?
+    opciones:
+      - texto: Intensidad ligera, sin aeróbico exigente y vigilando síntomas
+        correcta: true
+      - texto: Ninguno; está contraindicado
+        explicacion: El ejercicio estructurado se difiere con < 8 g/dL.
+      - texto: El programa habitual sin restricción
+        explicacion: Sin restricción solo por encima de 10 g/dL.
+      - texto: Solo movilización pasiva y actividades de la vida diaria, sin ejercicio estructurado
+        explicacion: Esa restricción corresponde a plaquetas < 20.000/µL.
+    explicacion: >
+      Con hemoglobina < 8 g/dL se difiere el ejercicio estructurado; entre 8 y
+      10, intensidad ligera con vigilancia de disnea, palpitaciones y mareo;
+      > 10, sin restricción.
+    fuente: "Cap. 10, «Programa de fortalecimiento del adulto mayor desacondicionado»"
+
+  - id: c10-b30
+    tipo: unica
+    enunciado: >
+      Un hipertenso de 80 años tiene 140/85 mmHg acostado y 118/78 mmHg al
+      minuto 3 de pie. ¿Qué se concluye?
+    opciones:
+      - texto: Hipotensión ortostática; se revisa el esquema antihipertensivo
+        correcta: true
+      - texto: Respuesta normal, porque la diastólica bajó menos de 10 mmHg
+        explicacion: Basta una caída sistólica ≥ 20 mmHg.
+      - texto: No es interpretable, porque la presión ortostática solo se lee al minuto 1 de pie
+        explicacion: Vale la medida al minuto 1 o 3 de pie.
+      - texto: Indica suspender toda la medicación antihipertensiva
+        explicacion: Obliga a revisar el esquema, no a suspenderlo todo.
+    explicacion: >
+      Una caída ≥ 20 mmHg sistólica o ≥ 10 mmHg diastólica al minuto 1 o 3 de
+      pie es hipotensión ortostática: predice caídas y obliga a revisar los
+      antihipertensivos.
+    fuente: "Cap. 10, «Observación clínica mínima: lo que se hace sin cronómetro»"

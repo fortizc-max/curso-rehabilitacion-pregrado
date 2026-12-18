@@ -1,0 +1,266 @@
+---
+title: "4 · Dolor"
+subtitle: "Mecanismos, medición y doctrina analgésica"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 4** del *Manual de Rehabilitación para el Médico General*, de Edicson Ruiz Ospina y Santiago Abril Lombana. Este resumen recoge lo esencial; el capítulo completo trae las notas de la definición de la IASP, los perfiles *bottom-up* y *top-down*, los prototipos clínicos y las referencias.
+:::
+
+## Antes de empezar
+
+La mayor parte del dolor crónico que llega a la consulta de atención primaria deja, en algún momento, de responder al manejo local: antiinflamatorios no esteroideos (AINE), infiltraciones, fisioterapia con modalidades pasivas. Reconocer cuándo el mecanismo cambió, de **nociceptivo** local a **nociplástico** central, o cuándo aparece un componente **neuropático**, cambia la conducta: en vez de pedir otra imagen o intentar otra infiltración, se pasa a educación, ejercicio progresivo y, en casos seleccionados, neuromoduladores o antidepresivos. Las condiciones regionales se desarrollan en sus capítulos (capítulo 5 para el dolor cervical y lumbar); este capítulo les sirve de marco.
+
+**Al terminar, usted debe poder:**
+
+- reconocer los tres mecanismos del dolor de la IASP (nociceptivo, neuropático y nociplástico) y diferenciarlos clínicamente;
+- sospechar dolor nociplástico ante la discordancia entre la narrativa del paciente y los hallazgos, y ante el fallo repetido del tratamiento local;
+- aplicar la EVA, la NRS y el DN4 en consulta;
+- decidir la analgesia según el territorio del dolor (lumbar regional, generalizado tipo fibromialgia, secundario tipo artrosis), sin trasladar las recomendaciones fuera de su territorio;
+- diagnosticar fibromialgia con los criterios ACR 2016 y plantear los cuatro pilares del manejo;
+- identificar las situaciones que obligan a remitir y reconocer las banderas rojas antes de aceptar el rótulo nociplástico.
+
+**Lo que no se debe olvidar**
+
+1. Tres mecanismos, tres tratamientos. El error más costoso es tratar un dolor nociplástico con más analgesia local.
+2. La discordancia entre la narrativa del paciente y los hallazgos, junto con el fallo repetido del tratamiento local, orienta al mecanismo nociplástico.
+3. Antes de aceptar ese rótulo hay que descartar las banderas rojas: lo nociplástico no es un diagnóstico de exclusión perezoso.
+4. Los opioides se comparan en **dosis de morfina oral diaria**, nunca en miligramos. La hidrocodona es equipotente con la morfina oral.
+5. Todo paciente con opioide sale de la consulta con un laxante: el estreñimiento es el único efecto adverso al que no se desarrolla tolerancia.
+
+## Concepto y clasificación
+
+La IASP define el dolor como *una experiencia sensitiva y emocional desagradable, asociada o que se parece a la asociada a daño tisular real o potencial*. La definición incluye lo emocional como parte constitutiva del dolor y no exige daño tisular para considerarlo real. El abordaje es **biopsicosocial**: lo biológico (el mecanismo), lo psicológico (catastrofismo, kinesiofobia, depresión, ansiedad) y lo social (laboral, familiar, acceso a tratamiento) interactúan en cada paciente.
+
+Dos ejes de clasificación se usan en consulta:
+
+- **Temporal.** Agudo, menos de tres meses; crónico, tres meses o más.
+- **Etiológico (CIE-11).** El **dolor crónico primario** no tiene una patología nociceptiva responsable identificable (fibromialgia, dolor lumbar inespecífico crónico, cefalea primaria crónica). El **dolor crónico secundario** es síntoma de una enfermedad reconocible (artrosis, neoplasia, neuropatía diabética, lesión medular). El primario obliga a un enfoque centrado en función, educación y ejercicio; el secundario admite además el tratamiento de la enfermedad de base.
+
+## Mecanismos del dolor
+
+### Procesos del dolor y dianas terapéuticas
+
+Cada eslabón de la cadena del dolor es una diana terapéutica, y en eso consiste la analgesia multimodal: atacar el mismo dolor en cuatro puntos distintos, no acumular fármacos.
+
+| Proceso | Dónde ocurre | Diana terapéutica |
+|---|---|---|
+| **Transducción** | Terminal del nociceptor; prostaglandinas y bradicinina la sensibilizan | AINE y acetaminofén; anestésicos locales tópicos; hielo y reposo relativo |
+| **Transmisión** | Fibras A-delta y C → asta posterior → haz espinotalámico | Anestésicos locales y bloqueos (canal de sodio); gabapentinoides (canal de calcio presináptico) |
+| **Integración** | Corteza somatosensorial, sistema límbico, corteza prefrontal: el dolor se vuelve experiencia | Educación en neurociencia del dolor, terapia cognitivo-conductual, higiene del sueño, exposición gradual al movimiento |
+| **Modulación** | Vías descendentes del tallo que frenan la transmisión con serotonina, noradrenalina y opioides endógenos | Opioides (receptores μ); duloxetina, venlafaxina, amitriptilina; ejercicio aeróbico |
+
+: Los cuatro procesos del dolor y su diana terapéutica {tbl-colwidths="[16,42,42]"}
+
+El dolor nociceptivo agudo se trata sobre todo en la transducción; el neuropático, en la transmisión; el nociplástico, en el que falla el freno descendente, en la modulación y la integración. Esa es la razón por la que los AINE no le sirven.
+
+### Tres mecanismos (IASP)
+
+| | Nociceptivo | Neuropático | Nociplástico |
+|---|---|---|---|
+| **Origen** | Estímulo de nociceptores en tejido lesionado o en riesgo | Lesión o disfunción del sistema nervioso periférico o central | Nocicepción alterada sin estímulo tisular ni lesión nerviosa que la explique |
+| **Distribución** | Localizada en el sitio del estímulo | Territorio de nervio o dermatoma | Regional, multifocal o generalizada |
+| **Calidad** | Punzante, opresivo, sordo | Urente, eléctrico, descargas, hormigueo | Difuso, profundo, mal localizado |
+| **Examen** | Coherente con la lesión | Déficit sensitivo, alodinia en el territorio | Discordante con la narrativa; hipersensibilidad difusa |
+| **Síntomas asociados** | — | Disestesias, parestesias | Fatiga, sueño no reparador, niebla cognitiva, hipersensibilidad multisensorial |
+| **Tamizaje** | — | DN4 ≥ 4/10 | Criterios de Kosek 2021 |
+| **Respuesta esperada** | AINE, acetaminofén | Gabapentinoides, duales, tricíclicos | Educación, ejercicio, antidepresivos; no AINE, no opioides |
+
+: Diferenciación clínica de los tres mecanismos {tbl-colwidths="[19,27,27,27]"}
+
+Los tres pueden coexistir (osteoartritis con sensibilización central). Lo útil es identificar cuál **predomina**, porque lo que sirve en un mecanismo puede no servir, o estar contraindicado, en otro.
+
+### Vocabulario del dolor neuropático
+
+| Término | Definición | Cómo se busca |
+|---|---|---|
+| **Alodinia** | Dolor provocado por un estímulo que normalmente no duele | Roce con algodón; «no soporto la sábana» |
+| **Hiperalgesia** | Respuesta exagerada a un estímulo que sí duele | Punta roma: intensa en el territorio afectado |
+| **Disestesia** | Sensación anormal y desagradable | Interrogatorio: «corrientazos», «hormigas» |
+| **Parestesia** | Sensación anormal no desagradable | Interrogatorio |
+| **Hipoestesia** | Disminución de la sensibilidad | Examen sensitivo comparativo (capítulo 1) |
+
+: Términos sensitivos del dolor neuropático {tbl-colwidths="[20,45,35]"}
+
+Un mismo territorio puede estar a la vez **adormecido y doloroso al roce**: esa combinación es la firma del dolor neuropático.
+
+En nuestra consulta, «ardor» no siempre es urente (el paciente llama así al dolor de una bursitis); el **«corrientazo»** es el descriptor neuropático más fiable, y «calambre» exige precisar si el músculo se endurece (espasmo) o si es solo una sensación (disestesia). Se pregunta por fenómenos, no por adjetivos: «¿le duele cuando lo roza la ropa o la sábana?», «¿siente la piel dormida y al mismo tiempo le duele?».
+
+### Mecanismo nociplástico
+
+La IASP propuso el descriptor *nociplástico* en 2016. Su prevalencia poblacional estimada es del 5 al 15 %, con predominio femenino (aproximadamente 2:1). El sustrato común es la **sensibilización central**, una amplificación mantenida del procesamiento nociceptivo: el generador del dolor ya no está donde el paciente lo señala, y fracasan los antiinflamatorios y las modalidades pasivas focales.
+
+Hay factores **predisponentes** (sexo femenino, genética, adversidad infantil), **desencadenantes** (infección viral, incluido el síndrome post-COVID; lesión; cirugía; estrés agudo) y **sostenedores** (hipervigilancia somática, evitación por miedo, inactividad, obesidad, mal sueño, conflictos laborales o relacionales). La intervención clínica opera sobre los sostenedores; el sueño y la actividad física son a la vez factores de riesgo y pilares del tratamiento.
+
+**Hipersensibilidad multisensorial**, en menos de un minuto: ¿le molestan las luces, los olores o los ruidos más que a los demás?, ¿siente su corazón, su estómago o su vejiga sin que pase nada?, ¿le incomoda el roce de la ropa o las etiquetas? Las respuestas afirmativas refuerzan la sospecha.
+
+Un **componente nociplástico añadido** se sospecha cuando una enfermedad nociceptiva o inflamatoria está en remisión bioquímica e imagenológica pero el dolor extenso y la fatiga persisten (10–48 % de los pacientes con artritis reumatoide, osteoartritis o enfermedad inflamatoria intestinal).
+
+## Evaluación y medición
+
+La anamnesis cubre localización, irradiación, calidad, intensidad, evolución, horario (mecánico o inflamatorio), agravantes y aliviadores, respuesta a analgésicos e impacto en el sueño y las actividades. Se documenta siempre el dolor **en reposo y en movimiento**.
+
+| Escala | Aplicación | Puntos de corte | Cambio mínimo importante |
+|---|---|---|---|
+| **EVA** | Línea de 10 cm sin marcas; se mide en mm | 0–4 sin dolor; 5–44 leve; 45–74 moderado; 75–100 grave | ≈ 14 mm |
+| **NRS (0–10)** | Oral o por teléfono; no depende del nivel educativo | 1–4 leve; 5–6 moderado; 7–10 grave | 2 puntos |
+
+: Escalas de intensidad {tbl-colwidths="[12,38,30,20]"}
+
+Se elige una sola escala por paciente y se mantiene en el seguimiento. El cambio mínimo importante depende del escenario: en **dolor agudo** el criterio es relativo, una reducción del **30 %** es una mejoría clínicamente significativa y una del **50 %**, sustancial (quien llega con 8/10 necesita bajar al menos a 5–6/10). En **dolor crónico** la intensidad deja de ser el desenlace principal y pesan las escalas funcionales: la pregunta de seguimiento es «¿cuánto menos le duele que la vez pasada, y qué puede hacer ahora que antes no podía?».
+
+Otras herramientas:
+
+- **McGill** (versión corta, 15 ítems) si se sospecha un componente emocional importante.
+- **DN4** ante dolor de carácter atípico: 10 ítems en 4 preguntas (descripción del dolor, parestesias, déficit sensitivo y alodinia); un puntaje **≥ 4/10** sugiere componente neuropático. Alternativas: painDETECT e *ID Pain*.
+- **Escala de caras de Wong-Baker** en niños mayores de 7 años y en el adulto mayor con dificultad para usar la EVA o la NRS.
+- **PAINAD** en deterioro cognitivo avanzado.
+
+**Imágenes.** Con una bandera roja, imagen dirigida inmediata, sin diferir. En el dolor agudo de menos de 4–6 semanas sin banderas, y en el dolor crónico inespecífico sin focalidad, no se pide imagen de rutina. Ante la sospecha de mecanismo nociplástico, **no más imagen**. Una imagen previa con hallazgos no proporcionales no se repite salvo que cambie el cuadro clínico.
+
+## Banderas rojas del dolor
+
+| Hallazgo | Qué obliga a descartar |
+|---|---|
+| Antecedente de cáncer; pérdida de peso involuntaria; dolor nocturno que despierta; dolor que no se modifica con la posición ni con el reposo | **Neoplasia** |
+| Fiebre; inmunosupresión; drogas intravenosas; procedimiento espinal reciente | **Infección** (espondilodiscitis, absceso epidural, artritis séptica) |
+| Trauma significativo; osteoporosis o fractura por fragilidad previa; esteroides prolongados; adulto mayor | **Fractura** |
+| Déficit neurológico progresivo; retención urinaria o incontinencia reciente; anestesia en silla de montar | **Compresión neurológica** (cauda equina, compresión medular): urgencia |
+| Sudoración nocturna profusa, anemia, marcadores inflamatorios elevados, rigidez matinal prolongada | **Enfermedad inflamatoria, reumatológica o hematológica** |
+
+: Banderas rojas que obligan a estudiar antes de cronificar la analgesia {tbl-colwidths="[62,38]"}
+
+## Opioides y escalera analgésica
+
+La escalera analgésica de la OMS se usa en el **dolor agudo o postoperatorio**. El **dolor oncológico** complejo corresponde a cuidados paliativos, pero el médico general atiende al paciente entre controles y debe manejar los principios. El **dolor crónico no oncológico** tiene una política distinta (sección siguiente).
+
+| Escalón | Fármacos y precauciones |
+|---|---|
+| **1 · Leve a moderado** | **AINE** en cursos cortos (< 7–14 días) como primera línea; precaución en adulto mayor, falla renal o cardíaca, úlcera, anticoagulantes. **Acetaminofén** 500–1000 mg cada 6–8 h (máx. 3 g/día en adulto mayor o hepatópata, 4 g/día en adulto sano) si los AINE están contraindicados |
+| **2 · Moderado** | **Codeína** 30–60 mg cada 4–6 h (variable por CYP2D6). **Tramadol** 50–100 mg cada 6–8 h (máx. 400 mg/día); síndrome serotoninérgico con ISRS y duales |
+| **3 · Severo** | Opioides potentes (morfina, oxicodona, hidromorfona), preferiblemente con clínica del dolor o medicina interna |
+| **Adyuvantes** | Gabapentinoides (titulación lenta, ajuste renal); duales; tricíclicos (anticolinérgicos en el adulto mayor); capsaicina tópica y lidocaína al 5 % |
+
+: Escalera analgésica de la OMS en dolor agudo o postoperatorio {tbl-colwidths="[18,82]"}
+
+Se formula por reloj, se titula lento, se reevalúa a las 2–4 semanas y, si a las 8–12 semanas el paciente sigue en el escalón 2 o 3, el problema ya no es agudo.
+
+**Opioides en dolor oncológico: cuatro nociones.**
+
+1. **Dosis equianalgésicas.** Todo se convierte a dosis de morfina oral diaria (DMOD) y se suma: tramadol × 0,1; codeína × 0,15; **hidrocodona × 1**; oxicodona × 1,5; hidromorfona × 4–5; morfina parenteral × 3; fentanilo transdérmico × 2,4 por cada µg/h (25 µg/h ≈ 60 mg de morfina oral al día; nunca se inicia en un paciente sin exposición previa). La metadona no se convierte con tabla. Al rotar, se **reduce entre un 25 y un 50 %** por tolerancia cruzada incompleta.
+2. **Dosis fija más rescates.** Basal de liberación prolongada a horario fijo y rescates del 10–15 % de la dosis diaria total. Tres o más rescates al día de forma sostenida: se suma el total de los rescates a la dosis basal.
+3. **Efectos adversos que se previenen.** Laxante desde el primer día; las náuseas y la somnolencia ceden en pocos días.
+4. **Tolerancia y dependencia física** son fenómenos farmacológicos esperables; la **adicción** es una conducta (uso compulsivo, *craving*, consumo pese al daño). En dolor oncológico el riesgo de dependencia no es razón para negar el opioide.
+
+En el **adulto mayor**, los criterios de **Beers** señalan como potencialmente inapropiados los AINE orales no selectivos, los tricíclicos, los relajantes musculares y la combinación de opioide con benzodiacepina; **STOPP/START** añade lo que se está omitiendo. Evitar un fármaco obliga a buscar la alternativa más segura, no a dejar al paciente con dolor (delirium, inmovilidad, caídas).
+
+::: {.callout-important appearance="simple"}
+**Remisión a cuidados paliativos:** dolor que no se controla pese a titulación adecuada o que exige escalar rápido; necesidad de rotación, de vía subcutánea o de técnicas intervencionistas; neurotoxicidad por opioides (mioclonías, delirium, hiperalgesia paradójica); dolor neuropático o mixto de difícil control; sufrimiento existencial, familiar o social que desborda el manejo analgésico. Remitir a paliativos no significa que el paciente esté muriendo.
+:::
+
+## Doctrina analgésica en dolor crónico no oncológico
+
+En el dolor crónico no oncológico (guías NICE, OMS y OARSI) el eje se desplaza al ejercicio, la educación y el abordaje biopsicosocial, y el fármaco pasa a ser complementario. Tres decisiones valen para todo el territorio: **no se inician opioides** (si el paciente parece requerirlos a largo plazo, se remite); **el acetaminofén no es la columna analgésica** (efecto pequeño en osteoartritis, no supera al placebo en lumbalgia aguda); y **el ejercicio y la educación son la base**, no un complemento.
+
+| Territorio | Sí | No |
+|---|---|---|
+| **Regional lumbar** (OMS) | AINE en ciclo corto (no en el adulto mayor); ejercicio y educación | Antidepresivos duales o tricíclicos, relajantes musculares, opioides como inicio |
+| **Generalizado / nociplástico** tipo fibromialgia (NICE) | Antidepresivo (amitriptilina, duloxetina o ISRS, fuera de indicación aprobada); educación, ejercicio aeróbico gradual, higiene de sueño, terapia psicosocial | AINE, opioides, gabapentinoides |
+| **Secundario** tipo artrosis (OARSI) | Guía de la condición: AINE tópico u oral a la menor dosis y tiempo eficaces; ejercicio y educación | La postura de NICE contra los AINE se refiere al dolor *primario* y no aplica aquí |
+| **Común a los tres** | Ejercicio, educación, abordaje biopsicosocial | Iniciar opioides; acetaminofén como columna |
+
+: Doctrina analgésica por territorio {tbl-colwidths="[24,40,36]"}
+
+El cambio de signo de los AINE y los antidepresivos entre territorios es una diferencia de población: NICE aborda un dolor primario dominado por la fibromialgia; la OMS, la lumbalgia regional con componente nociceptivo.
+
+**Manejo no farmacológico.** El **ejercicio supervisado** es la intervención con mayor evidencia; la modalidad importa menos que la adherencia. Se suman la **educación terapéutica** (diferencia entre dolor y daño), la terapia cognitivo-conductual y la de aceptación y compromiso, y la **termoterapia** (calor en lo crónico, frío en lo agudo), con precaución si la sensibilidad está alterada. En dolor primario crónico, TENS, ultrasonido, terapia interferencial y *biofeedback* no demostraron beneficio y NICE recomienda no usarlos.
+
+::: {.callout-warning appearance="simple"}
+**Errores frecuentes en atención primaria:** pedir más imágenes al paciente que ya falló a tratamientos locales; trasladar recomendaciones de un territorio a otro; iniciar opioides «para el dolor lumbar crónico» o «para la fibromialgia»; persistir con modalidades pasivas como única intervención; aceptar el rótulo nociplástico sin descartar banderas rojas y causas farmacológicas; dejar la función fuera de la conversación.
+:::
+
+## Fibromialgia y dolor nociplástico
+
+### Criterios de Kosek (2021)
+
+**Dolor nociplástico posible**, cuatro requisitos: (1) duración mayor de tres meses; (2) distribución regional, multifocal o generalizada; (3) dolor no explicado del todo por mecanismos nociceptivos ni neuropáticos (imágenes normales o incidentales, sin déficit motor ni signos inflamatorios proporcionales); (4) signos clínicos de hipersensibilidad regional (alodinia, hiperalgesia, dolor a la presión leve). **Probable:** se suma la hipersensibilidad referida por el paciente y al menos una comorbilidad típica (sueño no reparador, fatiga, niebla cognitiva, hipersensibilidad a luz, sonido u olores).
+
+La **fatiga** nociplástica (cansancio sin pérdida objetiva de fuerza) no es **fatigabilidad** (caída objetiva de la fuerza con la repetición: unión neuromuscular o miopatía) ni **somnolencia diurna** (apnea del sueño, sedantes).
+
+El espectro va de **regional** (hombro, antebrazo, glúteo o lumbar que no responde al tratamiento local) a **multifocal** (dos o tres regiones no contiguas) y **generalizado** (cuatro o más regiones con sueño no reparador, fatiga y niebla cognitiva: la fibromialgia). El mecanismo es el mismo; cambia la extensión.
+
+### Criterios ACR 2016 de fibromialgia
+
+Diagnóstico **clínico**, con sensibilidad y especificidad cercanas al 80 y 90 % en atención primaria:
+
+1. Dolor en al menos **4 de 5 regiones**: los cuatro cuadrantes (hombro, brazo y antebrazo de cada lado; cadera, glúteo, muslo y pierna de cada lado) y el eje axial (cuello, espalda alta, espalda baja). Mandíbula, tórax y abdomen no cuentan como región.
+2. Duración de al menos **tres meses**, con intensidad similar.
+3. **WPI ≥ 7 y SSS ≥ 5**, o **WPI 4–6 y SSS ≥ 9**.
+
+| Componente | Contenido |
+|---|---|
+| **WPI (0–19)** | Cuántas de 19 áreas dolieron en la última semana |
+| **SSS (0–12)** | Fatiga, sueño no reparador y síntomas cognitivos, de 0 a 3 cada uno, más 1 punto por cada uno de cefalea, dolor o cólicos en el abdomen inferior y depresión en los últimos seis meses |
+
+: Índice de dolor generalizado (WPI) y escala de severidad de síntomas (SSS) {tbl-colwidths="[22,78]"}
+
+El cuestionario se aplica en menos de cinco minutos y puede autoaplicarse en la sala de espera.
+
+**Evaluación funcional mínima:** **30-CST** (levantarse y sentarse en 30 s, silla de ≈ 43 cm, brazos cruzados; mujeres sanas 14–17 repeticiones, fibromialgia 10–12; mejorar dos repeticiones es significativo), velocidad de marcha en 4 m y fuerza de prensión. El FIQ-R cuantifica el impacto.
+
+### Conducta
+
+1. **Validar el dolor**: es real, con sustrato neurobiológico; no es psicógeno ni inventado.
+2. **No insistir en intervenciones locales**: más imágenes, más infiltraciones, AINE crónicos, opioides o modalidades pasivas como única intervención. En el dolor nociplástico los opioides pueden empeorar el cuadro.
+3. **Reformular la meta**: mejorar la función y la calidad de vida, no eliminar el dolor.
+4. **Cuatro pilares**: educación con modelo biopsicosocial, ejercicio aeróbico de inicio gradual y progresión muy lenta, higiene del sueño y abordaje psicosocial. Como opción farmacológica, antidepresivo (amitriptilina, duloxetina o ISRS), fuera de la indicación aprobada.
+
+Antes de aceptar el rótulo, además de las banderas rojas: **déficit motor objetivo o atrofia** (el dolor nociplástico no los produce), **causas farmacológicas** (estatinas y mialgias, diuréticos y calambres, fluoroquinolonas y tendinopatía, inhibidores de la aromatasa y dolor articular) e **inicio reciente** (el dolor nociplástico se desarrolla en meses o años).
+
+## Dolor complejo y remisión
+
+::: {.callout-important appearance="simple"}
+**A clínica del dolor o fisiatría:** dolor neuropático refractario a gabapentinoide más antidepresivo dual optimizados durante 8–12 semanas; **síndrome doloroso regional complejo** (dolor desproporcionado, cambios autonómicos de coloración, temperatura y sudoración, trastorno motor, alodinia; criterios de Budapest); dolor central postlesional (ACV, lesión medular, esclerosis múltiple) con respuesta parcial o nula; dolor crónico no oncológico que requiera opioides potentes a largo plazo.
+
+**Fibromialgia o dolor nociplástico regional:** duda diagnóstica o banderas no resueltas; falla del manejo conservador adecuado tras 4–6 meses con paciente adherente; componente psiquiátrico significativo; paciente que no acepta la reformulación y sigue pidiendo estudios o procedimientos.
+
+Mientras se concreta la remisión se inician medidas de soporte: analgesia básica, prevención de complicaciones, educación al paciente y la familia.
+:::
+
+## Lo mínimo en la consulta de quince minutos
+
+**Escenario:** dolor de meses, imágenes normales y varios tratamientos fallidos.
+
+**Tres preguntas ordenan el examen:**
+
+1. **¿Qué mecanismo predomina?** Narrativa, distribución y calidad. Si las imágenes y los tratamientos locales no modificaron el cuadro, la sospecha vira a nociplástico.
+2. **¿Qué tan intenso es y cuánto interfiere?** Una sola escala (EVA o NRS), dolor en reposo y en movimiento, interferencia en sueño, marcha y actividades básicas.
+3. **¿Hay banderas rojas?** Una sola positiva exige completar el estudio.
+
+**Recorrido (diez minutos; los cinco restantes para explicar, prescribir y registrar):** anamnesis dirigida (3 min) · EVA o NRS y cuatro preguntas de interferencia: sueño, trabajo, salir de casa, ejercicio (1) · DN4 si el dolor es atípico (1) · examen físico regional con examen neurológico segmentario (3) · tres preguntas de hipersensibilidad multisensorial, sueño, fatiga y niebla cognitiva (1) · decisión de imágenes y conducta con las tablas de imágenes y de doctrina por territorio (1).
+
+## Caso clínico
+
+::: {.ejercicio #c04-e01}
+Hombre de 42 años, mecánico, con dolor lumbar de cinco años que inició tras un esfuerzo. Resonancia con protrusión L4–L5 sin compromiso radicular. Ha recibido ocho infiltraciones facetarias, dos epidurales, dos ciclos de fisioterapia con TENS, ultrasonido y masaje, AINE intermitentes durante años, tramadol los últimos seis meses y, hace poco, una indicación de oxicodona. El dolor sigue en 7–8/10. Refiere sueño no reparador desde hace dos años, fatiga al despertar, dificultad para concentrarse y molestia con el ruido fuerte y la luz del taller. Examen: dolor difuso a la palpación leve paravertebral y en glúteo, sin déficit motor, Lasègue negativo, reflejos simétricos, sin banderas rojas.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] El mecanismo predominante es nociplástico regional.
+- [ ] Antes de decidir conviene repetir la resonancia, porque la última tiene años.
+- [x] El plan incluye retirar progresivamente la oxicodona y el tramadol, y suspender el AINE crónico.
+- [ ] La oxicodona está justificada porque el tramadol no controló un dolor de 7–8/10.
+- [x] El plan incluye ejercicio aeróbico gradual, educación estructurada, higiene del sueño y terapia cognitivo-conductual.
+:::
+
+::: {.respuesta-modelo}
+La discordancia entre la intensidad reportada y el examen, el fallo de años de intervenciones locales y la presencia de sueño no reparador, fatiga e hipersensibilidad multisensorial indican que el mecanismo predominante **ya no es nociceptivo regional sino nociplástico regional**. Plan del libro: reformular el diagnóstico con el paciente y validar el dolor como real, sin decirle que «no tiene nada»; suspender progresivamente oxicodona y tramadol y retirar el AINE crónico; iniciar ejercicio aeróbico gradual y educación estructurada; amitriptilina 10 mg en la noche con titulación; higiene del sueño; psicología clínica para terapia cognitivo-conductual; **no más imágenes ni infiltraciones**; control a las 6–8 semanas con énfasis en la función. En dolor crónico no oncológico los opioides no se inician, y en el nociplástico pueden empeorar el cuadro.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap04-evaluacion.qmd).
+
+{{< quiz cap04 >}}

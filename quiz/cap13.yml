@@ -1,0 +1,118 @@
+# Preguntas de práctica del capítulo 13 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 13
+titulo: "Habilitación infantil I: desarrollo, evaluación y tamizaje"
+preguntas:
+
+  - id: c13-q01
+    tipo: unica
+    enunciado: >
+      Una niña de 10 meses nació a las 28 semanas. ¿Con qué edad se
+      interpretan sus hitos del desarrollo?
+    opciones:
+      - texto: 7 meses de edad corregida
+        correcta: true
+      - texto: 10 meses, su edad cronológica
+        explicacion: Hasta los 2 años los hitos del prematuro se juzgan con edad corregida; usar la cronológica produce «retrasos» que no existen.
+      - texto: 8 meses de edad corregida
+        explicacion: Le faltaron 12 semanas (unos 3 meses) para el término, no 2.
+      - texto: 4 meses de edad corregida
+        explicacion: Se restan las semanas que faltaron para el término (12), no las semanas de gestación cumplidas.
+    explicacion: >
+      La edad corregida resta de la edad cronológica las semanas que faltaron
+      para el término: de 28 a 40 semanas faltan 12, unos 3 meses; 10 − 3 = 7
+      meses.
+    fuente: "Cap. 13, «El seguimiento del recién nacido prematuro»"
+
+  - id: c13-q02
+    tipo: unica
+    enunciado: >
+      Lactante de 3 meses, hipotónico, con la cara alerta, debilidad marcada,
+      reflejos ausentes y succión débil. ¿Dónde se localiza la hipotonía?
+    opciones:
+      - texto: En la unidad motora (hipotonía periférica)
+        correcta: true
+      - texto: En el encéfalo (hipotonía central)
+        explicacion: En la hipotonía central la fuerza está relativamente conservada, los reflejos son normales o vivos y hay otros signos del sistema nervioso central.
+      - texto: En una causa sistémica, como la sepsis
+        explicacion: Un niño alerta, con debilidad y arreflexia, no orienta a una causa sistémica sino a la unidad motora.
+      - texto: No se puede localizar sin resonancia
+        explicacion: La fuerza y los reflejos, dos datos de cabecera, bastan para separar central de periférica.
+    explicacion: >
+      Debilidad marcada, reflejos débiles o ausentes, cara alerta y succión o
+      respiración débiles apuntan a la unidad motora: asta anterior (AME),
+      nervio, unión neuromuscular o músculo. Se estudia con CK, genética y
+      electrodiagnóstico.
+    fuente: "Cap. 13, «El recién nacido (0–3 meses)»"
+
+  - id: c13-q03
+    tipo: vf
+    enunciado: >
+      En un niño expuesto a dos idiomas en casa, es esperable un retraso del
+      lenguaje atribuible al bilingüismo.
+    respuesta: falso
+    explicacion: >
+      El bilingüismo no causa retraso: el niño puede mezclar vocabulario, pero
+      su repertorio total es normal. Atribuir el retraso «al segundo idioma»
+      demora el diagnóstico.
+    fuente: "Cap. 13, «El desarrollo del lenguaje y su vigilancia»"
+
+  - id: c13-q04
+    tipo: unica
+    enunciado: >
+      Según la regla 1–3–6 del tamizaje auditivo, ¿qué debe estar hecho a los
+      3 meses de vida?
+    opciones:
+      - texto: El diagnóstico audiológico confirmado
+        correcta: true
+      - texto: El tamizaje auditivo
+        explicacion: El tamizaje se hace como plazo máximo al mes.
+      - texto: La intervención iniciada (audífonos, implante o terapia)
+        explicacion: La intervención se inicia, como plazo máximo, a los 6 meses.
+      - texto: El primer control de lenguaje expresivo
+        explicacion: La regla no incluye ese paso; fija tamizaje, diagnóstico e intervención.
+    explicacion: >
+      Tamizaje al mes, diagnóstico a los 3 meses, intervención a los 6. Son
+      plazos máximos; los programas que ya los cumplen aspiran a 1–2–3.
+    fuente: "Cap. 13, «Tamizaje auditivo neonatal»"
+
+  - id: c13-q05
+    tipo: unica
+    enunciado: >
+      En un lactante de 9 meses, al girarle la cabeza hacia un lado, se
+      extienden el brazo y la pierna de ese lado y se flexionan los del lado
+      contrario. ¿Cómo se interpreta?
+    opciones:
+      - texto: Persistencia del reflejo tónico cervical asimétrico, signo de alarma
+        correcta: true
+      - texto: Reacción de enderezamiento normal para la edad
+        explicacion: Las reacciones de enderezamiento alinean la cabeza y el cuerpo; esta postura del «espadachín» es el reflejo tónico cervical asimétrico.
+      - texto: Hallazgo normal hasta los 12 meses
+        explicacion: El reflejo tónico cervical asimétrico se integra hacia los 4–6 meses.
+      - texto: Reacción protectora lateral
+        explicacion: La protección lateral es el apoyo del brazo al perder el equilibrio en sedestación.
+    explicacion: >
+      El reflejo tónico cervical asimétrico está presente al nacer y se integra
+      hacia los 4–6 meses. Su persistencia más allá de esa edad es un signo de
+      alarma.
+    fuente: "Cap. 13, «El recién nacido (0–3 meses)»"
+
+  - id: c13-q06
+    tipo: unica
+    enunciado: >
+      Al explorar la cadera de un recién nacido, el examinador la aduce y
+      presiona hacia atrás, y siente que la cabeza femoral sale. ¿Qué maniobra
+      resultó positiva?
+    opciones:
+      - texto: Barlow
+        correcta: true
+      - texto: Ortolani
+        explicacion: El Ortolani reduce una cadera luxada con abducción y elevación del trocánter; el «clunk» es de entrada.
+      - texto: Galeazzi
+        explicacion: El Galeazzi compara la altura de las rodillas con caderas y rodillas flexionadas, y es útil después de los 3 meses.
+      - texto: Trendelenburg
+        explicacion: El Trendelenburg explora el *gluteus medius* en apoyo monopodal; no se usa en el recién nacido.
+    explicacion: >
+      El Barlow provoca la luxación de una cadera luxable (aducción y presión
+      posterior). Un Barlow u Ortolani positivo se remite a ortopedia infantil.
+    fuente: "Cap. 13, «Detección de displasia del desarrollo de la cadera»"

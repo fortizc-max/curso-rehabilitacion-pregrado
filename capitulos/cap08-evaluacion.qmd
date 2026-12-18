@@ -1,0 +1,7 @@
+---
+title: "Evaluación · capítulo 8"
+subtitle: "Rehabilitación de lesiones neurológicas"
+toc: false
+---
+
+{{< evaluacion cap08 >}}

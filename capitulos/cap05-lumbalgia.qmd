@@ -1,0 +1,237 @@
+---
+title: "5 · Dolor cervical, dolor lumbar y radiculopatías"
+subtitle: "Banderas, examen de la raíz y riesgo de cronificación"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 5** del *Manual de Rehabilitación para el Médico General*, de Abel Hernández Arévalo y Juan Manuel Guevara Zarate. Este resumen recoge lo esencial; el capítulo completo trae el examen detallado de cada región, el cuestionario STarT Back completo y las referencias.
+:::
+
+## Antes de empezar
+
+El dolor de espalda es uno de los motivos de consulta más frecuentes y la primera causa mundial de años vividos con discapacidad. La mayoría de estos pacientes no necesita imagen, ni opioide, ni reposo: necesita que alguien descarte lo grave en tres preguntas, identifique el riesgo de que el cuadro se cronifique y le explique por qué moverse no es peligroso. En el cuello, el diagnóstico que no se puede pasar por alto es la **mielopatía cervical**.
+
+**Al terminar, usted debe poder:**
+
+- distinguir las tres categorías del dolor relacionado con la columna: dolor referido somático, dolor radicular sin radiculopatía y radiculopatía dolorosa;
+- reconocer las banderas rojas del dolor cervical y lumbar y, en el cuello, los signos de mielopatía;
+- realizar el examen estructurado de la columna cervical y lumbar y localizar la raíz comprometida por su patrón sensitivo, motor y reflejo;
+- aplicar la maniobra de Spurling y las pruebas de tensión neural sabiendo lo que aportan y lo que no;
+- estratificar el riesgo psicosocial de cronificación con el STarT Back e interpretar las banderas amarillas;
+- decidir cuándo las imágenes cambian la conducta y prescribir el manejo conservador de primera línea.
+
+**Lo que no se debe olvidar**
+
+1. Tres preguntas ordenan la consulta: ¿banderas rojas?, ¿déficit neurológico?, ¿riesgo psicosocial de cronificación?
+2. El riesgo psicosocial cambia más el desenlace a un año que cualquier prescripción farmacológica.
+3. En dolor axial sin banderas rojas la imagen rara vez cambia la conducta, y pedirla termina sustituyendo la educación, que sí la cambia.
+4. «¿El dolor pasa de la rodilla?» en lo lumbar; «¿pasa del codo?» en lo cervical.
+5. En el cuello, el diagnóstico que no se puede pasar por alto es la **mielopatía**: marcha, destreza fina de las manos, hiperreflexia.
+
+## Marco común del dolor relacionado con la columna
+
+Los términos «ciática» y «cervicobraquialgia» son imprecisos: aluden a un nervio que rara vez es el origen del dolor y se aplican incluso a cuadros sin componente neural. El grupo NeuPSIG de la IASP recomienda reemplazarlos por **dolor de pierna relacionado con la columna** y **dolor de brazo relacionado con la columna**, y distinguir dentro de ellos tres entidades:
+
+| Categoría | Sustrato | Clínica | Examen neurológico |
+|---|---|---|---|
+| **1. Dolor referido somático** | Nociceptivo: discos, facetas, músculos, ligamentos, fascia o hueso | Sordo, profundo, opresivo, en un área amplia que no sigue un dermatoma; glúteo y muslo (lumbar) u hombro y brazo proximal (cervical); rara vez pasa de la rodilla o llega a la mano | Normal. No es dolor neuropático |
+| **2. Dolor radicular sin radiculopatía** | Descargas ectópicas de la raíz o del ganglio de la raíz dorsal por inflamación, isquemia o deformación mecánica | Lancinante, eléctrico, urente, sobre un fondo sordo; parestesias; irradia en territorios que recuerdan los dermatomas sin coincidir con ellos | **Normal por definición** |
+| **3. Radiculopatía dolorosa** | Lesión de una raíz específica | Dolor radicular más déficit | Hipoestesia dermatómica, debilidad miotómica (MRC ≤ 4/5) o alteración de reflejos. Es la única que la CIE-11 clasifica como dolor neuropático |
+
+: Tres categorías con manejo distinto {tbl-colwidths="[20,25,35,20]"}
+
+El diferenciador entre el dolor radicular puro y la radiculopatía no es la imagen sino el **déficit objetivo en el examen**. Por eso el examen neurológico (fuerza miotómica, sensibilidad dermatómica, reflejos y, si la sospecha es cervical alta, signos de motoneurona superior) es **obligatorio** en todo paciente con dolor relacionado con la columna, aunque no refiera síntomas neurológicos.
+
+**Gradación del dolor neuropático (NeuPSIG, a partir de Finnerup).** *Posible:* la historia sugiere lesión neural y la distribución es neuroanatómicamente plausible. *Probable:* se suman signos sensitivos objetivos en la misma distribución. *Definido:* se suma un test que confirma la lesión (imagen con compresión de la raíz a nivel y lado correctos, electromiografía con denervación concordante). En el primer nivel, alcanzar el grado de *probable* basta para considerar el manejo orientado a dolor neuropático; la evidencia de los neuromoduladores en este dolor es escasa y la decisión se comparte con el paciente.
+
+### Niveles de preocupación (IFOMPT)
+
+| Nivel | Hallazgos | Conducta |
+|---|---|---|
+| **Bajo** (verde) | Dolor referido somático o radicular sin radiculopatía; sin déficit ni banderas rojas | Manejo conservador en atención primaria con seguimiento estructurado y red de seguridad |
+| **Bajo-moderado** (amarillo) y **moderado-alto** (naranja) | Radiculopatía con déficit leve o moderado: MRC 4/5, hipoestesia dermatómica, hiporreflexia | Conservador con vigilancia neurológica frecuente. **Remisión urgente** (fisiatría, neurocirugía o medicina interna en pocos días, hasta dos semanas) si el déficit progresa rápido, la debilidad empeora o hay más de una raíz |
+| **Alto** (rojo) | Déficit severo (MRC ≤ 3/5), varias raíces, signos de neurona motora superior sugestivos de mielopatía, banderas rojas de patología grave | **Remisión de emergencia**: a urgencias en menos de 24 horas |
+
+: Niveles de preocupación {tbl-colwidths="[20,40,40]"}
+
+::: {.callout-warning appearance="simple"}
+**Dos cautelas.** Las pruebas neurodinámicas (Lasègue, *slump*, ULNT) y la maniobra de Spurling no son confiables de forma aislada: pueden ser negativas en una radiculopatía franca y positivas en cuadros de hipersensibilidad generalizada no neuropáticos (dolor inespecífico de cuello y brazo, latigazo, fibromialgia). Se interpretan dentro del cuadro completo. Y la resonancia tiene cerca del 30 % de falsos positivos y falsos negativos: rara vez está indicada en el primer nivel y no reemplaza al examen neurológico.
+:::
+
+## Dolor cervical y radiculopatía cervical
+
+**Anamnesis.** El dolor **referido somático** cervical irradia al hombro y al brazo proximal, es sordo y mecánico, se agrava con posturas mantenidas y mejora en posición neutra, sin parestesias ni síntomas motores. El **radicular sin radiculopatía** es urente o eléctrico, con distribución plausible (C5 a T1) y parestesias en antebrazo y mano, sin debilidad. En la **radiculopatía** se suman fatiga o debilidad al sostener actividades (escribir, conducir), dificultad para abrochar botones, tendencia a soltar objetos y síntomas sensitivos persistentes en una distribución estable.
+
+| Raíz | Músculos | Reflejo | Hipoestesia |
+|---|---|---|---|
+| C5–C6 | *Deltoideus*, *biceps brachii* | Bicipital | Cara lateral del brazo y pulgar |
+| C6–C7 | *Biceps brachii*, *flexor carpi radialis*, *triceps brachii* | Tricipital | Tercer dedo y cara dorsal del antebrazo |
+| C8–T1 | *Abductor digiti minimi*, *abductor pollicis brevis*, *interossei* | — | Meñique y borde cubital del antebrazo |
+
+: Distribución típica por raíz cervical {tbl-colwidths="[12,43,15,30]"}
+
+**Maniobra de Spurling.** Paciente sentado; el examinador le pide inclinar la cabeza hacia el lado sintomático con leve extensión y rotación hacia ese mismo lado, y aplica una compresión axial suave. Es positiva si reproduce el dolor irradiado en el territorio sospechado. Sensibilidad baja (≈ 30 %) y especificidad alta (> 90 %): **positiva, aumenta mucho la probabilidad; negativa, no descarta**. Complementarias: compresión de Jackson (cabeza neutra) y distracción cervical (alivio del dolor radicular con tracción manual).
+
+**ULNT1 (mediano).** Depresión del hombro, abducción a 90°, supinación, extensión de muñeca y dedos, y extensión del codo. La reproducción del síntoma que cambia con la inclinación cervical sugiere mecanosensibilidad neural; como Spurling, no es diagnóstica de forma aislada.
+
+**Examen neurológico por miotomas:** C5 *deltoideus*; C5–C6 *biceps brachii*; C6 extensión de la muñeca; C7 *triceps brachii* y flexión de la muñeca; C8 *flexor digitorum profundus*; T1 *interossei*. Reflejos bicipital (C5–C6), estilorradial (C6) y tricipital (C7). Hiperreflexia, clonus, Babinski o espasticidad en los miembros inferiores obligan a sospechar mielopatía cervical.
+
+::: {.callout-important appearance="simple"}
+**Mielopatía cervical.** Frecuente en mayores de 60 años. Se sospecha ante trastorno de la marcha (pasos cortos, base amplia, inestabilidad), pérdida de destrezas finas (dificultad para abotonarse), alteraciones sensitivas en las manos, signos de neurona motora superior en los miembros inferiores y, en casos avanzados, alteración de esfínteres. Es nivel de preocupación alto y obliga a remitir a neurocirugía.
+:::
+
+**Manejo conservador** (nivel bajo o bajo-moderado, sin déficit progresivo): educación con diagnóstico positivo claro y pronóstico favorable; ejercicio cervical específico (flexores cervicales profundos), escapular y aeróbico, en programas estructurados de 6–12 semanas; AINE en ciclos cortos si hay componente nociceptivo; antidepresivos (ISRS, duales) o gabapentinoides en radiculopatía con componente neuropático probable o definido, con titulación lenta y expectativa moderada; modificación ergonómica y pausas activas. Se remite si falla el manejo adecuado en 4–6 semanas, si progresa el déficit o si hay indicación de electrodiagnóstico (capítulo 7) por duda diagnóstica o cirugía.
+
+## Dolor lumbar y radiculopatía lumbar
+
+La lumbalgia es la primera causa mundial de años vividos con discapacidad. Prevalencia puntual ≈ 18 % y mensual ≈ 30 %; más frecuente en mujeres y entre los 40 y 69 años. La mayoría de los episodios mejora espontáneamente.
+
+La **lumbalgia inespecífica** es el dolor lumbar sin causa patoanatómica conocida. Se clasifica en **aguda** (< 6 semanas), **subaguda** (6–12 semanas) y **crónica** (> 12 semanas). Más del 90 % de las consultas en atención primaria son inespecíficas; las causas específicas suman menos del 10 %: fractura por compresión ≈ 4 %, estenosis del canal ≈ 3 %, enfermedad visceral ≈ 2 %, tumor o metástasis ≈ 0,7 % e infección ≈ 0,01 %.
+
+### Banderas rojas
+
+Tomadas aisladamente, la mayoría tiene baja exactitud: el 80 % de los pacientes con lumbalgia aguda tiene al menos una, y menos del 1 % tiene una enfermedad seria. Se **combinan** en un patrón coherente; la excepción es el antecedente de cáncer.
+
+| Bandera roja | Sospecha | Conducta |
+|---|---|---|
+| Antecedente de cáncer; pérdida de peso inexplicada; dolor que no mejora con el reposo; dolor nocturno persistente; edad > 50 años | **Neoplasia** | El antecedente de cáncer es la única con razón de verosimilitud alta por sí sola: obliga a imagen. Resonancia |
+| Fiebre; inmunosupresión; drogas intravenosas; infección o procedimiento espinal recientes | **Infección espinal** | Resonancia urgente, hemocultivos, reactantes de fase aguda |
+| Disfunción reciente de esfínteres (retención con incontinencia por rebosamiento); anestesia en silla de montar; alteración sexual reciente; debilidad progresiva bilateral | **Cauda equina** | **Urgencia quirúrgica.** Resonancia inmediata. La alteración sexual hay que preguntarla de forma explícita |
+| Trauma significativo; osteoporosis o fractura por fragilidad; glucocorticoides prolongados; edad > 70 años | **Fractura por compresión** | Radiografía simple primero |
+| Inicio antes de los 45 años; dolor inflamatorio (insidioso, mejora con el ejercicio y no con el reposo, despierta y mejora al levantarse, > 3 meses); respuesta llamativa a los AINE; uveítis, psoriasis o enfermedad inflamatoria intestinal | **Espondiloartritis axial** | No es urgencia, pero se retrasa años. Reumatología; radiografía de sacroilíacas |
+
+: Banderas rojas del dolor lumbar {tbl-colwidths="[45,17,38]"}
+
+### Banderas de colores
+
+| Bandera | Qué identifica | Ejemplos |
+|---|---|---|
+| **Rojas** | Patología estructural grave | Cáncer, infección, fractura, cauda equina |
+| **Amarillas** | Factores psicológicos | Catastrofización, miedo al movimiento (kinesiofobia), creencia de que dolor es daño, ánimo depresivo, pasividad. **Las de mayor rendimiento en atención primaria**: predicen la cronificación mejor que la imagen y son modificables |
+| **Azules** | Percepción del paciente sobre su trabajo | Cree que el trabajo le causó el dolor y que volver lo empeorará; poco apoyo; baja satisfacción |
+| **Negras** | Barreras objetivas del sistema y la normativa | Litigio, incapacidad prolongada, incentivos económicos, trabajo pesado no adaptable |
+| **Naranjas** | Psicopatología franca | Depresión mayor, estrés postraumático, uso de sustancias: remisión a salud mental |
+
+: Banderas de colores {tbl-colwidths="[14,28,58]"}
+
+En el paciente sin banderas rojas, la conducta que más cambia el pronóstico es **buscar activamente las amarillas** y abordarlas; el STarT Back las operacionaliza.
+
+### Examen físico lumbar
+
+Inspección (deformidades, atrofias, lesiones cutáneas), palpación (apófisis espinosas para fractura, sacroilíacas, paraespinales, trocánter mayor para descartar bursitis trocantérica) y movilidad (distancia dedos-suelo). La rigidez matutina prolongada que mejora al moverse sugiere espondiloartritis. El examen neurológico es la parte más importante:
+
+| Raíz | Fuerza | Sensibilidad | Reflejo |
+|---|---|---|---|
+| **L4** | *Quadriceps femoris* | Cara medial de la pierna | Rotuliano disminuido |
+| **L5** | *Tibialis anterior* y *extensor hallucis longus* (dorsiflexión del tobillo y del primer dedo) | Cara lateral de la pierna, dorso del pie y primer dedo | Aquíleo y rotuliano normales |
+| **S1** | *Gastrocnemius* y *soleus* (plantiflexión) | Planta y borde lateral del pie | **Arreflexia aquílea unilateral**, muy específica |
+
+: Hallazgos por raíz lumbar {tbl-colwidths="[10,40,32,18]"}
+
+La marcha en **talones** explora los dorsiflexores (L4–L5) y en **puntillas** los plantiflexores (S1), cuya debilidad no es fácil de ver en la marcha normal. Una hernia L4–L5 compromete en general la raíz L5; una L5–S1, la S1.
+
+![Prueba de Lasègue (del libro): elevación pasiva de la pierna extendida en decúbito supino.](../figuras/cap05/lasegue.png){width=70% fig-align="center"}
+
+**Maniobras de tensión radicular:**
+
+- **Lasègue:** positivo si reproduce dolor **radicular**, irradiado por debajo de la rodilla en territorio L5 o S1, entre **30 y 70°**; al flexionar la rodilla el dolor disminuye. Un umbral menor de 45° aumenta la especificidad y reduce la sensibilidad. El dolor puramente lumbar o en la cara posterior del muslo no es Lasègue positivo (isquiotibiales). Los síntomas por debajo de 30° rara vez se deben a una hernia discal clásica y sugieren mecanosensibilidad marcada, inflamación intensa de la raíz o un componente nociplástico.
+- **Bragard:** dorsiflexión pasiva del pie con la pierna elevada; aumenta la sensibilidad del Lasègue.
+- **Lasègue cruzado:** al elevar la pierna sana se reproduce el dolor de la sintomática a los 40°; muy específico de hernia central con irritación radicular severa.
+- **Estiramiento femoral (Wassermann):** para radiculopatías altas (L2–L4); extensión de la cadera con la rodilla flexionada en prono o lateral, dolor en la cara anterior del muslo.
+
+La **parálisis dorsiflexora aislada sin dolor previo** amplía el diferencial: atrapamiento del nervio peroneo en la cabeza del peroné, neurinoma del ciático, enfermedad de neurona motora o neoplasia intrarraquídea. El dolor incapacitante previo apoya la lesión radicular.
+
+### Imágenes
+
+No se piden de rutina en la lumbalgia inespecífica. Los hallazgos degenerativos son ubicuos en asintomáticos: la protrusión discal pasa del 30 % a los 20 años al 60 % a los 50 y al 84 % a los 80. La imagen indiscriminada se asocia a más imágenes, cirugía, inyecciones, ausentismo y peor pronóstico, y funciona como *nocebo*.
+
+| Escenario | Estudio |
+|---|---|
+| Lumbalgia inespecífica aguda o subaguda sin banderas rojas | **Ninguno** |
+| Sospecha de fractura por compresión | **Radiografía simple**; resonancia si es negativa y la sospecha persiste, o para datar la fractura |
+| Sospecha de cáncer o infección | **Resonancia con y sin contraste** |
+| Sospecha de cauda equina | **Resonancia urgente**; si no hay, se remite donde la haya |
+| Radiculopatía persistente (> 4–6 semanas) con déficit, candidata a cirugía o intervencionismo | **Resonancia sin contraste**, para planear el procedimiento |
+| Contraindicación de resonancia | **Tomografía** (o mielo-TC) |
+| Sospecha de espondiloartritis axial | **Radiografía de sacroilíacas**; resonancia de sacroilíacas si es negativa |
+
+: Selección del estudio (criterios de pertinencia del ACR) {tbl-colwidths="[50,50]"}
+
+La resonancia es el estudio de las partes blandas (médula, raíz, disco, tumor, infección); la radiografía, el del hueso. La imagen se pide cuando su resultado va a cambiar lo que se hace.
+
+### Tratamiento
+
+- **Lumbalgia aguda:** educación (síntoma frecuente, pronóstico favorable, sin señales de gravedad, imágenes no útiles), más efectiva cuando la entrega un médico; mantener la actividad (el reposo en cama está contraindicado); volver al trabajo pronto; AINE en ciclos cortos (en general no más de 5–7 días) como primera línea; opioides débiles solo en exacerbaciones y por muy poco tiempo; el acetaminofén en monoterapia tiene evidencia limitada; calor superficial.
+- **Lumbalgia crónica:** **ejercicio terapéutico** (mayor evidencia; ningún tipo es superior, importa que sea sostenido y supervisado), terapia cognitivo-conductual, AINE en ciclo corto; los opioides fuertes no están recomendados. Remitir si no mejora tras 4 semanas de manejo adecuado, o ante radiculopatía o estenosis candidata a cirugía o sospecha de patología específica.
+- **Radiculopatía lumbar dolorosa:** conservador en la mayoría; educación sobre el dolor neuropático y, en casos seleccionados con certeza probable o definida, ensayo de gabapentinoides o duales con revisión a las 4–6 semanas. Neurocirugía si hay déficit motor progresivo, dolor incapacitante refractario tras 6–12 semanas o sospecha de cauda equina (urgencia).
+
+::: {.callout-warning appearance="simple"}
+**Lo que no se debe hacer:** pedir radiografía o resonancia de rutina sin banderas rojas; prescribir reposo en cama; opioides fuertes para lumbalgia crónica inespecífica; relajantes musculares por períodos prolongados; prometer «arreglar» lo que aparece en la imagen; usar «ciática» o «cervicobraquialgia» sin precisar la categoría.
+:::
+
+## STarT Back
+
+El *Keele STarT Back Screening Tool* tiene nueve ítems sobre las últimas dos semanas y estratifica el riesgo de persistencia y discapacidad a los seis meses. En el ensayo original, el dolor incapacitante persistente fue del 22 % en bajo riesgo, 62 % en medio y 80 % en alto. Adaptar el tratamiento al riesgo mejora los desenlaces y ahorra costos.
+
+- **Ítems 1–4:** irradiación a la pierna, dolor de hombro o cuello, caminar distancias cortas, vestirse más despacio.
+- **Ítems 5–9 (subescala de distrés):** no es seguro ser activo, pensamientos preocupantes, «mi dolor es terrible y nunca va a mejorar», no disfrutar las cosas, y cuán molesto es el dolor (1 punto si «mucho» o «muchísimo»).
+
+| Riesgo | Criterio | Conducta |
+|---|---|---|
+| **Bajo** | Total 0–3 | Educar y dejar ir |
+| **Medio** | Total ≥ 4 con distrés ≤ 3 | Fisioterapia activa |
+| **Alto** | Distrés ≥ 4 | Manejo cognitivo-conductual sumado |
+
+: Interpretación del STarT Back {tbl-colwidths="[15,40,45]"}
+
+## Lo mínimo en la consulta de quince minutos
+
+**Escenario:** dolor lumbar de dos semanas, sin trauma, y el paciente pide una resonancia.
+
+**Tres preguntas, en orden:**
+
+1. **¿Hay banderas rojas?** Si las hay, no es una lumbalgia inespecífica.
+2. **¿Hay déficit neurológico o radiculopatía?** Asigne la categoría y el nivel de preocupación, y documéntelos.
+3. **¿Hay riesgo psicosocial elevado?** STarT Back, en dos minutos.
+
+**Anamnesis:** tiempo de evolución; mecanismo (trauma significativo en mayor de 50 años o con osteoporosis: sospecha de fractura); cuatro preguntas de bandera roja en bloque (fiebre, pérdida de peso, control de esfínteres o adormecimiento perineal, debilidad de la pierna o el pie); **«¿el dolor pasa de la rodilla?»**; STarT Back.
+
+**Examen mínimo:** inspección y palpación de espinosas (30 s), movilidad lumbar gruesa, Lasègue, marcha en talones y puntillas, reflejos rotuliano y aquíleo. El examen completo por miotomas y dermatomas se reserva para la sospecha de radiculopatía.
+
+**Tres acciones de cierre:** (1) diagnóstico positivo: «esto que usted tiene es una lumbalgia inespecífica»; (2) educación con tres mensajes: buen pronóstico, la actividad es parte del tratamiento y el reposo empeora, los hallazgos de imagen son comunes en personas sin dolor; (3) plan en tres líneas: AINE en ciclo corto con acetaminofén como adyuvante, actividad, control en cuatro semanas o antes si aparecen banderas rojas.
+
+**En el cuello cambian tres cosas:** pesan el trauma cervical, el déficit progresivo y sobre todo los signos de mielopatía (marcha, destreza fina, hiperreflexia, Hoffmann, Babinski); la pregunta es **«¿pasa del codo?»**; y la maniobra de tamizaje es Spurling.
+
+::: {.callout-important appearance="simple"}
+**Remisión urgente:** retención urinaria, anestesia en silla de montar o déficit motor bilateral (cauda equina); nivel de preocupación alto.
+
+**Prioritaria:** déficit motor progresivo; combinación coherente de banderas rojas, no una aislada (el antecedente de cáncer basta por sí solo).
+
+**Programada:** dolor que no mejora tras un manejo conservador bien hecho; riesgo alto en STarT Back, que se beneficia de un abordaje con componente psicológico.
+:::
+
+## Caso clínico
+
+::: {.ejercicio #c05-e01}
+Hombre de 45 años, conductor de bus, con dolor lumbar de tres días que comenzó al cargar una caja. Trae una radiografía que se hizo por su cuenta: «espondiloartrosis L4–L5 con osteofitos y discopatía degenerativa». Está preocupado: «tengo el disco salido y me dijeron que me puede dar parálisis». Niega fiebre, pérdida de peso, problemas de esfínteres y debilidad. El dolor llega a la nalga y la cara posterior del muslo, sin pasar de la rodilla. STarT Back: 5 puntos, subescala de distrés 3, por miedo a moverse y por pensar que el dolor es terrible y no va a mejorar. Examen: flexión limitada por dolor, Lasègue negativo bilateral, marcha en talones y puntillas normal, reflejos simétricos.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] Es una lumbalgia inespecífica aguda, sin radiculopatía.
+- [ ] Con la radiografía alterada conviene pedir una resonancia para ver el disco.
+- [x] El STarT Back lo clasifica como riesgo medio.
+- [ ] Debe guardar reposo en cama hasta que el dolor ceda.
+- [x] Los hallazgos de la radiografía son comunes en personas de su edad sin dolor y no explican el cuadro.
+:::
+
+::: {.respuesta-modelo}
+Sin banderas rojas, sin déficit y con dolor que no pasa de la rodilla, es una **lumbalgia inespecífica aguda**. Un total de 5 con subescala de distrés de 3 es **riesgo medio**. Los osteofitos y la discopatía son parte del envejecimiento de la columna; tres de cada cinco personas de cincuenta años tienen una protrusión discal en la resonancia sin saberlo. Plan del libro: diagnóstico positivo; ibuprofeno 400 mg cada 8 horas por 5–7 días y acetaminofén 1 g cada 8 horas si persiste el dolor; caminar al menos 20 minutos al día, seguir manejando si lo tolera y evitar cargas de más de 10 kg dos semanas; material escrito y una sesión corta de fisioterapia centrada en educación y reactivación, no en modalidades pasivas; volver antes si hay debilidad, pérdida del control de esfínteres, fiebre o ninguna mejoría en dos semanas; control en cuatro semanas con nuevo STarT Back. El reposo en cama empeora el cuadro.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap05-evaluacion.qmd).
+
+{{< quiz cap05 >}}

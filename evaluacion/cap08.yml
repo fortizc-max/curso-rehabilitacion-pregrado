@@ -1,0 +1,634 @@
+# Banco de evaluación del capítulo 8 · Rehabilitación de lesiones neurológicas
+# 30 preguntas de selección única (4 opciones, una correcta). Solo «unica»:
+# la evaluación no admite verdadero/falso.
+# Cada intento sortea 10, baraja las opciones y da 15 minutos.
+# Nota de 0 a 5; con 3,5 o más se abre el capítulo 9.
+capitulo: 8
+titulo: Rehabilitación de lesiones neurológicas
+por_intento: 10
+minutos: 15
+escala: 5
+nota_minima: 3.5
+preguntas:
+
+  # ── Curso temporal y recuperación ───────────────────────────────
+
+  - id: c08-b01
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estos instrumentos mide la recuperación funcional y no la
+      neurológica?
+    opciones:
+      - texto: El Barthel
+        correcta: true
+      - texto: El NIHSS
+        explicacion: El NIHSS explora la deficiencia; mide recuperación neurológica.
+      - texto: La escala ASIA
+        explicacion: La escala ASIA explora la deficiencia motora y sensitiva.
+      - texto: El Fugl-Meyer
+        explicacion: El Fugl-Meyer mide la deficiencia motora.
+    explicacion: >
+      La recuperación funcional se mide con instrumentos de actividad: índice de
+      Barthel, Rankin modificada, velocidad de marcha, SCIM. La neurológica, con
+      instrumentos de deficiencia: ASIA, NIHSS, Fugl-Meyer, fuerza por grupo
+      muscular.
+    fuente: "Cap. 8, «Dos recuperaciones que no son la misma»"
+
+  - id: c08-b02
+    tipo: unica
+    enunciado: >
+      Un hombre con lesión medular completa (ASIA A) desde hace tres años
+      pregunta si todavía puede ganar independencia. ¿Qué es correcto?
+    opciones:
+      - texto: Sí, porque la compensación no tiene ventana temporal
+        correcta: true
+      - texto: No, porque la recuperación termina a los seis meses
+        explicacion: A los seis meses se aplana la recuperación neurológica, no la funcional por compensación.
+      - texto: Solo si se demuestra conversión a ASIA B
+        explicacion: La ganancia funcional puede ocurrir sin ninguna recuperación neurológica.
+      - texto: No, porque una lesión completa es irreversible en todos los planos
+        explicacion: La irreversibilidad neurológica no impide ganar actividad con técnicas, silla y entorno adaptado.
+    explicacion: >
+      La compensación (cambiar la técnica, usar ayudas, silla de ruedas,
+      modificar el entorno) no tiene ventana temporal. Un paciente con lesión
+      medular completa puede lograr una recuperación funcional enorme años
+      después de la lesión.
+    fuente: "Cap. 8, «Dos recuperaciones que no son la misma»"
+
+  - id: c08-b03
+    tipo: unica
+    enunciado: >
+      En una enfermedad degenerativa como la ELA o la enfermedad de Parkinson,
+      ¿cuál es la meta de la rehabilitación?
+    opciones:
+      - texto: Revertir las deficiencias acumuladas con terapia intensiva
+        explicacion: En las enfermedades degenerativas la rehabilitación no busca revertir las deficiencias.
+      - texto: Mantener la actividad y prevenir complicaciones
+        correcta: true
+      - texto: Esperar a que aparezca cada complicación para decidir la conducta
+        explicacion: Las decisiones se anticipan al deterioro previsible y no se posponen hasta la urgencia.
+      - texto: Concentrar el esfuerzo en los primeros seis meses
+        explicacion: La ventana de seis meses describe las lesiones agudas.
+    explicacion: >
+      En lo degenerativo la meta es mantener el máximo nivel posible de
+      actividad y participación y prevenir complicaciones (contracturas,
+      úlceras, broncoaspiración, caídas, desacondicionamiento), anticipando
+      movilización, ayudas técnicas y voluntades anticipadas.
+    fuente: "Cap. 8, «Curso temporal y pronóstico funcional»"
+
+  # ── Neuroanatomía y síndromes funcionales ───────────────────────
+
+  - id: c08-b04
+    tipo: unica
+    enunciado: >
+      ¿Qué síndrome describe el libro como el que peor responde a la
+      rehabilitación, en el que el objetivo es estabilizar, simplificar la
+      tarea y adaptar el entorno?
+    opciones:
+      - texto: El cerebeloso
+        correcta: true
+      - texto: El de ganglios basales
+        explicacion: En los ganglios basales el paciente sabe moverse pero no arranca; responde a claves externas y a LSVT-BIG.
+      - texto: El de cordones posteriores
+        explicacion: La ataxia sensitiva se compensa con la vista; se aprovecha esa compensación.
+      - texto: El de motoneurona inferior
+        explicacion: Se maneja ortetizando el segmento y previniendo retracciones.
+    explicacion: >
+      En la lesión cerebelosa el movimiento existe pero está descalibrado; la
+      ataxia no se fortalece. El objetivo es estabilizar con lastres y apoyos,
+      simplificar la tarea y adaptar el entorno.
+    fuente: "Cap. 8, «Neuroanatomía funcional: de la lesión al síndrome»"
+
+  - id: c08-b05
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la primera causa de muerte tardía en la lesión medular, que el
+      programa de vaciamiento vesical busca prevenir?
+    opciones:
+      - texto: La neumonía por broncoaspiración
+        explicacion: La broncoaspiración es la complicación letal de la disfagia, no la causa tardía principal en lesión medular.
+      - texto: La sepsis por úlcera por presión
+        explicacion: Las úlceras son prevenibles y graves, pero el libro señala otra causa como la primera.
+      - texto: El deterioro renal
+        correcta: true
+      - texto: La disreflexia autonómica
+        explicacion: La disreflexia es una emergencia aguda, no la primera causa de muerte tardía.
+    explicacion: >
+      El deterioro renal es la primera causa de muerte tardía en lesión
+      medular. Se previene con un programa de vaciamiento; nunca se deja una
+      sonda permanente por comodidad.
+    fuente: "Cap. 8, «Los síndromes funcionales de la rehabilitación»"
+
+  - id: c08-b06
+    tipo: unica
+    enunciado: >
+      Un paciente con lesión medular tiene dolor neuropático central. ¿Qué
+      indica el capítulo?
+    opciones:
+      - texto: AINE a dosis plenas
+        explicacion: El dolor central no responde a AINE.
+      - texto: Duales o gabapentinoides
+        correcta: true
+      - texto: Reposo hasta que ceda
+        explicacion: El reposo agrega desacondicionamiento y no trata el dolor central.
+      - texto: Acetaminofén como monoterapia de mantenimiento
+        explicacion: No es la indicación que da el capítulo para el dolor central.
+    explicacion: >
+      El dolor central no responde a AINE: requiere duales o gabapentinoides
+      (capítulo 4). El hombro doloroso, en cambio, se previene con el
+      posicionamiento del miembro pléjico.
+    fuente: "Cap. 8, tabla de síndromes funcionales"
+
+  - id: c08-b07
+    tipo: unica
+    enunciado: >
+      Tras un ACV, una paciente con buena fuerza ignora el lado izquierdo de su
+      cuerpo y no reconoce el déficit. ¿Dónde está la lesión más probable?
+    opciones:
+      - texto: Corteza parietal del hemisferio no dominante
+        correcta: true
+      - texto: Área de Broca del hemisferio dominante
+        explicacion: El área de Broca produce afasia de expresión.
+      - texto: Hemisferio cerebeloso izquierdo
+        explicacion: El cerebelo produce ataxia y dismetría, no heminegligencia.
+      - texto: Vía visual en el lóbulo occipital
+        explicacion: La lesión de la vía visual da hemianopsia; el paciente reconoce el déficit.
+    explicacion: >
+      Heminegligencia y anosognosia son propias de la corteza parietal del
+      hemisferio no dominante. Es uno de los predictores negativos más
+      fuertes de recuperación funcional tras un ACV y obliga a supervisión.
+    fuente: "Cap. 8, «Neuroanatomía funcional: de la lesión al síndrome»"
+
+  # ── Cuidador y seguimiento ──────────────────────────────────────
+
+  - id: c08-b08
+    tipo: unica
+    enunciado: >
+      ¿Cuál de estas situaciones del cuidador es un criterio de intervención
+      por trabajo social según el capítulo?
+    opciones:
+      - texto: Cuidador que pide información sobre la enfermedad
+        explicacion: Pedir información es parte de la educación al cuidador, no un criterio de intervención social.
+      - texto: Cuidador que comparte turnos con dos hermanos
+        explicacion: Tener cuidadores secundarios es una estrategia de apoyo, no un riesgo.
+      - texto: Cuidador único con jornada de cuidado superior a 8 horas
+        correcta: true
+      - texto: Cuidador que asiste cada semana a un grupo de apoyo de familiares
+        explicacion: El grupo de apoyo es una estrategia de respiro.
+    explicacion: >
+      Son criterios de intervención social: cuidador único con jornada mayor de
+      8 horas, problema de salud propio significativo, conflictos familiares no
+      resueltos, situación económica que compromete el plan y riesgo de
+      maltrato.
+    fuente: "Cap. 8, «Factores contextuales y rol del cuidador»"
+
+  - id: c08-b09
+    tipo: unica
+    enunciado: >
+      En el control de un paciente con ACV crónico, el Barthel bajó 10 puntos
+      respecto de la visita anterior. ¿Qué se hace?
+    opciones:
+      - texto: Registrarlo en la historia como evolución esperada de la secuela crónica
+        explicacion: Una caída de más de 5 puntos no se atribuye a la secuela sin buscar causa.
+      - texto: Buscar la causa en esta misma visita
+        correcta: true
+      - texto: Repetir el Barthel en seis meses
+        explicacion: El deterioro funcional nuevo exige estudio en esta visita.
+      - texto: Suspender la fisioterapia por falta de respuesta
+        explicacion: La caída del Barthel no se interpreta como fracaso del programa sin buscar la causa.
+    explicacion: >
+      Cualquier caída de más de 5 puntos en el Barthel obliga a buscar la
+      causa: recidiva, infección, fármaco nuevo, depresión o sobrecarga del
+      cuidador.
+    fuente: "Cap. 8, «Lo mínimo en la consulta de quince minutos»"
+
+  # ── Trauma raquimedular ─────────────────────────────────────────
+
+  - id: c08-b10
+    tipo: unica
+    enunciado: >
+      ¿Qué componente del examen ASIA es obligatorio para poder asignar un
+      grado AIS?
+    opciones:
+      - texto: El examen anorrectal
+        correcta: true
+      - texto: La resonancia de columna
+        explicacion: El ASIA es un examen clínico; la imagen no asigna el grado.
+      - texto: La evaluación de reflejos osteotendinosos
+        explicacion: Los reflejos no forman parte de los tres componentes del ASIA.
+      - texto: La electromiografía
+        explicacion: No es un componente del examen ASIA.
+    explicacion: >
+      El examen ASIA tiene componente sensitivo, motor y anorrectal (presión
+      anal profunda, sensibilidad perianal y contracción anal voluntaria). Sin
+      tacto rectal no puede asignarse un grado AIS.
+    fuente: "Cap. 8, «Tres componentes y el tacto rectal obligatorio»"
+
+  - id: c08-b11
+    tipo: unica
+    enunciado: >
+      Un paciente con TRM tiene función motora preservada bajo el nivel, y la
+      mayoría de los músculos clave caudales vence la gravedad. ¿Qué grado AIS
+      tiene?
+    opciones:
+      - texto: C
+        explicacion: En el grado C la mayoría de los músculos clave caudales tiene fuerza menor de 3.
+      - texto: D
+        correcta: true
+      - texto: B
+        explicacion: En el grado B no hay función motora útil bajo el nivel.
+      - texto: E
+        explicacion: El grado E exige sensibilidad y fuerza normales.
+    explicacion: >
+      AIS D es incompleta motora con la mayoría de los músculos clave caudales
+      con fuerza de 3 o más. Los AIS D en fase temprana son, en su mayoría,
+      caminantes al año.
+    fuente: "Cap. 8, tabla «ASIA Impairment Scale»"
+
+  - id: c08-b12
+    tipo: unica
+    enunciado: >
+      ¿Cuándo es completa una lesión medular?
+    opciones:
+      - texto: Cuando faltan los tres signos sacros
+        correcta: true
+      - texto: Cuando no hay ninguna fuerza en los músculos clave de los miembros inferiores
+        explicacion: La completitud se define por la preservación sacra, no por la fuerza de los miembros.
+      - texto: Cuando el nivel óseo coincide con el neurológico
+        explicacion: El nivel óseo puede diferir del neurológico y no define la completitud.
+      - texto: Cuando falta cualquiera de los tres signos sacros del examen anorrectal
+        explicacion: Basta con que uno de los tres signos esté presente para que la lesión sea incompleta.
+    explicacion: >
+      La lesión es completa cuando faltan los tres signos sacros. Si cualquiera
+      de ellos está presente, la lesión es incompleta.
+    fuente: "Cap. 8, «Completa vs. incompleta»"
+
+  - id: c08-b13
+    tipo: unica
+    enunciado: >
+      En la regla de van Middendorp para predecir la marcha independiente al
+      año, ¿qué variable resta puntos?
+    opciones:
+      - texto: La sensibilidad al tacto ligero en S1
+        explicacion: Suma hasta 10 puntos (0–2, por 5).
+      - texto: La fuerza del *quadriceps femoris*
+        explicacion: Suma hasta 10 puntos (MRC 0–5, por 2).
+      - texto: La edad de 65 años o más
+        correcta: true
+      - texto: La fuerza del *triceps surae*
+        explicacion: Suma hasta 10 puntos (MRC 0–5, por 2).
+    explicacion: >
+      La regla usa cinco variables: edad ≥ 65 años (−10), motor L3 y S1 (×2) y
+      tacto ligero L3 y S1 (×5), tomando el mejor lado. El total va de −10 a
+      +40; con 25 o más, la probabilidad de caminar es ≥ 97 %.
+    fuente: "Cap. 8, «Regla de predicción de marcha (van Middendorp 2011)»"
+
+  - id: c08-b14
+    tipo: unica
+    enunciado: >
+      En una lesión medular completa, ¿qué nivel es el primero que permite
+      transferencias y propulsión de silla de ruedas en plano gracias a la
+      extensión del codo?
+    opciones:
+      - texto: C5
+        explicacion: En C5 hay flexión de codo, no extensión útil.
+      - texto: C6
+        explicacion: C6 aporta la extensión del carpo y la tenodesis.
+      - texto: C7
+        correcta: true
+      - texto: T6
+        explicacion: En T6 la función de los miembros superiores es completa desde mucho antes.
+    explicacion: >
+      En C7 el *triceps brachii* alcanza fuerza de 3 o más: extensión del codo,
+      transferencias y propulsión de la silla en plano. En C8–T1 la función de
+      la mano es completa.
+    fuente: "Cap. 8, «Pronóstico funcional según el nivel medular»"
+
+  - id: c08-b15
+    tipo: unica
+    enunciado: >
+      Un paciente con lesión medular T4 presenta cefalea pulsátil, sudoración
+      facial y presión arterial de 190/110 mmHg. ¿Qué se hace primero?
+    opciones:
+      - texto: Administrar un antihipertensivo de acción rápida y repetir la toma de la presión arterial
+        explicacion: El antihipertensivo se usa solo si la crisis no cede al retirar el estímulo.
+      - texto: Retirar el estímulo y elevar la cabecera a 90°
+        correcta: true
+      - texto: Acostar al paciente en decúbito con las piernas elevadas
+        explicacion: La conducta del capítulo es elevar la cabecera a 90°.
+      - texto: Solicitar una tomografía de cráneo urgente
+        explicacion: El cuadro es una disreflexia autonómica; la prioridad es retirar el estímulo.
+    explicacion: >
+      La disreflexia autonómica, propia de las lesiones por encima de T6, es una
+      emergencia. Se identifica y retira el estímulo nocivo, se eleva la
+      cabecera a 90° y solo si no cede se usa un antihipertensivo de acción
+      rápida.
+    fuente: "Cap. 8, «Disreflexia autonómica»"
+
+  - id: c08-b16
+    tipo: unica
+    enunciado: >
+      Un hombre de 75 años con estenosis cervical sufre una hiperextensión del
+      cuello en una caída menor. Tiene más debilidad en los brazos que en las
+      piernas. ¿Qué síndrome es?
+    opciones:
+      - texto: Síndrome medular anterior
+        explicacion: Se debe a oclusión de la arteria espinal anterior y da pérdida motora bilateral con propiocepción preservada.
+      - texto: Síndrome de Brown-Séquard
+        explicacion: Es una hemisección, con déficit ipsilateral de fuerza y contralateral de dolor y temperatura.
+      - texto: Síndrome medular central
+        correcta: true
+      - texto: Síndrome de cauda equina
+        explicacion: Afecta las raíces lumbosacras, con anestesia en silla de montar y retención urinaria.
+    explicacion: >
+      El síndrome medular central es más frecuente en el adulto mayor con
+      estenosis cervical y trauma menor por hiperextensión. Los miembros
+      superiores están más débiles que los inferiores; la recuperación de la
+      mano fina es incompleta.
+    fuente: "Cap. 8, «Síndromes medulares incompletos»"
+
+  - id: c08-b17
+    tipo: unica
+    enunciado: >
+      En la lesión medular suprasacra con hiperactividad del detrusor, ¿cuál es
+      el manejo de elección de la vejiga?
+    opciones:
+      - texto: Sonda vesical permanente
+        explicacion: El libro advierte que nunca se deja una sonda permanente por comodidad.
+      - texto: Cateterismo intermitente más anticolinérgicos
+        correcta: true
+      - texto: Maniobra de Credé cada 2 h
+        explicacion: No es la conducta que describe el capítulo.
+      - texto: Pañal absorbente y medición periódica del residuo posmiccional
+        explicacion: No protege la función renal.
+    explicacion: >
+      En la lesión suprasacra la vejiga es hiperrefléxica, a menudo con
+      disinergia detrusor-esfínter; el manejo de elección es el cateterismo
+      intermitente cada 4–6 h con anticolinérgicos.
+    fuente: "Cap. 8, «Vejiga e intestino neurogénicos»"
+
+  # ── Ataque cerebrovascular ──────────────────────────────────────
+
+  - id: c08-b18
+    tipo: unica
+    enunciado: >
+      ¿Cuál es el riesgo de ACV en los dos días siguientes a un ataque
+      isquémico transitorio?
+    opciones:
+      - texto: Menos del 1 %
+        explicacion: El AIT es un evento centinela; el riesgo es bastante mayor.
+      - texto: De 3 a 10 %
+        correcta: true
+      - texto: De 9 a 17 %
+        explicacion: Ese es el riesgo a los 90 días.
+      - texto: Más del 30 %
+        explicacion: Es superior a lo descrito en el capítulo.
+    explicacion: >
+      El riesgo de ACV tras un AIT es de 3 a 10 % a los dos días y de 9 a 17 %
+      a los 90 días, con la mitad concentrada en las primeras 48 horas.
+    fuente: "Cap. 8, «Definición y diferencia con AIT»"
+
+  - id: c08-b19
+    tipo: unica
+    enunciado: >
+      Un paciente con ACV tiene NIHSS de 4 al ingreso. ¿Qué es correcto?
+    opciones:
+      - texto: Es un ACV moderado y requiere institución de cuidado prolongado
+        explicacion: La franja moderada va de 5 a 15, y un NIHSS ≤ 5 se asocia sobre todo con egreso a domicilio.
+      - texto: Es leve, con riesgo de discapacidad residual
+        correcta: true
+      - texto: Es un ACV leve y no requiere seguimiento funcional
+        explicacion: El ACV «leve» es una etiqueta engañosa.
+      - texto: Es un ACV moderado-severo
+        explicacion: La franja moderada-severa va de 16 a 20.
+    explicacion: >
+      Las franjas del NIHSS sitúan el ACV leve entre 1 y 4. Cerca del 25 % de
+      estos pacientes presenta discapacidad residual a los tres meses, lo que
+      limita el optimismo que la etiqueta transmite.
+    fuente: "Cap. 8, «El ACV leve es una etiqueta engañosa»"
+
+  - id: c08-b20
+    tipo: unica
+    enunciado: >
+      Una paciente con secuela de ACV necesita algo de ayuda en su vida
+      diaria, pero camina sin asistencia. ¿Qué puntaje de la escala de Rankin
+      modificada tiene?
+    opciones:
+      - texto: 2
+        explicacion: En el 2 el paciente es independiente, aunque no realiza todas las actividades previas.
+      - texto: 4
+        explicacion: En el 4 necesita ayuda para caminar y para sus necesidades corporales.
+      - texto: 3
+        correcta: true
+      - texto: 1
+        explicacion: El 1 es sin discapacidad significativa.
+    explicacion: >
+      mRS 3 es discapacidad moderada: necesita algo de ayuda, pero camina sin
+      asistencia. En el registro RES-Q solo un tercio de los pacientes egresó
+      con mRS de 0 a 2.
+    fuente: "Cap. 8, tabla «Escala modificada de Rankin»"
+
+  - id: c08-b21
+    tipo: unica
+    enunciado: >
+      Un paciente con ACV severo lleva seis meses de rehabilitación motora y la
+      familia pide continuar indefinidamente. ¿Qué orientación da el capítulo?
+    opciones:
+      - texto: Mantener la meta de restitución motora mientras la familia lo desee
+        explicacion: Sostener la promesa de recuperación motora retrasa la adaptación del hogar y la prescripción de ayudas.
+      - texto: Suspender todo tratamiento porque la recuperación terminó
+        explicacion: Que la recuperación se detenga no significa que el tratamiento termine.
+      - texto: Cambiar la meta a compensar y mantener
+        correcta: true
+      - texto: Repetir el NIHSS para decidir
+        explicacion: El NIHSS mide deficiencia; la decisión se basa en la temporalidad de la recuperación.
+    explicacion: >
+      Pasados los plazos de recuperación, y aun en los casos severos más allá
+      de los cinco meses, es poco probable una recuperación adicional
+      significativa. La meta pasa a compensar y mantener; la prevención de
+      caídas, el dolor, la espasticidad y la participación siguen abiertos.
+    fuente: "Cap. 8, «Lo que la temporalidad exige del médico general»"
+
+  - id: c08-b22
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la ventana razonable para iniciar la rehabilitación tras un ACV,
+      según el capítulo?
+    opciones:
+      - texto: En las primeras 6 horas
+        explicacion: Iniciar en las primeras 24 horas no mejora desenlaces y puede aumentar la mortalidad.
+      - texto: Al alta, una vez el paciente se estabilice en casa
+        explicacion: La rehabilitación empieza en la cama del hospital.
+      - texto: Después de la primera semana
+        explicacion: Retrasarla consume la ventana de recuperación.
+      - texto: Entre las 24 y las 72 horas
+        correcta: true
+    explicacion: >
+      Hay evidencia de que iniciar en las primeras 24 horas no mejora
+      desenlaces y puede aumentar la mortalidad. La ventana razonable son las
+      primeras 24–72 horas, con el cuadro estabilizado.
+    fuente: "Cap. 8, «Rehabilitación: cuándo y qué»"
+
+  - id: c08-b23
+    tipo: unica
+    enunciado: >
+      ¿Qué velocidad de marcha es el umbral aproximado para la deambulación
+      comunitaria tras un ACV?
+    opciones:
+      - texto: 0,85 m/s
+        correcta: true
+      - texto: 0,4 m/s
+        explicacion: Es inferior al umbral que cita el capítulo.
+      - texto: 1,5 m/s
+        explicacion: Es superior al umbral que cita el capítulo.
+      - texto: 0,2 m/s
+        explicacion: Es muy inferior al umbral que cita el capítulo.
+    explicacion: >
+      Cerca del 80 % de los pacientes recupera la deambulación, pero no todos
+      caminan en la comunidad; una velocidad cercana a 0,85 m/s es el umbral
+      aproximado.
+    fuente: "Cap. 8, «Pronóstico de la marcha»"
+
+  - id: c08-b24
+    tipo: unica
+    enunciado: >
+      Un paciente tuvo un ACV menor hace 10 horas. ¿Qué esquema antiagregante
+      indica el capítulo?
+    opciones:
+      - texto: Aspirina sola de forma indefinida desde el primer día
+        explicacion: El capítulo indica antiagregación dual en el ACV menor o AIT de alto riesgo.
+      - texto: Clopidogrel más aspirina durante 21 días
+        correcta: true
+      - texto: Clopidogrel más aspirina durante 90 días, iniciados en las primeras 24 horas
+        explicacion: Los 90 días corresponden a la estenosis intracraneana grave (70–99 %).
+      - texto: Anticoagulante oral directo
+        explicacion: La anticoagulación se indica en la fibrilación auricular no valvular.
+    explicacion: >
+      La antiagregación dual con clopidogrel y aspirina durante los 21 días
+      siguientes a un ACV menor o a un AIT de alto riesgo se inicia en las
+      primeras 24 horas. En la estenosis intracraneana grave se mantiene 90
+      días.
+    fuente: "Cap. 8, «Prevención secundaria»"
+
+  - id: c08-b25
+    tipo: unica
+    enunciado: >
+      ¿Cuál es la meta de LDL en un paciente con ACV isquémico según el
+      capítulo?
+    opciones:
+      - texto: Menos de 130 mg/dL
+        explicacion: El ACV isquémico ubica al paciente en muy alto riesgo; la meta es mucho menor.
+      - texto: Menos de 100 mg/dL, y solo si el LDL inicial era alto
+        explicacion: No existe un umbral de LDL para iniciar la estatina.
+      - texto: Menos de 55 mg/dL y al menos un 50 % por debajo del valor basal
+        correcta: true
+      - texto: No hay meta; la estatina se usa solo si hay estenosis carotídea
+        explicacion: La estatina de alta intensidad se indica en todo ACV isquémico.
+    explicacion: >
+      El ACV isquémico es enfermedad aterosclerótica clínica establecida y de
+      muy alto riesgo. Se inicia estatina de alta intensidad sin umbral de LDL,
+      con meta por debajo de 55 mg/dL y reducción de al menos 50 %.
+    fuente: "Cap. 8, «Prevención secundaria»"
+
+  # ── Trauma craneoencefálico ─────────────────────────────────────
+
+  - id: c08-b26
+    tipo: unica
+    enunciado: >
+      Un joven con trauma craneoencefálico tiene un Glasgow inicial de 10. ¿Cómo
+      se clasifica?
+    opciones:
+      - texto: Leve
+        explicacion: El leve va de 13 a 15.
+      - texto: Moderado
+        correcta: true
+      - texto: Severo
+        explicacion: El severo es de 8 o menos.
+      - texto: Coma
+        explicacion: El coma se define con un Glasgow de 8 o menos.
+    explicacion: >
+      Glasgow leve 13–15, moderado 9–12 y severo ≤ 8. Un Glasgow ≤ 8 define el
+      coma y requiere manejo avanzado de la vía aérea.
+    fuente: "Cap. 8, «Trauma craneoencefálico», definición y mecanismo"
+
+  - id: c08-b27
+    tipo: unica
+    enunciado: >
+      Un paciente con TCE en nivel 4 de Rancho Los Amigos está agitado pese a
+      reducir estímulos y estructurar el ambiente. Si se requiere un fármaco,
+      ¿cuál prioriza el capítulo?
+    opciones:
+      - texto: Una benzodiacepina
+        explicacion: El capítulo indica evitar las benzodiacepinas.
+      - texto: Un antipsicótico de primera generación
+        explicacion: El capítulo indica evitarlos.
+      - texto: Un opioide
+        explicacion: No es una opción para la agitación postraumática en el capítulo.
+      - texto: Propranolol o trazodona
+        correcta: true
+    explicacion: >
+      La agitación es frecuente en los niveles 4–5 de Rancho. Primero se usan
+      estrategias no farmacológicas; si se requiere fármaco, se priorizan
+      agentes con menor impacto cognitivo (propranolol o trazodona).
+    fuente: "Cap. 8, «Agitación postraumática»"
+
+  # ── ELA, Parkinson y esclerosis múltiple ────────────────────────
+
+  - id: c08-b28
+    tipo: unica
+    enunciado: >
+      ¿Qué valor de capacidad vital forzada identifica, en la ELA, al
+      candidato a ventilación mecánica no invasiva?
+    opciones:
+      - texto: Menos del 80 % del predicho
+        explicacion: El umbral del capítulo es más bajo.
+      - texto: Menos del 50 % del predicho
+        correcta: true
+      - texto: Menos del 20 % del predicho
+        explicacion: Esperar a ese valor retrasa una intervención que prolonga la sobrevida.
+      - texto: La CVF no se usa en la ELA
+        explicacion: La CVF sentado y en supino es parte del seguimiento.
+    explicacion: >
+      La ventilación no invasiva tipo BiPAP se indica ante FVC menor del 50 % o
+      síntomas de hipoventilación nocturna. En pacientes sin disfunción bulbar
+      grave prolongó la sobrevida una mediana de 205 días.
+    fuente: "Cap. 8, «Soporte respiratorio»"
+
+  - id: c08-b29
+    tipo: unica
+    enunciado: >
+      Un paciente con diagnóstico de enfermedad de Parkinson hace tres años
+      tiene caídas recurrentes. ¿Qué sugiere este dato?
+    opciones:
+      - texto: Que el fenotipo es de predominio tremórico
+        explicacion: El predominio de inestabilidad postural y trastorno de la marcha se opone al tremórico.
+      - texto: Que requiere solo aumentar la levodopa
+        explicacion: Antes de ajustar fármacos hay que replantear el diagnóstico.
+      - texto: Un diagnóstico alternativo
+        correcta: true
+      - texto: Que está en estadio 1 de Hoehn y Yahr
+        explicacion: El estadio 1 es unilateral y sin compromiso del equilibrio.
+    explicacion: >
+      Las caídas recurrentes en los primeros 5 años sugieren un diagnóstico
+      alternativo: parálisis supranuclear progresiva o atrofia multisistémica.
+    fuente: "Cap. 8, «Enfermedad de Parkinson», indicadores pronósticos"
+
+  - id: c08-b30
+    tipo: unica
+    enunciado: >
+      Una mujer de 32 años con esclerosis múltiple recurrente-remitente teme
+      que el ejercicio le provoque un brote. ¿Qué le responde?
+    opciones:
+      - texto: Que el ejercicio mejora fatiga y movilidad sin aumentar el riesgo de brotes
+        correcta: true
+      - texto: Que debe evitar el ejercicio aeróbico y hacer solo estiramientos
+        explicacion: La evidencia respalda el ejercicio aeróbico, de fuerza y combinado.
+      - texto: Que el ejercicio se reserva para las formas progresivas
+        explicacion: El beneficio no se limita a una forma evolutiva.
+      - texto: Que puede ejercitarse, pero solo en ambiente caluroso para mejorar la tolerancia
+        explicacion: El calor empeora los síntomas (fenómeno de Uhthoff).
+    explicacion: >
+      El ejercicio aeróbico, de fuerza y combinado mejora la capacidad
+      funcional, la fatiga, la movilidad y la calidad de vida sin aumentar el
+      riesgo de brotes.
+    fuente: "Cap. 8, «Ejercicio y reacondicionamiento»"

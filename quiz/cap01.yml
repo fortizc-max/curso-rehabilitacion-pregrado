@@ -1,0 +1,119 @@
+# Preguntas de práctica del capítulo 1 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 1
+titulo: Funciones y estructuras corporales
+preguntas:
+
+  - id: c01-q01
+    tipo: unica
+    enunciado: >
+      Un paciente no logra abducir el hombro, pero el examinador lo lleva sin
+      dificultad hasta 180°. ¿Dónde está el problema?
+    opciones:
+      - texto: En la unidad neuromuscular o tendinosa
+        correcta: true
+      - texto: En la articulación glenohumeral
+        explicacion: Si el problema fuera articular, el arco pasivo estaría tan limitado como el activo.
+      - texto: En la cápsula articular (capsulitis adhesiva)
+        explicacion: La capsulitis limita por igual el activo y el pasivo, sobre todo la rotación externa.
+      - texto: No se puede saber sin una radiografía
+        explicacion: La comparación activo-pasivo localiza sin imágenes.
+    explicacion: >
+      Pasivo conservado con activo limitado indica que falla quien mueve la
+      articulación: músculo, nervio o tendón (paresia, ruptura del manguito
+      rotador, inhibición por dolor).
+    fuente: "Cap. 1, «Movilidad articular»"
+
+  - id: c01-q02
+    tipo: unica
+    enunciado: >
+      Una paciente completa la flexión del codo contra la gravedad en todo el
+      arco, pero cede ante cualquier resistencia del examinador. ¿Qué grado MRC
+      tiene?
+    opciones:
+      - texto: "3"
+        correcta: true
+      - texto: "2"
+        explicacion: El grado 2 completa el arco solo eliminando la gravedad.
+      - texto: "4"
+        explicacion: El grado 4 vence además alguna resistencia.
+      - texto: "4−"
+        explicacion: Los modificadores no forman parte de la escala original, y aquí no vence ninguna resistencia.
+    explicacion: >
+      Grado 3: todo el arco contra la gravedad, sin tolerar resistencia
+      adicional. Si vence la gravedad solo en parte del arco, no alcanza el 3.
+    fuente: "Cap. 1, «Escala MRC»"
+
+  - id: c01-q03
+    tipo: vf
+    enunciado: >
+      Un reflejo aquíleo que no aparece con la primera percusión se registra
+      como abolido.
+    respuesta: falso
+    explicacion: >
+      La causa más común de un reflejo «ausente» es la técnica. Antes de
+      declararlo abolido se repite con el paciente relajado y con la maniobra
+      de refuerzo de Jendrassik.
+    fuente: "Cap. 1, «Reflejos»"
+
+  - id: c01-q04
+    tipo: unica
+    enunciado: >
+      Al movilizar el codo de un paciente, la resistencia es uniforme a lo largo
+      de todo el arco y no cambia con la velocidad. ¿Qué describe?
+    opciones:
+      - texto: Rigidez, de origen extrapiramidal
+        correcta: true
+      - texto: Espasticidad, de origen piramidal
+        explicacion: La espasticidad depende de la velocidad y tiene un enganche que cede («navaja»).
+      - texto: Retracción de partes blandas
+        explicacion: La retracción da un tope firme al final del recorrido, no una resistencia uniforme a lo largo del arco.
+      - texto: Hipotonía cerebelosa
+        explicacion: En la hipotonía la resistencia está disminuida.
+    explicacion: >
+      Resistencia uniforme e independiente de la velocidad («tubo de plomo»,
+      «rueda dentada» si hay temblor) es rigidez: ganglios basales, como en la
+      enfermedad de Parkinson.
+    fuente: "Cap. 1, «Tono muscular y espasticidad»"
+
+  - id: c01-q05
+    tipo: unica
+    enunciado: >
+      Un paciente se tambalea al cerrar los ojos con los pies juntos, pero se
+      mantiene estable con los ojos abiertos. Camina mirándose los pies. ¿Qué
+      sistema sospecha primero?
+    opciones:
+      - texto: Propiocepción (cordones posteriores)
+        correcta: true
+      - texto: Cerebelo
+        explicacion: La ataxia cerebelosa ya está presente con los ojos abiertos y no mejora con la vista.
+      - texto: Haz espinotalámico
+        explicacion: Conduce dolor y temperatura; no sostiene el equilibrio.
+      - texto: Haz corticoespinal
+        explicacion: Su lesión da debilidad piramidal y espasticidad, no un Romberg positivo.
+    explicacion: >
+      El empeoramiento al cerrar los ojos indica dependencia de la visión. Junto
+      con la marcha mirándose los pies apunta a ataxia sensitiva. El Romberg por
+      sí solo no excluye un déficit vestibular bilateral: se interpreta con la
+      vibración y la posición articular.
+    fuente: "Cap. 1, «Coordinación y equilibrio»"
+
+  - id: c01-q06
+    tipo: unica
+    enunciado: >
+      Un paciente tiene pie caído derecho. La inversión del pie y la abducción
+      de la cadera son 5/5. ¿Dónde está la lesión más probable?
+    opciones:
+      - texto: Nervio peroneo común
+        correcta: true
+      - texto: Raíz L5
+        explicacion: En la radiculopatía L5 fallarían también el *tibialis posterior* (inversión) o el *gluteus medius* (abducción de cadera).
+      - texto: Raíz S1
+        explicacion: S1 da plantiflexión y reflejo aquíleo, no dorsiflexión.
+      - texto: Nervio tibial
+        explicacion: El tibial inerva los plantiflexores y el *tibialis posterior*; su lesión no produce pie caído.
+    explicacion: >
+      Inversión (*tibialis posterior*, L5 por el tibial) y abducción de cadera
+      (*gluteus medius*, L5 por el glúteo superior) conservadas indican que la
+      raíz L5 está bien: la lesión es del peroneo.
+    fuente: "Cap. 1, «Pie caído: peroneo o L5»"

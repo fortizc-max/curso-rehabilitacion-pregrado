@@ -1,0 +1,244 @@
+---
+title: "6 · Problemas frecuentes en consulta"
+subtitle: "Cuadros musculoesqueléticos y neuropatías del primer nivel"
+---
+
+::: {.callout-note appearance="simple" icon="false"}
+**Basado en el capítulo 6** del *Manual de Rehabilitación para el Médico General*, de Liliana Elizabeth Rodríguez Zambrano y Juan Pablo Medina Ramírez. Este resumen recoge lo esencial; el capítulo completo trae las maniobras con sus figuras, los algoritmos de manguito rotador y de túnel del carpo, y las tarjetas operativas de cada cuadro.
+:::
+
+## Antes de empezar
+
+Son los cuadros que llenan la agenda de atención primaria: el hombro que duele al levantar el brazo, el codo del que carga, la mano que se adormece de noche, la rodilla que no deja subir escaleras, el pie insensible del diabético. Casi todos se diagnostican con la clínica y se tratan con ejercicio. Reconocerlos evita dos costos: el de las imágenes que no cambian la conducta y el de las remisiones que llegan sin información.
+
+**Al terminar, usted debe poder:**
+
+- reconocer y diferenciar los cuadros musculoesqueléticos prevalentes del miembro superior (manguito rotador, epicondilitis, De Quervain, túnel del carpo) y del miembro inferior (coxartrosis, gonartrosis, meralgia, tendinopatía de los peroneos);
+- aplicar un **orden anatómico** de proximal a distal y una maniobra provocativa dirigida por región;
+- reconocer las lesiones de los nervios proximales del miembro superior;
+- definir la severidad del síndrome del túnel del carpo y el umbral en que el manejo **deja de ser conservador**;
+- tamizar y manejar la **polineuropatía diabética**, con énfasis en el cuidado del pie insensible;
+- aplicar los principios del tratamiento conservador (ejercicio, educación, adherencia) y decidir cuándo remitir.
+
+**Lo que no se debe olvidar**
+
+1. El recorrido del examen es anatómico, de proximal a distal, y la mayoría de estos cuadros se diagnostica con la clínica.
+2. La imagen se pide cuando va a cambiar la conducta, no para confirmar lo que la exploración ya estableció.
+3. En el túnel del carpo, lo que saca al paciente del manejo conservador es el **déficit motor**, la **atrofia tenar** o la **hipoestesia persistente**.
+4. De grado moderado en adelante la conducta es quirúrgica; el único que admite esperar es el moderado que responde a la férula y al cambio de actividad.
+5. El ejercicio es el tratamiento de fondo de casi todos estos cuadros, y la adherencia importa más que la modalidad.
+
+## Síndrome de manguito rotador
+
+Engloba la tendinopatía, la bursopatía y el dolor subacromial y las rupturas parciales o completas del *supraspinatus*, *infraspinatus*, *subscapularis* y *teres minor*. En el adulto predomina la forma atraumática o degenerativa, sobre todo después de los 40 años.
+
+**Anamnesis.** Dolor anterolateral o lateral, con posible irradiación a la cara lateral del brazo; dolor nocturno, al dormir sobre ese lado, al elevar el brazo o cargar peso. Las preguntas funcionales (peinarse, vestirse, alcanzar la espalda) estiman la repercusión. Un dolor predominantemente anterior orienta a tendinopatía bicipital, patología acromioclavicular, capsulitis adhesiva, inestabilidad o dolor referido cervical. Una caída, una luxación o la incapacidad súbita para elevar el brazo obligan a descartar ruptura aguda, fractura o luxación, con imagen y remisión prioritaria.
+
+**Examen.** Comparativo. La limitación activa con pasiva relativamente conservada sugiere dolor o debilidad; la limitación activa y pasiva marcada orienta a capsulitis adhesiva, artrosis u otra causa de rigidez.
+
+| Maniobra | Qué se busca |
+|---|---|
+| Arco doloroso | Dolor durante la abducción activa, sobre todo entre 60° y 120° |
+| Jobe (lata vacía) | Dolor o debilidad en la elevación resistida en el plano escapular |
+| Hawkins-Kennedy o Neer | Provocación de dolor subacromial |
+| Fuerza en rotación externa | Compromiso del *infraspinatus* o del *teres minor* |
+| Brazo caído (*drop arm*) o *external rotation lag sign* | Sospecha de ruptura importante |
+
+: Maniobras de la consulta inicial del hombro {tbl-colwidths="[35,65]"}
+
+Ninguna prueba aislada confirma ni descarta el diagnóstico; se integran historia, función, movilidad, fuerza y pruebas seleccionadas.
+
+![Prueba de Hawkins-Kennedy (del libro). Izquierda: hombro y codo en flexión de 90°, antebrazo neutro. Derecha: el examinador desciende pasivamente el antebrazo e imprime rotación interna, llevando el troquíter contra el arco coracoacromial; el dolor anterosuperior indica positividad.](../figuras/cap06/hawkins.png){width=100%}
+
+**Imágenes.** En el cuadro típico, atraumático, sin banderas rojas y sin debilidad marcada, no se pide imagen inicial: identifica hallazgos degenerativos incidentales y favorece el sobrediagnóstico. En el estudio poblacional finlandés FIMAGE (602 adultos de 41 a 76 años, resonancia de ambos hombros), el **98,7 %** tenía alguna alteración del manguito, presente en el 96 % de los hombros sin síntomas; 75 de las 96 rupturas completas estaban en hombros asintomáticos. Después de los 40 años, un informe de tendinopatía o de ruptura parcial no explica por sí solo el dolor. Si la imagen hace falta (trauma, sospecha de ruptura completa, debilidad marcada, diagnóstico dudoso, falta de mejoría), la **ecografía** es la primera opción; la resonancia se reserva para la planeación quirúrgica o cuando la ecografía no resuelve.
+
+**Manejo inicial (6 a 12 semanas).** Educación (actividad en rangos tolerables, sin reposo absoluto, con reducción temporal de la carga por encima del hombro); **ejercicio terapéutico** como eje (control motor escapulohumeral, fortalecimiento progresivo del manguito y de la musculatura escapular); acetaminofén o AINE en ciclos cortos. La infiltración subacromial con corticoide se reserva para pacientes seleccionados con dolor que impide iniciar el ejercicio; su beneficio es analgésico y de corto plazo. La onda de choque se considera solo en la tendinopatía calcificada; el ultrasonido terapéutico no se recomienda.
+
+::: {.callout-important appearance="simple"}
+**Remisión en el hombro:** trauma significativo, incapacidad súbita para elevar el brazo, debilidad marcada o progresiva, sospecha de ruptura completa, dolor o discapacidad persistente pese a 6 a 12 semanas de manejo conservador, limitación pasiva importante, diagnóstico dudoso o sospecha de compromiso cervical o neurológico.
+:::
+
+## Epicondilitis lateral y medial
+
+Lesión por sobreuso de la inserción de los extensores del carpo (lateral, «codo de tenista») o de los flexores (medial, «codo de golfista»). Afecta sobre todo la inserción del *extensor carpi radialis brevis*; el hallazgo histológico es la displasia angiofibroblástica, sin infiltrado inflamatorio relevante, y de ahí la eficacia limitada de los AINE.
+
+**Examen.** Dolor a la palpación del epicóndilo y con la extensión resistida del carpo (lateral, prueba de Cozen) o la flexión resistida (medial). **Mill:** el examinador palpa el epicóndilo lateral mientras realiza pasivamente la pronación del antebrazo, la flexión de la muñeca y la extensión del codo. **Maudsley:** extensión resistida del tercer dedo. El diagnóstico es clínico; las pruebas de provocación se interpretan junto con la anamnesis y la palpación.
+
+![Prueba de Mill (del libro): pronación pasiva del antebrazo, flexión de la muñeca y extensión del codo, mientras se palpa el epicóndilo lateral.](../figuras/cap06/mill.png){width=75% fig-align="center"}
+
+En la epicondilitis medial, la neuropatía cubital coexiste con mucha más frecuencia que en la población general (16 de 30 codos intervenidos, 53 %, en la serie de Gabel y Morrey). Las parestesias o la debilidad del quinto dedo y la atrofia de los intrínsecos de la mano no aparecen en una epicondilitis no complicada; sin ellas no se justifica la electromiografía.
+
+**Tratamiento.** Control de la carga, AINE en ciclos cortos y **ejercicio excéntrico o progresivo**, eventualmente con banda infraepicondílea; la mayoría mejora en meses. La **infiltración con corticoide alivia a corto plazo pero empeora los resultados a largo plazo** y no se recomienda de rutina; tampoco hay respaldo para ondas de choque ni plasma rico en plaquetas. Se remite ante sospecha de neuropatía cubital asociada o refractariedad de más de 6 meses.
+
+## Tenosinovitis de De Quervain
+
+Inflamación del *abductor pollicis longus* y del *extensor pollicis brevis* en el primer compartimento extensor de la muñeca. Frecuente en madres lactantes, trabajadores manuales y personas con uso intensivo del pulgar (mensajería en el teléfono móvil). **Finkelstein:** el examinador toma el pulgar y desvía la muñeca hacia cubital. **Eichhoff:** el paciente cierra el puño con el pulgar adentro y la muñeca se desvía hacia cubital; es la variante que con frecuencia se enseña con el nombre de Finkelstein.
+
+![Prueba de Eichhoff, a menudo llamada de Finkelstein (del libro). El dolor sobre la apófisis estiloides del radio orienta al diagnóstico.](../figuras/cap06/finkelstein.png){width=75% fig-align="center"}
+
+Tratamiento: reposo relativo y ortesis *spica* de muñeca y pulgar en los casos leves. A diferencia de otras tendinopatías, aquí la **infiltración con corticoide** (sola o con la ortesis) es el tratamiento conservador **más eficaz**. La liberación del primer compartimento se reserva para los refractarios. No se pide imagen de rutina.
+
+## Síndrome del túnel del carpo
+
+Es la neuropatía por atrapamiento más frecuente del miembro superior. Factores de riesgo: sexo femenino, edad media o avanzada, obesidad, diabetes, hipotiroidismo, embarazo, artritis inflamatoria y exposición a repetición, fuerza o vibración; no se atribuye de manera automática al uso del computador.
+
+**Tres preguntas en la consulta breve:**
+
+1. **¿El patrón parece STC?** Parestesias nocturnas en pulgar, índice, medio y mitad radial del anular, que despiertan y mejoran al sacudir la mano, respetando el quinto dedo.
+2. **¿Hay signos de severidad?** Hipoestesia persistente, debilidad de abducción u oposición del pulgar, pérdida de destreza fina, atrofia tenar (hallazgo tardío y muy sugestivo de enfermedad severa).
+3. **¿Hay diagnósticos alternativos o coexistentes?** Dolor cervical irradiado, síntomas en el quinto dedo, déficit fuera del territorio del mediano o signos de polineuropatía.
+
+Las maniobras provocativas ayudan pero no diagnostican solas: **Phalen** (flexión máxima de ambas muñecas 30 a 60 s), **Tinel** (percusión del mediano en la cara volar de la muñeca) y **Durkan** (compresión sostenida sobre el túnel unos 30 s). La combinación de hallazgos, como la que integra el CTS-6, es más útil que cualquier maniobra aislada.
+
+![Prueba de Phalen (del libro). La flexión máxima sostenida de la muñeca durante 30 a 60 segundos reproduce las parestesias en el territorio del mediano.](../figuras/cap06/phalen.png){width=75% fig-align="center"}
+
+**Confirmación.** En el cuadro típico, leve, sin déficit motor ni atrofia, el diagnóstico inicial es clínico. El electrodiagnóstico se pide ante síntomas atípicos, duda diagnóstica, déficit motor, atrofia tenar, falla del manejo conservador o consideración de cirugía (capítulo 7).
+
+**Manejo inicial (STC leve o moderado, sin signos de severidad; reevaluar en 6 a 8 semanas):**
+
+- **Férula de muñeca en posición neutra**, antebraquiopalmar y nocturna; en el embarazo, férula nocturna y seguimiento posparto.
+- **Educación y modificación de actividades** (flexión o extensión sostenida, agarres fuertes, herramientas vibratorias); si hay componente laboral, ruta de medicina laboral o ARL.
+- **Infiltración con corticoide** por un profesional entrenado, si persiste pese a la férula y no hay signos de severidad: mejoría a corto plazo, no curación.
+- Los AINE no modifican la compresión ni sustituyen la férula.
+
+| Grado (Padua) | Conducta |
+|---|---|
+| Mínimo y leve (compromiso todavía sensitivo) | Conservadora |
+| Moderado (latencia motora distal ya alterada) | Indicación general **quirúrgica**; si mejora con el cambio de actividad laboral y la férula, puede seguirse de forma conservadora. Si no mejora, descompresión |
+| Severo y extremo | **Quirúrgica, siempre preferible**: la descompresión detiene la progresión, alivia el dolor y la parestesia nocturna y deja abierta una recuperación parcial |
+
+: Límite del manejo conservador según el electrodiagnóstico {tbl-colwidths="[32,68]"}
+
+Sin estudio, el equivalente clínico de esa frontera es la aparición de **déficit motor, atrofia tenar o hipoestesia persistente**.
+
+::: {.callout-important appearance="simple"}
+**Remisión en el túnel del carpo:** debilidad de abducción u oposición del pulgar, atrofia tenar, hipoestesia persistente, pérdida funcional progresiva, síntomas que quitan el sueño, sospecha de otro diagnóstico, falla del manejo conservador tras 6 a 8 semanas, o STC asociado a fractura, masa o persistencia posparto.
+:::
+
+## Nervios proximales del miembro superior
+
+Se delatan por debilidad o atrofia focal en la cintura escapular, se confirman con electrodiagnóstico (capítulo 7) y la mayoría se maneja de forma conservadora.
+
+| Nervio o síndrome | Presentación |
+|---|---|
+| Supraescapular | Escotadura supraescapular: dolor de hombro y debilidad. Espinoglenoidea: atrofia aislada del *infraspinatus*, sin dolor. Deportes de lanzamiento |
+| Accesorio | Lesionable en biopsias ganglionares cervicales. Hombro caído, debilidad para la abducción, escápula alada lateral |
+| Torácico largo | Escápula alada medial por debilidad del *serratus anterior*; maniobra de empuje contra la pared |
+| Axilar | Luxofracturas del hombro y rupturas masivas del manguito. Hipoestesia lateral del hombro y debilidad del *deltoideus* |
+| Desfiladero torácico neurogénico | Plexo inferior (C8–T1): dolor y parestesias en el borde cubital. Diagnóstico clínico, con frecuencia sobrediagnosticado |
+| Radial (parálisis del sábado por la noche) | Tras dormir con el brazo colgando bajo alcohol o sedantes: mano caída con extensión del codo, supinación y reflejo tricipital conservados; recuperación en semanas a pocos meses |
+
+: Lesiones de los nervios proximales {tbl-colwidths="[28,72]"}
+
+## Examen del miembro inferior
+
+### Cadera
+
+Tres preguntas: ¿el dolor proviene de la cadera?, ¿es intraarticular?, ¿la artritis es la causa probable? El dolor inguinal o anterior orienta a patología intraarticular; el lateral o glúteo, a causa extraarticular (tendinopatía glútea, bursitis trocantérica); el que se proyecta por debajo de la rodilla o con parestesias, a radiculopatía.
+
+- **FABER** (flexión, abducción, rotación externa): dolor inguinal → patología intraarticular; dolor glúteo o sacroilíaco → sacroileítis.
+- **Trendelenburg:** en apoyo monopodal la pelvis cae al lado contralateral si el *gluteus medius* del lado de apoyo es débil.
+
+![Examen pasivo de la rotación interna de la cadera (del libro). Cadera y rodilla a 90°; el examinador desplaza la pierna lateralmente. Su disminución es un hallazgo sensible de osteoartritis y, si reproduce dolor inguinal, orienta a patología intraarticular.](../figuras/cap06/rotacion-interna.png){width=75% fig-align="center"}
+
+### Rodilla
+
+El mecanismo orienta: trauma en valgo → colaterales; desaceleración brusca → cruzado anterior; torsión en carga → menisco.
+
+| Maniobra | Técnica e interpretación |
+|---|---|
+| Lachman | Flexión de 20–30°, tracción anterior de la tibia. La prueba más sensible para el cruzado anterior |
+| Cajón anterior y posterior | Flexión de 90°; anterior → LCA, posterior → LCP |
+| McMurray | Rotación tibial mientras se extiende la rodilla; sensibilidad modesta (≈30–60 %), un resultado negativo no descarta lesión meniscal |
+
+: Maniobras de rodilla {tbl-colwidths="[25,75]"}
+
+En la **lesión meniscal degenerativa** del adulto, el ejercicio no es inferior a la meniscectomía artroscópica parcial (ensayo ESCAPE); salvo **bloqueo mecánico** verdadero, el manejo inicial es rehabilitador.
+
+## Cuadros frecuentes del miembro inferior
+
+| | Coxartrosis | Gonartrosis |
+|---|---|---|
+| Sospecha | Más de 45 años, dolor **inguinal** que empeora con la carga, rigidez matinal < 30 min, dificultad para ponerse zapatos y medias; puede irradiarse a la rodilla | Más de 45 años, dolor relacionado con el uso, rigidez matinal < 30 min, sin signos inflamatorios francos: diagnóstico clínico, **sin imagen** |
+| Examen | **Pérdida de la rotación interna pasiva**, el signo más precoz y sensible; en fases avanzadas, Trendelenburg | Crepitación, dolor en la interlínea, varo o valgo y **atrofia del *quadriceps femoris***. Explorar siempre la cadera |
+| Imagen | Radiografía simple **en carga**; resonancia no es de primera línea | No requerida con los tres criterios |
+| Tratamiento | Ejercicio, educación y control del peso. AINE superan al acetaminofén; evitar opioides | Ejercicio, con efecto comparable al de los AINE; la fuerza de alta intensidad es segura (ensayo START). AINE tópicos de primera línea |
+
+: Coxartrosis y gonartrosis {tbl-colwidths="[14,43,43]"}
+
+La **remisión para artroplastia** se considera cuando el dolor, la rigidez o la pérdida de función deterioran de forma importante la calidad de vida y el tratamiento no quirúrgico es ineficaz o no es adecuado. La decisión es clínica, no por puntuaciones, y la edad o la obesidad no la excluyen. En la rodilla trabada que no extiende, la remisión es ortopédica.
+
+**Meralgia parestésica.** Atrapamiento del nervio femorocutáneo lateral (L2–L3) bajo el ligamento inguinal. Es **puramente sensitiva**: ardor u hormigueo en un área bien delimitada de la cara anterolateral del muslo. Precipitantes: obesidad, embarazo, cinturones o chalecos ajustados. Si hay debilidad del *quadriceps femoris* o alteración del reflejo rotuliano, no es meralgia (pensar en radiculopatía L2–L3). Tratamiento: **quitar la causa**; analgesia neuropática y, si persiste, infiltración local.
+
+**Tendinopatía de los peroneos.** Afección del *peroneus longus* y del *peroneus brevis* en su recorrido retromaleolar; se confunde una y otra vez con un «esguince mal curado». Pista: dolor lateral que persiste semanas o meses tras un esguince por inversión, **posterior** al maléolo lateral, con dolor a la **eversión resistida**. La ecografía es el estudio de elección. Tratamiento: ejercicio excéntrico de los peroneos con entrenamiento propioceptivo; la infiltración dentro de la vaina se evita por riesgo de rotura.
+
+## Polineuropatía diabética
+
+Afecta a cerca de la **mitad** de las personas con diabetes. Es un diagnóstico clínico: en la diabetes tipo 2 desde el diagnóstico y en la tipo 1 a los cinco años, se busca el patrón distal y simétrico «en calcetín» con síntomas (entumecimiento, ardor, dolor nocturno) y un examen del pie: **monofilamento de 10 g** (sensibilidad protectora), **diapasón de 128 Hz** (vibración), *pinprick* y reflejo aquíleo. La pérdida de la sensibilidad protectora identifica el pie en riesgo de úlcera. El electrodiagnóstico **no es necesario** en el cuadro típico; se reserva para el inicio agudo, la asimetría, el predominio motor o la progresión rápida.
+
+- **Cuidado del pie:** inspección diaria, calzado cerrado de horma amplia sin costuras internas, corte recto de uñas, queratosis por podología; estratificación del riesgo IWGDF (categorías 0–3).
+- **Caídas:** la polineuropatía duplica el riesgo. Fortalecimiento de *quadriceps femoris*, glúteos y plantiflexores, equilibrio y ayuda técnica cuando haga falta (capítulo 12).
+- **Dolor neuropático:** primera línea con **gabapentinoides** (pregabalina, gabapentina), **duloxetina** y **amitriptilina**; OPTION-DM mostró eficacia similar y beneficio de **combinar dos** en respuesta parcial. Titular hasta dosis eficaz o máxima tolerada. El control glicémico es la única medida que modifica la progresión.
+- **Dolor musculoesquelético del diabético** (capsulitis, STC bilateral, dedo en gatillo): **sin infiltraciones repetidas con corticoide**, por el descontrol glicémico.
+
+Se remite ante dolor neuropático intenso sin respuesta a dosis adecuadas, úlcera activa o categoría IWGDF 2–3, debilidad o caídas recurrentes pese al programa, o deformidad estructurada con riesgo inminente de úlcera. La fibromialgia y el dolor nociplástico regional se desarrollan en el capítulo 4.
+
+## Principios del tratamiento conservador
+
+1. **Educación:** diagnóstico explicado, actividad desencadenante identificada, progresión gradual.
+2. **Fármacos:** los AINE (orales o **tópicos**, preferibles en el adulto mayor) son más eficaces que el acetaminofén; los **opioides aportan un beneficio mínimo y más daño** y se evitan en el dolor musculoesquelético crónico.
+3. **Ejercicio terapéutico** como núcleo; electroterapia, frío y calor son coadyuvantes.
+4. **Ortesis:** antebraquiopalmar nocturna (túnel del carpo), banda infraepicondílea (epicondilitis lateral), *spica* de pulgar (De Quervain).
+
+::: {.callout-warning appearance="simple"}
+**Síndrome doloroso regional complejo.** Típicamente postraumático o posinmovilización: dolor desproporcionado que persiste más allá de lo esperado, con signos sensitivos, vasomotores, sudomotores, motores y tróficos. Los criterios de Budapest exigen al menos un síntoma en tres de las cuatro categorías y al menos un signo en dos, sin diagnóstico alternativo mejor. La sospecha obliga a remisión temprana al fisiatra o al servicio de dolor.
+:::
+
+## Lo mínimo en la consulta de quince minutos
+
+**Cuatro preguntas, en este orden:**
+
+1. **¿Dónde duele exactamente y a dónde se irradia?** Dermatoma, territorio de un nervio o sin patrón claro.
+2. **¿Cuándo comenzó y cómo?** Trauma agudo, esfuerzo repetitivo, inicio espontáneo.
+3. **¿Hay banderas rojas?** Debilidad clara, atrofia visible, fiebre o malestar sistémico, pérdida de peso. Una sola respuesta afirmativa cambia la conducta.
+4. **¿Qué dejó de hacer el paciente?** Escaleras, peinarse, abrocharse, manejar, dormir.
+
+**Examen mínimo:** inspección, palpación del punto de máximo dolor, arcos activos y **una maniobra provocativa por región**: Durkan (túnel del carpo), Hawkins o Jobe (manguito), *lift-off* (*subscapularis*), Mill o Maudsley (epicondilitis lateral), Finkelstein (De Quervain), Spurling o Lasègue (radiculopatía), FABER y FADIR (cadera), McMurray o Lachman (rodilla).
+
+| Escenario | Conducta |
+|---|---|
+| 1. Banderas rojas sistémicas o tumorales | Estudio dirigido y remisión oportuna |
+| 2. Déficit motor, atrofia o neuropatía progresiva | Fisiatría con electrodiagnóstico; en columna, descartar mielopatía o cauda equina como urgencia |
+| 3. Trauma agudo con probable lesión estructural | Ortopedia; inmovilizar, analgesia y agendar |
+| 4. Dolor crónico mecánico sin déficit ni banderas rojas | Manejo conservador estructurado, control en 4–6 semanas |
+| 5. Sospecha de patología articular sistémica | Estudio reumatológico básico y remisión según severidad |
+
+: Cinco escenarios de decisión {tbl-colwidths="[45,55]"}
+
+En el escenario 4, el más frecuente, la consulta cierra con tres acciones: **diagnóstico positivo** con el nombre de la estructura («esto es una epicondilitis lateral»); **educación** sobre la actividad desencadenante y sobre la progresión del ejercicio frente al reposo; y un **plan en cuatro líneas** (AINE en ciclo corto si hay componente inflamatorio y acetaminofén como adyuvante, nunca opioides como primera línea; ortesis específica; fisioterapia con ejercicio activo; control en 4–6 semanas).
+
+## Caso clínico
+
+::: {.ejercicio #c06-e01}
+Mujer de 52 años, asistente administrativa, con dolor en el hombro derecho de seis semanas, iniciado tras una limpieza prolongada del techo de la casa. La despierta al acostarse sobre ese lado y ha dejado de peinarse con la mano derecha. Trae una ecografía: «tendinopatía del *supraspinatus*, sin ruptura, bursitis subacromial». Niega debilidad, fiebre y pérdida de peso. Examen: sin atrofia, dolor subacromial a la palpación, arco doloroso entre 70° y 120° de abducción, Hawkins y Jobe positivos, *lift-off* negativo, sin debilidad significativa contra resistencia, reflejos y sensibilidad normales.
+
+¿Qué afirmaciones son correctas?
+
+::: {.opciones}
+- [x] El cuadro corresponde a un pinzamiento subacromial con tendinopatía del *supraspinatus* por sobreuso en elevación.
+- [ ] La ecografía confirma que la tendinopatía es la causa del dolor y justifica una resonancia para planear el tratamiento.
+- [x] La conducta incluye educación sobre la actividad desencadenante, analgesia en ciclo corto y fisioterapia con ejercicio activo.
+- [ ] El dolor nocturno es una bandera roja que obliga a remisión prioritaria.
+- [x] La pregunta funcional (peinarse con la mano derecha) sirve para seguir la respuesta al tratamiento.
+:::
+
+::: {.respuesta-modelo}
+Sobreuso en elevación, arco doloroso, Hawkins y Jobe positivos sin debilidad configuran un **pinzamiento subacromial con tendinopatía del *supraspinatus***. La tendinopatía y la bursitis ecográficas son muy comunes a su edad sin dolor de hombro; la ecografía no cambia el tratamiento. El dolor nocturno es posicional y no despierta sin causa, de modo que no es una bandera roja. Conducta: **educación** (modificar la actividad detonante, pausas activas, evitar dormir sobre ese lado), **ibuprofeno 400 mg cada 8 horas por 7 días**, **fisioterapia** con fortalecimiento progresivo del manguito y de los estabilizadores escapulares, y **control en 4–6 semanas**; si no mejora, remisión al fisiatra para considerar infiltración subacromial guiada por ecografía.
+:::
+:::
+
+## Preguntas de práctica
+
+Estas preguntas no cuentan para la nota. Cuando las domine, pase a la [evaluación del capítulo](cap06-evaluacion.qmd).
+
+{{< quiz cap06 >}}

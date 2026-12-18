@@ -1,0 +1,7 @@
+---
+title: "Evaluación · capítulo 10"
+subtitle: "Rehabilitación del adulto mayor"
+toc: false
+---
+
+{{< evaluacion cap10 >}}

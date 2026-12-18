@@ -1,0 +1,127 @@
+# Preguntas de práctica del capítulo 4 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 4
+titulo: Dolor
+preguntas:
+
+  - id: c04-q01
+    tipo: unica
+    enunciado: >
+      Una paciente refiere dolor quemante en el dorso del pie, con
+      «corrientazos», que sigue el territorio de un nervio. En el examen, la
+      zona está adormecida y a la vez le duele al roce. ¿Qué mecanismo
+      predomina?
+    opciones:
+      - texto: Neuropático
+        correcta: true
+      - texto: Nociceptivo
+        explicacion: El dolor nociceptivo se localiza en el sitio del estímulo y no se acompaña de déficit sensitivo ni de alodinia en un territorio nervioso.
+      - texto: Nociplástico
+        explicacion: El nociplástico es regional, multifocal o generalizado, mal localizado, y no sigue el territorio de un nervio.
+      - texto: Psicógeno
+        explicacion: El capítulo no usa esa categoría; los tres mecanismos de la IASP son nociceptivo, neuropático y nociplástico.
+    explicacion: >
+      Distribución en el territorio de un nervio, calidad urente y eléctrica, y
+      la coexistencia de hipoestesia con alodinia en el mismo territorio son la
+      firma del dolor neuropático.
+    fuente: "Cap. 4, «Mecanismos del dolor»"
+
+  - id: c04-q02
+    tipo: unica
+    enunciado: >
+      Un paciente llega a urgencias con dolor 8/10 por un esguince. ¿A cuánto
+      debe bajar, como mínimo, para considerar que la analgesia fue efectiva?
+    opciones:
+      - texto: A 5–6/10
+        correcta: true
+      - texto: A 7/10
+        explicacion: Bajar un punto no alcanza la reducción del 30 % que se considera clínicamente significativa.
+      - texto: A 0/10
+        explicacion: La eliminación completa no es el criterio de efectividad; se usa una reducción relativa.
+      - texto: A 2/10
+        explicacion: Esa sería una mejoría mayor que la sustancial (50 %), no el umbral mínimo.
+    explicacion: >
+      En dolor agudo el cambio mínimo importante es relativo: una reducción del
+      30 % es clínicamente significativa y una del 50 %, sustancial. Desde 8/10,
+      eso exige llegar al menos a 5–6/10.
+    fuente: "Cap. 4, «Evaluación y medición»"
+
+  - id: c04-q03
+    tipo: vf
+    enunciado: >
+      La hidrocodona es un opioide débil, equivalente a la codeína en la
+      conversión a dosis de morfina oral diaria.
+    respuesta: falso
+    explicacion: >
+      La hidrocodona tiene factor 1: es equipotente con la morfina oral. Tratarla
+      como a la codeína (factor 0,15) es un error de conversión que puede
+      terminar en sobredosis.
+    fuente: "Cap. 4, «Lo que el médico general debe saber de los opioides en dolor oncológico»"
+
+  - id: c04-q04
+    tipo: unica
+    enunciado: >
+      Una mujer de 40 años con fibromialgia que cumple criterios ACR 2016 pide
+      un analgésico. Según la doctrina por territorio, ¿qué fármaco tiene
+      respaldo?
+    opciones:
+      - texto: Amitriptilina
+        correcta: true
+      - texto: Naproxeno de forma continua
+        explicacion: En el territorio generalizado tipo fibromialgia los AINE no se recomiendan.
+      - texto: Pregabalina
+        explicacion: Los gabapentinoides no están recomendados en el patrón fibromialgia según NICE.
+      - texto: Tramadol
+        explicacion: Los opioides no se inician en dolor crónico no oncológico, y en el nociplástico pueden empeorar el cuadro.
+    explicacion: >
+      En el dolor generalizado o nociplástico (guía NICE de dolor crónico
+      primario) el fármaco con respaldo es un antidepresivo (amitriptilina,
+      duloxetina o un ISRS), fuera de la indicación aprobada, junto con
+      educación, ejercicio aeróbico gradual, higiene del sueño y terapia
+      psicosocial.
+    fuente: "Cap. 4, «Doctrina analgésica»"
+
+  - id: c04-q05
+    tipo: unica
+    enunciado: >
+      Una paciente tiene dolor en cuatro de las cinco regiones desde hace seis
+      meses, WPI de 5 y SSS de 7. ¿Cumple los criterios ACR 2016 de
+      fibromialgia?
+    opciones:
+      - texto: No, porque con un WPI de 4–6 se necesita un SSS de 9 o más
+        correcta: true
+      - texto: Sí, porque tiene dolor en cuatro regiones durante más de tres meses
+        explicacion: La distribución y la duración son necesarias, pero también deben cumplirse los puntajes WPI y SSS.
+      - texto: Sí, porque el SSS es mayor de 5
+        explicacion: SSS ≥ 5 basta solo cuando el WPI es de 7 o más.
+      - texto: No, porque exige dolor en las cinco regiones
+        explicacion: Basta con cuatro de las cinco regiones.
+    explicacion: >
+      Los criterios ACR 2016 piden WPI ≥ 7 con SSS ≥ 5, o WPI 4–6 con SSS ≥ 9,
+      además de dolor en al menos cuatro de cinco regiones durante tres meses
+      o más.
+    fuente: "Cap. 4, «Fibromialgia: criterios ACR 2016»"
+
+  - id: c04-q06
+    tipo: unica
+    enunciado: >
+      Una mujer de 58 años en tratamiento con un inhibidor de la aromatasa por
+      cáncer de mama consulta por dolor articular generalizado de dos meses.
+      El examen no muestra déficit. ¿Qué conducta corresponde antes de
+      rotularla como dolor nociplástico?
+    opciones:
+      - texto: Considerar la causa farmacológica y completar el estudio, porque el cuadro es reciente
+        correcta: true
+      - texto: Diagnosticar fibromialgia e iniciar amitriptilina
+        explicacion: El inicio reciente y un fármaco que produce dolor articular obligan a descartar otras causas antes del rótulo.
+      - texto: Formular un AINE crónico y controlar en seis meses
+        explicacion: No resuelve la pregunta diagnóstica y prolonga un tratamiento local.
+      - texto: Pedir resonancia de todas las articulaciones dolorosas
+        explicacion: La imagen indiscriminada no está indicada; la pista está en la anamnesis farmacológica.
+    explicacion: >
+      Antes de aceptar el rótulo nociplástico se descartan las causas
+      farmacológicas (aquí, inhibidores de la aromatasa y dolor articular
+      generalizado) y se tiene en cuenta el inicio reciente: el dolor
+      nociplástico se desarrolla en meses o años, y un dolor subagudo merece
+      más estudio. Además, el antecedente de cáncer es una bandera roja.
+    fuente: "Cap. 4, «Banderas rojas antes de aceptar el rótulo nociplástico»"

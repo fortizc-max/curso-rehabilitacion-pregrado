@@ -1,0 +1,116 @@
+# Preguntas de práctica del capítulo 10 · no cuentan para la nota.
+# Tipos: unica · vf (respuesta: verdadero | falso). Textos en markdown.
+capitulo: 10
+titulo: Rehabilitación del adulto mayor
+preguntas:
+
+  - id: c10-q01
+    tipo: unica
+    enunciado: >
+      Un hombre de 78 años recorre 4 m a paso confortable a 0,7 m/s. ¿Cómo se
+      interpreta?
+    opciones:
+      - texto: Indica discapacidad funcional y predice caídas y mortalidad
+        correcta: true
+      - texto: Es normal para su edad, que se espera por encima de 0,5 m/s
+        explicacion: El punto de corte clínico es ≤ 0,8 m/s; a los 70–80 años la velocidad esperada ronda 1,2 m/s.
+      - texto: Solo tiene valor si se confirma con un TUG
+        explicacion: La velocidad de marcha es por sí sola el predictor único más robusto en geriatría.
+      - texto: Indica sarcopenia confirmada
+        explicacion: La sarcopenia se confirma con cantidad o calidad muscular; la velocidad gradúa la severidad.
+    explicacion: >
+      Una velocidad ≤ 0,8 m/s indica discapacidad funcional, predice caídas y
+      mortalidad y es el predictor único más robusto en geriatría.
+    fuente: "Cap. 10, «Pruebas de desempeño físico»"
+
+  - id: c10-q02
+    tipo: vf
+    enunciado: >
+      Un SARC-F de 4 puntos basta para diagnosticar sarcopenia.
+    respuesta: falso
+    explicacion: >
+      El SARC-F es un tamizaje: un puntaje ≥ 4 sugiere sarcopenia y obliga a
+      confirmar con dinamometría o con la prueba de levantarse cinco veces de
+      la silla.
+    fuente: "Cap. 10, «Cuestionario SARC-F»"
+
+  - id: c10-q03
+    tipo: unica
+    enunciado: >
+      Una paciente de 84 años hospitalizada por neumonía pasa el día
+      somnolienta y tranquila; la enfermera la describe como «decaída». La hija
+      dice que hace una semana estaba lúcida. ¿Qué se sospecha primero?
+    opciones:
+      - texto: Delirium hipoactivo
+        correcta: true
+      - texto: Depresión mayor
+        explicacion: El cambio agudo frente a la semana anterior y la somnolencia orientan a delirium; la depresión se descarta después.
+      - texto: Demencia de rápida evolución
+        explicacion: La demencia se instala en años y no oscila de una hora a otra.
+      - texto: Efecto esperado de la enfermedad, sin otra conducta
+        explicacion: El delirium es un síntoma que obliga a buscar la causa.
+    explicacion: >
+      El delirium hipoactivo es la forma más frecuente en el anciano, la que
+      más se pasa por alto y la de peor pronóstico. Agudo y fluctuante lo
+      definen; el curso se pregunta a la familia y se tamiza con el 4AT.
+    fuente: "Cap. 10, «Delirium»"
+
+  - id: c10-q04
+    tipo: unica
+    enunciado: >
+      Una mujer de 75 años tiene una prensión de 14 kg con el dinamómetro
+      JAMAR. No hay DEXA disponible. ¿Cómo se clasifica según EWGSOP2?
+    opciones:
+      - texto: Sarcopenia probable, que ya justifica intervenir
+        correcta: true
+      - texto: Sarcopenia confirmada
+        explicacion: La confirmación exige demostrar baja cantidad o calidad muscular.
+      - texto: Sarcopenia severa
+        explicacion: La severidad requiere bajo rendimiento físico (velocidad, SPPB, TUG o 400 m).
+      - texto: Normal, porque el corte en mujeres es 12 kg
+        explicacion: El corte EWGSOP2 en mujeres es < 16 kg; 12 kg es un corte sin distinguir sexo para caídas recurrentes.
+    explicacion: >
+      Prensión < 16 kg en mujeres define sarcopenia probable. Con dinamometría
+      y la prueba de levantarse de la silla el médico general la identifica sin
+      DEXA, e inicia ejercicio de fuerza y nutrición proteica.
+    fuente: "Cap. 10, «Algoritmo diagnóstico EWGSOP2»"
+
+  - id: c10-q05
+    tipo: unica
+    enunciado: >
+      A un adulto mayor débil se le prescribe solo un suplemento proteico
+      «para que recupere masa». ¿Qué problema tiene esta conducta?
+    opciones:
+      - texto: Sin fortalecimiento progresivo la fuerza no mejora, porque la dinapenia es predominantemente neural
+        correcta: true
+      - texto: La proteína está contraindicada en el adulto mayor
+        explicacion: El libro recomienda 1,2–1,5 g/kg/día; el problema es usarla sola.
+      - texto: La masa muscular no cambia con el suplemento
+        explicacion: La masa puede aumentar; lo que no acompaña es la fuerza.
+      - texto: Ninguno; es el tratamiento de elección de la dinapenia
+        explicacion: El tratamiento de la dinapenia es el ejercicio de fuerza progresivo.
+    explicacion: >
+      Los cambios de masa explican menos del 5 % de la varianza de los cambios
+      de fuerza. La nutrición es necesaria pero no suficiente: el componente
+      neural requiere el estímulo mecánico repetido del entrenamiento.
+    fuente: "Cap. 10, «Dinapenia»"
+
+  - id: c10-q06
+    tipo: unica
+    enunciado: >
+      Una mujer de 81 años se ha caído dos veces en los últimos 12 meses, sin
+      lesiones. ¿En qué nivel del algoritmo WFG queda?
+    opciones:
+      - texto: Riesgo alto, con valoración multifactorial e intervención multidominio
+        correcta: true
+      - texto: Riesgo bajo, con educación y reevaluación anual
+        explicacion: El riesgo bajo exige no haber tenido caídas en 12 meses.
+      - texto: Riesgo intermedio, con programa de fuerza y equilibrio
+        explicacion: El intermedio corresponde a una sola caída no grave con problemas de marcha o equilibrio.
+      - texto: No se clasifica porque ninguna caída produjo lesión
+        explicacion: Dos o más caídas en 12 meses bastan para el riesgo alto, aun sin lesión.
+    explicacion: >
+      Son de riesgo alto la caída con lesión, ≥ 2 caídas en 12 meses, la
+      fragilidad documentada, la incapacidad de levantarse del suelo y la
+      sospecha de síncope.
+    fuente: "Cap. 10, «Algoritmo WFG en tres niveles»"
