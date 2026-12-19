@@ -160,7 +160,7 @@ Estudia el tiempo hasta un evento, que en rehabilitación puede ser la recuperac
 
 : Kaplan-Meier en ocho pacientes hipotéticos; evento: recuperación de la marcha independiente; S(t): probabilidad de seguir sin marcha independiente {tbl-colwidths="[16,18,18,24,24]"}
 
-En cada momento con eventos, S(tₖ) = S(tₖ₋₁) × (1 − dₖ/nₖ). Los censurados no producen escalón, pero salen del conjunto en riesgo y aumentan el peso de cada evento posterior. La **mediana** es el primer momento en que la curva alcanza o cruza 0,50: aquí, **9 semanas**. Si la curva no baja de 0,50, la mediana se declara «no alcanzada». La prueba de **log-rank** compara curvas y produce un valor *p*, no una magnitud.
+En cada momento con eventos, S(tₖ) = S(tₖ₋₁) × (1 − dₖ/nₖ). Los censurados no producen escalón, pero salen del conjunto en riesgo y aumentan el peso de cada evento posterior. La **mediana** es el primer momento en que la curva alcanza o cruza 0,50: aquí, **9 semanas**. Si la curva no llega a 0,50, la mediana se declara «no alcanzada». La prueba de **log-rank** compara curvas y produce un valor *p*, no una magnitud.
 
 El ***hazard ratio*** (HR) es el cociente entre las tasas instantáneas del evento en dos grupos; el modelo de Cox lo estima ajustando por varias variables y supone riesgos proporcionales. En ELA, el inicio entre los 60 y 69 años tuvo HR 3,08 (1,64–5,78) y entre 50 y 59 años, 1,70 (0,93–3,09): este último intervalo incluye el 1, de modo que el resultado es impreciso, no negativo. **Un HR no es un riesgo relativo**: un HR de 3,41 significa que el evento ocurre a una velocidad unas tres veces mayor por unidad de tiempo en riesgo, no que la probabilidad sea el triple a un plazo dado.
 
@@ -206,7 +206,7 @@ Mujer de 46 años, oficinista, con parestesias nocturnas en los tres primeros de
 - [x] Con una sensibilidad cercana al 59 %, la maniobra de Phalen negativa no descarta el síndrome del túnel del carpo.
 - [x] Como el cuadro es típico, su probabilidad preprueba se parece más a la de una población remitida por sospecha (alrededor del 42 %) que a la de los oficinistas en general (9,6 %).
 - [ ] Si el electrodiagnóstico resulta positivo, la probabilidad de enfermedad es del 91,6 %, igual a la sensibilidad.
-- [x] La misma prueba positiva en una persona sin síntomas típicos dejaría una probabilidad posprueba cercana al 35 %.
+- [x] La misma prueba positiva en una persona sin síntomas típicos dejaría una probabilidad posprueba inferior al 35 %.
 - [ ] Como la sensibilidad y la especificidad no cambian, el valor predictivo positivo es el mismo en cualquier población.
 :::
 

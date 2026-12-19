@@ -133,7 +133,7 @@ Interesa el componente de actividades y participación de cada síntoma (el dolo
 
 ## Evaluación de la capacidad
 
-Algunas pruebas son de consultorio (TUG, velocidad de marcha, levantarse-sentarse, tándem, prueba del reloj, prueba de las 3 onzas); otras requieren un laboratorio o un servicio especializado (6MWT, SPPB con cronometraje completo, MoCA completo), y el médico general debe saber interpretarlas cuando llega el reporte.
+Algunas pruebas son de consultorio (TUG, velocidad de marcha, levantarse-sentarse, tándem, SPPB, prueba del reloj, prueba de las 3 onzas); otras requieren un laboratorio o un servicio especializado (6MWT, MoCA completo), y el médico general debe saber interpretarlas cuando llega el reporte.
 
 ### Marcha, movilidad y equilibrio
 
@@ -178,7 +178,7 @@ El paciente inspira profundamente y cuenta en voz alta hasta donde alcance. El n
 
 ## Instrumentos de los informes
 
-Son en su mayoría de nivel C; la NIHSS, el ASIA en su versión gruesa y el DASH son de nivel B, y la escala de Rankin modificada, de nivel A. Ejemplos: FAC, DASH, QuickDASH y cuestionario de Boston (escalas regionales); examen ASIA, con nivel neurológico, severidad A–E y zona de preservación parcial (trauma raquimedular); NIHSS en la fase aguda, Rankin modificada en el seguimiento y Fugl-Meyer en laboratorios de neurorrehabilitación (ataque cerebrovascular); ALSFRS-R (ELA); MDS-UPDRS y Hoehn-Yahr (Parkinson); Glasgow, GOAT y Rancho Los Amigos (lesiones encefálicas adquiridas). Se desarrollan en el capítulo 8.
+Son en su mayoría de nivel C; la NIHSS, el ASIA en su versión gruesa y el DASH son de nivel B, y la escala de Rankin modificada y la de coma de Glasgow, de nivel A. Ejemplos: FAC, DASH, QuickDASH y cuestionario de Boston (escalas regionales); examen ASIA, con nivel neurológico, severidad A–E y zona de preservación parcial (trauma raquimedular); NIHSS en la fase aguda, Rankin modificada en el seguimiento y Fugl-Meyer en laboratorios de neurorrehabilitación (ataque cerebrovascular); ALSFRS-R (ELA); MDS-UPDRS y Hoehn-Yahr (Parkinson); Glasgow, GOAT y Rancho Los Amigos (lesiones encefálicas adquiridas). Se desarrollan en el capítulo 8.
 
 ## Participación, carga del cuidador y entorno
 

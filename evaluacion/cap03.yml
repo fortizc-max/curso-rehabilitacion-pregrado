@@ -543,7 +543,7 @@ preguntas:
         explicacion: La curva sí cruza 0,50, de modo que la mediana es estimable.
     explicacion: >
       La mediana es el primer momento en que la curva alcanza o cruza 0,50: la
-      semana 10. Si la curva no bajara de 0,50, la mediana se declararía «no
+      semana 10. Si la curva no llegara a 0,50, la mediana se declararía «no
       alcanzada».
     fuente: "Cap. 3, «Curva de Kaplan-Meier paso a paso»"
 

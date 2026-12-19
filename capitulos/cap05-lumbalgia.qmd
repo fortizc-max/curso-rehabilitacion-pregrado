@@ -74,7 +74,7 @@ El diferenciador entre el dolor radicular puro y la radiculopatía no es la imag
 
 **ULNT1 (mediano).** Depresión del hombro, abducción a 90°, supinación, extensión de muñeca y dedos, y extensión del codo. La reproducción del síntoma que cambia con la inclinación cervical sugiere mecanosensibilidad neural; como Spurling, no es diagnóstica de forma aislada.
 
-**Examen neurológico por miotomas:** C5 *deltoideus*; C5–C6 *biceps brachii*; C6 extensión de la muñeca; C7 *triceps brachii* y flexión de la muñeca; C8 *flexor digitorum profundus*; T1 *interossei*. Reflejos bicipital (C5–C6), estilorradial (C6) y tricipital (C7). Hiperreflexia, clonus, Babinski o espasticidad en los miembros inferiores obligan a sospechar mielopatía cervical.
+**Examen neurológico por miotomas:** C5 *deltoideus*; C5–C6 *biceps brachii*; C6 extensión de la muñeca; C7 *triceps brachii* y flexión de la muñeca; C8 *flexor digitorum profundus*; T1 *interossei*. Reflejos bicipital (C5–C6), estilorradial (C5–C6) y tricipital (C7). Hiperreflexia, clonus, Babinski o espasticidad en los miembros inferiores obligan a sospechar mielopatía cervical.
 
 ::: {.callout-important appearance="simple"}
 **Mielopatía cervical.** Frecuente en mayores de 60 años. Se sospecha ante trastorno de la marcha (pasos cortos, base amplia, inestabilidad), pérdida de destrezas finas (dificultad para abotonarse), alteraciones sensitivas en las manos, signos de neurona motora superior en los miembros inferiores y, en casos avanzados, alteración de esfínteres. Es nivel de preocupación alto y obliga a remitir a neurocirugía.
