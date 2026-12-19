@@ -9,7 +9,7 @@ subtitle: "Patologías discapacitantes"
 
 ## Antes de empezar
 
-Estos niños van a estar en la consulta durante décadas, y buena parte de su vida adulta se decide en controles de rutina: si la cadera se vigiló, si la escoliosis se detectó a tiempo, si la órtesis todavía servía, si estaba escolarizado, si alguien buscó el dolor en un niño que no habla. El especialista lo ve unas pocas veces al año; el médico general lo ve más. Este capítulo trata qué perseguir según la historia natural del cuadro y qué prevenir.
+Estos niños van a estar en la consulta durante décadas, y buena parte de su vida adulta depende de controles de rutina: la vigilancia de la cadera y de la escoliosis, la órtesis, la escolarización y el dolor en el niño que no habla. El especialista lo ve unas pocas veces al año; el médico general lo ve más.
 
 **Al terminar, usted debe poder:**
 
@@ -30,36 +30,35 @@ Estos niños van a estar en la consulta durante décadas, y buena parte de su vi
 
 ## Ejes del cuadro y objetivos de la atención
 
-Frente a un desarrollo anormal, el médico general reconoce y remite a tiempo. Tres ejes sitúan cada cuadro: el **tiempo de aparición** (congénito o adquirido), la **historia natural** (estática, como la parálisis cerebral; pasajera, como los retrasos que se normalizan; progresiva, como las enfermedades neuromusculares) y el **curso de la discapacidad**, estático o dinámico, es decir, capaz de cambiar con el crecimiento, como la espasticidad y las contracturas.
+Tres ejes sitúan cada cuadro: el **tiempo de aparición** (congénito o adquirido), la **historia natural** (estática, como la parálisis cerebral; pasajera, como los retrasos que se normalizan; progresiva, como las enfermedades neuromusculares) y el **curso de la discapacidad**, estático o dinámico, es decir, capaz de cambiar con el crecimiento, como la espasticidad y las contracturas.
 
-En el niño se construye una función sobre un organismo que crece, y el plan se rehace cada pocos meses. Cuatro objetivos valen para todas las entidades:
+Cuatro objetivos valen para todas las entidades:
 
 | Objetivo | Contenido |
 |---|---|
-| **Ganar función dentro de la ventana del desarrollo** | Las habilidades motoras gruesas se adquieren sobre todo en los primeros años; la demora diagnóstica es una pérdida real |
-| **Prevenir la deformidad y la complicación evitable** | Contracturas, luxación de cadera, escoliosis, úlceras por presión, deterioro renal, insuficiencia respiratoria; depende del seguimiento más que de la terapia puntual |
-| **Equipar** | Órtesis, ayudas para la marcha, sedestación adaptada, comunicación aumentativa: permiten que el niño participe mientras la función se trabaja |
-| **Sostener la participación** | Colegio, juego con otros niños, vida familiar viable; un niño que gana rangos articulares y falta al colegio no está mejor |
+| **Ganar función dentro de la ventana del desarrollo** | Las habilidades motoras gruesas se adquieren sobre todo en los primeros años |
+| **Prevenir la deformidad y la complicación evitable** | Contracturas, luxación de cadera, escoliosis, úlceras por presión, deterioro renal, insuficiencia respiratoria |
+| **Equipar** | Órtesis, ayudas para la marcha, sedestación adaptada, comunicación aumentativa |
+| **Sostener la participación** | Colegio, juego con otros niños, vida familiar viable |
 
 : Objetivos de la atención rehabilitadora del niño {tbl-colwidths="[30,70]"}
 
 La **historia natural cambia la meta**: en la parálisis cerebral (estática) se progresa en función y se contiene la deformidad que trae el crecimiento; en el trauma craneoencefálico (adquirido) se recupera lo perdido y se acompaña el reingreso escolar; en una enfermedad neuromuscular (progresiva) se conserva lo que hay, se anticipan las pérdidas y se prepara el equipo antes de que haga falta.
 
-Un **objetivo útil** es concreto, funcional, observable por la familia y con plazo: «que se pase de la silla a la cama sin ayuda en tres meses» orienta al equipo; «mejorar el equilibrio» no. Se acuerda con la familia y con el niño cuando su edad lo permite, se escribe y se revisa en la consulta siguiente.
+Un **objetivo útil** es concreto, funcional, observable por la familia y con plazo: «que se pase de la silla a la cama sin ayuda en tres meses» orienta al equipo; «mejorar el equilibrio» no. Se acuerda con la familia y se revisa en la consulta siguiente.
 
 ## Parálisis cerebral
 
-Es la causa más frecuente de discapacidad motora en la infancia. En los países de ingresos altos su prevalencia bajó de 2,1 a 1,6 por 1000 nacidos vivos en la última década, gracias a la neuroprotección perinatal; en los de ingresos bajos y medios sigue siendo mayor. Se define como un grupo de trastornos **permanentes del desarrollo del movimiento y la postura**, que limitan la actividad y se atribuyen a una **alteración no progresiva** del cerebro fetal o del lactante en desarrollo. La lesión es única y no progresiva, pero sus **manifestaciones cambian** con el crecimiento (contracturas, deformidades óseas, luxación de cadera) y a lo largo de toda la vida, por lo que el seguimiento es de por vida. En la mayoría de los niños se acompaña de **alteraciones asociadas** (sensoriales, cognitivas, comunicativas, conductuales, epilepsia, problemas musculoesqueléticos secundarios), que se buscan una por una porque muchas veces condicionan el pronóstico más que el déficit motor.
+Es la causa más frecuente de discapacidad motora en la infancia. Se define como un grupo de trastornos **permanentes del desarrollo del movimiento y la postura**, que limitan la actividad y se atribuyen a una **alteración no progresiva** del cerebro fetal o del lactante en desarrollo. La lesión es única y no progresiva, pero sus **manifestaciones cambian** con el crecimiento (contracturas, deformidades óseas, luxación de cadera) y a lo largo de toda la vida, por lo que el seguimiento es de por vida. En la mayoría de los niños se acompaña de **alteraciones asociadas** (sensoriales, cognitivas, comunicativas, conductuales, epilepsia), que se buscan una por una.
 
 ### Etiología y prevención
 
-La causa es **prenatal** en la mayoría de los casos (malformaciones, infecciones congénitas, lesiones de la sustancia blanca del prematuro, eventos vasculares); con menor frecuencia **perinatal** (encefalopatía hipóxico-isquémica) o **posnatal** (meningitis, trauma, evento vascular). Factores de riesgo: hemorragia intraventricular grado III–IV, leucomalacia periventricular, encefalopatía hipóxico-isquémica tratada con hipotermia, convulsiones neonatales, restricción del crecimiento intrauterino, cardiopatía congénita y prematuridad extrema. Hasta el **30 %** de los casos tiene una contribución genética; ante una parálisis cerebral sin causa adquirida clara, sobre todo con malformaciones, dismorfias o antecedentes familiares, se considera el estudio genético.
+La causa es **prenatal** en la mayoría de los casos (malformaciones, infecciones congénitas, lesiones de la sustancia blanca del prematuro, eventos vasculares); con menor frecuencia **perinatal** (encefalopatía hipóxico-isquémica) o **posnatal** (meningitis, trauma, evento vascular). Hasta el **30 %** de los casos tiene una contribución genética; ante una parálisis cerebral sin causa adquirida clara, sobre todo con malformaciones, dismorfias o antecedentes familiares, se considera el estudio genético.
 
 | Intervención neuroprotectora | Indicación | Efecto |
 |---|---|---|
 | Sulfato de magnesio materno | Amenaza de parto antes de las 30 semanas | NNT ≈ 56–60; alta certeza |
 | Hipotermia terapéutica | Recién nacido con asfixia o encefalopatía hipóxico-isquémica, en las primeras 6 horas | NNT ≈ 6; alta certeza |
-| Corticoides antenatales y cafeína | Maduración pulmonar fetal; prematuro (protege la sustancia blanca) | Contribuyen al descenso de la prevalencia |
 
 : Prevención de la parálisis cerebral {tbl-colwidths="[28,47,25]"}
 
@@ -73,11 +72,11 @@ La causa es **prenatal** en la mayoría de los casos (malformaciones, infeccione
 
 : Ejes de clasificación de la parálisis cerebral {tbl-colwidths="[25,75]"}
 
-Las escalas ordinales reemplazan la antigua gradación «leve, moderada, grave». Completan la caracterización la **FMS** (asistencia para caminar a 5, 50 y 500 m), la **AHA** (habilidad manipulativa bimanual), el **GMFM** (realización motora) y, para el desempeño en las actividades de la vida diaria, el **WeeFIM** y el **PEDI**.
+Las escalas ordinales reemplazan la antigua gradación «leve, moderada, grave».
 
 ### GMFCS
 
-El GMFCS (*Gross Motor Function Classification System*), versión extendida y revisada (E&R), clasifica el **desempeño habitual** del niño en casa, la escuela y la comunidad (no su mejor capacidad ni la calidad del movimiento) en cinco niveles, con descripciones por banda de edad (antes de 2 años, 2–4, 4–6, 6–12 y 12–18). La distinción entre niveles se basa en la **necesidad de dispositivos y asistencia**, no en el diagnóstico; en el prematuro se usa la edad corregida.
+El GMFCS (*Gross Motor Function Classification System*), versión extendida y revisada (E&R), clasifica el **desempeño habitual** del niño en casa, la escuela y la comunidad (no su mejor capacidad ni la calidad del movimiento) en cinco niveles, con descripciones por banda de edad. La distinción entre niveles se basa en la **necesidad de dispositivos y asistencia**, no en el diagnóstico; en el prematuro se usa la edad corregida.
 
 | Nivel | Característica (niño mayor de 6 años) |
 |:-:|---|
@@ -107,7 +106,7 @@ El nivel es **estable en el tiempo** y por eso pronóstico: los niveles I–II a
 
 ### Diagnóstico temprano
 
-El «periodo silente» de 12–24 meses es un concepto **obsoleto**: combinando herramientas estandarizadas con la historia clínica, la parálisis cerebral o el «alto riesgo de parálisis cerebral» se predice de forma fiable **antes de los 5 meses de edad corregida**, incluso desde los 3 meses. Cuando las tres herramientas concuerdan, la sensibilidad combinada alcanza el 98 % y la especificidad el 99 %. La mitad de los niños tiene factores de riesgo detectables en el recién nacido; en la otra mitad la primera señal es un **hito motor retrasado o una asimetría** que notan los padres.
+El «periodo silente» de 12–24 meses es un concepto **obsoleto**: combinando herramientas estandarizadas con la historia clínica, la parálisis cerebral o el «alto riesgo de parálisis cerebral» se predice de forma fiable **antes de los 5 meses de edad corregida**, incluso desde los 3 meses. La mitad de los niños tiene factores de riesgo detectables en el recién nacido; en la otra mitad la primera señal es un **hito motor retrasado o una asimetría** que notan los padres.
 
 | Vía | Edad | Herramientas más predictivas (sensibilidad) |
 |---|---|---|
@@ -116,9 +115,9 @@ El «periodo silente» de 12–24 meses es un concepto **obsoleto**: combinando 
 
 : Dos vías para la detección temprana de la parálisis cerebral {tbl-colwidths="[38,14,48]"}
 
-Los **movimientos generales de Prechtl** valoran en video la calidad del movimiento espontáneo. *Writhing* (término a 2 meses) y *fidgety* (3–5 meses) son normales; el repertorio pobre tiene valor predictivo bajo; el patrón *cramped-synchronized* persistente se asocia hasta en 98 % con parálisis cerebral espástica, y la **ausencia de *fidgety*** (semanas 9–20) es altamente predictiva. El **HINE** puntúa de 0 a 78: un global menor de 40 a cualquier edad, o menor de 52 antes de los 5 meses, tiene alto valor predictivo de parálisis cerebral; un valor mayor de 54 entre los 6 y 15 meses predice marcha independiente.
+Los **movimientos generales de Prechtl** valoran en video la calidad del movimiento espontáneo. *Writhing* (término a 2 meses) y *fidgety* (3–5 meses) son normales; el patrón *cramped-synchronized* persistente y la **ausencia de *fidgety*** son altamente predictivos. El **HINE** puntúa de 0 a 78: un global menor de 40 a cualquier edad, o menor de 52 antes de los 5 meses, tiene alto valor predictivo de parálisis cerebral.
 
-El diagnóstico provisional de **«alto riesgo de parálisis cerebral»** exige un criterio esencial, la **disfunción motora** (ausencia de *fidgety*, asimetría de manos, HINE subóptimo o desempeño motor muy por debajo de lo esperado), más al menos uno de dos adicionales: **neuroimagen anormal** o **historia clínica de riesgo**. Se nombra «parálisis cerebral» porque la intervención temprana específica difiere de la de otros riesgos del desarrollo. En la forma unilateral leve el niño puede obtener un puntaje motor normal porque compensa con una sola mano.
+El diagnóstico provisional de **«alto riesgo de parálisis cerebral»** exige un criterio esencial, la **disfunción motora** (ausencia de *fidgety*, asimetría de manos, HINE subóptimo o desempeño motor muy por debajo de lo esperado), más al menos uno de dos adicionales: **neuroimagen anormal** o **historia clínica de riesgo**.
 
 ::: {.callout-important appearance="simple"}
 **Lactante con disfunción motora** (hito retrasado, asimetría, tono anormal o ausencia de *fidgety*) **más** un factor de riesgo perinatal o una neuroimagen anormal: no esperar. Remitir sin demora a evaluación e intervención temprana específica para parálisis cerebral, con monitoreo hasta confirmar o descartar.
@@ -126,30 +125,28 @@ El diagnóstico provisional de **«alto riesgo de parálisis cerebral»** exige 
 
 ### Seguimiento y objetivos según el GMFCS
 
-El seguimiento es multidisciplinario y de por vida: epilepsia (hasta un tercio), discapacidad intelectual, disfagia y nutrición, **dolor** (a menudo infravalorado), luxación de cadera, visión, audición, comunicación, sialorrea, estreñimiento, sueño y salud ósea. El componente motor combina terapia física y ocupacional, manejo de la espasticidad (toxina botulínica, baclofeno oral o intratecal, rizotomía dorsal selectiva), órtesis y cirugía ortopédica multinivel.
+El seguimiento es multidisciplinario y de por vida: epilepsia, discapacidad intelectual, nutrición, **dolor** (a menudo infravalorado), cadera, visión, audición, comunicación y salud ósea. El componente motor combina terapia, manejo de la espasticidad, órtesis y cirugía ortopédica.
 
 | Nivel | Objetivo funcional | Vigilancia y equipamiento |
 |:-:|---|---|
-| I–II | Resistencia, velocidad y destreza en terreno real; deporte adaptado | Acortamientos del *gastrocnemius* y de los isquiotibiales con los estirones; órtesis tobillo-pie si hay equino dinámico. Riesgo de cadera bajo |
+| I–II | Resistencia, velocidad y destreza en terreno real; deporte adaptado | Acortamientos con los estirones; órtesis tobillo-pie si hay equino dinámico. Riesgo de cadera bajo |
 | III | Marcha con dispositivo en distancias cortas y silla para las largas | Órtesis tobillo-pie, caminador posterior o bastones canadienses. Cadera en riesgo intermedio: radiografía periódica |
-| IV | Movilidad propia (motorizada si hace falta), sedestación estable, bipedestación asistida | Sedestación con control de tronco, bipedestador, silla motorizada. Cadera de alto riesgo: vigilancia estrecha |
-| V | Confort, control postural, prevención del dolor, comunicación | Sedestación a medida, sialorrea, nutrición, salud ósea, comunicación aumentativa. Cadera de máximo riesgo |
+| IV | Movilidad propia (motorizada si hace falta), sedestación estable, bipedestación asistida | Sedestación con control de tronco, bipedestador. Cadera de alto riesgo: vigilancia estrecha |
+| V | Confort, control postural, prevención del dolor, comunicación | Sedestación a medida, nutrición, comunicación aumentativa. Cadera de máximo riesgo |
 
 : Objetivos y vigilancia por nivel GMFCS {tbl-colwidths="[10,40,50]"}
 
-En cada control, el médico general confirma y anota el nivel GMFCS, mide rangos de cadera, rodilla y tobillo, pide la radiografía de cadera según el nivel, revisa que la órtesis le quede y la use, pregunta por dolor y verifica la escolarización.
-
 ## Trauma craneoencefálico
 
-Es una de las principales causas de muerte y de discapacidad adquirida en la infancia. El niño **pierde** funciones adquiridas, y el trabajo se acerca a la rehabilitación del adulto. Las causas cambian con la edad: en el lactante, caídas y **trauma no accidental**; en el preescolar, caídas y atropellos; en el escolar y el adolescente, tránsito, deporte y bicicleta. La prevención (cinturón y silla de retención, casco, entorno seguro) está al alcance del médico general.
+Es una de las principales causas de muerte y de discapacidad adquirida en la infancia. El niño **pierde** funciones adquiridas, y el trabajo se acerca a la rehabilitación del adulto. En el lactante predominan las caídas y el **trauma no accidental**; en el escolar y el adolescente, el tránsito y el deporte.
 
 ::: {.callout-warning appearance="simple"}
-**Trauma craneoencefálico abusivo.** Se sospecha ante un lactante con lesión intracraneal y una historia ausente, cambiante o incongruente con la lesión o con su etapa del desarrollo; hemorragias retinianas, hematoma subdural o lesiones en distintos estadios; retraso injustificado en la consulta u otras lesiones (fracturas o hematomas de diferentes edades). Es una urgencia médica y legal: proteger al niño, estudiar y **notificar**.
+**Trauma craneoencefálico abusivo.** Se sospecha ante un lactante con lesión intracraneal y una historia ausente, cambiante o incongruente con la lesión o con su etapa del desarrollo; hemorragias retinianas, hematoma subdural o lesiones en distintos estadios; otras lesiones de diferentes edades. Es una urgencia médica y legal: proteger al niño, estudiar y **notificar**.
 :::
 
-La gravedad se estratifica con la **escala de Glasgow pediátrica**: leve 13–15, moderado 9–12, grave ≤ 8. En el grave se previene la lesión secundaria (hipoxia, hipotensión). Las secuelas **cognitivas, atencionales, conductuales y del lenguaje** condicionan el pronóstico escolar y pueden aparecer **años después**, cuando aumentan las exigencias académicas; se vigilan además la epilepsia postraumática, las alteraciones endocrinas y, en el lactante, la fractura craneal evolutiva.
+La gravedad se estratifica con la **escala de Glasgow pediátrica**: leve 13–15, moderado 9–12, grave ≤ 8. Las secuelas **cognitivas, atencionales, conductuales y del lenguaje** condicionan el pronóstico escolar y pueden aparecer **años después**, cuando aumentan las exigencias académicas; se vigila además la epilepsia postraumática.
 
-El **reingreso escolar** se planifica: gradual, con **indicaciones escritas y concretas** al colegio (tiempo extra, lugar tranquilo, restricción deportiva mientras haya síntomas) y anticipando que la **fatiga cognitiva** aparece antes que la motora y se confunde con desinterés. El niño con trauma moderado o grave se reevalúa en cada cambio de ciclo escolar.
+El **reingreso escolar** se planifica: gradual, con **indicaciones escritas y concretas** al colegio y anticipando que la **fatiga cognitiva** aparece antes que la motora y se confunde con desinterés. El niño con trauma moderado o grave se reevalúa en cada cambio de ciclo escolar.
 
 ## Mielomeningocele
 
@@ -164,11 +161,11 @@ Es el defecto del tubo neural más grave compatible con la vida: la médula y la
 
 : Compromiso multisistémico del mielomeningocele {tbl-colwidths="[28,72]"}
 
-Objetivos por nivel: **sacro**, marcha comunitaria con órtesis tobillo-pie y cuidado del pie y la piel; **lumbar bajo**, marcha con órtesis y dispositivo manual, con silla para distancias largas; **lumbar alto**, marcha terapéutica (conserva hueso, intestino y rango) con movilidad real en silla; **torácico**, sedestación estable, propulsión independiente y autonomía en el cateterismo. El médico general sostiene tres metas: la **piel** (cambios de posición e inspección diaria), la **autonomía en el cateterismo** hacia la edad escolar y la sospecha de **médula anclada** ante pérdida de fuerza, dolor de espalda, escoliosis que progresa rápido, deterioro de esfínteres o un pie que se deforma.
+El médico general sostiene tres metas: la **piel** (cambios de posición e inspección diaria), la **autonomía en el cateterismo** hacia la edad escolar y la sospecha de **médula anclada** ante pérdida de fuerza, dolor de espalda, escoliosis que progresa rápido, deterioro de esfínteres o un pie que se deforma.
 
 ## Enfermedades neuromusculares hereditarias
 
-Comparten una presentación: hipotonía, retraso o pérdida de hitos motores, debilidad y, en el niño que camina, caídas, dificultad para correr o subir escaleras y marcha de pato. Cada una afecta un nivel de la unidad motora.
+Comparten hipotonía, retraso o pérdida de hitos motores y debilidad. Cada una afecta un nivel de la unidad motora.
 
 | Enfermedad | Nivel y herencia | Claves clínicas | Estudio y manejo |
 |---|---|---|---|
@@ -178,23 +175,23 @@ Comparten una presentación: hipotonía, retraso o pérdida de hitos motores, de
 
 : Enfermedades neuromusculares hereditarias del niño {tbl-colwidths="[16,24,32,28]"}
 
-**Atrofia muscular espinal.** Deleción homocigota de *SMN1*; el número de copias de *SMN2* modula la gravedad. Tipo 1 (Werdnig-Hoffmann, el más frecuente y grave, inicio antes de los 6 meses): nunca se sienta sin apoyo. Tipo 2 (inicio entre 6 y 18 meses): se sienta pero no camina. Tipos 3 y 4: caminan. El niño está **alerta y conectado**; el compromiso respiratorio y bulbar es la principal causa de morbimortalidad. Nusinersén (intratecal), onasemnogén abeparvovec (una infusión) y risdiplam (oral) rinden más cuanto antes se inician: ante un lactante hipotónico con arreflexia, la prueba de *SMN1* es inmediata.
+**Atrofia muscular espinal.** Deleción homocigota de *SMN1*; el número de copias de *SMN2* modula la gravedad. Tipo 1 (Werdnig-Hoffmann, el más frecuente y grave, inicio antes de los 6 meses): nunca se sienta sin apoyo. Tipo 2 (inicio entre 6 y 18 meses): se sienta pero no camina. Tipos 3 y 4: caminan. El niño está **alerta y conectado**. Los tratamientos modificadores rinden más cuanto antes se inician: ante un lactante hipotónico con arreflexia, la prueba de *SMN1* es inmediata.
 
-**Distrofia de Duchenne.** Ligada al X, por mutaciones de la distrofina; la forma alélica más leve es la distrofia de Becker. Se manifiesta entre los 2 y 5 años con retraso motor, caídas y dificultad para correr y subir escaleras; **signo de Gowers**, pseudohipertrofia de pantorrillas, marcha de puntillas y de pato. La **CK está muy elevada** (decenas de veces el valor normal) ya antes de los síntomas. Sin tratamiento, la marcha se pierde hacia los 10–13 años, y siguen la escoliosis, la insuficiencia respiratoria restrictiva y la **miocardiopatía dilatada**, que determina el pronóstico vital. Corticoides, seguimiento cardiológico (inhibidores de la enzima convertidora, betabloqueadores) y respiratorio (ventilación no invasiva nocturna).
+**Distrofia de Duchenne.** Ligada al X, por mutaciones de la distrofina; la forma alélica más leve es la distrofia de Becker. Se manifiesta entre los 2 y 5 años con caídas y dificultad para correr y subir escaleras; **signo de Gowers**, pseudohipertrofia de pantorrillas, marcha de puntillas y de pato. La **CK está muy elevada** (decenas de veces el valor normal) ya antes de los síntomas. Sin tratamiento, la marcha se pierde hacia los 10–13 años, y siguen la escoliosis, la insuficiencia respiratoria restrictiva y la **miocardiopatía dilatada**, que determina el pronóstico vital. Manejo con corticoides y seguimiento cardiológico y respiratorio.
 
-**Charcot-Marie-Tooth.** Neuropatía hereditaria sensitivo-motora más frecuente: desmielinizante (CMT1, velocidades lentas; duplicación de *PMP22*, CMT1A) o axonal (CMT2, velocidades conservadas, amplitudes bajas). Pie cavo, dedos en martillo, atrofia peronea («piernas de cigüeña»), arreflexia, hipoestesia distal y estepaje; puede debutar como torpeza o esguinces de repetición. Manejo de soporte con órtesis tobillo-pie, calzado y cirugía selectiva del pie; **evitar neurotóxicos** como la vincristina.
+**Charcot-Marie-Tooth.** Neuropatía hereditaria sensitivo-motora más frecuente: desmielinizante (CMT1, velocidades lentas; duplicación de *PMP22*, CMT1A) o axonal (CMT2, velocidades conservadas, amplitudes bajas). Pie cavo, dedos en martillo, atrofia peronea, arreflexia y estepaje; puede debutar con esguinces de repetición. Manejo de soporte con órtesis tobillo-pie; **evitar neurotóxicos** como la vincristina.
 
 ::: {.callout-note appearance="simple"}
-**La CK va antes que la electromiografía.** A todo niño con hipotonía, retraso motor, debilidad o alteración de la marcha se le pide primero una creatina quinasa sérica: barata, accesible y no invasiva. La electromiografía es molesta, mal tolerada y operador-dependiente, y rara vez es la primera prueba; muchos diagnósticos son hoy moleculares.
+**La CK va antes que la electromiografía.** A todo niño con hipotonía, retraso motor, debilidad o alteración de la marcha se le pide primero una creatina quinasa sérica: barata, accesible y no invasiva. La electromiografía es molesta y rara vez es la primera prueba.
 :::
 
-**Rehabilitación.** En un cuadro progresivo se conserva función y se **equipa antes** de que el niño lo necesite. El **eje respiratorio** decide el pronóstico en la AME y en Duchenne: espirometría, asistencia de la tos, ventilación no invasiva nocturna cuando aparece hipoventilación, vacunación y manejo temprano de las infecciones. Estiramientos y órtesis nocturnas de tobillo retrasan el equino; la escoliosis progresa sobre todo tras perder la marcha. El ejercicio recomendado es **submáximo y aeróbico** (natación, bicicleta, caminata), sin trabajo excéntrico ni esfuerzo hasta la fatiga; si el niño queda más débil al día siguiente, la carga fue excesiva. Antes de cualquier cirugía, incluida la odontológica, se advierten los riesgos anestésicos de las distrofinopatías.
+**Rehabilitación.** En un cuadro progresivo se conserva función y se **equipa antes** de que el niño lo necesite. El **eje respiratorio** decide el pronóstico en la AME y en Duchenne: espirometría, asistencia de la tos y ventilación no invasiva nocturna cuando aparece hipoventilación. El ejercicio recomendado es **submáximo y aeróbico** (natación, bicicleta, caminata), sin trabajo excéntrico ni esfuerzo hasta la fatiga; si el niño queda más débil al día siguiente, la carga fue excesiva.
 
 ## Dolor musculoesquelético en el niño
 
-En el adulto la mayoría del dolor musculoesquelético es mecánico o inespecífico. En el niño, aunque la mayor parte también es benigna, el diferencial incluye enfermedades que pueden amenazar la vida (traumáticas, infecciosas, inmunomediadas, del desarrollo, neoplásicas), y se descartan **de forma activa antes de tranquilizar**. La **leucemia**, la neoplasia más frecuente de la infancia, puede presentarse con dolor óseo o articular, cojera o rechazo a la marcha, con velocidad de sedimentación solo levemente elevada y **proteína C reactiva con frecuencia normal**: un laboratorio poco alterado no descarta.
+En el niño, aunque la mayor parte del dolor musculoesquelético es benigna, el diferencial incluye enfermedades que pueden amenazar la vida (traumáticas, infecciosas, inmunomediadas, del desarrollo, neoplásicas), y se descartan **de forma activa antes de tranquilizar**. La **leucemia**, la neoplasia más frecuente de la infancia, puede presentarse con dolor óseo o articular, cojera o rechazo a la marcha, con velocidad de sedimentación solo levemente elevada y **proteína C reactiva con frecuencia normal**: un laboratorio poco alterado no descarta.
 
-La **lumbalgia** es rara antes de la edad escolar (cerca del 1 % a los 7 años, 6 % a los 10 y 18 % entre los 14 y 16). En un seguimiento de dos años, cerca del 80 % no llegó a un diagnóstico definitivo; aun así, en el **niño pequeño** no se atribuye de entrada a causa mecánica.
+La **lumbalgia** es rara antes de la edad escolar, y en el **niño pequeño** no se atribuye de entrada a causa mecánica.
 
 ::: {.callout-important appearance="simple"}
 **Presentaciones que obligan a descartar causa grave:** dolor súbito o que despierta al niño (el nocturno persistente o progresivo sugiere malignidad); dolor articular agudo, sobre todo monoarticular, con calor, rubor o tumefacción (artritis séptica, osteomielitis); dolor lumbar verdadero en el niño pequeño (discitis, espondilólisis, infección, neoplasia); cojera o incapacidad para cargar peso.
@@ -217,7 +214,7 @@ La sinovitis transitoria, causa frecuente de cojera atraumática del niño peque
 
 ## Familia: comunicación y expectativas
 
-El tratamiento lo ejecuta la familia fuera de la hora de terapia. El **diagnóstico** se da sin eufemismos y sin sentencias: se nombra la condición, se explica qué se sabe y qué no del pronóstico y se ofrece una segunda cita cercana; «no va a caminar nunca», dicho con una certeza que la evidencia no da, y «con terapia se recupera» hacen el mismo daño. Ante las **terapias alternativas** se pregunta qué esperan, se revisa el riesgo y se acuerda qué se seguirá midiendo. La **sobrecarga del cuidador**, la madre en la mayoría de los casos, es el factor que más veces hace fracasar un plan correcto: un plan domiciliario de cinco ejercicios diarios vale más que uno de veinte que se abandona.
+El tratamiento lo ejecuta la familia fuera de la hora de terapia. El **diagnóstico** se da sin eufemismos y sin sentencias: se nombra la condición, se explica qué se sabe y qué no del pronóstico y se ofrece una segunda cita cercana; «no va a caminar nunca», dicho con una certeza que la evidencia no da, y «con terapia se recupera» hacen el mismo daño. La **sobrecarga del cuidador**, la madre en la mayoría de los casos, es el factor que más veces hace fracasar un plan correcto.
 
 ## Lo mínimo en la consulta de quince minutos
 
@@ -233,7 +230,7 @@ El tratamiento lo ejecuta la familia fuera de la hora de terapia. El **diagnóst
 
 **Paraclínicos:** ante hipotonía, debilidad o pérdida de hitos, **CK antes que electromiografía**; la radiografía de cadera se pide según el nivel GMFCS, no según el dolor.
 
-**Conducta:** fijar un objetivo funcional concreto y con plazo, y revisar lo prevenible: contracturas, cadera, columna, piel, nutrición y salud ósea. Preguntar por el cuidador principal.
+**Conducta:** fijar un objetivo funcional concreto y con plazo, y revisar lo prevenible: contracturas, cadera, columna, piel y nutrición.
 
 ::: {.callout-important appearance="simple"}
 **Remisión:** pérdida de hitos ya adquiridos, sospecha de enfermedad neuromuscular, cadera en riesgo, escoliosis que progresa, deterioro respiratorio, dolor no controlado, niño sin escolarizar. En el mielomeningocele, cualquier retroceso obliga a descartar médula anclada.

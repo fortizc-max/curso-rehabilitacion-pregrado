@@ -47,6 +47,8 @@ Se estimula un nervio en uno o más puntos y se registra la respuesta: sobre el 
 
 Como regla de partida, las amplitudes reducidas orientan a pérdida axonal y la velocidad de conducción desproporcionadamente disminuida, a desmielinización. Ningún parámetro se interpreta aislado, y el informe habla de un patrón *predominantemente axonal, desmielinizante o mixto*. Lo que se recupera rápido (en semanas) es el **bloqueo** por desmielinización focal; la lesión axonal no es sinónimo de irreversible: su recuperación depende de cuántos axones se perdieron, de la continuidad del nervio, de la distancia hasta el músculo y del tiempo transcurrido.
 
+![CMAP del nervio mediano al estimular en la muñeca (arriba) y en el codo (abajo). Los marcadores señalan el inicio de la respuesta (1), el pico negativo (2) y el retorno a la línea de base (3). De la diferencia de latencias entre ambos puntos y de la distancia que los separa se calcula la velocidad de conducción. Tomada de Ortiz Corredor y Jurado Escobar, *Manual de electrodiagnóstico para estudiantes de medicina*.](../figuras/cap07/mediano-cmap.png){width=70% fig-align="center"}
+
 ### Respuestas tardías
 
 **Onda F.** No es un reflejo: el impulso viaja también en sentido antidrómico hasta el asta anterior, una fracción de motoneuronas lo devuelve y la respuesta recorre todo el trayecto motor. Rinde en las **polineuropatías desmielinizantes**: en el Guillain-Barré temprano, la prolongación o la ausencia de ondas F puede ser el *único* hallazgo, porque la desmielinización empieza en las raíces. Es poco sensible en la radiculopatía, porque la lesión de una sola raíz se diluye entre las varias que inervan cada músculo.
@@ -81,6 +83,8 @@ Como regla de partida, las amplitudes reducidas orientan a pérdida axonal y la 
 
 El electrodiagnóstico mide **cómo funciona** el nervio y gradúa la severidad, pero no ve la **causa anatómica**; el ultrasonido muestra la anatomía y la causa, pero no dice cuánta función se perdió. El único dato que separa de forma consistente el nervio sano del enfermo es el **área de sección transversal**; un nervio engrosado indica que algo le ocurre, no qué le ocurre. Para el mediano a la entrada del túnel del carpo, el corte más citado en adultos es **> 10 mm²**, que depende de la técnica y de los valores del propio laboratorio. Es operador-dependiente.
 
+![Ultrasonido del nervio mediano en el síndrome del túnel del carpo. Arriba, los cortes transversal (izquierda) y longitudinal (derecha) a la entrada del túnel; abajo, los mismos cortes con el nervio delineado. El área de sección transversal medida es de 17 mm², por encima del umbral de 10 mm² que se considera anormal en el adulto. Tomada de Ortiz Corredor y Jurado Escobar, *Manual de electrodiagnóstico para estudiantes de medicina*.](../figuras/cap07/stc-ultrasonido.png){width=100%}
+
 Cambia la conducta en dos situaciones: la **causa anatómica** de una mononeuropatía confirmada (ganglión, lipoma, tumor, mediano bífido, arteria mediana persistente, luxación del cubital) y la **lesión traumática**, donde distingue si el nervio conserva continuidad o está seccionado *antes* que el electrodiagnóstico. En el túnel del carpo clínico con neuroconducción normal, un nervio engrosado confirma (especificidad 93–100 %), pero uno normal no descarta (sensibilidad 27–73 %). En las radiculopatías aporta poco: el estudio es la aguja y la imagen que decide es la resonancia.
 
 ## Indicaciones y limitaciones
@@ -114,6 +118,8 @@ La temperatura baja de la extremidad prolonga latencias y disminuye velocidades,
 ## Síndrome del túnel del carpo
 
 Es la primera causa de remisión a los laboratorios de electrofisiología. La prolongación de la latencia sensitiva del mediano es una prueba de especificidad alta pero sensibilidad limitada; las **pruebas comparativas mediano-cubital** en un mismo dedo aumentan la sensibilidad. La latencia motora se prolonga en grados moderados; la amplitud motora cae en los severos.
+
+![Prueba comparativa mediano-cubital en el síndrome del túnel del carpo. Se estimula en la muñeca y se registra el mismo territorio por ambos nervios: la respuesta del mediano (arriba) aparece retrasada respecto a la del cubital (abajo), que sirve de control interno en el mismo paciente y la misma mano. Es el hallazgo del grado mínimo de Padua. Las cifras en miliamperios indican la intensidad del estímulo, no la latencia. Tomada de Ortiz Corredor y Jurado Escobar, *Manual de electrodiagnóstico para estudiantes de medicina*.](../figuras/cap07/stc-comparativa.png){width=70% fig-align="center"}
 
 | Grado (Padua) | Criterio electrofisiológico | Conducta |
 |---|---|---|

@@ -9,16 +9,16 @@ subtitle: "Desarrollo, evaluación y tamizaje"
 
 ## Antes de empezar
 
-En el niño el tiempo es el tratamiento. La ventana de plasticidad del primer año no se repite, y la demora diagnóstica, que todavía se mide en meses o años, consume la parte más rentable de la intervención. El médico general no tiene que clasificar en detalle ni manejar el trastorno: tiene que reconocer que el desarrollo se desvió y remitir a tiempo. Para eso necesita conocer la secuencia normal y los tamizajes del primer año que previenen discapacidad y están a su alcance directo.
+La ventana de plasticidad del primer año no se repite, y la demora diagnóstica, que todavía se mide en meses o años, consume la parte más rentable de la intervención. Al médico general le corresponde reconocer que el desarrollo se desvió y remitir a tiempo, para lo cual necesita conocer la secuencia normal y los tamizajes del primer año.
 
 **Al terminar, usted debe poder:**
 
 - distinguir habilitación de rehabilitación y aplicar el marco CIF en su versión para la infancia y la adolescencia (CIF-NJ);
-- reconocer la secuencia del neurodesarrollo normal (motor grueso y fino, lenguaje y social) y sus principios ordenadores;
-- realizar la evaluación clínica básica del neurodesarrollo: historia perinatal, examen general, tono (incluido el enfoque del lactante hipotónico), reflejos primitivos y respuestas adaptativas, y calcular el coeficiente de desarrollo;
+- reconocer la secuencia del neurodesarrollo normal;
+- realizar la evaluación clínica básica del neurodesarrollo, incluido el enfoque del lactante hipotónico, y calcular el coeficiente de desarrollo;
 - identificar las edades clave y los signos de alarma que obligan a remitir;
 - verificar el tamizaje auditivo neonatal y la detección de la displasia del desarrollo de la cadera;
-- reconocer los trastornos del neurodesarrollo más frecuentes (retraso global, síndrome de Down, trastorno del espectro autista) y derivar a tiempo;
+- reconocer los trastornos del neurodesarrollo más frecuentes y derivar a tiempo;
 - describir los ejes de la intervención temprana y el papel central de la familia.
 
 **Lo que no se debe olvidar**
@@ -31,15 +31,15 @@ En el niño el tiempo es el tratamiento. La ventana de plasticidad del primer a�
 
 ## Habilitación y rehabilitación
 
-En el adulto, la rehabilitación busca **recuperar** una función que existió y se perdió. En el niño, muchas capacidades motoras, comunicativas y sociales todavía no se han adquirido, y el trabajo consiste en **construirlas**: por eso se habla de **habilitación**. La distinción no es absoluta. Tras un trauma craneoencefálico, una encefalitis, una meningitis o un ataque cerebrovascular infantil, o en las enfermedades neuromusculares y metabólicas progresivas, el niño pierde hitos ya logrados y hay que rehabilitar lo perdido mientras se sigue construyendo lo que falta (capítulo 14). La **pérdida de hitos ya adquiridos nunca es normal** y obliga siempre a estudiar al niño.
+En el adulto, la rehabilitación busca **recuperar** una función que existió y se perdió. En el niño, muchas capacidades motoras, comunicativas y sociales todavía no se han adquirido, y el trabajo consiste en **construirlas**: por eso se habla de **habilitación**. La distinción no es absoluta. Tras un trauma craneoencefálico, una encefalitis o en las enfermedades neuromusculares progresivas, el niño pierde hitos ya logrados y hay que rehabilitar lo perdido mientras se sigue construyendo lo que falta (capítulo 14). La **pérdida de hitos ya adquiridos nunca es normal** y obliga siempre a estudiar al niño.
 
-La ventaja del lactante es la **neuroplasticidad**, máxima en el primer año, que es la ventana de oportunidad para la intervención temprana. La vigilancia del desarrollo **no es exclusiva de la consulta de crecimiento y desarrollo**: en una vacuna o una consulta por un cuadro gripal se pregunta si el niño hace lo esperado para su edad, si hay asimetría, hipotonía o pérdida de habilidades, y qué preocupa a los cuidadores, cuya percepción no debe minimizarse.
+La ventaja del lactante es la **neuroplasticidad**, máxima en el primer año. La vigilancia del desarrollo **no es exclusiva de la consulta de crecimiento y desarrollo**: cualquier consulta sirve para preguntar si el niño hace lo esperado para su edad y qué preocupa a los cuidadores.
 
-En el marco **CIF-NJ** (versión de 2007 para la infancia y la adolescencia; el marco general está en el capítulo 1) el niño se organiza en tres planos: **funciones y estructuras** (tono, fuerza, reflejos, visión, audición), **actividades** (rolar, sentarse, caminar, manipular, comunicar) y **participación** (jugar, integrarse a la familia y a la escuela). La valoración describe lo que el niño hace, no solo sus déficits.
+En el marco **CIF-NJ** (versión de 2007 para la infancia y la adolescencia; el marco general está en el capítulo 1) el niño se organiza en tres planos: **funciones y estructuras** (tono, fuerza, reflejos, visión, audición), **actividades** (rolar, sentarse, caminar, manipular, comunicar) y **participación** (jugar, integrarse a la familia y a la escuela).
 
 ## Neurodesarrollo normal
 
-El desarrollo es un proceso **integral, dinámico y continuo** que progresa en dirección **cefalocaudal** (cabeza, tronco, miembros inferiores) y **de proximal a distal**, en paralelo a la mielinización. Avanza de lo global a lo específico y de la dependencia a la independencia. La **secuencia** es la misma en todos los niños; la **velocidad** varía. Implica además la integración de los reflejos primitivos para dar paso a las respuestas adaptativas voluntarias.
+El desarrollo es un proceso **integral, dinámico y continuo** que progresa en dirección **cefalocaudal** (cabeza, tronco, miembros inferiores) y **de proximal a distal**, en paralelo a la mielinización. La **secuencia** es la misma en todos los niños; la **velocidad** varía.
 
 ### Patrones de alteración
 
@@ -52,11 +52,9 @@ El desarrollo es un proceso **integral, dinámico y continuo** que progresa en d
 
 : Cuatro patrones de alteración del desarrollo {tbl-colwidths="[18,47,35]"}
 
-El **retraso global del neurodesarrollo** es un retraso significativo (dos desviaciones estándar por debajo de la media) en **dos o más dominios** (motor grueso o fino, lenguaje, cognición, personal-social). Afecta al 1–3 % de los niños. Es una descripción funcional, no un diagnóstico etiológico: obliga a buscar la causa y a derivar.
+El **retraso global del neurodesarrollo** es un retraso significativo (dos desviaciones estándar por debajo de la media) en **dos o más dominios** (motor grueso o fino, lenguaje, cognición, personal-social). Es una descripción funcional: obliga a buscar la causa y a derivar.
 
 ### Hitos por dominio
-
-Más que fechas exactas, importa la secuencia y los puntos de control de 3, 6, 9, 12 y 18 meses.
 
 | Edad | Motor grueso | Motor fino | Lenguaje y social |
 |---|---|---|---|
@@ -66,36 +64,32 @@ Más que fechas exactas, importa la secuencia y los puntos de control de 3, 6, 9
 | 10–12 m | Gateo recíproco; bipedestación con apoyo | Pinza fina (pulgar-índice) | Primeras palabras con sentido; dice «adiós» |
 | 12–15 m | Marcha independiente | Mete y saca objetos | 10–20 palabras |
 | 18–24 m | Sube escaleras; corre | Garabateo; torre de cubos | Frases de 2 palabras; juego simbólico |
-| 3–5 a | Salta; escaleras alternando pies | Pinza trípode; copia figuras | Frases estructuradas; articulación correcta |
 
 : Hitos del neurodesarrollo por dominio y edad aproximada {tbl-colwidths="[12,28,28,32]"}
 
-El **lenguaje es el mejor predictor de la capacidad intelectual futura**; su evaluación (audición, comprensión, expresión) nunca se omite, y un retraso aislado del lenguaje obliga a descartar primero una **hipoacusia**.
+El **lenguaje es el mejor predictor de la capacidad intelectual futura**, y su evaluación nunca se omite.
 
-### Listas del CDC y PEDI
+### Listas del CDC
 
-Las listas del programa *Learn the Signs. Act Early.* de los CDC, revisadas en 2022, ubican cada hito en la edad a la que **la mayoría de los niños (≥ 75 %) ya lo cumple**, no en la edad promedio: así, **no alcanzar un hito a su edad es señal de actuar**, no de esperar. Cubren doce edades de control, de los 2 meses a los 5 años, en cuatro dominios, y se acompañan de una pregunta abierta: *«¿Hay algo que su hijo hace o no hace que le preocupe?»*.
-
-El **PEDI** (*Pediatric Evaluation of Disability Inventory*) gradúa la capacidad funcional entre los 6 meses y los 7,5 años (autocuidado, movilidad, función social) y da, para cada destreza, la edad a la que la dominan el 10, 25, 50, 75 y 90 % de los niños. Los hitos son **rangos, no fechas**: el CDC sitúa «camina sin sostenerse» a los 18 meses, mientras que en la curva del PEDI más de la mitad de los niños ya camina entre 1 y 1,5 años. Un solo hito atrasado unas semanas no define nada; orientan el **conjunto** y la **tendencia**. En el prematuro, ambas herramientas se interpretan con edad corregida.
+Las listas del programa *Learn the Signs. Act Early.* de los CDC, revisadas en 2022, ubican cada hito en la edad a la que **la mayoría de los niños (≥ 75 %) ya lo cumple**, no en la edad promedio: así, **no alcanzar un hito a su edad es señal de actuar**, no de esperar. Los hitos son **rangos, no fechas**: un solo hito atrasado unas semanas no define nada; orientan el **conjunto** y la **tendencia**.
 
 ## Examen del desarrollo según la edad
 
-La valoración comienza en el recién nacido y evalúa procesos, no hallazgos aislados. Tiene tres componentes: historia clínica, examen general y examen neurológico, que se recorre mejor por etapas.
+La valoración tiene tres componentes: historia clínica, examen general y examen neurológico, que se recorre por etapas.
 
 ### Historia y examen general
 
-La historia consigna los antecedentes **pre, peri y posnatales**, los familiares y la situación familiar y social, que puede pesar más sobre el resultado que muchos factores biológicos aislados. El examen general incluye peso, talla y **perímetro cefálico** (su detención o su aceleración son banderas rojas), fontanelas y los sentidos. En la visión, el niño fija al mes, sigue objetos a los 3 meses, alcanza 20/20 a los 4 años, y el estrabismo es fisiológico hasta los 6–8 meses. En la audición, el periodo crítico para el lenguaje va de 0 a 2 años.
+La historia consigna los antecedentes **pre, peri y posnatales**, los familiares y la situación familiar y social. El examen general incluye peso, talla y **perímetro cefálico** (su detención o su aceleración son banderas rojas), fontanelas y los sentidos. En la visión, el niño fija al mes y sigue objetos a los 3 meses, y el estrabismo es fisiológico hasta los 6–8 meses.
 
 ### Evolución del tono
 
-El examen neurológico se apoya en tres pilares: la **evolución del tono**, los **reflejos primitivos**, que deben integrarse, y las **respuestas adaptativas**, que deben perdurar. El tono sigue una curva que conviene conocer para no llamar patológico lo que es propio de la edad:
+El examen neurológico se apoya en tres pilares: la **evolución del tono**, los **reflejos primitivos**, que deben integrarse, y las **respuestas adaptativas**, que deben perdurar. El tono sigue una curva propia de la edad:
 
 | Edad | Tono predominante |
 |---|---|
 | Nacimiento | Hipertono flexor (reflejo tónico asimétrico) |
 | 3–6 meses | Hipertono flexor en descenso |
 | 6–8 meses | Hipotonía |
-| 8–9 meses | Aparición de la elección voluntaria |
 | 14–24 meses | Hipotonía máxima |
 | ~2½ años | Eutono |
 
@@ -111,11 +105,7 @@ Domina el **hipertono flexor**, y el examen se centra en la postura, el tono y l
 | Búsqueda | Roce peribucal; gira la cabeza hacia el estímulo | RN–3/4 m |
 | Prensión palmar | Estímulo en el borde cubital de la mano → cierre de la mano | RN–6 m |
 | Prensión plantar | Presión bajo las cabezas de los metatarsianos → flexión de los artejos | RN–9/12 m |
-| Retirada | Estímulo en la planta → retira el pie con flexión y rotación externa | RN–2 m |
-| Marcha automática | Sostenido de pie e inclinado al frente → da pasos | RN–2/3 m |
 | Tónico cervical asimétrico | Supino, cabeza a un lado → extensión de las extremidades del lado facial («espadachín») | RN–4/6 m |
-| Tónico cervical simétrico | Flexión o extensión del cuello con cambios recíprocos del tono de los miembros | ~6–12 m |
-| Tónico laberíntico | Supino: predomina el tono extensor; prono: el flexor | RN–4 m |
 
 : Reflejos primitivos {tbl-colwidths="[24,56,20]"}
 
@@ -123,13 +113,12 @@ Domina el **hipertono flexor**, y el examen se centra en la postura, el tono y l
 
 ### Lactante hipotónico
 
-El motivo de consulta neurológico más frecuente en esta etapa es el **lactante hipotónico** (*floppy baby*). La hipotonía **es un signo, no un diagnóstico**, y no equivale a debilidad: un niño puede estar hipotónico con la fuerza conservada. Se explora con la tracción a sedente (la cabeza queda rezagada), la suspensión vertical (se escurre entre las manos), la suspensión ventral («U» invertida), el signo de la bufanda (el codo cruza la línea media) y la postura en «ancas de rana», según la edad gestacional.
+El motivo de consulta neurológico más frecuente en esta etapa es el **lactante hipotónico** (*floppy baby*). La hipotonía **es un signo, no un diagnóstico**, y no equivale a debilidad: un niño puede estar hipotónico con la fuerza conservada. Se explora con la tracción a sedente (la cabeza queda rezagada), la suspensión ventral («U» invertida), el signo de la bufanda (el codo cruza la línea media) y la postura en «ancas de rana».
 
-Lo esencial es **localizar**. Primero se descarta una causa **sistémica** o evidente (sepsis, sulfato de magnesio materno, hipotiroidismo, errores innatos del metabolismo, Prader-Willi, cromosomopatías), que se trata y se estudia. Después, dos datos de cabecera, la fuerza y los reflejos, separan las otras dos:
+Lo esencial es **localizar**. Primero se descarta una causa **sistémica** (sepsis, sulfato de magnesio materno, hipotiroidismo, errores innatos del metabolismo, cromosomopatías). Después, dos datos de cabecera, la fuerza y los reflejos, separan las otras dos:
 
 | | Central (encéfalo o médula) | Periférica (unidad motora) |
 |---|---|---|
-| Frecuencia | La más frecuente | Menos frecuente |
 | Fuerza | Relativamente conservada | Debilidad marcada |
 | Reflejos | Normales o vivos | Débiles o ausentes |
 | Otros datos | Signos del SNC: alerta deprimida, convulsiones, dismorfias, microcefalia | Cara alerta; succión y respiración débiles |
@@ -139,25 +128,23 @@ Lo esencial es **localizar**. Primero se descarta una causa **sistémica** o evi
 : Hipotonía central frente a periférica {tbl-colwidths="[16,42,42]"}
 
 ::: {.callout-warning appearance="simple"}
-**Causas tratables de hipotonía que no se deben pasar por alto:** atrofia muscular espinal (tiene tratamiento modificador; en el recién nacido es una **urgencia neuromuscular** con prueba genética inmediata); hipotiroidismo congénito (detectable en el tamizaje neonatal); miastenia neonatal transitoria (autolimitada, con riesgo respiratorio); errores innatos del metabolismo y sepsis (tratamiento urgente); sulfato de magnesio materno (hipotonía reversible, no estructural).
+**Causas tratables de hipotonía que no se deben pasar por alto:** atrofia muscular espinal (tiene tratamiento modificador; en el recién nacido es una **urgencia neuromuscular** con prueba genética inmediata); hipotiroidismo congénito (detectable en el tamizaje neonatal); miastenia neonatal transitoria (riesgo respiratorio); errores innatos del metabolismo y sepsis (tratamiento urgente).
 :::
 
 ### Lactante (3–12 meses)
 
-El tono avanza hacia la hipotonía fisiológica del segundo semestre, los reflejos primitivos se integran y aparecen el sostén de tronco, la sedestación firme (8–9 m), la prensión voluntaria y el gateo recíproco (10–12 m). Surgen también las **respuestas adaptativas**, ligadas a la mielinización del cerebro medio y la corteza, que alinean el cuerpo en el espacio y **perduran**.
+Los reflejos primitivos se integran y surgen las **respuestas adaptativas**, que alinean el cuerpo en el espacio y **perduran**.
 
 | Reacción o respuesta | Descripción y maniobra | Cronología |
 |---|---|---|
 | Enderezamiento (laberíntico, óptico) | Alinea la cabeza con el cuerpo en el espacio | Desde 1–2 m en prono; perdura |
-| Enderezamiento cervical | En supino, al rotar la cabeza el cuerpo rota en bloque; luego, desde los 6 m, rota de forma segmentada (corporal) | RN–6 m |
 | Moro | Semirreclinado, se deja caer súbitamente → abducción, extensión y rotación externa de los brazos, con apertura de los dedos | RN–3 m |
 | Landau | En prono, sostenido por el tórax → extensión de cabeza, tronco y miembros inferiores | Desde el nacimiento; perdura |
 | Protectora (paracaídas) | En prono, al dejarlo caer al frente → extensión de los brazos con apertura de los dedos | Desde 6 m; perdura |
-| Reacción positiva de soporte | Suspendido bajo los hombros → aumento del tono extensor de las piernas con flexión plantar | 6–9 m |
 
 : Reacciones de enderezamiento y respuestas posturales automáticas {tbl-colwidths="[24,52,24]"}
 
-Las **reacciones de equilibrio** aparecen en secuencia por posición (prono y supino a los 6 m, sedente a los 8 m, cuadrupedia a los 12 m, de rodillas a los 15 m, bípeda a los 18 m) y también perduran. Su aparición oportuna y **simétrica** es la mejor evidencia de un sistema nervioso que madura con normalidad.
+Las **reacciones de equilibrio** aparecen en secuencia por posición (prono y supino a los 6 m, sedente a los 8 m, bípeda a los 18 m) y también perduran; se valora que sean oportunas y **simétricas**.
 
 ::: {layout-ncol=2}
 ![Paracaídas (protección anterior): en suspensión ventral, al acercarlo a la superficie extiende los brazos y abre las manos.](../figuras/cap13/paracaidas.png)
@@ -169,12 +156,12 @@ Las reacciones protectoras (del libro) aparecen hacia los 6 meses y perduran; su
 
 ### Niño con marcha independiente (más de 12 meses)
 
-El examen se desplaza a la **observación funcional**: marcha y simetría, equilibrio, coordinación, manipulación fina y lenguaje. La **preferencia manual antes de los 2 años no es normal**: sugiere debilidad o hemiparesia del lado no usado; la dominancia se establece entre los 4 y 6 años. Un Moro, un Landau o una respuesta protectora asimétricos obligan a buscar una lesión.
+El examen se desplaza a la **observación funcional**: marcha, equilibrio, manipulación fina y lenguaje. La **preferencia manual antes de los 2 años no es normal**: sugiere debilidad o hemiparesia del lado no usado; la dominancia se establece entre los 4 y 6 años. Un Moro, un Landau o una respuesta protectora asimétricos obligan a buscar una lesión.
 
-La marcha es **inmadura hasta cerca de los 4 años** (base amplia, brazos en guardia alta, sin choque de talón). Son variantes **benignas** y de resolución espontánea la marcha con las puntas hacia dentro por anteversión femoral aumentada (máxima entre los 3 y 6 años), la torsión tibial interna, el metatarso aducto y la marcha en punta de pies idiopática (diagnóstico de exclusión en el niño que también apoya el talón y tiene examen neurológico normal). Antes de llamarlas benignas se hace un cribado mínimo: maniobra de **Gowers** (trepar sobre sí mismo traduce debilidad proximal y obliga a pensar en distrofia muscular), carrera y salto, y movilidad pasiva de los tobillos (una dorsiflexión limitada orienta a acortamiento del *triceps surae* o a espasticidad).
+La marcha es **inmadura hasta cerca de los 4 años**. Son variantes **benignas** y de resolución espontánea la marcha con las puntas hacia dentro por anteversión femoral aumentada (máxima entre los 3 y 6 años), la torsión tibial interna y la marcha en punta de pies idiopática (diagnóstico de exclusión). Antes de llamarlas benignas se hace un cribado mínimo: maniobra de **Gowers** (trepar sobre sí mismo traduce debilidad proximal y obliga a pensar en distrofia muscular), carrera y salto, y movilidad pasiva de los tobillos (una dorsiflexión limitada orienta a acortamiento del *triceps surae* o a espasticidad).
 
 ::: {.callout-warning appearance="simple"}
-**La cojera nunca es normal.** Siempre es un signo de alarma que obliga a evaluación especializada: displasia del desarrollo de la cadera, Legg-Calvé-Perthes, epifisiólisis, artritis séptica u otra causa que debe descartarse sin demora.
+**La cojera nunca es normal.** Obliga a evaluación especializada: displasia del desarrollo de la cadera, Legg-Calvé-Perthes, epifisiólisis o artritis séptica.
 :::
 
 ## Edades clave y signos de alarma
@@ -189,31 +176,31 @@ La marcha es **inmadura hasta cerca de los 4 años** (base amplia, brazos en gua
 
 : Edades clave del neurodesarrollo {tbl-colwidths="[35,65]"}
 
-**Coeficiente de desarrollo (CD)** = edad neurológica / edad cronológica (corregida) × 100. Mayor de 85 %: normal; 65–85 %: compromiso leve; 50–65 %: moderado; menor de 50 %: severo. En el prematuro se usa la edad corregida.
+**Coeficiente de desarrollo (CD)** = edad neurológica / edad cronológica (corregida) × 100. Mayor de 85 %: normal; 65–85 %: compromiso leve; 50–65 %: moderado; menor de 50 %: severo.
 
 ::: {.callout-important appearance="simple"}
-**Signos de alarma (remitir para valoración especializada):** estado general alterado (llanto excesivo, letargia, mirada fija, alteración del sueño); movimiento muy aumentado o muy disminuido; hipotonía o hipertonía marcadas o asimetrías; persistencia de reflejos primitivos más allá de su edad (por ejemplo, Moro persistente); no seguimiento visual o movimientos oculares anormales; respuesta auditiva ausente o irregular, ausencia de balbuceo o de palabras según la edad; perímetro cefálico detenido o acelerado; disociación motora (buen control de tronco con miembros inferiores rígidos); **regresión** de hitos.
+**Signos de alarma (remitir para valoración especializada):** estado general alterado (llanto excesivo, letargia); hipotonía o hipertonía marcadas o asimetrías; persistencia de reflejos primitivos más allá de su edad (por ejemplo, Moro persistente); no seguimiento visual; respuesta auditiva ausente o ausencia de balbuceo o de palabras según la edad; perímetro cefálico detenido o acelerado; disociación motora (buen control de tronco con miembros inferiores rígidos); **regresión** de hitos.
 :::
 
 ## Lenguaje y alimentación
 
-El **lenguaje** pasa por una etapa prelingüística (balbuceo reduplicado hacia los 6–7 meses; atención conjunta, señalamiento y respuesta al nombre hacia los 9–10), las primeras palabras (12–18 m, con comprensión mayor que la expresión) y la explosión del vocabulario (18–36 m). Un retraso aislado del lenguaje obliga a descartar antes que nada una **hipoacusia**. El **bilingüismo no causa retraso**: atribuir el retraso «al segundo idioma» demora el diagnóstico. Son signos de alarma la ausencia de balbuceo a los 9 meses, de palabras con sentido a los 16 meses, de frases de dos palabras a los 24 meses y cualquier **regresión** (pérdida de palabras o del contacto social).
+El **lenguaje** pasa por una etapa prelingüística (balbuceo hacia los 6–7 meses), las primeras palabras (12–18 m) y la explosión del vocabulario (18–36 m). Un retraso aislado del lenguaje obliga a descartar antes que nada una **hipoacusia**. El **bilingüismo no causa retraso**: atribuir el retraso «al segundo idioma» demora el diagnóstico. Son signos de alarma la ausencia de balbuceo a los 9 meses, de palabras con sentido a los 16 meses, de frases de dos palabras a los 24 meses y cualquier **regresión** (pérdida de palabras o del contacto social).
 
-En la **alimentación**, la coordinación succión-deglución-respiración es el primer logro oromotor; su dificultad (atragantamiento, fatiga o desaturación con las tomas) es un signo precoz de disfunción neurológica o de prematuridad. Son **banderas de disfagia** la tos o el atragantamiento habituales con la comida, las tomas muy prolongadas, el rechazo persistente de texturas, las infecciones respiratorias de repetición y el estancamiento del crecimiento; obligan a remitir a fonoaudiología y, si se sospecha aspiración, a estudio de la deglución.
+En la **alimentación**, la dificultad para coordinar succión, deglución y respiración es un signo precoz de disfunción neurológica o de prematuridad. Son **banderas de disfagia** la tos o el atragantamiento habituales con la comida, las tomas muy prolongadas, las infecciones respiratorias de repetición y el estancamiento del crecimiento; obligan a remitir a fonoaudiología y, si se sospecha aspiración, a estudio de la deglución.
 
 ## Recién nacido prematuro
 
-El niño nacido antes de las 37 semanas concentra buena parte del riesgo de discapacidad, tanto más cuanto menor es la edad gestacional. Hasta los 2 años los hitos se juzgan con **edad corregida**: se restan de la edad cronológica las semanas que faltaron para el término (un niño de 8 meses nacido a las 32 semanas tiene 6 meses de edad corregida). No hacerlo produce «retrasos» que no existen. Acumula además morbilidades con impacto en el neurodesarrollo (hemorragia intraventricular y leucomalacia periventricular, retinopatía del prematuro, displasia broncopulmonar, hipoacusia), y el egreso de la unidad neonatal inaugura un programa de seguimiento del niño de alto riesgo.
+El niño nacido antes de las 37 semanas concentra buena parte del riesgo de discapacidad. Hasta los 2 años los hitos se juzgan con **edad corregida**: se restan de la edad cronológica las semanas que faltaron para el término (un niño de 8 meses nacido a las 32 semanas tiene 6 meses de edad corregida). No hacerlo produce «retrasos» que no existen. Acumula además morbilidades con impacto en el neurodesarrollo (hemorragia intraventricular y leucomalacia periventricular, retinopatía del prematuro, displasia broncopulmonar, hipoacusia). Al egreso de la unidad neonatal entra en un programa de seguimiento del niño de alto riesgo.
 
 ## Instrumentos estandarizados
 
-El médico general no aplica estas baterías, pero sabe qué aporta cada una y a quién remitir. Por su propósito: **tamizaje** del niño de bajo riesgo con la Escala Abreviada del Desarrollo (EAD-3), adoptada en Colombia; seguimiento del **alto riesgo** con la Alberta (AIMS, motora, 0–24 m) y la *Early Language Milestone* (lenguaje, 0–36 m); **pronóstico neurológico** con los movimientos generales de Prechtl, el Hammersmith neonatal (0–2 m) y el HINE (2–24 m); evaluación amplia del **neurodesarrollo** con Bayley (0–42 m) y Peabody (0–72 m); y **funcionalidad** con el PEDI.
+El médico general no aplica estas baterías, pero sabe a quién remitir. Por su propósito: **tamizaje** del niño de bajo riesgo con la Escala Abreviada del Desarrollo (EAD-3), adoptada en Colombia; seguimiento del **alto riesgo** con la Alberta (AIMS); **pronóstico neurológico** con los movimientos generales de Prechtl y el HINE (2–24 m); **neurodesarrollo** con Bayley; y **funcionalidad** con el PEDI.
 
 ## Tamizajes del primer año
 
-**Endocrino-metabólico.** En Colombia es obligatorio y universal (Ley 1980 de 2019; panel ampliado en 2026): hipotiroidismo congénito, fenilcetonuria, galactosemia, fibrosis quística, hiperplasia suprarrenal congénita, déficit de biotinidasa y defectos de la hemoglobina. Punción capilar de talón en papel filtro, idealmente entre las **48 y 72 horas** de vida (límite 120 horas) y tras al menos **tres tomas** completas de alimentación. Todo resultado alterado es una **urgencia** con rellamado inmediato; en el hipotiroidismo congénito, la fenilcetonuria y la galactosemia puede iniciarse el tratamiento con la prueba de tamizaje positiva.
+**Endocrino-metabólico.** En Colombia es obligatorio y universal (Ley 1980 de 2019) e incluye, entre otros, hipotiroidismo congénito, fenilcetonuria y galactosemia. Punción capilar de talón en papel filtro, idealmente entre las **48 y 72 horas** de vida (límite 120 horas) y tras al menos **tres tomas** completas de alimentación. Todo resultado alterado es una **urgencia** con rellamado inmediato.
 
-**Auditivo.** La hipoacusia congénita afecta a 1–3 de cada 1000 recién nacidos. El tamizaje es **universal**, no solo para quienes tienen factores de riesgo (prematuridad, hiperbilirrubinemia, infecciones congénitas, ototóxicos, antecedente familiar).
+**Auditivo.** La hipoacusia congénita afecta a 1–3 de cada 1000 recién nacidos. El tamizaje es **universal**, no solo para quienes tienen factores de riesgo.
 
 | Prueba | Característica |
 |---|---|
@@ -222,9 +209,9 @@ El médico general no aplica estas baterías, pero sabe qué aporta cada una y a
 
 : Tamizaje auditivo neonatal {tbl-colwidths="[30,70]"}
 
-La **regla 1–3–6** fija plazos máximos: tamizaje al **mes**, diagnóstico audiológico a los **3 meses**, intervención (audífonos, implante o terapia) a los **6 meses**. Los programas que ya la cumplen aspiran a 1–2–3.
+La **regla 1–3–6** fija plazos máximos: tamizaje al **mes**, diagnóstico audiológico a los **3 meses**, intervención (audífonos, implante o terapia) a los **6 meses**.
 
-**Displasia del desarrollo de la cadera (DDC).** Detectarla en el periodo neonatal permite un tratamiento simple (arnés de Pavlik) y evita la cirugía y la coxartrosis precoz. Factores de riesgo: sexo femenino, presentación podálica, antecedente familiar, primogénito, oligohidramnios. La cadera se examina en **todo** recién nacido.
+**Displasia del desarrollo de la cadera (DDC).** Detectarla en el periodo neonatal permite un tratamiento simple (arnés de Pavlik). Factores de riesgo: sexo femenino, presentación podálica, antecedente familiar, primogénito, oligohidramnios. La cadera se examina en **todo** recién nacido.
 
 | Examen | Descripción |
 |---|---|
@@ -247,15 +234,15 @@ Ortolani y Barlow pierden sensibilidad después de las 8–12 semanas. Imagen: *
 
 : Trastornos del neurodesarrollo de reconocer y remitir {tbl-colwidths="[30,70]"}
 
-Las patologías de predominio motor (parálisis cerebral, trauma craneoencefálico, mielomeningocele, enfermedades neuromusculares) están en el capítulo 14.
+Las patologías de predominio motor están en el capítulo 14.
 
 ## Intervención temprana y familia
 
-Los programas con mejor evidencia (GAME, COPCA, terapia de movimiento inducido por restricción en la parálisis cerebral unilateral, terapia bimanual intensiva) comparten principios: **participación de la familia** como eje; intervención orientada a **objetivos funcionales**; estimular al niño a explorar y aprender por ensayo y error, con poca ayuda «de mano»; **enriquecimiento del ambiente**; e implementación temprana de **dispositivos de asistencia**. El marco IV STEP se resume en cuatro P: predicción, prevención, plasticidad y participación. La habilitación ocurre en la casa: la educación de los cuidadores y la reducción del estrés familiar mejoran el desarrollo del niño, y el médico general es muchas veces el primer educador y el puente hacia el equipo.
+Los programas con mejor evidencia comparten principios: **participación de la familia** como eje; intervención orientada a **objetivos funcionales**; estimular al niño a explorar por ensayo y error; **enriquecimiento del ambiente**; e implementación temprana de **dispositivos de asistencia**. La educación de los cuidadores y la reducción del estrés familiar mejoran el desarrollo del niño.
 
 ## Lo mínimo en la consulta de quince minutos
 
-**Escenario:** control de crecimiento y desarrollo, o consulta por otra cosa en la que la madre comenta que el niño «está un poco atrasado».
+**Escenario:** control de crecimiento y desarrollo en el que la madre comenta que el niño «está un poco atrasado».
 
 **Tres preguntas:**
 
@@ -263,14 +250,14 @@ Los programas con mejor evidencia (GAME, COPCA, terapia de movimiento inducido p
 2. **¿Hay algo que hacía y dejó de hacer?** La regresión nunca es normal.
 3. **¿Cómo fueron el embarazo, el parto y la edad gestacional?** Identifica al niño de seguimiento; en el prematuro, edad corregida.
 
-**Observación mínima:** primero mirando, casi sin tocar: postura en decúbito y en brazos, simetría de los movimientos espontáneos, fijación y seguimiento visual, sonrisa y vocalización, y la marcha por el pasillo en el que ya camina. Después, con las manos: tono pasivo, control de cabeza y tronco, reflejos primitivos que corresponden a la edad.
+**Observación mínima:** primero sin tocar: postura, simetría de los movimientos, seguimiento visual, sonrisa, vocalización y marcha. Después, con las manos: tono, control de cabeza y tronco, reflejos primitivos que corresponden a la edad.
 
 **Tamizajes que no se posponen:** verificar que estén hechos y consignados el neonatal endocrino-metabólico, el auditivo (regla 1–3–6), el visual, el de cardiopatía congénita y el de displasia de cadera.
 
 **Educación:** decir a la familia qué se espera en los próximos tres meses y con qué señal debe volver antes.
 
 ::: {.callout-important appearance="simple"}
-**Remisión:** regresión de hitos; ausencia de sonrisa social a los 3 meses; no sedestación a los 9; no marcha a los 18; ausencia de palabras a los 18 meses o de frases a los 24; asimetría persistente; tamizaje auditivo o visual alterado. Ante la duda razonable se remite y se sigue viendo al niño; no se espera al siguiente control «para ver si mejora».
+**Remisión:** regresión de hitos; ausencia de sonrisa social a los 3 meses; no sedestación a los 9; no marcha a los 18; ausencia de palabras a los 18 meses o de frases a los 24; asimetría persistente; tamizaje auditivo o visual alterado. Ante la duda razonable se remite sin esperar al siguiente control.
 :::
 
 ## Caso clínico
