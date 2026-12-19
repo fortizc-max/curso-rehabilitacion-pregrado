@@ -1,0 +1,78 @@
+/* ---------- Cuestionario ---------- */
+.quiz { margin: 1.5rem 0; }
+.quiz-cabecera { font-size: .95rem; color: #003366; margin-bottom: .8rem; }
+.quiz-previo { color: #4C5520; }
+.quiz-pregunta { border: 1px solid #dde3ea; border-left: 4px solid #003366; border-radius: 6px;
+  padding: .9rem 1rem; margin-bottom: 1rem; background: #fff; }
+.quiz-enunciado { margin-bottom: .6rem; }
+.quiz-enunciado table { font-size: .88rem; margin: .5rem 0; width: auto; border-collapse: collapse; }
+.quiz-enunciado th, .quiz-enunciado td { border-bottom: 1px solid #dde3ea; padding: .2rem .6rem; text-align: left; }
+.quiz-enunciado th { background: #f1f4f8; }
+.quiz-enunciado p { margin: .3rem 0; }
+.quiz-num { display: inline-block; min-width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center;
+  border-radius: 50%; background: #003366; color: #fff; font-size: .8rem; font-weight: 700; margin-right: .3rem; }
+.quiz-opciones { display: grid; gap: .45rem; }
+.quiz-opcion { text-align: left; border: 1px solid #c9d2dc; background: #f8fafc; border-radius: 6px;
+  padding: .55rem .8rem; font: inherit; color: inherit; cursor: pointer; }
+.quiz-opcion:hover:not(:disabled) { background: #eef3f8; border-color: #003366; }
+.quiz-opcion:disabled { cursor: default; opacity: 1; }
+.quiz-opcion.correcta { background: #e8f3e6; border-color: #3a7d2c; font-weight: 600; }
+.quiz-opcion.incorrecta { background: #fbe9ec; border-color: #C8102E; }
+.quiz-retro { margin-top: .7rem; padding: .6rem .8rem; background: #f4f6f8; border-radius: 6px; font-size: .95rem; }
+.quiz-retro p { margin: .3rem 0; }
+.quiz-veredicto.ok { color: #3a7d2c; font-weight: 700; }
+.quiz-veredicto.no { color: #C8102E; font-weight: 700; }
+.quiz-distractor { font-style: italic; }
+.quiz-fuente { font-size: .82rem; color: #667; }
+.quiz-final { border-top: 2px solid #C8102E; padding-top: .8rem; }
+
+/* ---------- Ejercicios ---------- */
+.ejercicio { border: 1px solid #c9cfb8; border-left: 4px solid #4C5520; border-radius: 6px;
+  padding: .9rem 1rem; margin: 1.2rem 0; background: #fbfcf8; }
+.ejercicio::before { content: "Ejercicio"; display: block; font-weight: 700; color: #4C5520; margin-bottom: .4rem; }
+.ej-form textarea { width: 100%; border: 1px solid #c9cfb8; border-radius: 6px; padding: .6rem; font: inherit; font-size: .95rem; }
+.ej-pie { display: flex; align-items: center; gap: .8rem; margin-top: .4rem; flex-wrap: wrap; }
+.ej-estado { font-size: .85rem; color: #4C5520; }
+.ej-instruccion { font-size: .9rem; color: #4C5520; margin: .3rem 0 .5rem; }
+.ej-multiple .ej-pie { margin-top: .7rem; }
+.quiz-opcion.omitida { border-style: dashed; border-width: 2px; font-weight: 400; }
+.ejercicio .opciones { display: none; }
+.ej-nota { border: 1px solid #c9cfb8; border-left: 4px solid #C8102E; border-radius: 6px; padding: .7rem 1rem; margin: 1rem 0 1.5rem; background: #fff; }
+.respuesta-modelo { margin-top: .8rem; padding: .7rem .9rem; background: #fff; border: 1px dashed #4C5520; border-radius: 6px; }
+.respuesta-modelo::before { content: "Respuesta del docente"; display: block; font-weight: 700; color: #4C5520; margin-bottom: .3rem; }
+
+/* ---------- Descarga del PDF ---------- */
+.descarga { display: flex; align-items: center; gap: 1rem; padding: .8rem 1rem; border-radius: 6px;
+  background: #003366; color: #fff; margin: 1rem 0 1.5rem; }
+.descarga a { color: #fff; font-weight: 700; }
+.descarga .text-muted { color: #cfd8e3 !important; }
+
+/* ---------- Tarjeta de aplicación ---------- */
+.app-tarjeta { border: 1px solid #c9d2dc; border-radius: 6px; padding: .7rem 1rem; margin: 1rem 0; }
+.app-tarjeta strong { color: #003366; }
+
+/* ---------- Ventana de identificación (solo sin Cloudflare Access) ---------- */
+.curso-modal-fondo { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 2000;
+  display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.curso-modal { background: #fff; border-radius: 8px; padding: 1.2rem 1.4rem; max-width: 26rem; width: 100%; }
+.curso-modal label { display: block; margin: .6rem 0; font-size: .9rem; }
+.curso-modal input { display: block; width: 100%; padding: .4rem; border: 1px solid #c9d2dc; border-radius: 4px; }
+.curso-modal.curso-error input:invalid, .curso-modal.curso-error input { border-color: #C8102E; }
+
+/* ---------- Evaluación con tiempo ---------- */
+.evaluacion { margin: 1.5rem 0; }
+.eval-portada, .eval-resultado, .eval-candado { border: 1px solid #dde3ea; border-left: 4px solid #C8102E; border-radius: 6px;
+  padding: 1rem 1.2rem; margin-bottom: 1.2rem; background: #fff; }
+.eval-historial { color: #4C5520; font-size: .92rem; }
+.eval-barra { position: sticky; top: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center;
+  background: #003366; color: #fff; padding: .5rem 1rem; border-radius: 6px; margin-bottom: 1rem; }
+.eval-tiempo { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.eval-tiempo.poco { color: #ffb3bd; }
+.eval-avance { font-size: .9rem; }
+.quiz-opcion.elegida { background: #e3ecf6; border-color: #003366; border-width: 2px; font-weight: 600; }
+.eval-pie { margin: 1rem 0 2rem; }
+.eval-nota { font-size: 1.1rem; }
+.eval-agotado { color: #C8102E; font-weight: 600; }
+.eval-acciones { display: flex; gap: .7rem; flex-wrap: wrap; }
+.sidebar-link.cerrado { opacity: .55; }
+.sidebar-link.cerrado .menu-text::after { content: " 🔒"; font-size: .8em; }

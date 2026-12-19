@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evaluación · capítulo 2 – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap03-epidemiologia.html" rel="next">
+<link href="../capitulos/cap02-actividades.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap02-evaluacion.html">Evaluación · capítulo 2</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap02-evaluacion.html">Evaluación · capítulo 2</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Evaluación · capítulo 2</h1>
+<p class="subtitle lead">Evaluación de actividades, participación y factores contextuales</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="evaluacion" data-quiz="cap02"><script type="application/json">{"capitulo":"2","escala":"5","minutos":"15","nota_minima":"3.5","por_intento":"10","preguntas":[{"enunciado":"¿Qué define la capacidad en el sentido de la CIF?","explicacion":"La capacidad es lo que el paciente puede hacer en un entorno estandarizado (la consulta, una camilla, un pasillo demarcado) y se cuantifica con pruebas físicas y cognitivas que el clínico aplica.","fuente":"Cap. 2, «Marco CIF y los dos cualificadores»","id":"c02-b01","opciones":[{"correcta":true,"texto":"Lo que el paciente puede hacer en un entorno estandarizado y controlado"},{"explicacion":"Eso es el desempeño.","texto":"Lo que el paciente realmente hace en su casa"},{"explicacion":"Son funciones y estructuras corporales, no actividades.","texto":"La fuerza y el arco de movimiento del segmento afectado"},{"explicacion":"Las expectativas son un factor personal.","texto":"Lo que el paciente quiere llegar a hacer según sus expectativas y metas personales"}],"tipo":"unica"},{"enunciado":"Un paciente sube diez escalones con barandilla en la consulta, pero en su casa nunca sube al segundo piso porque no hay pasamanos. ¿Qué explica la diferencia entre capacidad y desempeño?","explicacion":"La diferencia entre desempeño y capacidad no la explica la enfermedad sino los factores contextuales; aquí, la ausencia de pasamanos.","fuente":"Cap. 2, «Marco CIF y los dos cualificadores»","id":"c02-b02","opciones":[{"correcta":true,"texto":"Los factores contextuales"},{"explicacion":"La enfermedad es la misma en la consulta y en la casa; lo que cambia es el entorno.","texto":"La gravedad de la enfermedad"},{"explicacion":"La capacidad está conservada; la prueba no está errada.","texto":"Un error en la prueba de consulta"},{"explicacion":"La sensibilidad al cambio se refiere al seguimiento en el tiempo, no a esta diferencia.","texto":"La falta de sensibilidad al cambio de la escala"}],"tipo":"unica"},{"enunciado":"Un hombre de 80 años responde que no hay ninguna actividad que haya dejado de hacer. ¿Qué indica el libro ante esa respuesta negativa en un paciente de riesgo?","explicacion":"Una respuesta afirmativa a la pregunta única justifica profundizar. Una negativa en un paciente de riesgo (adulto mayor, secuela neurológica reciente, dolor crónico, polipatología) también, como línea base.","fuente":"Cap. 2, «Pregunta única de tamizaje»","id":"c02-b03","opciones":[{"correcta":true,"texto":"Profundizar igualmente, como línea base para el seguimiento"},{"explicacion":"En el paciente de riesgo la respuesta negativa también justifica profundizar.","texto":"No aplicar ningún instrumento adicional"},{"explicacion":"Una respuesta negativa no es criterio de remisión.","texto":"Remitir de forma preferente"},{"explicacion":"No es la conducta que propone el libro.","texto":"Repetir la pregunta al cuidador y, si coincide, archivar el caso"}],"tipo":"unica"},{"enunciado":"Según la tabla de niveles del manual, ¿en qué nivel está el MoCA?","explicacion":"El MoCA es de nivel B: lo aplica otro, y su resultado cambia la conducta. El médico general tamiza con el Mini-Cog (nivel A).","fuente":"Cap. 2, tabla «Los tres niveles de exigencia, instrumento por instrumento»","id":"c02-b04","opciones":[{"correcta":true,"texto":"Nivel B, interpretar"},{"explicacion":"El instrumento cognitivo de nivel A es el Mini-Cog.","texto":"Nivel A, aplicar"},{"explicacion":"En el nivel C está el MMSE, no el MoCA.","texto":"Nivel C, reconocer"},{"explicacion":"Figura en el nivel B.","texto":"No figura"}],"tipo":"unica"},{"enunciado":"¿Qué se exige del estudiante con un instrumento de nivel C, como el ALSFRS-R?","explicacion":"Los instrumentos de nivel C se leen una vez: basta saber qué dominio miden y en qué enfermedad aparecen, porque llegarán en un informe de subespecialidad. El nivel no mide la importancia clínica del instrumento.","fuente":"Cap. 2, «Cómo se usa esta tabla al estudiar»","id":"c02-b05","opciones":[{"correcta":true,"texto":"Saber qué dominio mide y en qué enfermedad aparece"},{"explicacion":"Eso se exige con los instrumentos de nivel A.","texto":"Administrarlo y puntuarlo en consulta"},{"explicacion":"Eso corresponde al nivel B.","texto":"Conocer su punto de corte y la decisión clínica que ese resultado cambia"},{"explicacion":"Ni siquiera en el nivel B se estudian los ítems.","texto":"Memorizar sus ítems"}],"tipo":"unica"},{"enunciado":"Dos residentes gradúan al mismo paciente con puntajes de Ashworth distintos. ¿Qué propiedad del instrumento muestran?","explicacion":"El acuerdo interobservador es la coincidencia entre dos examinadores que evalúan al mismo paciente; se cuantifica con kappa o con el coeficiente de correlación intraclase y se degrada en las escalas que dependen del juicio subjetivo.","fuente":"Cap. 2, «Cómo se lee un instrumento: nociones de clinimetría»","id":"c02-b06","opciones":[{"correcta":true,"texto":"Un acuerdo interobservador pobre"},{"explicacion":"La sensibilidad al cambio se refiere a si el puntaje se mueve cuando el paciente mejora.","texto":"Una baja sensibilidad al cambio"},{"explicacion":"La especificidad es una propiedad de las pruebas de tamizaje.","texto":"Una baja especificidad"},{"explicacion":"La discrepancia entre observadores es un problema de confiabilidad, no de validez.","texto":"Una validez insuficiente"}],"tipo":"unica"},{"enunciado":"La misma prueba de tamizaje se aplica en una consulta de geriatría y en una de medicina deportiva. ¿Qué propiedad cambia entre ambos escenarios?","explicacion":"El valor predictivo depende de la prevalencia: la misma prueba, con las mismas propiedades, informa mucho más en geriatría que en medicina deportiva.","fuente":"Cap. 2, «Cómo se lee un instrumento: nociones de clinimetría»","id":"c02-b07","opciones":[{"correcta":true,"texto":"El valor predictivo"},{"explicacion":"En principio la sensibilidad no depende de la prevalencia.","texto":"La sensibilidad"},{"explicacion":"En principio la especificidad no depende de la prevalencia.","texto":"La especificidad"},{"explicacion":"La confiabilidad (test-retest, interobservador) se refiere a la repetición del resultado, no a la prevalencia del escenario.","texto":"La confiabilidad"}],"tipo":"unica"},{"enunciado":"En el tamizaje del riesgo de caída, ¿qué propiedad se prefiere y por qué?","explicacion":"Toda prueba de tamizaje sacrifica una propiedad en favor de la otra, y la elección es clínica. En caídas se prefiere sensibilidad.","fuente":"Cap. 2, «Cómo se lee un instrumento: nociones de clinimetría»","id":"c02-b08","opciones":[{"correcta":true,"texto":"Sensibilidad, porque omitir a un paciente en riesgo cuesta más"},{"explicacion":"El libro prefiere la sensibilidad en este tamizaje.","texto":"Especificidad, para no sobrecargar los servicios con falsos positivos"},{"explicacion":"Las pruebas de tamizaje sí las tienen; las que no son las escalas de medición.","texto":"Ninguna, porque las escalas de caída no tienen sensibilidad ni especificidad"},{"explicacion":"Una prueba específica confirma cuando sale positiva; la que descarta cuando es negativa es la sensible.","texto":"Especificidad, porque una prueba específica negativa descarta"}],"tipo":"unica"},{"enunciado":"Se quiere seguir cada tres meses la discapacidad de un paciente con artritis. ¿Por qué el WG-SS no es la herramienta adecuada?","explicacion":"El WG-SS es estadístico y poblacional, categórico (sí/no) y no sensible al cambio. Para la consulta y el seguimiento la herramienta es el WHODAS 2.0-12.","fuente":"Cap. 2, «Límite del WG-SS»","id":"c02-b09","opciones":[{"correcta":true,"texto":"Porque no es sensible al cambio"},{"explicacion":"Se aplica en menos de 2 minutos.","texto":"Porque tarda demasiado en aplicarse"},{"explicacion":"Su marco de referencia es la CIF.","texto":"Porque no está alineado con la CIF"},{"explicacion":"En menores de 18 años subestima la prevalencia; para ellos existe el CFM.","texto":"Porque solo es válido en menores de 18 años"}],"tipo":"unica"},{"enunciado":"¿Qué herramienta desarrollaron el Washington Group y UNICEF para población pediátrica?","explicacion":"En menores de 18 años el WG-SS subestima la prevalencia; por eso el Washington Group y UNICEF desarrollaron el <em>Child Functioning Module<\/em>.","fuente":"Cap. 2, «Cuestionario poblacional: Washington Group Short Set (WG-SS)»","id":"c02-b10","opciones":[{"correcta":true,"texto":"El Child Functioning Module (CFM)"},{"explicacion":"El libro no describe una versión pediátrica del WHODAS.","texto":"El WHODAS 2.0-12 pediátrico"},{"explicacion":"No es una herramienta del Washington Group.","texto":"La versión pediátrica del índice de Barthel modificado"},{"explicacion":"Mide actividades instrumentales en adultos.","texto":"La escala de Lawton-Brody"}],"tipo":"unica"},{"enunciado":"¿A qué período y a qué condición se ancla cada pregunta del WHODAS 2.0-12?","explicacion":"El WHODAS pregunta por los últimos treinta días y siempre respecto a una condición de salud declarada. Sin esos anclajes se compromete la comparación longitudinal del puntaje.","fuente":"Cap. 2, «Error frecuente con el WHODAS»","id":"c02-b11","opciones":[{"correcta":true,"texto":"A los últimos 30 días y a la condición que declara el paciente"},{"explicacion":"El período es de treinta días y la condición la declara el paciente.","texto":"A la última semana y al diagnóstico principal de la historia clínica"},{"explicacion":"Aplicarlo sin anclar el período ni nombrar la condición desvirtúa la escala.","texto":"Al último año, sin referirse a una condición"},{"explicacion":"No es la forma de aplicación del instrumento.","texto":"Al día de la consulta y a todas las enfermedades del paciente"}],"tipo":"unica"},{"enunciado":"Un paciente trae el resultado del instrumento aplicado en su proceso de certificación de discapacidad. ¿Puede compararse con un WHODAS 2.0-12 hecho en consulta?","explicacion":"La certificación, regida por la Resolución 1197 de 2024, aplica al adulto un instrumento derivado del WHODAS que no es equivalente al original: sus resultados no son intercambiables con los del WHODAS 2.0-12.","fuente":"Cap. 2, «Nota sobre la certificación de discapacidad en Colombia»","id":"c02-b12","opciones":[{"correcta":true,"texto":"No: es una adaptación no validada"},{"explicacion":"Es un instrumento derivado del WHODAS, no el original.","texto":"Sí, porque es el mismo cuestionario de la OMS"},{"explicacion":"El problema no es el período sino que el instrumento es distinto.","texto":"Sí, siempre que se haya aplicado en los últimos treinta días"},{"explicacion":"La certificación la realiza un equipo de tres profesionales; aun así, el instrumento no es equivalente.","texto":"Solo si lo aplicó un médico general"}],"tipo":"unica"},{"enunciado":"¿Cómo se distribuyen las doce preguntas del WHODAS 2.0-12?","explicacion":"Los doce ítems cubren cognición, movilidad, autocuidado, relaciones interpersonales, actividades de la vida diaria y participación social, con dos preguntas por dominio y cinco niveles de respuesta.","fuente":"Cap. 2, «Las doce preguntas en seis dominios»","id":"c02-b13","opciones":[{"correcta":true,"texto":"Dos preguntas en cada uno de seis dominios"},{"explicacion":"Son seis dominios.","texto":"Doce dominios, una pregunta por dominio"},{"explicacion":"Es un cuestionario; mide desempeño y participación, no capacidad.","texto":"Seis de capacidad y seis de desempeño"},{"explicacion":"Son seis dominios de dos preguntas.","texto":"Cuatro dominios de tres preguntas"}],"tipo":"unica"},{"enunciado":"Un paciente obtiene 75 puntos en el índice de Barthel. Con la categorización de Shah, ¿cómo se interpreta?","explicacion":"Shah: 0–20 dependencia total; 21–60 severa; 61–90 moderada; 91–99 leve; 100 independencia. En el seguimiento se mantiene una sola categorización.","fuente":"Cap. 2, «Actividades básicas: índice de Barthel»","id":"c02-b14","opciones":[{"correcta":true,"texto":"Dependencia moderada"},{"explicacion":"La dependencia severa va de 21 a 60.","texto":"Dependencia severa"},{"explicacion":"La dependencia leve va de 91 a 99.","texto":"Dependencia leve"},{"explicacion":"La independencia corresponde solo a 100.","texto":"Independencia, porque supera los 70 puntos"}],"tipo":"unica"},{"enunciado":"Un paciente necesita ayuda para bañarse y trasladarse, pero en su historia figura un Barthel de 100/100. ¿Qué explica la discrepancia?","explicacion":"Un Barthel de 100 en un paciente que necesita ayuda es probablemente un Barthel mal aplicado: la escala mide desempeño (lo que el paciente hace), no capacidad.","fuente":"Cap. 2, «Error frecuente con el Barthel»","id":"c02-b15","opciones":[{"correcta":true,"texto":"Se puntuó lo que podría hacer y no lo que hace"},{"explicacion":"Ambas actividades están entre las diez que evalúa.","texto":"El Barthel no incluye el baño ni las transferencias"},{"explicacion":"Mide actividades básicas; la participación la cubre el WHODAS.","texto":"El Barthel mide participación social y no actividades básicas de la vida diaria"},{"explicacion":"El problema descrito es de aplicación, no de efecto suelo.","texto":"Es esperable, porque el Barthel tiene efecto suelo"}],"tipo":"unica"},{"enunciado":"Una mujer de 74 años es independiente para bañarse, vestirse y comer, pero la familia nota que ya no maneja bien su dinero ni sus medicamentos. ¿Qué instrumento se añade?","explicacion":"La Lawton-Brody puntúa ocho actividades instrumentales de 0 a 8 y es particularmente sensible para detectar deterioro cognitivo incipiente en el adulto mayor que conserva las actividades básicas.","fuente":"Cap. 2, «Árbol de decisión: WHODAS, Barthel o Lawton-Brody»","id":"c02-b16","opciones":[{"correcta":true,"texto":"Escala de Lawton-Brody"},{"explicacion":"Mide actividades básicas, que aquí están conservadas.","texto":"Índice de Barthel"},{"explicacion":"Es un instrumento poblacional, no de seguimiento clínico.","texto":"WG-SS"},{"explicacion":"La FOIS gradúa la ingesta oral.","texto":"Functional Oral Intake Scale (FOIS)"}],"tipo":"unica"},{"enunciado":"Un hombre de 70 años niega caídas en el último año y no se siente inestable, pero dice tener miedo de caerse. ¿Qué corresponde según el algoritmo STEADI?","explicacion":"Las tres preguntas STEADI son: ¿se ha caído en el último año?, ¿se siente inestable?, ¿tiene miedo de caerse? Una respuesta afirmativa a cualquiera obliga a valoración multifactorial.","fuente":"Cap. 2, «Caídas»","id":"c02-b17","opciones":[{"correcta":true,"texto":"Una valoración multifactorial del riesgo de caída"},{"explicacion":"Una respuesta afirmativa a cualquiera de las tres preguntas basta.","texto":"Nada por ahora, porque no ha tenido caídas en el último año"},{"explicacion":"El miedo a caer sin caída con fractura o pérdida de conciencia no es criterio de remisión preferente.","texto":"Remisión preferente"},{"explicacion":"La ayuda técnica se decide después de la valoración.","texto":"Indicar caminador"}],"tipo":"unica"},{"enunciado":"Una paciente refiere dolor 4/10, pero dice que no puede dormir, trabajar ni salir de casa por él. Otro paciente refiere 8/10 sin interferencia. ¿Qué afirmación es correcta?","explicacion":"La interferencia se explora con cuatro preguntas (¿le impide dormir, trabajar, salir de casa, hacer ejercicio?). Dolor bajo con interferencia alta puede discapacitar más que dolor alto sin interferencia.","fuente":"Cap. 2, «Dolor: interferencia con las actividades»","id":"c02-b18","opciones":[{"correcta":true,"texto":"La primera puede estar más discapacitada"},{"explicacion":"La intensidad no mide la interferencia con las actividades.","texto":"El segundo siempre está más discapacitado por tener más dolor"},{"explicacion":"La primera tiene interferencia alta.","texto":"Ninguno tiene limitación de actividades"},{"explicacion":"Se explora con cuatro preguntas dirigidas.","texto":"La interferencia solo se valora con la escala de McGill"}],"tipo":"unica"},{"enunciado":"Una mujer de 81 años tiene incontinencia de urgencia y se levanta tres veces por la noche al baño. ¿Por qué esto importa además en la evaluación de las caídas?","explicacion":"Las carreras al baño en la noche, con pisos resbalosos o mal iluminados, hacen de la incontinencia de urgencia con nicturia un factor independiente de riesgo de caídas; continencia y prevención de caídas se planifican juntas.","fuente":"Cap. 2, «Continencia: impacto en actividades y participación»","id":"c02-b19","opciones":[{"correcta":true,"texto":"Es un factor independiente de riesgo de caídas"},{"explicacion":"No hay tal contraindicación en el libro.","texto":"Porque contraindica el TUG"},{"explicacion":"La retención urinaria reciente es criterio de remisión, no la incontinencia de urgencia.","texto":"Porque obliga a remisión preferente"},{"explicacion":"El libro indica planificarlas juntas.","texto":"No importa; continencia y caídas se manejan por separado"}],"tipo":"unica"},{"enunciado":"Un hombre de 76 años camina 4 m a 0,9 m/s. ¿Cómo se gradúa el resultado?","explicacion":"Cortes de la velocidad de marcha: &gt; 1,0 m/s buen pronóstico; 0,8–1,0 riesgo intermedio; &lt; 0,8 fragilidad y evaluación geriátrica integral; &lt; 0,6 riesgo alto y fragilidad establecida.","fuente":"Cap. 2, «Velocidad de marcha en 4 m»","id":"c02-b20","opciones":[{"correcta":true,"texto":"Riesgo intermedio"},{"explicacion":"Ese rango es por encima de 1,0 m/s.","texto":"Buen pronóstico funcional"},{"explicacion":"Corresponde a menos de 0,6 m/s.","texto":"Fragilidad establecida"},{"explicacion":"El corte habitual para fragilidad es menos de 0,8 m/s.","texto":"Indicación de evaluación geriátrica integral por fragilidad"}],"tipo":"unica"},{"enunciado":"¿Qué disminución de la velocidad de marcha en seis meses se considera clínicamente significativa?","explicacion":"Una caída de 0,1 m/s o más en seis meses es clínicamente significativa.","fuente":"Cap. 2, «Velocidad de marcha en 4 m»","id":"c02-b21","opciones":[{"correcta":true,"texto":"0,1 m/s o más"},{"explicacion":"El libro da un umbral mucho menor.","texto":"0,5 m/s o más"},{"explicacion":"Es un cambio demasiado pequeño para el umbral que da el libro.","texto":"0,01 m/s o más"},{"explicacion":"El criterio es la magnitud de la caída, no un valor absoluto.","texto":"Cualquier caída por debajo de 1,0 m/s"}],"tipo":"unica"},{"enunciado":"Una paciente tarda 19 s en levantarse y sentarse cinco veces sin usar las manos. ¿Qué sugiere?","explicacion":"Más de 15 s en la prueba de levantarse-sentarse cinco veces sugiere debilidad de extensores de cadera y rodilla y se asocia con riesgo aumentado de caídas. Es uno de los componentes del SPPB.","fuente":"Cap. 2, «Levantarse-sentarse cinco veces»","id":"c02-b22","opciones":[{"correcta":true,"texto":"Debilidad de extensores de cadera y rodilla"},{"explicacion":"El corte es de 15 s.","texto":"Un resultado normal"},{"explicacion":"Ese corte corresponde al TUG mayor de 30 s.","texto":"Indicación de silla de ruedas"},{"explicacion":"La desaturación se evalúa en la 6MWT.","texto":"Desaturación al ejercicio"}],"tipo":"unica"},{"enunciado":"Una mujer de 79 años no logra sostenerse sobre un pie, con los ojos abiertos, más de 3 s. ¿Qué conducta indica el libro?","explicacion":"No mantener el apoyo monopodal 5 s en el adulto mayor se asocia con riesgo aumentado de caída en los dos años siguientes; el resultado positivo obliga a iniciar programa de prevención.","fuente":"Cap. 2, «Tándem y equilibrio en un pie»","id":"c02-b23","opciones":[{"correcta":true,"texto":"Iniciar un programa de prevención de caídas"},{"explicacion":"La prueba se hace con los ojos abiertos.","texto":"Repetir la prueba con los ojos cerrados para confirmar"},{"explicacion":"El corte del apoyo monopodal es 5 s; 10 s es el del tándem.","texto":"Ninguna, porque el corte es de 10 s"},{"explicacion":"No es la conducta que se deriva de esta prueba.","texto":"Solicitar 6MWT"}],"tipo":"unica"},{"enunciado":"¿En qué población se validó el punto de corte del SPPB (≤ 8 sugiere fragilidad)?","explicacion":"El SPPB, con equilibrio, velocidad de marcha y levantarse-sentarse (0 a 12), se desarrolló y validó en personas de 65 años o más no institucionalizadas.","fuente":"Cap. 2, «Batería corta de funcionamiento físico (SPPB)»","id":"c02-b24","opciones":[{"correcta":true,"texto":"Adultos de 65 años o más no institucionalizados"},{"explicacion":"En adultos jóvenes el puntaje pierde su significado pronóstico.","texto":"Adultos jóvenes con secuela de trauma de miembros inferiores"},{"explicacion":"No es la población de validación.","texto":"Pacientes hospitalizados en cuidado intensivo"},{"explicacion":"No es la población de validación.","texto":"Niños de 5 a 18 años"}],"tipo":"unica"},{"enunciado":"En el reporte de una 6MWT de un paciente con EPOC, la SpO₂ baja de 93 % a 87 %. ¿Qué significa?","explicacion":"Una caída de la SpO₂ de 4 % o más, o por debajo de 88 %, indica desaturación al ejercicio y obliga a considerar oxígeno suplementario.","fuente":"Cap. 2, «Prueba de marcha de 6 minutos (6MWT)»","id":"c02-b25","opciones":[{"correcta":true,"texto":"Desaturación al ejercicio"},{"explicacion":"Una caída de 4 puntos o más, o por debajo de 88 %, es desaturación.","texto":"Un descenso esperable sin significado clínico"},{"explicacion":"La 6MWT no es una prueba de consultorio.","texto":"Indicación de repetir la prueba en consultorio"},{"explicacion":"La desaturación tiene valor propio, independiente de la distancia.","texto":"Un dato que solo interesa si la distancia es menor que la esperada"}],"tipo":"unica"},{"enunciado":"Un paciente con enfermedad de Parkinson avanzada obtiene 5 puntos en el EAT-10. ¿Qué corresponde?","explicacion":"Un EAT-10 de 3 o más sugiere disfagia y obliga a evaluación formal. Por sus limitaciones (efecto de piso, redundancia de ítems) se complementa con la prueba de las 3 onzas en pacientes de riesgo.","fuente":"Cap. 2, «Cuestionario EAT-10»","id":"c02-b26","opciones":[{"correcta":true,"texto":"Sospecha de disfagia que obliga a evaluación formal"},{"explicacion":"El corte es 3 o más.","texto":"Nada, porque el corte es 10"},{"explicacion":"El EAT-10 tamiza; tiene limitaciones psicométricas.","texto":"Confirmar disfagia sin más pruebas"},{"explicacion":"El nivel 1 es nada por vía oral; el puntaje del EAT-10 no lo define.","texto":"Registrar FOIS nivel 1"}],"tipo":"unica"},{"enunciado":"¿Para qué sirve la escala FOIS?","explicacion":"La FOIS documenta la ingesta oral del nivel 1 (nada por vía oral, dependencia total de sonda) al 7 (vía oral completa sin restricciones); sirve para el estado basal, el seguimiento y la comunicación en el equipo.","fuente":"Cap. 2, «Escala FOIS»","id":"c02-b27","opciones":[{"correcta":true,"texto":"Para graduar el nivel de ingesta oral"},{"explicacion":"Eso lo hace la prueba de las 3 onzas.","texto":"Para tamizar disfagia con agua"},{"explicacion":"La capacidad vital se aproxima con la prueba de contar.","texto":"Para medir la capacidad vital"},{"explicacion":"Esa es la escala de 0 a 5 de autonomía comunicativa.","texto":"Para clasificar la autonomía comunicativa"}],"tipo":"unica"},{"enunciado":"Un hombre de 66 años tuvo un ataque cerebrovascular hace seis meses y su familia nota fallas de memoria leves. ¿Qué prueba cognitiva indica el libro pedir?","explicacion":"El MoCA (corte &lt; 26/30) es más sensible al deterioro cognitivo leve y es la prueba de elección tras un ataque cerebrovascular y en el deterioro cognitivo vascular.","fuente":"Cap. 2, «Las otras pruebas de tamizaje cognitivo»","id":"c02-b28","opciones":[{"correcta":true,"texto":"MoCA"},{"explicacion":"Explora poco la función ejecutiva, que se afecta primero en el deterioro vascular.","texto":"MMSE"},{"explicacion":"Sus múltiples sistemas de calificación dificultan comparar resultados.","texto":"Prueba del reloj aislada"},{"explicacion":"La queja del informante tiene más valor predictivo que la del paciente.","texto":"Ninguna, porque la queja del informante no tiene valor"}],"tipo":"unica"},{"enunciado":"En urgencias, un paciente con debilidad generalizada inspira profundo y cuenta en voz alta hasta 18. ¿Qué capacidad vital aproximada indica?","explicacion":"El número alcanzado multiplicado por 100 aproxima la capacidad vital en mililitros. Es útil cuando no hay espirómetro.","fuente":"Cap. 2, «Respiración: prueba de contar»","id":"c02-b29","opciones":[{"correcta":true,"texto":"Unos 1800 mL"},{"explicacion":"El número se multiplica por 100, no por 10.","texto":"Unos 180 mL"},{"explicacion":"El número no se multiplica por 200.","texto":"Unos 3600 mL"},{"explicacion":"La prueba de contar es una aproximación burda a la capacidad vital.","texto":"La prueba no estima la capacidad vital"}],"tipo":"unica"},{"enunciado":"¿Cuál de estos hallazgos exige remisión preferente según el libro?","explicacion":"Criterios de remisión preferente: pérdida brusca de la marcha, disfagia con pérdida de peso o neumonía aspirativa, retención urinaria reciente, deterioro cognitivo rápidamente progresivo, caída con pérdida de conciencia o fractura, velocidad de marcha &lt; 0,8 m/s o TUG &gt; 30 s sin causa clínica evidente, y Mini-Cog ≤ 2/5 sin diagnóstico cognitivo previo.","fuente":"Cap. 2, «Criterios de remisión preferente»","id":"c02-b30","opciones":[{"correcta":true,"texto":"Mini-Cog de 2/5 en un paciente sin diagnóstico cognitivo previo"},{"explicacion":"Obliga a valoración multifactorial; el criterio de remisión es TUG mayor de 30 s sin causa evidente.","texto":"TUG de 16 s en un adulto mayor"},{"explicacion":"Es dependencia moderada, no criterio de remisión preferente.","texto":"Barthel de 85"},{"explicacion":"Obliga a valoración multifactorial, no a remisión preferente.","texto":"Miedo a caerse en un adulto mayor sin caídas en el último año"}],"tipo":"unica"}],"titulo":"Actividades, participación y factores contextuales"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap02-actividades.html" class="pagination-link" aria-label="2 · Actividades, participación y factores contextuales">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2 · Actividades, participación y factores contextuales</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap03-epidemiologia.html" class="pagination-link" aria-label="3 · Epidemiología aplicada">
+        <span class="nav-page-text">3 · Epidemiología aplicada</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

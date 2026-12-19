@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9 · Ejercicio y recuperación funcional – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap09-evaluacion.html" rel="next">
+<link href="../capitulos/cap08-evaluacion.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap09-ejercicio.html">9 · Ejercicio y recuperación funcional</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#antes-de-empezar" id="toc-antes-de-empezar" class="nav-link active" data-scroll-target="#antes-de-empezar">Antes de empezar</a></li>
+  <li><a href="#médico-general-y-equipo-de-rehabilitación" id="toc-médico-general-y-equipo-de-rehabilitación" class="nav-link" data-scroll-target="#médico-general-y-equipo-de-rehabilitación">Médico general y equipo de rehabilitación</a></li>
+  <li><a href="#síntomas-físicos-persistentes" id="toc-síntomas-físicos-persistentes" class="nav-link" data-scroll-target="#síntomas-físicos-persistentes">Síntomas físicos persistentes</a></li>
+  <li><a href="#ciclo-evitación-desacondicionamiento-y-discapacidad" id="toc-ciclo-evitación-desacondicionamiento-y-discapacidad" class="nav-link" data-scroll-target="#ciclo-evitación-desacondicionamiento-y-discapacidad">Ciclo evitación, desacondicionamiento y discapacidad</a></li>
+  <li><a href="#actividad-física-y-ejercicio" id="toc-actividad-física-y-ejercicio" class="nav-link" data-scroll-target="#actividad-física-y-ejercicio">Actividad física y ejercicio</a></li>
+  <li><a href="#evaluación-previa-al-programa" id="toc-evaluación-previa-al-programa" class="nav-link" data-scroll-target="#evaluación-previa-al-programa">Evaluación previa al programa</a></li>
+  <li><a href="#intensidad" id="toc-intensidad" class="nav-link" data-scroll-target="#intensidad">Intensidad</a></li>
+  <li><a href="#principio-fitt-vp" id="toc-principio-fitt-vp" class="nav-link" data-scroll-target="#principio-fitt-vp">Principio FITT-VP</a></li>
+  <li><a href="#prescripción-por-condición-clínica" id="toc-prescripción-por-condición-clínica" class="nav-link" data-scroll-target="#prescripción-por-condición-clínica">Prescripción por condición clínica</a></li>
+  <li><a href="#sesión-banderas-y-contraindicaciones" id="toc-sesión-banderas-y-contraindicaciones" class="nav-link" data-scroll-target="#sesión-banderas-y-contraindicaciones">Sesión, banderas y contraindicaciones</a></li>
+  <li><a href="#prevención-de-caídas" id="toc-prevención-de-caídas" class="nav-link" data-scroll-target="#prevención-de-caídas">Prevención de caídas</a></li>
+  <li><a href="#remisión" id="toc-remisión" class="nav-link" data-scroll-target="#remisión">Remisión</a></li>
+  <li><a href="#lo-mínimo-en-la-consulta-de-quince-minutos" id="toc-lo-mínimo-en-la-consulta-de-quince-minutos" class="nav-link" data-scroll-target="#lo-mínimo-en-la-consulta-de-quince-minutos">Lo mínimo en la consulta de quince minutos</a></li>
+  <li><a href="#caso-clínico" id="toc-caso-clínico" class="nav-link" data-scroll-target="#caso-clínico">Caso clínico</a></li>
+  <li><a href="#preguntas-de-práctica" id="toc-preguntas-de-práctica" class="nav-link" data-scroll-target="#preguntas-de-práctica">Preguntas de práctica</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap09-ejercicio.html">9 · Ejercicio y recuperación funcional</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">9 · Ejercicio y recuperación funcional</h1>
+<p class="subtitle lead">Prescripción de ejercicio, prevención de caídas y remisión</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Basado en el capítulo 9</strong> del <em>Manual de Rehabilitación para el Médico General</em>, de Catalina Pallejá López y Nixon Calambas. Este resumen recoge lo esencial; el capítulo completo trae el detalle de la prescripción aeróbica, de fuerza y de flexibilidad, los recursos de apoyo (AHA, VIVIFRAIL) y el desarrollo de la prevención de caídas (anexo H del libro).</p>
+</div>
+</div>
+</div>
+<section id="antes-de-empezar" class="level2">
+<h2 class="anchored" data-anchor-id="antes-de-empezar">Antes de empezar</h2>
+<p>El ejercicio es la intervención con mayor efecto sobre la función en casi todos los cuadros del manual, y la que se prescribe peor: sin dosis, sin progresión y sin escribirla. «Haga ejercicio» no es una prescripción, igual que «tome analgésicos» no lo es. Este capítulo enseña a escribirla con la precisión de un medicamento, a adaptarla a la enfermedad de base y a reconocer cuándo detenerla; y explica por qué el reposo prolongado es el mecanismo por el que un síntoma acaba convertido en discapacidad.</p>
+<p><strong>Al terminar, usted debe poder:</strong></p>
+<ul>
+<li>reconocer los síntomas físicos persistentes (SFP), afirmar el diagnóstico de forma positiva y orientar la conducta;</li>
+<li>identificar el ciclo evitación → desacondicionamiento → discapacidad y usar el ejercicio como exposición gradual al movimiento;</li>
+<li>prescribir con el esquema FITT y adaptarlo a las condiciones clínicas más frecuentes;</li>
+<li>calcular la intensidad por frecuencia cardíaca (Tanaka, Karvonen) y por esfuerzo percibido (Borg modificada 0–10);</li>
+<li>estructurar una sesión y reconocer las banderas para detenerla;</li>
+<li>tamizar y estratificar el riesgo de caídas e indicar las cuatro intervenciones con mayor evidencia;</li>
+<li>decidir cuándo basta un programa domiciliario y cuándo se requiere fisioterapia institucional o fisiatría.</li>
+</ul>
+<p><strong>Lo que no se debe olvidar</strong></p>
+<ol type="1">
+<li>El ciclo evitación → desacondicionamiento → discapacidad explica buena parte de la consulta; el ejercicio funciona como exposición gradual al movimiento.</li>
+<li>El ejercicio se prescribe con dosis escrita, como un medicamento: frecuencia, intensidad, tiempo, tipo, volumen y progresión.</li>
+<li>Se modifica <strong>una sola variable a la vez</strong>, en incrementos de alrededor del <strong>10 % por semana</strong>.</li>
+<li>La intensidad se vigila por frecuencia cardíaca o por esfuerzo percibido; con <strong>betabloqueadores</strong>, la frecuencia deja de ser guía y se usa Borg.</li>
+<li>Preguntar <strong>«¿se ha caído en los últimos doce meses?»</strong> es una de las intervenciones más rentables de la consulta.</li>
+</ol>
+</section>
+<section id="médico-general-y-equipo-de-rehabilitación" class="level2">
+<h2 class="anchored" data-anchor-id="médico-general-y-equipo-de-rehabilitación">Médico general y equipo de rehabilitación</h2>
+<p>La mayor parte del tratamiento de un paciente con una condición rehabilitable pasa por el médico general: evalúa, prescribe analgesia y ejercicio, educa, decide la remisión y coordina el cuidado a largo plazo. Cuatro principios sostienen esa postura: marco biopsicosocial, orientación a la recuperación funcional (la meta es la actividad y la participación, no la imagen normal), decisión compartida y resolver la mayor parte, remitiendo lo que excede.</p>
+<table class="caption-top table">
+<caption>El equipo de rehabilitación</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 42%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Disciplina</th>
+<th>Qué hace</th>
+<th>Cuándo remitir</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fisiatría</td>
+<td>Diagnostica la discapacidad, define objetivos, maneja la espasticidad, formula órtesis, prótesis y sillas, coordina el equipo</td>
+<td>Discapacidad neurológica establecida, espasticidad que interfiere, dispositivos complejos, falta de respuesta al manejo conservador</td>
+</tr>
+<tr class="even">
+<td>Fisioterapia</td>
+<td>Fuerza, arcos, equilibrio, marcha, transferencias, dosificación del ejercicio</td>
+<td>Déficit de fuerza, equilibrio o marcha; dolor que no cede; riesgo de caída; postoperatorio</td>
+</tr>
+<tr class="odd">
+<td>Terapia ocupacional</td>
+<td>Actividades de la vida diaria, adaptación del entorno, ayudas técnicas, mano funcional</td>
+<td>Dependencia en actividades básicas o instrumentales; secuela de la mano; adaptar la casa o el trabajo</td>
+</tr>
+<tr class="even">
+<td>Fonoaudiología</td>
+<td>Comunicación y <strong>disfagia</strong></td>
+<td><strong>Toda sospecha de disfagia</strong> (tos con la comida, voz húmeda, neumonías a repetición); afasia o disartria</td>
+</tr>
+<tr class="odd">
+<td>Psicología y neuropsicología</td>
+<td>Ánimo, catastrofización, afrontamiento; funciones cognitivas tras lesión cerebral</td>
+<td>Depresión o ansiedad que bloquean el programa; miedo al movimiento; déficit cognitivo tras TCE o ACV</td>
+</tr>
+<tr class="even">
+<td>Trabajo social</td>
+<td>Red de apoyo, cuidador, vivienda, trámites, retorno laboral</td>
+<td>Paciente solo o con cuidador sobrecargado; barreras económicas; sospecha de maltrato</td>
+</tr>
+</tbody>
+</table>
+<p>En el equipo <strong>multidisciplinario</strong> cada profesional fija sus propios objetivos y el paciente recibe planes paralelos; en el <strong>interdisciplinario</strong> se acuerda un plan único con objetivos comunes. La pregunta que lo distingue, al paciente que vuelve de un centro de rehabilitación: «¿le dijeron cuál es la meta?».</p>
+<p><strong>Una remisión útil lleva cuatro elementos:</strong> el diagnóstico funcional («gonartrosis bilateral con debilidad de <em>quadriceps femoris</em>, TUG de 18 s y dos caídas en el último año», no «gonartrosis»), el objetivo («que suba los ocho escalones de su casa»), las precauciones (carga permitida, riesgo cardiovascular, anticoagulación) y lo que ya se hizo. Un informe de vuelta compuesto solo de agentes físicos pasivos (ultrasonido, TENS, parafina, láser), sin evaluación funcional ni programa para la casa, indica que no hubo ejercicio.</p>
+</section>
+<section id="síntomas-físicos-persistentes" class="level2">
+<h2 class="anchored" data-anchor-id="síntomas-físicos-persistentes">Síntomas físicos persistentes</h2>
+<p>Fatiga, dolor, cefalea, niebla cognitiva, mareo o síntomas digestivos que persisten semanas o meses sin alteración estructural identificable. Incluyen la fibromialgia, el síndrome de fatiga crónica, el síndrome post-COVID, el intestino irritable y los trastornos neurológicos funcionales; <strong>no representan daño estructural en curso</strong> y se interpretan como una amplificación de las señales internas por el sistema nervioso central.</p>
+<ul>
+<li><strong>Tres niveles de factores.</strong> Los <em>predisponentes</em> (sexo, adversidad temprana, rasgos de personalidad) y los <em>desencadenantes</em> (infección, lesión, cirugía, estrés agudo) ya pasaron; el tratamiento actúa sobre los <em>sostenedores</em>: hipervigilancia somática, búsqueda persistente de una causa biomédica, <strong>evitación de la actividad por miedo</strong>, conflictos laborales o relacionales.</li>
+<li><strong>Criterio F.I.T.</strong> <em>Funcional</em> (no lo mantiene una patología estructural en curso), <em>Inconsistente</em> (fluctúa, no se correlaciona con el daño ni con la carga, cambia con el ánimo) y <em>Triggered</em> (estímulos inocuos lo reactivan).</li>
+<li><strong>Conducción de la consulta.</strong> Escuchar y evaluar; <strong>afirmar</strong> el diagnóstico de forma positiva (los síntomas son reales y comunes, hay una explicación y la mayoría mejora), en lugar de «no le encontramos nada»; explicar el mecanismo (un sistema de alarma que se quedó encendido) y reintroducir la actividad de forma gradual.</li>
+</ul>
+<div class="callout callout-style-simple callout-warning">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Salvaguarda.</strong> Este enfoque se aplica después de excluir razonablemente las causas estructurales que cambian la conducta, no como atajo para evitar el estudio. Un cambio del patrón sintomático obliga a reevaluar.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="ciclo-evitación-desacondicionamiento-y-discapacidad" class="level2">
+<h2 class="anchored" data-anchor-id="ciclo-evitación-desacondicionamiento-y-discapacidad">Ciclo evitación, desacondicionamiento y discapacidad</h2>
+<p>El paciente con síntomas persistentes, dolor crónico, secuela neurológica u osteoartritis avanzada entra con frecuencia en un ciclo: síntoma persistente → miedo al movimiento (kinesiofobia, catastrofismo) → evitación de actividades → desacondicionamiento (fuerza, capacidad aeróbica, equilibrio) → pérdida de roles y participación → más síntoma. El ejercicio prescrito rompe el ciclo como <strong>exposición gradual al movimiento</strong>: empieza por debajo del umbral que dispara el síntoma y avanza tan lento como haga falta para que el paciente mejore sin agravamiento. En consulta se explica con un dibujo y dos frases: el reposo prolongado mantiene el círculo; volver al movimiento de manera gradual es la salida.</p>
+</section>
+<section id="actividad-física-y-ejercicio" class="level2">
+<h2 class="anchored" data-anchor-id="actividad-física-y-ejercicio">Actividad física y ejercicio</h2>
+<p>La <em>actividad física</em> es cualquier movimiento corporal que aumenta el gasto energético; el <em>ejercicio</em> es actividad física repetida, planificada, estructurada y con un propósito, que el médico prescribe con dosis. Las modalidades no son intercambiables: caminar no previene caídas, entrenar el equilibrio sí; caminar no revierte la sarcopenia, el trabajo de fuerza sí.</p>
+<table class="caption-top table">
+<caption>Recomendaciones de actividad física</caption>
+<colgroup>
+<col style="width: 28%">
+<col style="width: 72%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Población</th>
+<th>Recomendación de la OMS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Adulto</td>
+<td><strong>150–300 min/semana</strong> de aeróbico moderado, o 75–150 min de vigoroso, más fortalecimiento <strong>≥ 2 días/semana</strong></td>
+</tr>
+<tr class="even">
+<td>Adulto mayor</td>
+<td>Lo anterior, más actividad multicomponente con equilibrio y fuerza funcional <strong>≥ 3 días/semana</strong></td>
+</tr>
+<tr class="odd">
+<td>Niños y adolescentes (5–17 años)</td>
+<td>≥ 60 min diarios en promedio de actividad moderada a vigorosa; fortalecimiento muscular y óseo ≥ 3 días/semana</td>
+</tr>
+<tr class="even">
+<td>Embarazo y posparto</td>
+<td>La recomendación del adulto, sin contraindicación obstétrica</td>
+</tr>
+<tr class="odd">
+<td>Condiciones crónicas y discapacidad</td>
+<td>La misma dosis del adulto, adaptada a la capacidad; hay beneficio aun sin alcanzarla</td>
+</tr>
+</tbody>
+</table>
+<p>Cualquier actividad cuenta, algo es mejor que nada y se limita el tiempo sedentario. La barrera principal es la <strong>adherencia</strong>: una prescripción que no contempla cómo el paciente la va a sostener está incompleta.</p>
+</section>
+<section id="evaluación-previa-al-programa" class="level2">
+<h2 class="anchored" data-anchor-id="evaluación-previa-al-programa">Evaluación previa al programa</h2>
+<p>El tamizaje preparticipación del ACSM reemplazó la antigua clasificación en tres categorías de riesgo. Se apoya en tres variables: el nivel actual de actividad (al menos moderada, 30 min, 3 o más días por semana, durante los últimos tres meses), los <strong>signos o síntomas</strong> de enfermedad cardiovascular, metabólica o renal (dolor torácico, disnea desproporcionada, síncope con el ejercicio, ortopnea, edema, palpitaciones, claudicación, soplo) y la intensidad deseada.</p>
+<table class="caption-top table">
+<caption>Tamizaje preparticipación</caption>
+<colgroup>
+<col style="width: 28%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situación</th>
+<th>No hace ejercicio regular</th>
+<th>Hace ejercicio regular</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sin enfermedad ni síntomas</td>
+<td>Sin aval; iniciar ligera a moderada y progresar</td>
+<td>Continuar y progresar sin aval</td>
+</tr>
+<tr class="even">
+<td>Enfermedad conocida sin síntomas</td>
+<td>Aval antes de cualquier intensidad</td>
+<td>Moderada sin aval; aval antes de pasar a vigorosa</td>
+</tr>
+<tr class="odd">
+<td>Con signos o síntomas</td>
+<td>Aval obligatorio antes de iniciar</td>
+<td>Suspender y obtener aval antes de retomar</td>
+</tr>
+</tbody>
+</table>
+<p>El ACSM ya no considera la prueba de esfuerzo un componente obligatorio del aval en asintomáticos.</p>
+</section>
+<section id="intensidad" class="level2">
+<h2 class="anchored" data-anchor-id="intensidad">Intensidad</h2>
+<p><strong>Frecuencia cardíaca máxima.</strong> Fox–Haskell: 220 − edad (sobrestima en jóvenes, subestima en mayores). Tanaka: <strong>208 − 0,7 × edad</strong>, más precisa. <strong>Karvonen</strong> usa la reserva de frecuencia cardíaca: FC objetivo = FC reposo + % intensidad × (FCmáx − FC reposo).</p>
+<table class="caption-top table">
+<caption>Ejemplo del libro: misma intensidad moderada por dos métodos</caption>
+<colgroup>
+<col style="width: 34%">
+<col style="width: 18%">
+<col style="width: 24%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Paciente de 45 años (FCmáx 176 lpm)</th>
+<th style="text-align: center;">FC de reposo</th>
+<th style="text-align: center;">% FCmáx (64–76 %)</th>
+<th style="text-align: center;">Karvonen (40–59 % HRR)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Deportista</td>
+<td style="text-align: center;">52 lpm</td>
+<td style="text-align: center;">113–134 lpm</td>
+<td style="text-align: center;">102–125 lpm</td>
+</tr>
+<tr class="even">
+<td>Sedentario</td>
+<td style="text-align: center;">78 lpm</td>
+<td style="text-align: center;">113–134 lpm</td>
+<td style="text-align: center;">117–136 lpm</td>
+</tr>
+</tbody>
+</table>
+<p>Karvonen individualiza el objetivo y es preferible cuando se dispone de la FC de reposo. Las fórmulas tienen una dispersión de ± 10–12 lpm y no sirven con <strong>betabloqueadores</strong> (la FCmáx cae 20–30 %), fibrilación auricular, marcapasos o neuropatía autonómica diabética. En esos pacientes se prescribe por <strong>percepción del esfuerzo</strong> y se ancla el programa en una medida funcional: la <strong>prueba de caminata de seis minutos</strong> (submáxima, segura, reproducible) o, cuando el tamizaje lo indica, la prueba de esfuerzo, que mide la FCmáx real y el umbral de isquemia.</p>
+<p><strong>Talk test.</strong> Si habla con comodidad, la intensidad es ligera a moderada; si debe pausar para respirar, está cerca del umbral ventilatorio; si no puede sostener la conversación, es vigorosa. No lo afectan los cronotrópicos.</p>
+<table class="caption-top table">
+<caption>Equivalencia entre métodos de intensidad aeróbica (ACSM) y escala de Borg modificada</caption>
+<colgroup>
+<col style="width: 22%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 18%">
+<col style="width: 16%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Intensidad</th>
+<th style="text-align: center;">% HRR</th>
+<th style="text-align: center;">% FCmáx</th>
+<th style="text-align: center;">MET adulto joven</th>
+<th style="text-align: center;">Borg 6–20</th>
+<th style="text-align: center;">Borg modificada 0–10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ligera</td>
+<td style="text-align: center;">30–39</td>
+<td style="text-align: center;">57–63</td>
+<td style="text-align: center;">2,0–2,9</td>
+<td style="text-align: center;">9–11</td>
+<td style="text-align: center;">2–3</td>
+</tr>
+<tr class="even">
+<td>Moderada</td>
+<td style="text-align: center;">40–59</td>
+<td style="text-align: center;">64–76</td>
+<td style="text-align: center;">3,0–5,9</td>
+<td style="text-align: center;">12–13</td>
+<td style="text-align: center;">4–6</td>
+</tr>
+<tr class="odd">
+<td>Vigorosa</td>
+<td style="text-align: center;">60–89</td>
+<td style="text-align: center;">77–95</td>
+<td style="text-align: center;">6,0–8,7</td>
+<td style="text-align: center;">14–17</td>
+<td style="text-align: center;">7–8</td>
+</tr>
+<tr class="even">
+<td>Casi máxima a máxima</td>
+<td style="text-align: center;">≥ 90</td>
+<td style="text-align: center;">≥ 96</td>
+<td style="text-align: center;">≥ 8,8</td>
+<td style="text-align: center;">≥ 18</td>
+<td style="text-align: center;">9–10</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="principio-fitt-vp" class="level2">
+<h2 class="anchored" data-anchor-id="principio-fitt-vp">Principio FITT-VP</h2>
+<table class="caption-top table">
+<caption>Esquema FITT-VP para el adulto sano</caption>
+<colgroup>
+<col style="width: 13%">
+<col style="width: 15%">
+<col style="width: 22%">
+<col style="width: 17%">
+<col style="width: 18%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Componente</th>
+<th>Frecuencia</th>
+<th>Intensidad</th>
+<th>Tiempo</th>
+<th>Tipo</th>
+<th>Progresión</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aeróbico</td>
+<td>3–5 días/sem</td>
+<td>Moderada (64–76 % FCmáx) o vigorosa (77–95 %)</td>
+<td>30–60 min moderado; 20–60 vigoroso</td>
+<td>Caminata, bicicleta, natación</td>
+<td>Primero el tiempo, después la intensidad</td>
+</tr>
+<tr class="even">
+<td>Fuerza</td>
+<td>2–3 días/sem por grupo</td>
+<td>60–80 % de 1-RM; 8–12 repeticiones</td>
+<td>1–3 series, 8–10 ejercicios</td>
+<td>Grupos mayores; máquinas, bandas, peso corporal</td>
+<td>Primero repeticiones, después carga</td>
+</tr>
+<tr class="odd">
+<td>Equilibrio</td>
+<td>2–3 días/sem</td>
+<td>Reducir base de sustentación y apoyo visual</td>
+<td>10–15 min</td>
+<td>Tai Chi, Otago</td>
+<td>Aumentar la dificultad, no la duración</td>
+</tr>
+<tr class="even">
+<td>Flexibilidad</td>
+<td>Diaria o casi diaria</td>
+<td>Hasta tensión, nunca dolor</td>
+<td>15–30 s por grupo, 2–4 repeticiones</td>
+<td>Estiramiento estático</td>
+<td>Aumentar el tiempo de sostén</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Volumen:</strong> 500–1.000 MET-minutos por semana (unos 150 min de actividad moderada o 75 de vigorosa). <strong>Fuerza:</strong> en no entrenados, 60–70 % de 1-RM con 8–12 repeticiones, y una serie por grupo ya produce mejoras; prioridad a los ejercicios multiarticulares. <strong>Flexibilidad:</strong> el estiramiento dinámico va en el calentamiento; el estático, el balístico y la FNP, como programa aparte.</p>
+<p><strong>Progresión:</strong> «comenzar bajo e ir lento», con cerca del 10 % por semana en una sola variable; en fuerza, subir la carga 5–10 % cuando el paciente completa la serie sin fatiga. Si termina la semana más adolorido o cansado que al empezar, la progresión fue demasiado rápida. En el sedentario es legítimo empezar por debajo de la dosis terapéutica (diez minutos de caminata que se cumplen), porque el mayor beneficio relativo lo obtiene quien pasa de cero a poco; la adherencia se trabaja anclando el ejercicio a una rutina existente y revisando lo hecho en cada consulta.</p>
+</section>
+<section id="prescripción-por-condición-clínica" class="level2">
+<h2 class="anchored" data-anchor-id="prescripción-por-condición-clínica">Prescripción por condición clínica</h2>
+<table class="caption-top table">
+<caption>Modificaciones por condición clínica</caption>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Condición</th>
+<th>Núcleo del programa</th>
+<th>Precaución</th>
+<th>Beneficio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hipertensión</td>
+<td>Aeróbico 150 min/sem moderado, sesiones ≥ 30 min</td>
+<td>Fuerza dinámica; evitar isométricos máximos con Valsalva</td>
+<td>↓ TA sistólica 5–8 mmHg</td>
+</tr>
+<tr class="even">
+<td>Diabetes tipo 2</td>
+<td>Aeróbico 150 min/sem <strong>más</strong> fuerza 2–3 días/sem</td>
+<td>Con insulina, glucemia capilar previa &gt; 100 mg/dL</td>
+<td>↓ HbA1c 0,5–0,7 %</td>
+</tr>
+<tr class="odd">
+<td>Post-ACV</td>
+<td>Movilización a las 24–72 h; control motor, equilibrio, marcha</td>
+<td>No en las primeras 24 h; aeróbico de baja intensidad a 60–75 % FCmáx</td>
+<td>Marcha y autonomía</td>
+</tr>
+<tr class="even">
+<td>Osteoartritis de rodilla y cadera</td>
+<td><strong>Fuerza</strong> de <em>quadriceps femoris</em> y glúteos; aeróbico de bajo impacto</td>
+<td>Evitar impacto alto en fase dolorosa</td>
+<td>↓ dolor y ↑ función, comparable a los AINE</td>
+</tr>
+<tr class="odd">
+<td>Dolor lumbar crónico</td>
+<td>Cualquier programa sostenido</td>
+<td>La adherencia importa más que la modalidad</td>
+<td>Primera línea</td>
+</tr>
+<tr class="even">
+<td>Fibromialgia</td>
+<td>Aeróbico desde 5–10 min hasta 20–30; fuerza liviana</td>
+<td>La sobrecarga inicial genera abandono</td>
+<td>↓ dolor y fatiga</td>
+</tr>
+<tr class="odd">
+<td>Adulto mayor frágil, sarcopenia</td>
+<td><strong>Fuerza progresiva</strong> y equilibrio</td>
+<td>Proteína 1,2–1,5 g/kg/día como parte de la prescripción</td>
+<td>↓ caídas, ↑ independencia</td>
+</tr>
+<tr class="even">
+<td>Parkinson</td>
+<td>Aeróbico moderado-alto; equilibrio; marcha</td>
+<td>Riesgo de caída durante la sesión</td>
+<td>↑ calidad de vida</td>
+</tr>
+<tr class="odd">
+<td>Post-COVID con fatiga</td>
+<td>Inicio <strong>muy</strong> gradual, según tolerancia</td>
+<td><strong>El ejercicio mal dosificado empeora el cuadro</strong> (malestar post-esfuerzo)</td>
+<td>No forzar</td>
+</tr>
+<tr class="even">
+<td>Enfermedades neuromusculares</td>
+<td>Aeróbico y fuerza <strong>submáximos</strong></td>
+<td>Evitar el excéntrico de alta intensidad; remitir a fisiatría</td>
+<td>Mantener función</td>
+</tr>
+<tr class="odd">
+<td>Obesidad</td>
+<td>Aeróbico 200–300 min/sem; fuerza como adyuvante</td>
+<td>Sin dieta no hay pérdida de peso</td>
+<td>5–10 % del peso (con dieta)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sesión-banderas-y-contraindicaciones" class="level2">
+<h2 class="anchored" data-anchor-id="sesión-banderas-y-contraindicaciones">Sesión, banderas y contraindicaciones</h2>
+<p>Toda sesión tiene <strong>calentamiento</strong> (5–10 min), <strong>fase central</strong> (20–40 min) y <strong>enfriamiento</strong> (5–10 min), que previene la hipotensión post-esfuerzo.</p>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Banderas para detener la sesión y consultar:</strong> dolor torácico opresivo o irradiado, disnea desproporcionada, mareo o presíncope, palpitaciones nuevas, dolor musculoesquelético agudo, hipoglucemia sintomática o caída inexplicada del rendimiento habitual.</p>
+</div>
+</div>
+</div>
+<table class="caption-top table">
+<caption>Contraindicaciones para iniciar el programa</caption>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Absolutas</th>
+<th>Relativas (iniciar con precaución y supervisión)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Infarto en los últimos 5–7 días sin evaluación cardiológica; angina inestable</td>
+<td>TAS &gt; 180 o TAD &gt; 110 mmHg</td>
+</tr>
+<tr class="even">
+<td>Tromboembolismo pulmonar o TVP activa</td>
+<td>Arritmia no controlada con repercusión hemodinámica</td>
+</tr>
+<tr class="odd">
+<td>Infección aguda con fiebre &gt; 38 °C</td>
+<td>Fractura no consolidada en la región a ejercitar</td>
+</tr>
+<tr class="even">
+<td>Dolor severo no controlado</td>
+<td>Hemoglobina de 7 a 8 g/dL: solo actividad ligera</td>
+</tr>
+<tr class="odd">
+<td>Falla cardíaca descompensada, crisis hiperglucémica, EPOC con SpO₂ &lt; 88 % en reposo</td>
+<td>Plaquetas de 20.000 a 50.000/µL: aeróbico suave, sin fuerza contra resistencia ni contacto</td>
+</tr>
+<tr class="even">
+<td>Hemoglobina &lt; 7 g/dL; plaquetas &lt; 20.000/µL</td>
+<td>Hipoglucemia no controlada; osteoporosis muy severa con fractura reciente</td>
+</tr>
+</tbody>
+</table>
+<p>Las cifras hematológicas coinciden con los umbrales transfusionales de uso corriente. En la enfermedad cardiovascular estable el entrenamiento de fuerza no está contraindicado (AHA): cargas moderadas y respiración continua sin Valsalva. Para el adulto mayor frágil, <strong>VIVIFRAIL</strong> asigna una cartilla gratuita de ejercicios según la capacidad funcional.</p>
+</section>
+<section id="prevención-de-caídas" class="level2">
+<h2 class="anchored" data-anchor-id="prevención-de-caídas">Prevención de caídas</h2>
+<p>Una de cada tres personas mayores de 65 años cae al menos una vez al año, y una de cada dos después de los 80; la fractura de cadera tiene 20–30 % de mortalidad al primer año. El riesgo se extiende al paciente joven con discapacidad motora (TRM, ACV, esclerosis múltiple, parálisis cerebral, ataxias).</p>
+<ul>
+<li><strong>Tamizar:</strong> «¿se ha caído en los últimos doce meses?». Una respuesta afirmativa, la inestabilidad o el miedo a caer obligan a medir la marcha: velocidad <strong>&lt; 0,8 m/s</strong> o TUG <strong>&gt; 15 s</strong>.</li>
+<li><strong>Estratificar:</strong> <em>bajo</em> (sin caídas o una caída no grave, sin alteración de marcha o equilibrio): educación y reevaluación anual. <em>Intermedio</em> (caída no grave con problemas de marcha o equilibrio): ejercicio dirigido de fuerza y equilibrio. <em>Alto</em> (caída con lesión, ≥ 2 caídas en 12 meses, fragilidad, incapacidad de levantarse solo en una hora o sospecha de síncope): valoración multifactorial e intervención multidominio.</li>
+<li><strong>Intervenir:</strong> (1) ejercicio multicomponente de equilibrio y fuerza de miembros inferiores, ≥ 3 sesiones semanales, mínimo 12 semanas; (2) revisión y desprescripción de fármacos que aumentan el riesgo (benzodiacepinas, antidepresivos sedantes, antipsicóticos, opioides, antihipertensivos que producen ortostatismo, hipoglucemiantes, anticolinérgicos); (3) manejo de la hipotensión ortostática, estudiando como síncope las caídas inexplicadas; (4) entorno, calzado y ayudas técnicas.</li>
+<li><strong>Riesgo óseo:</strong> en el adulto mayor con caída se evalúa el riesgo de fractura.</li>
+</ul>
+<p><strong>Protocolo de ortostatismo:</strong> acostado al menos 5 min, TA y FC; de pie, al minuto 1 y al 3 (la guía WFG extiende al 5). Es positivo con caída de la sistólica ≥ 20 mmHg, de la diastólica ≥ 10 mmHg o síntomas.</p>
+</section>
+<section id="remisión" class="level2">
+<h2 class="anchored" data-anchor-id="remisión">Remisión</h2>
+<p>Cuatro disparadores concentran casi todas las remisiones al especialista: <strong>espasticidad</strong> clínicamente significativa, indicación de <strong>órtesis o prótesis</strong>, <strong>silla de ruedas adaptada</strong> (la estándar la formula el médico general) y <strong>dolor complejo</strong> o de difícil control.</p>
+<table class="caption-top table">
+<caption>Fisioterapia institucional o programa domiciliario</caption>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Programa institucional de fisioterapia</th>
+<th>Programa domiciliario desde la consulta</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Postoperatorio musculoesquelético con protocolo</td>
+<td>Adulto sedentario sin patología (la fisioterapia no sustituye al gimnasio)</td>
+</tr>
+<tr class="even">
+<td>Fase subaguda de ACV, TCE o lesión medular</td>
+<td>Lumbalgia aguda inespecífica en mejoría</td>
+</tr>
+<tr class="odd">
+<td>Reentrenamiento motor específico</td>
+<td>Dolor crónico en paciente motivado y adherente</td>
+</tr>
+<tr class="even">
+<td>Déficit persistente más allá de 4–6 semanas de manejo adecuado</td>
+<td>Paciente con programa activo que solo requiere ajustes</td>
+</tr>
+<tr class="odd">
+<td>Rehabilitación cardíaca, pulmonar u oncológica; modalidades que requieren equipo</td>
+<td>Baja probabilidad de beneficio (demencia avanzada, falta de adherencia documentada)</td>
+</tr>
+</tbody>
+</table>
+<p>Se remite <strong>primero al fisiatra</strong> cuando hay espasticidad candidata a toxina o fenol, una órtesis que condiciona la fisioterapia, dolor complejo, comorbilidad compleja (cardiopatía descompensada, EPOC con desaturación, anticoagulación, osteoporosis severa) o un plan multidisciplinario que requiere coordinación. La remisión (media página) agrega restricciones, comorbilidades, medicación, frecuencia y duración propuestas (p.&nbsp;ej., 3 sesiones por semana durante 8 semanas) y los datos del remitente.</p>
+<p><strong>Educación terapéutica.</strong> Se acuerdan metas medibles (subir las escaleras de la casa, cargar al nieto) y se comprueba la comprensión pidiendo al paciente que explique con sus palabras lo que va a hacer en casa. El cuidador recibe entrenamiento en transferencias y cambios de posición cada 2 horas en el postrado.</p>
+</section>
+<section id="lo-mínimo-en-la-consulta-de-quince-minutos" class="level2">
+<h2 class="anchored" data-anchor-id="lo-mínimo-en-la-consulta-de-quince-minutos">Lo mínimo en la consulta de quince minutos</h2>
+<p>Paciente prototipo: adulto con dolor crónico musculoesquelético no oncológico.</p>
+<ol type="1">
+<li><strong>¿Qué dolor?</strong> Localización, intensidad, duración, banderas rojas; agudo postraumático u oncológico frente a crónico no oncológico (capítulo 4).</li>
+<li><strong>¿Qué nivel de actividad?</strong> «En una semana habitual, ¿cuántos minutos camina o se ejercita?». Por debajo de 150 min/semana, la prescripción de ejercicio es prioritaria sobre cualquier ajuste farmacológico.</li>
+<li><strong>¿Programa supervisado o domiciliario?</strong> El domiciliario con seguimiento mensual basta en la mayoría.</li>
+</ol>
+<p><strong>Receta operativa:</strong> educación (3–5 min: el dolor crónico no equivale a daño persistente, el reposo prolongado empeora, el ejercicio es analgesia); prescripción FITT escrita (aeróbico moderado 30–40 min, 3–5 veces por semana, más fuerza progresiva 2–3 veces por semana); analgesia según el mecanismo y el territorio (AINE en ciclo corto en patrón lumbar regional, no en el adulto mayor); control a las 4–6 semanas.</p>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Remisión.</strong> Espasticidad clínicamente significativa, indicación de órtesis o prótesis, silla de ruedas adaptada y dolor complejo o de difícil control. Una remisión que dice «terapia física» es una remisión perdida: diagnóstico funcional, objetivo, precauciones y lo que ya se hizo.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="caso-clínico" class="level2">
+<h2 class="anchored" data-anchor-id="caso-clínico">Caso clínico</h2>
+<div id="c09-e01" class="ejercicio">
+<p>Mujer de 73 años con hipertensión (amlodipino, enalapril), diabetes tipo 2 (metformina), gonartrosis bilateral sintomática y SAHOS leve. Consulta porque le duelen las rodillas y ya no puede ir a misa. IMC 28; una caída en los últimos 6 meses, sin lesión; TUG 19 s; velocidad de marcha 0,72 m/s. TA 136/82 sentada y 124/78 de pie; glucemia 118 mg/dL.</p>
+<p>¿Qué afirmaciones son correctas?</p>
+<div class="opciones">
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">El riesgo de caída es intermedio: una caída no grave con alteración de la marcha.</label></li>
+<li><label><input type="checkbox">La prueba de ortostatismo es positiva, porque la sistólica baja al ponerse de pie.</label></li>
+<li><label><input type="checkbox" checked="">Una prescripción adecuada incluye aeróbico de bajo impacto, 20 min/día, 5 días/semana, con Borg modificado 4–5, y fortalecimiento de <em>quadriceps femoris</em> y glúteos.</label></li>
+<li><label><input type="checkbox">Como tiene diabetes y riesgo de caída, se aplaza el ejercicio hasta la valoración por fisiatría.</label></li>
+<li><label><input type="checkbox" checked="">Se remite a fisiatría si no mejora en 8 semanas o ante una nueva caída.</label></li>
+</ul>
+</div>
+<div class="respuesta-modelo">
+<p>La velocidad de marcha (&lt; 0,8 m/s) y el TUG (&gt; 15 s) están alterados y hubo una caída no grave: <strong>riesgo intermedio</strong>, que indica un programa dirigido de fuerza y equilibrio. La sistólica baja 12 mmHg, por debajo del umbral de 20, y no hay síntomas: el ortostatismo es negativo. Con metformina y glucemia de 118 mg/dL no hay riesgo de hipoglucemia, de modo que no hay contraindicación. El plan del libro: educación sobre gonartrosis y ejercicio; bicicleta estática o caminata en plano 20 min/día, 5 días/semana, Borg 4–5; sentadillas con apoyo, 3 series de 10, dos veces por semana; equilibrio monopodal con apoyo; revisar las alfombras; control en 4 semanas y remisión a fisiatría si no mejora en 8 semanas o ante una nueva caída.</p>
+</div>
+</div>
+</section>
+<section id="preguntas-de-práctica" class="level2">
+<h2 class="anchored" data-anchor-id="preguntas-de-práctica">Preguntas de práctica</h2>
+<p>Estas preguntas no cuentan para la nota. Cuando las domine, pase a la <a href="../capitulos/cap09-evaluacion.html">evaluación del capítulo</a>.</p>
+<div class="quiz" data-quiz="cap09"><script type="application/json">{"capitulo":"9","preguntas":[{"enunciado":"Un hombre de 40 años tiene una frecuencia cardíaca de reposo de 70 lpm. Con la FCmáx estimada por Tanaka (180 lpm), ¿cuál es su frecuencia objetivo al 50 % de la reserva según Karvonen?","explicacion":"FC objetivo = FC reposo + % intensidad × (FCmáx − FC reposo) = 70 + 0,5 × (180 − 70) = 125 lpm. Karvonen incorpora la FC de reposo e individualiza el objetivo.","fuente":"Cap. 9, «Capacidad aeróbica e intensidad del entrenamiento»","id":"c09-q01","opciones":[{"correcta":true,"texto":"125 lpm"},{"explicacion":"Es el 50 % de la FCmáx; Karvonen trabaja sobre la reserva y suma la FC de reposo.","texto":"90 lpm"},{"explicacion":"Es solo el 50 % de la reserva (110 lpm), sin sumar la FC de reposo.","texto":"55 lpm"},{"explicacion":"No resulta de la fórmula; corresponde a una intensidad mayor.","texto":"145 lpm"}],"tipo":"unica"},{"enunciado":"En un paciente que toma betabloqueadores, la frecuencia cardíaca objetivo calculada con Karvonen es una guía fiable de la intensidad.","explicacion":"Con betabloqueadores la FCmáx cae 20–30 % y las fórmulas pierden validez. Se prescribe por esfuerzo percibido con la escala de Borg modificada (4–6 moderada, 7–8 vigorosa) o con el <em>talk test<\/em>.","fuente":"Cap. 9, «Dónde fallan las fórmulas, y qué hacer entonces»","id":"c09-q02","respuesta":"falso","tipo":"vf"},{"enunciado":"Una paciente camina 20 minutos, 3 días por semana, sin molestias. ¿Cómo se progresa su programa aeróbico?","explicacion":"Se aumenta cerca del 10 % por semana una sola de las variables (frecuencia, duración o intensidad). En el aeróbico, primero el tiempo y después la intensidad.","fuente":"Cap. 9, «Progresión»","id":"c09-q03","opciones":[{"correcta":true,"texto":"Aumentando cerca del 10 % una sola variable por semana"},{"explicacion":"Se modifica una sola variable a la vez, nunca dos al tiempo.","texto":"Duplicando el tiempo y subiendo la intensidad la misma semana"},{"explicacion":"Saltar a la dosis recomendada en un paciente que está empezando favorece el abandono.","texto":"Pasando de inmediato a 150 minutos semanales"},{"explicacion":"Una prescripción sin plan de progresión termina por estancarse.","texto":"Manteniendo la misma dosis indefinidamente"}],"tipo":"unica"},{"enunciado":"Una paciente con fatiga y dolor difuso de un año, con estudios que descartaron razonablemente una causa estructural, pregunta qué tiene. ¿Cuál es la conducta que propone el capítulo?","explicacion":"Se afirma que los síntomas son reales y comunes, que existe una explicación y que la mayoría mejora; se explica el mecanismo (un sistema de alarma que se quedó encendido) y se reintroduce la actividad de forma gradual.","fuente":"Cap. 9, «Cómo conducir la consulta»","id":"c09-q04","opciones":[{"correcta":true,"texto":"Afirmar el diagnóstico de forma positiva y explicar el mecanismo"},{"explicacion":"Esa frase deja a la paciente en la incertidumbre y empuja a más estudios.","texto":"Decirle que no se le encontró nada"},{"explicacion":"La búsqueda persistente de una causa biomédica es uno de los sostenedores del cuadro.","texto":"Solicitar nuevos estudios hasta encontrar la causa"},{"explicacion":"Afirmar evita el matiz peyorativo de «psicológico» o «no orgánico».","texto":"Explicarle que el síntoma es psicológico"}],"tipo":"unica"},{"enunciado":"Un hombre de 78 años se ha caído dos veces en los últimos 12 meses, sin lesión. ¿En qué nivel de riesgo de caídas se ubica?","explicacion":"Dos o más caídas en 12 meses, una caída con lesión, la fragilidad, la incapacidad de levantarse solo en una hora o la sospecha de síncope definen el riesgo alto: valoración multifactorial e intervención multidominio.","fuente":"Cap. 9, «Lo esencial en la consulta del médico general» (caídas)","id":"c09-q05","opciones":[{"correcta":true,"texto":"Alto"},{"explicacion":"El riesgo bajo admite como máximo una caída no grave sin alteración de la marcha.","texto":"Bajo"},{"explicacion":"El intermedio es una caída no grave con problemas de marcha o equilibrio.","texto":"Intermedio"},{"explicacion":"La estratificación es clínica; la densitometría evalúa el riesgo de fractura.","texto":"No se puede estratificar sin densitometría"}],"tipo":"unica"},{"enunciado":"Una mujer sedentaria con diabetes tipo 2, sin síntomas cardiovasculares, quiere empezar a caminar. Según el tamizaje preparticipación, ¿qué corresponde?","explicacion":"En quien no hace ejercicio regular y tiene enfermedad conocida (cardiovascular, metabólica o renal) sin síntomas, el aval médico se obtiene antes de iniciar ejercicio de cualquier intensidad.","fuente":"Cap. 9, «Tamizaje preparticipación»","id":"c09-q06","opciones":[{"correcta":true,"texto":"Aval médico antes de iniciar ejercicio de cualquier intensidad"},{"explicacion":"Eso aplica a quien no tiene enfermedad ni síntomas.","texto":"Iniciar sin aval a intensidad ligera a moderada"},{"explicacion":"El ACSM ya no considera obligatoria la prueba de esfuerzo en asintomáticos.","texto":"Prueba de esfuerzo obligatoria antes de cualquier actividad"},{"explicacion":"En una persona sedentaria con enfermedad conocida se requiere aval antes de iniciar.","texto":"Iniciar directamente a intensidad vigorosa"}],"tipo":"unica"}],"titulo":"Prescripción de ejercicio y recuperación funcional"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap08-evaluacion.html" class="pagination-link" aria-label="Evaluación · capítulo 8">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Evaluación · capítulo 8</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap09-evaluacion.html" class="pagination-link" aria-label="Evaluación · capítulo 9">
+        <span class="nav-page-text">Evaluación · capítulo 9</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

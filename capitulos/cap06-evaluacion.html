@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evaluación · capítulo 6 – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap07-electrodiagnostico.html" rel="next">
+<link href="../capitulos/cap06-problemas-frecuentes.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap06-evaluacion.html">Evaluación · capítulo 6</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap06-evaluacion.html">Evaluación · capítulo 6</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Evaluación · capítulo 6</h1>
+<p class="subtitle lead">Problemas frecuentes en consulta</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="evaluacion" data-quiz="cap06"><script type="application/json">{"capitulo":"6","escala":"5","minutos":"15","nota_minima":"3.5","por_intento":"10","preguntas":[{"enunciado":"Un hombre de 50 años, pintor, tiene dolor lateral del hombro desde hace un mes, sin trauma, sin debilidad marcada y sin banderas rojas. ¿Qué se hace con la imagen?","explicacion":"En el cuadro típico, atraumático, sin banderas rojas y sin debilidad marcada, no se recomienda imagen inicial para confirmar la tendinopatía del manguito.","fuente":"Cap. 6, «Síndrome de manguito rotador», Imágenes","id":"c06-b01","opciones":[{"correcta":true,"texto":"No se pide imagen inicial"},{"explicacion":"La resonancia se reserva para caracterización anatómica, planeación quirúrgica o cuando la ecografía no resuelve.","texto":"Resonancia para descartar ruptura parcial"},{"explicacion":"En el cuadro típico la imagen temprana identifica hallazgos incidentales y favorece el sobrediagnóstico.","texto":"Ecografía para confirmar la tendinopatía antes de iniciar el ejercicio"},{"explicacion":"La radiografía es útil ante sospecha de fractura, luxación, artrosis o tendinopatía calcificada.","texto":"Radiografía de rutina en todo dolor de hombro"}],"tipo":"unica"},{"enunciado":"En el estudio poblacional FIMAGE, con resonancia de ambos hombros en adultos de 41 a 76 años, ¿qué proporción tenía alguna alteración del manguito?","explicacion":"El 98,7 % tenía alguna alteración, presente en el 96 % de los hombros sin síntomas y en el 98 % de los dolorosos. Un informe de tendinopatía o ruptura parcial después de los 40 años no explica por sí solo el dolor.","fuente":"Cap. 6, «Síndrome de manguito rotador», Imágenes","id":"c06-b02","opciones":[{"correcta":true,"texto":"98,7 %"},{"explicacion":"El 25 % corresponde solo a la tendinopatía.","texto":"25 %"},{"explicacion":"El 62 % corresponde a la ruptura parcial.","texto":"62 %"},{"explicacion":"El 11 % corresponde a la ruptura completa.","texto":"11 %"}],"tipo":"unica"},{"enunciado":"Cuando hace falta imagen en un trastorno del manguito rotador, ¿cuál es la primera opción razonable?","explicacion":"La ecografía es primera opción por disponibilidad, costo y rendimiento similar a la resonancia para confirmar los trastornos del manguito.","fuente":"Cap. 6, «Síndrome de manguito rotador», Imágenes","id":"c06-b03","opciones":[{"correcta":true,"texto":"La ecografía"},{"explicacion":"Se reserva para mejor caracterización anatómica, planeación quirúrgica o cuando la ecografía no resuelve.","texto":"La resonancia magnética"},{"explicacion":"El capítulo no la propone para el manguito.","texto":"La tomografía"},{"explicacion":"La radiografía no confirma los trastornos del manguito; se pide por fractura, luxación, artrosis o calcificación.","texto":"La radiografía simple"}],"tipo":"unica"},{"enunciado":"En la tendinopatía del manguito no calcificada, ¿qué lugar tienen la onda de choque y el ultrasonido terapéutico?","explicacion":"La onda de choque puede considerarse en la tendinopatía calcificada, pero no en la no calcificada; el ultrasonido terapéutico no se recomienda. El eje es el ejercicio terapéutico.","fuente":"Cap. 6, «Síndrome de manguito rotador», Manejo inicial","id":"c06-b04","opciones":[{"correcta":true,"texto":"Ninguna de las dos está indicada"},{"explicacion":"La onda de choque se considera solo en la tendinopatía calcificada y el ultrasonido terapéutico no se recomienda.","texto":"Ambas son coadyuvantes de primera línea"},{"explicacion":"La onda de choque no se indica en la forma no calcificada.","texto":"La onda de choque sí; el ultrasonido terapéutico no"},{"explicacion":"No se recomienda como tratamiento aislado ni como complemento rutinario.","texto":"El ultrasonido terapéutico como complemento rutinario"}],"tipo":"unica"},{"enunciado":"Un hombre de 58 años se cae sobre el hombro derecho y desde entonces no logra elevar el brazo. ¿Cuál es la conducta?","explicacion":"Una caída, luxación o la incapacidad súbita para elevar el brazo obligan a descartar ruptura aguda, fractura o luxación, con imagen y remisión prioritaria.","fuente":"Cap. 6, «Síndrome de manguito rotador», Anamnesis dirigida","id":"c06-b05","opciones":[{"correcta":true,"texto":"Imagen y remisión prioritaria"},{"explicacion":"El manejo conservador aplica al cuadro atraumático, sin incapacidad súbita para elevar el brazo.","texto":"Manejo conservador de 6 a 12 semanas y reevaluar"},{"explicacion":"La infiltración no se plantea antes de descartar lesión estructural aguda.","texto":"Infiltración subacromial para permitir el ejercicio"},{"explicacion":"La incapacidad súbita para elevar el brazo tras trauma no admite espera.","texto":"Acetaminofén y control en un mes"}],"tipo":"unica"},{"enunciado":"¿Cuál es el hallazgo histológico de la epicondilitis lateral?","explicacion":"La epicondilitis es una lesión degenerativa de la inserción del <em>extensor carpi radialis brevis<\/em>; la ausencia de inflamación explica la eficacia limitada de los AINE.","fuente":"Cap. 6, «Epicondilitis lateral y medial»","id":"c06-b06","opciones":[{"correcta":true,"texto":"Displasia angiofibroblástica"},{"explicacion":"Pese al nombre, no es un proceso inflamatorio.","texto":"Infiltrado neutrofílico agudo de la inserción"},{"explicacion":"No es el hallazgo que describe el capítulo.","texto":"Calcificación de la inserción extensora"},{"explicacion":"La lesión está en la inserción tendinosa, no en la sinovial.","texto":"Sinovitis del compartimento radiocapitelar"}],"tipo":"unica"},{"enunciado":"El examinador palpa el epicóndilo lateral mientras prona pasivamente el antebrazo, flexiona la muñeca y extiende el codo. ¿Qué prueba es?","explicacion":"La prueba de Mill reproduce el dolor del epicóndilo lateral con maniobras pasivas: pronación, flexión de la muñeca y extensión del codo.","fuente":"Cap. 6, «Epicondilitis lateral y medial», Examen","id":"c06-b07","opciones":[{"correcta":true,"texto":"Mill"},{"explicacion":"Maudsley es la extensión resistida del tercer dedo.","texto":"Maudsley"},{"explicacion":"Cozen es la extensión resistida del carpo.","texto":"Cozen"},{"explicacion":"Finkelstein explora el primer compartimento extensor de la muñeca.","texto":"Finkelstein"}],"tipo":"unica"},{"enunciado":"Un golfista con epicondilitis medial refiere además parestesias en el quinto dedo. ¿Qué se sospecha?","explicacion":"La neuropatía cubital coexiste con la epicondilitis medial con frecuencia mucho mayor que en la población general (53 % en la serie de Gabel y Morrey); es la forma tipo II de su clasificación y justifica remitir.","fuente":"Cap. 6, «Epicondilitis lateral y medial»","id":"c06-b08","opciones":[{"correcta":true,"texto":"Neuropatía cubital asociada"},{"explicacion":"El quinto dedo es territorio cubital, no del mediano.","texto":"Síndrome del túnel del carpo"},{"explicacion":"Una epicondilitis no complicada no da parestesias en el quinto dedo.","texto":"Evolución habitual de la epicondilitis"},{"explicacion":"De Quervain da dolor en la cara radial de la muñeca.","texto":"Tenosinovitis de De Quervain"}],"tipo":"unica"},{"enunciado":"¿Qué tendones están comprometidos en la tenosinovitis de De Quervain?","explicacion":"De Quervain es la inflamación del <em>abductor pollicis longus<\/em> y del <em>extensor pollicis brevis<\/em> a su paso por el primer compartimento extensor.","fuente":"Cap. 6, «Tenosinovitis de De Quervain»","id":"c06-b09","opciones":[{"correcta":true,"texto":"<em>Abductor pollicis longus<\/em> y <em>extensor pollicis brevis<\/em>"},{"explicacion":"No pasan por el primer compartimento extensor.","texto":"<em>Extensor pollicis longus<\/em> y <em>extensor indicis<\/em>"},{"explicacion":"Son flexores de la cara volar.","texto":"<em>Flexor carpi radialis<\/em> y <em>palmaris longus<\/em>"},{"explicacion":"El <em>extensor carpi radialis brevis<\/em> es el de la epicondilitis lateral.","texto":"<em>Extensor carpi radialis brevis<\/em> y <em>longus<\/em>"}],"tipo":"unica"},{"enunciado":"¿Qué patrón de síntomas aumenta la sospecha de síndrome del túnel del carpo?","explicacion":"Es típico que las parestesias del mediano predominen en la noche, despierten al paciente y mejoren al sacudir la mano, sobre todo cuando respetan el quinto dedo.","fuente":"Cap. 6, «Síndrome del túnel del carpo», Anamnesis dirigida","id":"c06-b10","opciones":[{"correcta":true,"texto":"Parestesias nocturnas en los tres primeros dedos"},{"explicacion":"El compromiso del quinto dedo orienta a neuropatía cubital o radiculopatía C8.","texto":"Parestesias en el quinto dedo y el borde cubital de la mano"},{"explicacion":"Es el cuadro de De Quervain.","texto":"Dolor en la cara radial de la muñeca al desviarla hacia cubital"},{"explicacion":"Es el cuadro de la compresión del nervio radial.","texto":"Parestesias en el dorso de la mano tras dormir con el brazo colgando"}],"tipo":"unica"},{"enunciado":"¿En qué consiste la prueba de Durkan?","explicacion":"Durkan es la compresión carpal sostenida unos 30 segundos; es positiva si reproduce los síntomas típicos. Es la maniobra elegida para el túnel del carpo en la consulta breve.","fuente":"Cap. 6, «Síndrome del túnel del carpo», Examen físico","id":"c06-b11","opciones":[{"correcta":true,"texto":"Compresión sostenida del túnel del carpo, unos 30 s"},{"explicacion":"Es la prueba de Phalen.","texto":"Flexión máxima de ambas muñecas durante 30 a 60 segundos"},{"explicacion":"Es el signo de Tinel.","texto":"Percusión sobre la cara volar de la muñeca"},{"explicacion":"Es la prueba de Eichhoff, para De Quervain.","texto":"Desviación cubital de la muñeca con el pulgar dentro del puño"}],"tipo":"unica"},{"enunciado":"¿Cuál es la primera intervención en el síndrome del túnel del carpo leve a moderado sin signos de severidad?","explicacion":"La férula neutra, preferiblemente antebraquiopalmar y nocturna, evita las posiciones que aumentan la presión en el túnel durante el sueño. Se reevalúa a las 6 a 8 semanas.","fuente":"Cap. 6, «Manejo inicial desde atención primaria»","id":"c06-b12","opciones":[{"correcta":true,"texto":"Férula de muñeca en posición neutra, de uso nocturno"},{"explicacion":"Puede considerarse si persiste pese a la férula; no es la primera intervención.","texto":"Infiltración con corticoide"},{"explicacion":"Los AINE no modifican la compresión ni sustituyen la férula.","texto":"AINE durante un mes"},{"explicacion":"La férula busca evitar la flexión o extensión sostenida: va en posición neutra.","texto":"Férula con la muñeca en extensión de 30°"}],"tipo":"unica"},{"enunciado":"Un paciente con STC tiene en la neuroconducción un grado moderado de Padua. Con el cambio de su actividad laboral y la férula mejora de forma clara. ¿Qué conducta admite el capítulo?","explicacion":"En el grado moderado la indicación general es quirúrgica, con un matiz: si mejora con el cambio de la actividad laboral y la férula, puede seguirse de forma conservadora. Si no mejora, la descompresión es la conducta.","fuente":"Cap. 6, «Cuándo el manejo deja de ser conservador»","id":"c06-b13","opciones":[{"correcta":true,"texto":"Seguir de forma conservadora y controlarlo"},{"explicacion":"La indicación general es quirúrgica, pero el moderado que mejora admite seguimiento conservador.","texto":"Descompresión inmediata, porque el grado moderado es siempre quirúrgico"},{"explicacion":"El capítulo no propone esa conducta.","texto":"Repetir el estudio cada mes hasta que se normalice"},{"explicacion":"No es la conducta descrita.","texto":"Infiltraciones repetidas para consolidar la mejoría"}],"tipo":"unica"},{"enunciado":"Una mujer de 70 años tiene un STC de grado extremo, con respuestas motora y sensitiva ausentes. ¿Qué se recomienda?","explicacion":"En los grados severo y extremo el manejo quirúrgico es siempre preferible: detiene la progresión, alivia el dolor y la parestesia nocturna y deja abierta una recuperación parcial.","fuente":"Cap. 6, «Cuándo el manejo deja de ser conservador»","id":"c06-b14","opciones":[{"correcta":true,"texto":"Manejo quirúrgico"},{"explicacion":"Que las respuestas estén ausentes no significa que no haya nada que ganar.","texto":"Manejo conservador, porque ya no hay nada que ganar"},{"explicacion":"Ese esquema es para el STC leve o moderado.","texto":"Férula nocturna y reevaluación en 6 a 8 semanas"},{"explicacion":"La infiltración no se indica ante signos de severidad.","texto":"Infiltración con corticoide como alternativa a la cirugía"}],"tipo":"unica"},{"enunciado":"¿En qué situación está indicada la neuroconducción en un paciente con sospecha de túnel del carpo?","explicacion":"El estudio se pide ante síntomas atípicos, duda diagnóstica, sospecha de radiculopatía, polineuropatía u otro atrapamiento, déficit motor, atrofia tenar, falla del manejo conservador o consideración de cirugía.","fuente":"Cap. 6, «Confirmación diagnóstica»","id":"c06-b15","opciones":[{"correcta":true,"texto":"Síntomas en el quinto dedo con dolor cervical irradiado"},{"explicacion":"En ese caso el diagnóstico inicial puede ser clínico.","texto":"Cuadro típico leve, sin déficit motor ni atrofia"},{"explicacion":"Las maniobras no diagnostican por sí solas, pero un Phalen positivo no es indicación de estudio.","texto":"Phalen positivo aislado"},{"explicacion":"La férula se inicia con el diagnóstico clínico.","texto":"Antes de formular la férula nocturna"}],"tipo":"unica"},{"enunciado":"Una mujer en el tercer trimestre de embarazo tiene un STC leve. ¿Cuál es la conducta?","explicacion":"En el embarazo se indica férula nocturna y seguimiento posparto, dado que muchos casos mejoran tras el parto; la persistencia posparto es motivo de remisión.","fuente":"Cap. 6, «Manejo inicial desde atención primaria»","id":"c06-b16","opciones":[{"correcta":true,"texto":"Férula nocturna y seguimiento posparto"},{"explicacion":"El STC leve se maneja de forma conservadora; muchos casos mejoran tras el parto.","texto":"Descompresión antes del parto"},{"explicacion":"El cuadro típico leve no requiere estudio inmediato.","texto":"Electrodiagnóstico inmediato"},{"explicacion":"No se recomiendan como manejo inicial rutinario.","texto":"Corticoides orales"}],"tipo":"unica"},{"enunciado":"Un voleibolista tiene atrofia aislada del <em>infraspinatus<\/em>, sin dolor. ¿Dónde está la lesión más probable?","explicacion":"El atrapamiento en la espinoglenoidea produce atrofia aislada del <em>infraspinatus<\/em>, sin dolor; es típico en deportes de lanzamiento.","fuente":"Cap. 6, «Lesiones de los nervios proximales del miembro superior»","id":"c06-b17","opciones":[{"correcta":true,"texto":"Nervio supraescapular en la escotadura espinoglenoidea"},{"explicacion":"Ese sitio da dolor de hombro y debilidad.","texto":"Nervio supraescapular en la escotadura supraescapular"},{"explicacion":"El axilar da debilidad del <em>deltoideus<\/em> e hipoestesia lateral del hombro.","texto":"Nervio axilar"},{"explicacion":"Da escápula alada medial por debilidad del <em>serratus anterior<\/em>.","texto":"Nervio torácico largo"}],"tipo":"unica"},{"enunciado":"Tras una biopsia ganglionar cervical, un paciente presenta hombro caído, debilidad para la abducción del brazo y escápula alada lateral. ¿Qué nervio se lesionó?","explicacion":"El nervio accesorio es lesionable durante biopsias ganglionares cervicales y se manifiesta con hombro caído, debilidad para la abducción y escápula alada lateral.","fuente":"Cap. 6, «Lesiones de los nervios proximales del miembro superior»","id":"c06-b18","opciones":[{"correcta":true,"texto":"Accesorio"},{"explicacion":"Su lesión da escápula alada medial.","texto":"Torácico largo"},{"explicacion":"Da dolor interescapular y atrofia del <em>rhomboideus<\/em>.","texto":"Dorsal de la escápula"},{"explicacion":"Da debilidad del <em>supraspinatus<\/em> e <em>infraspinatus<\/em>, no escápula alada.","texto":"Supraescapular"}],"tipo":"unica"},{"enunciado":"Un hombre despierta con mano caída tras dormir con el brazo colgando de una silla después de beber. ¿Qué hallazgo se espera?","explicacion":"La compresión del radial en el canal de torsión da mano caída con extensión del codo, supinación y reflejo tricipital preservados. El capítulo la presenta como neurapraxia con recuperación en semanas a pocos meses.","fuente":"Cap. 6, «Lesiones de los nervios proximales del miembro superior»","id":"c06-b19","opciones":[{"correcta":true,"texto":"Extensión del codo y reflejo tricipital conservados"},{"explicacion":"Las ramas del tríceps salen proximales al sitio de compresión; el reflejo se conserva.","texto":"Reflejo tricipital abolido"},{"explicacion":"Es territorio cubital.","texto":"Hipoestesia del quinto dedo"},{"explicacion":"La supinación está preservada en la parálisis del sábado por la noche.","texto":"Debilidad de la supinación"}],"tipo":"unica"},{"enunciado":"Un paciente tiene dolor de cadera de localización lateral y glútea. ¿A qué orienta?","explicacion":"Dolor inguinal o anterior → intraarticular; lateral o glúteo → extraarticular (tendinopatía glútea, bursitis trocantérica); por debajo de la rodilla o con parestesias → radiculopatía.","fuente":"Cap. 6, «Examen del miembro inferior», Cadera","id":"c06-b20","opciones":[{"correcta":true,"texto":"Causa extraarticular, como la tendinopatía glútea"},{"explicacion":"El dolor intraarticular es inguinal o anterior.","texto":"Patología intraarticular de cadera"},{"explicacion":"La radiculopatía se proyecta por debajo de la rodilla o con parestesias.","texto":"Radiculopatía lumbar con dolor referido a la cadera"},{"explicacion":"La coxartrosis da dolor inguinal o en la cara anterior del muslo, no lateral.","texto":"Coxartrosis avanzada"}],"tipo":"unica"},{"enunciado":"En la prueba de FABER, el paciente refiere dolor en el glúteo y la región sacroilíaca. ¿Qué sugiere?","explicacion":"FABER (flexión, abducción y rotación externa): dolor inguinal → patología intraarticular de cadera; dolor glúteo o sacroilíaco → sacroileítis.","fuente":"Cap. 6, «Examen del miembro inferior», Cadera","id":"c06-b21","opciones":[{"correcta":true,"texto":"Sacroileítis"},{"explicacion":"La patología intraarticular da dolor inguinal en el FABER.","texto":"Patología intraarticular de cadera"},{"explicacion":"La meralgia da disestesia anterolateral del muslo, no dolor provocado por el FABER.","texto":"Meralgia parestésica"},{"explicacion":"El FABER explora cadera y sacroilíaca.","texto":"Lesión meniscal"}],"tipo":"unica"},{"enunciado":"Una deportista sufre una desaceleración brusca con dolor y derrame de rodilla. ¿Qué prueba es la más sensible para la lesión que se sospecha?","explicacion":"La desaceleración brusca orienta al cruzado anterior; el Lachman (flexión de 20–30°, tracción anterior de la tibia) es la prueba más sensible.","fuente":"Cap. 6, «Examen del miembro inferior», Rodilla","id":"c06-b22","opciones":[{"correcta":true,"texto":"Lachman"},{"explicacion":"Explora el menisco y su sensibilidad es modesta.","texto":"McMurray"},{"explicacion":"Explora el cruzado posterior.","texto":"Cajón posterior"},{"explicacion":"Explora el colateral medial, que se lesiona con el trauma en valgo.","texto":"Estrés en valgo"}],"tipo":"unica"},{"enunciado":"Un hombre de 55 años tiene una lesión meniscal degenerativa con dolor, sin bloqueo mecánico. ¿Cuál es el manejo inicial?","explicacion":"En la lesión meniscal degenerativa, salvo bloqueo mecánico verdadero, el manejo inicial es rehabilitador, no quirúrgico.","fuente":"Cap. 6, «Tratamiento de la rodilla: primero el ejercicio»","id":"c06-b23","opciones":[{"correcta":true,"texto":"Rehabilitación con ejercicio"},{"explicacion":"El ejercicio no es inferior a la meniscectomía en este cuadro (ensayo ESCAPE).","texto":"Meniscectomía artroscópica parcial"},{"explicacion":"La remisión ortopédica se reserva para el bloqueo mecánico verdadero.","texto":"Resonancia y remisión ortopédica"},{"explicacion":"La progresión del ejercicio, no el reposo, mejora el cuadro.","texto":"Reposo hasta que ceda el dolor"}],"tipo":"unica"},{"enunciado":"¿Cuál es la queja funcional más característica de la coxartrosis?","explicacion":"La dificultad para ponerse zapatos y medias es la queja funcional más característica de la coxartrosis y la que conviene preguntar directamente.","fuente":"Cap. 6, «Coxartrosis»","id":"c06-b24","opciones":[{"correcta":true,"texto":"Dificultad para ponerse zapatos y medias"},{"explicacion":"Es una queja del hombro.","texto":"Dificultad para peinarse"},{"explicacion":"Es una de las quejas que definen la discapacidad en la gonartrosis.","texto":"Dificultad para bajar escaleras y levantarse de una silla baja"},{"explicacion":"Es una queja del túnel del carpo.","texto":"Caída de objetos de la mano"}],"tipo":"unica"},{"enunciado":"Una mujer de 62 años con gonartrosis teme que el ejercicio «desgaste más» la rodilla. ¿Qué dice la evidencia del capítulo?","explicacion":"El fortalecimiento del <em>quadriceps femoris<\/em> y de la cadera, con aeróbico de bajo impacto, reduce el dolor con efecto comparable al de los AINE; el ensayo START mostró que la fuerza de alta intensidad es segura.","fuente":"Cap. 6, «Gonartrosis»","id":"c06-b25","opciones":[{"correcta":true,"texto":"La fuerza de alta intensidad es segura (ensayo START)"},{"explicacion":"El capítulo no hace esa restricción.","texto":"Solo es seguro el ejercicio en piscina"},{"explicacion":"Su efecto es comparable al de los AINE y sin sus riesgos.","texto":"El ejercicio es seguro, pero su efecto es inferior al de los AINE"},{"explicacion":"El ejercicio es la piedra angular del tratamiento.","texto":"Se prefiere reposo relativo mientras haya dolor"}],"tipo":"unica"},{"enunciado":"Un corredor tiene dolor lateral del tobillo tres meses después de un esguince por inversión. Duele por detrás del maléolo lateral y con la eversión resistida. ¿Qué estudio es de elección para ver los tendones?","explicacion":"En la tendinopatía de los peroneos la ecografía es dinámica, muestra el engrosamiento y la tenosinovitis y permite demostrar la subluxación.","fuente":"Cap. 6, «Tendinopatía de los peroneos»","id":"c06-b26","opciones":[{"correcta":true,"texto":"Ecografía"},{"explicacion":"La ecografía, a diferencia de la resonancia, permite demostrar la subluxación con el pie en movimiento.","texto":"Resonancia magnética"},{"explicacion":"Descarta fractura y valora el retropié, pero no muestra los tendones.","texto":"Radiografía simple"},{"explicacion":"No evalúa tendones.","texto":"Electromiografía"}],"tipo":"unica"},{"enunciado":"Según el ensayo OPTION-DM, ¿qué hacer con un paciente con dolor neuropático diabético que responde de forma parcial a un fármaco de primera línea?","explicacion":"Gabapentinoides, duloxetina y amitriptilina tienen eficacia similar; en la respuesta parcial, combinar dos de ellos mejora el control con buena tolerancia.","fuente":"Cap. 6, «Dolor neuropático: tratamiento farmacológico»","id":"c06-b27","opciones":[{"correcta":true,"texto":"Combinar dos de las clases de primera línea"},{"explicacion":"El capítulo no propone opioides para el dolor neuropático diabético.","texto":"Cambiar a un opioide"},{"explicacion":"Se titula hasta la dosis eficaz o máxima tolerada antes de declarar un fracaso.","texto":"Suspender y declarar fracaso terapéutico"},{"explicacion":"El estudio no está indicado en el cuadro típico.","texto":"Solicitar electrodiagnóstico antes de seguir"}],"tipo":"unica"},{"enunciado":"Un paciente diabético de 50 años tiene capsulitis adhesiva. ¿Qué precaución específica señala el capítulo?","explicacion":"El descontrol glicémico tras la infiltración es predecible y puede precipitar descompensaciones; se prefieren educación, ejercicio, férulas y manejo ergonómico.","fuente":"Cap. 6, «Dolor musculoesquelético del paciente diabético»","id":"c06-b28","opciones":[{"correcta":true,"texto":"No infiltrar de manera repetida con corticoide"},{"explicacion":"El ejercicio es primera línea también en el diabético.","texto":"Evitar el ejercicio terapéutico"},{"explicacion":"Se privilegian las medidas no farmacológicas y los AINE en cursos cortos.","texto":"Preferir opioides a los AINE"},{"explicacion":"No es una recomendación del capítulo.","texto":"Inmovilizar el hombro con cabestrillo hasta que ceda el dolor"}],"tipo":"unica"},{"enunciado":"Tras una fractura distal del radio, una paciente tiene dolor desproporcionado con alodinia, cambios de color y temperatura y edema. ¿Qué conducta corresponde?","explicacion":"La sospecha de síndrome doloroso regional complejo (criterios de Budapest) obliga a remisión temprana: permite iniciar pronto la terapia física activa, la desensibilización y el tratamiento multimodal.","fuente":"Cap. 6, «Síndrome doloroso regional complejo (SDRC)»","id":"c06-b29","opciones":[{"correcta":true,"texto":"Remisión temprana al fisiatra o al servicio de dolor"},{"explicacion":"El reconocimiento precoz mejora el pronóstico.","texto":"Esperar seis meses de evolución antes de plantear el diagnóstico"},{"explicacion":"Es una entidad de diagnóstico clínico.","texto":"Electrodiagnóstico para confirmar"},{"explicacion":"La posinmovilización es justamente un contexto de aparición.","texto":"Inmovilización prolongada"}],"tipo":"unica"},{"enunciado":"Un paciente tiene dolor crónico mecánico del codo sin déficit ni banderas rojas. ¿Qué plan corresponde en la consulta breve?","explicacion":"El escenario 4 (dolor crónico mecánico sin déficit) cierra con diagnóstico positivo, educación y un plan en cuatro líneas: AINE en ciclo corto si hay componente inflamatorio, ortesis si aplica, fisioterapia con ejercicio activo y control en 4–6 semanas.","fuente":"Cap. 6, «Lo mínimo en la consulta de quince minutos»","id":"c06-b30","opciones":[{"correcta":true,"texto":"AINE, ortesis, fisioterapia activa y control en 4–6 semanas"},{"explicacion":"Nunca opioides como primera línea en dolor mecánico crónico.","texto":"Opioide débil como primera línea, reposo absoluto y control en tres meses"},{"explicacion":"La resonancia no es de primera línea en atención primaria.","texto":"Resonancia antes de definir el tratamiento"},{"explicacion":"La remisión se reserva para trauma con lesión estructural o falla del manejo conservador.","texto":"Remisión a ortopedia"}],"tipo":"unica"}],"titulo":"Problemas frecuentes en consulta"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap06-problemas-frecuentes.html" class="pagination-link" aria-label="6 · Problemas frecuentes en consulta">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">6 · Problemas frecuentes en consulta</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap07-electrodiagnostico.html" class="pagination-link" aria-label="7 · Electrodiagnóstico aplicado">
+        <span class="nav-page-text">7 · Electrodiagnóstico aplicado</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

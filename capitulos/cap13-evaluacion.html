@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evaluación · capítulo 13 – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap14-habilitacion-infantil-2.html" rel="next">
+<link href="../capitulos/cap13-habilitacion-infantil-1.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap13-habilitacion-infantil-1.html">Rotación pediátrica · 8.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap13-evaluacion.html">Evaluación · capítulo 13</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap13-habilitacion-infantil-1.html">Rotación pediátrica · 8.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap13-evaluacion.html">Evaluación · capítulo 13</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Evaluación · capítulo 13</h1>
+<p class="subtitle lead">Habilitación infantil I: desarrollo, evaluación y tamizaje</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="evaluacion" data-quiz="cap13"><script type="application/json">{"capitulo":"13","escala":"5","minutos":"15","nota_minima":"3.5","por_intento":"10","preguntas":[{"enunciado":"¿Por qué en la mayoría de los cuadros del desarrollo se habla de habilitación y no de rehabilitación?","explicacion":"En el adulto se recupera una función que existió; en el niño, muchas capacidades todavía no se han adquirido y se trata de construirlas. La distinción no es absoluta: habilitar y rehabilitar conviven.","fuente":"Cap. 13, «Introducción: de la rehabilitación a la habilitación»","id":"c13-b01","opciones":[{"correcta":true,"texto":"Porque se construye una función que el niño aún no ha adquirido"},{"explicacion":"Hay situaciones de regresión (trauma craneoencefálico, enfermedades progresivas) en las que el niño sí pierde lo adquirido.","texto":"Porque en el niño no hay pérdida de funciones"},{"explicacion":"La familia es el eje del cuidado, pero el término alude a la función que se construye, no a quién la trabaja.","texto":"Porque la habilitación la hace solo la familia"},{"explicacion":"Es al revés; la plasticidad del primer año es la ventaja del lactante.","texto":"Porque el niño no tiene plasticidad cerebral suficiente"}],"tipo":"unica"},{"enunciado":"Un niño de 2 años que decía diez palabras y jugaba con sus hermanos dejó de hablar y de buscar el contacto en los últimos tres meses. ¿Qué patrón describe y qué implica?","explicacion":"La regresión es la adquisición de hitos y su posterior pérdida. Siempre es bandera roja (sugiere una enfermedad neurodegenerativa o metabólica) y obliga a estudiar al niño de inmediato.","fuente":"Cap. 13, «El neurodesarrollo normal»","id":"c13-b02","opciones":[{"correcta":true,"texto":"Regresión; es una bandera roja que obliga a estudiarlo"},{"explicacion":"No llegó tarde a un hito: perdió hitos que ya tenía.","texto":"Retraso; basta con vigilar en el siguiente control"},{"explicacion":"La disociación es una diferencia de ritmo entre dominios, no la pérdida de lo adquirido.","texto":"Disociación entre lenguaje y motricidad, sin urgencia"},{"explicacion":"La pérdida de hitos ya adquiridos nunca es normal.","texto":"Variación normal del desarrollo"}],"tipo":"unica"},{"enunciado":"En el marco CIF-NJ, ¿a qué plano corresponde «jugar con otros niños en el recreo del colegio»?","explicacion":"La CIF-NJ organiza al niño en funciones y estructuras, actividades y participación (jugar, integrarse a la familia y a la escuela).","fuente":"Cap. 13, «El marco CIF en la infancia (CIF-NJ)»","id":"c13-b03","opciones":[{"correcta":true,"texto":"Participación"},{"explicacion":"Ese plano incluye tono, fuerza, reflejos, visión y audición.","texto":"Funciones y estructuras"},{"explicacion":"Las actividades son tareas como rolar, sentarse, caminar, manipular o comunicar.","texto":"Actividades"},{"explicacion":"Jugar e integrarse a la escuela es participación en la vida social.","texto":"Factores personales"}],"tipo":"unica"},{"enunciado":"Una niña de 15 meses dice diez palabras con sentido, pero aún no logra sentarse sola. ¿Qué patrón de alteración presenta?","explicacion":"La disociación es una diferencia importante entre el ritmo de dos dominios, como un desarrollo motor muy por detrás del lenguaje.","fuente":"Cap. 13, «El neurodesarrollo normal»","id":"c13-b04","opciones":[{"correcta":true,"texto":"Disociación"},{"explicacion":"La desviación es el desarrollo no secuencial de un dominio, como el gateo no recíproco.","texto":"Desviación"},{"explicacion":"No ha perdido hitos adquiridos.","texto":"Regresión"},{"explicacion":"El retraso global compromete dos o más dominios; aquí el lenguaje es adecuado.","texto":"Retraso global"}],"tipo":"unica"},{"enunciado":"¿Cuál es un ejemplo de desviación del desarrollo?","explicacion":"La desviación es el desarrollo no secuencial de un dominio: el gateo no recíproco o la disfemia.","fuente":"Cap. 13, «El neurodesarrollo normal»","id":"c13-b05","opciones":[{"correcta":true,"texto":"Un gateo no recíproco"},{"explicacion":"Es una variación en la velocidad, no un desarrollo no secuencial.","texto":"Caminar a los 18 meses"},{"explicacion":"Eso es regresión.","texto":"Perder palabras ya adquiridas"},{"explicacion":"Eso es disociación.","texto":"Hablar bien con un retraso motor marcado"}],"tipo":"unica"},{"enunciado":"¿Qué define el retraso global del neurodesarrollo?","explicacion":"Retraso significativo (dos desviaciones estándar por debajo de la media) en dos o más dominios. Afecta al 1–3 % de los niños y obliga a buscar la causa y a derivar.","fuente":"Cap. 13, «El neurodesarrollo normal»","id":"c13-b06","opciones":[{"correcta":true,"texto":"Un retraso de dos desviaciones estándar en dos o más dominios"},{"explicacion":"Exige dos desviaciones estándar por debajo de la media y al menos dos dominios.","texto":"Un retraso de una desviación estándar en el dominio motor"},{"explicacion":"Es una descripción funcional que obliga a buscar la causa, no un diagnóstico etiológico.","texto":"Un diagnóstico etiológico de causa genética"},{"explicacion":"Eso es regresión.","texto":"La pérdida de hitos en cualquier dominio"}],"tipo":"unica"},{"enunciado":"¿A qué edad aproximada aparece la pinza fina pulgar-índice?","explicacion":"La secuencia va del agarre cubital (2–3 m) a la pinza radial (5–6 m), la radio-digital (8–9 m) y la pinza fina pulgar-índice (10–12 m).","fuente":"Cap. 13, tabla de hitos del neurodesarrollo","id":"c13-b07","opciones":[{"correcta":true,"texto":"10–12 meses"},{"explicacion":"A esa edad el niño lleva las manos a la línea media y tiene agarre cubital.","texto":"2–3 meses"},{"explicacion":"A esa edad hay agarre voluntario y pinza radial.","texto":"5–6 meses"},{"explicacion":"A esa edad aparece la pinza trípode.","texto":"3–5 años"}],"tipo":"unica"},{"enunciado":"Las listas de hitos del CDC revisadas en 2022 ubican cada hito en la edad a la que lo cumple…","explicacion":"Con el umbral del 75 %, no alcanzar un hito a su edad es señal de actuar, no de esperar.","fuente":"Cap. 13, «El neurodesarrollo normal»","id":"c13-b08","opciones":[{"correcta":true,"texto":"el 75 % o más de los niños"},{"explicacion":"Con la mediana, la mitad de los niños quedaría «normal» por debajo del hito y se favorecería esperar a ver.","texto":"el 50 % de los niños (la mediana)"},{"explicacion":"Un umbral tan bajo no permitiría usar el hito no alcanzado como señal de actuar.","texto":"el 25 % de los niños"},{"explicacion":"El umbral elegido es de 75 %, no la totalidad.","texto":"el 100 % de los niños"}],"tipo":"unica"},{"enunciado":"Un niño de 2 años tiene un retraso aislado del lenguaje expresivo, con desarrollo motor normal. ¿Qué se descarta primero?","explicacion":"El lenguaje es el mejor predictor de la capacidad intelectual futura, y un retraso aislado obliga a descartar antes que nada una hipoacusia: el oído es la puerta de entrada del lenguaje.","fuente":"Cap. 13, «El desarrollo del lenguaje y su vigilancia»","id":"c13-b09","opciones":[{"correcta":true,"texto":"Una hipoacusia"},{"explicacion":"El desarrollo motor es normal; el retraso aislado del lenguaje orienta primero al oído.","texto":"Una distrofia muscular"},{"explicacion":"El bilingüismo no causa retraso.","texto":"Un efecto del bilingüismo"},{"explicacion":"No guarda relación con el lenguaje.","texto":"Una displasia de cadera"}],"tipo":"unica"},{"enunciado":"En el control de un lactante, el perímetro cefálico dejó de crecer en los últimos dos meses. ¿Cómo se interpreta?","explicacion":"Una detención o una aceleración del crecimiento craneano son banderas rojas del examen general.","fuente":"Cap. 13, «Examen físico general»","id":"c13-b10","opciones":[{"correcta":true,"texto":"Como bandera roja"},{"explicacion":"La detención del crecimiento craneano es una bandera roja con independencia de la talla.","texto":"Como variación normal si la talla es adecuada"},{"explicacion":"Tanto la detención como la aceleración son banderas rojas.","texto":"Como dato relevante solo si el perímetro aumenta"},{"explicacion":"No hay una detención fisiológica del perímetro cefálico en el primer año.","texto":"Como hallazgo esperable en el segundo semestre"}],"tipo":"unica"},{"enunciado":"¿Hasta qué edad se considera fisiológico el estrabismo del lactante?","explicacion":"El estrabismo es fisiológico hasta los 6–8 meses.","fuente":"Cap. 13, tabla de visión y audición en el primer año","id":"c13-b11","opciones":[{"correcta":true,"texto":"Hasta los 6–8 meses"},{"explicacion":"Al mes el niño fija, pero el estrabismo sigue siendo fisiológico varios meses más.","texto":"Hasta el mes de vida"},{"explicacion":"Pasados los 6–8 meses ya no se considera fisiológico.","texto":"Hasta los 2 años"},{"explicacion":"Los 4 años son la edad de la agudeza 20/20, no el límite del estrabismo fisiológico.","texto":"Hasta los 4 años, cuando la agudeza llega a 20/20"}],"tipo":"unica"},{"enunciado":"En la evolución fisiológica del tono muscular, ¿en qué periodo se registra la hipotonía máxima?","explicacion":"El tono va del hipertono flexor neonatal a la hipotonía (6–8 m), con hipotonía máxima entre los 14 y 24 meses y eutono hacia los 2½ años.","fuente":"Cap. 13, tabla de evolución fisiológica del tono","id":"c13-b12","opciones":[{"correcta":true,"texto":"Entre los 14 y 24 meses"},{"explicacion":"Al nacer predomina el hipertono flexor.","texto":"Al nacer"},{"explicacion":"En ese periodo el hipertono flexor va en descenso.","texto":"Entre los 3 y 6 meses"},{"explicacion":"Hacia los 2½ años se alcanza el eutono.","texto":"Hacia los 2½ años"}],"tipo":"unica"},{"enunciado":"Un lactante de 9 meses de edad corregida mantiene la mano cerrada cada vez que se le estimula el borde cubital de la palma. ¿Cómo se interpreta?","explicacion":"Cada reflejo primitivo tiene su edad de integración; su persistencia más allá de ella es un signo de alarma. La prensión palmar va del nacimiento a los 6 meses.","fuente":"Cap. 13, tabla de reflejos primitivos","id":"c13-b13","opciones":[{"correcta":true,"texto":"Persistencia de la prensión palmar más allá de su edad de integración"},{"explicacion":"La prensión palmar se integra hacia los 6 meses; la que persiste hasta los 9–12 meses es la plantar.","texto":"Reflejo normal, que se integra hacia los 12 meses"},{"explicacion":"La prensión palmar es un reflejo primitivo, no una respuesta adaptativa.","texto":"Respuesta adaptativa que debe perdurar"},{"explicacion":"Esa reacción es el aumento del tono extensor de las piernas al suspender al niño.","texto":"Reacción positiva de soporte"}],"tipo":"unica"},{"enunciado":"Al explorar a un recién nacido hipotónico, el codo cruza la línea media cuando se lleva el brazo hacia el hombro contrario. ¿Qué maniobra es?","explicacion":"El signo de la bufanda es positivo cuando el codo cruza la línea media. Todas estas maniobras se interpretan según la edad gestacional.","fuente":"Cap. 13, «El recién nacido (0–3 meses)»","id":"c13-b14","opciones":[{"correcta":true,"texto":"Signo de la bufanda"},{"explicacion":"En la tracción a sedente se observa si la cabeza queda rezagada.","texto":"Tracción a sedente"},{"explicacion":"En la suspensión ventral el hipotónico adopta una «U» invertida.","texto":"Suspensión ventral"},{"explicacion":"En la suspensión vertical el hipotónico se escurre entre las manos.","texto":"Suspensión vertical"}],"tipo":"unica"},{"enunciado":"Recién nacido hipotónico con debilidad marcada, arreflexia y cara alerta. ¿Qué entidad tratable exige prueba genética inmediata?","explicacion":"La atrofia muscular espinal tiene hoy tratamiento modificador; en el recién nacido es una urgencia neuromuscular y la prueba genética es inmediata.","fuente":"Cap. 13, «Hipotonía: causas tratables que no se deben pasar por alto»","id":"c13-b15","opciones":[{"correcta":true,"texto":"Atrofia muscular espinal"},{"explicacion":"Da hipotonía neonatal con rasgos dismórficos, pero no la debilidad marcada con arreflexia de la unidad motora.","texto":"Síndrome de Down"},{"explicacion":"Es reversible y no exige prueba genética.","texto":"Hipotonía por sulfato de magnesio materno"},{"explicacion":"Se detecta en el tamizaje neonatal, no con estudio genético urgente.","texto":"Hipotiroidismo congénito"}],"tipo":"unica"},{"enunciado":"Un lactante hipotónico tiene fuerza relativamente conservada, reflejos vivos, convulsiones y microcefalia. ¿Qué estudios orientan primero?","explicacion":"Fuerza conservada, reflejos normales o vivos y otros signos del sistema nervioso central localizan una hipotonía central, la más frecuente: se estudia con neuroimagen y estudio genético.","fuente":"Cap. 13, «El recién nacido (0–3 meses)»","id":"c13-b16","opciones":[{"correcta":true,"texto":"Neuroimagen y estudio genético"},{"explicacion":"Se piden en la hipotonía periférica, con debilidad y reflejos débiles o ausentes.","texto":"CK y electrodiagnóstico"},{"explicacion":"Los signos del sistema nervioso central obligan a estudiar.","texto":"Solo observación hasta los 12 meses"},{"explicacion":"No guarda relación con la localización de la hipotonía.","texto":"Ecografía de cadera"}],"tipo":"unica"},{"enunciado":"¿Cuál de estas respuestas aparece hacia los 6 meses y perdura toda la vida?","explicacion":"Las reacciones protectoras aparecen hacia los 6 meses y perduran; su ausencia o su asimetría orientan a una lesión.","fuente":"Cap. 13, «El lactante (3–12 meses)»","id":"c13-b17","opciones":[{"correcta":true,"texto":"La reacción protectora (paracaídas)"},{"explicacion":"El Moro se presenta del nacimiento a los 3 meses.","texto":"El reflejo de Moro"},{"explicacion":"La marcha automática va del nacimiento a los 2–3 meses.","texto":"La marcha automática"},{"explicacion":"Es un reflejo primitivo que va del nacimiento a los 4 meses.","texto":"El reflejo tónico laberíntico"}],"tipo":"unica"},{"enunciado":"Una niña de 14 meses usa siempre la mano derecha y casi nunca la izquierda. ¿Cómo se interpreta?","explicacion":"La preferencia manual antes de los 2 años no es normal: sugiere debilidad o hemiparesia del lado no usado y obliga a buscar una lesión.","fuente":"Cap. 13, «El niño que ya camina (más de 12 meses)»","id":"c13-b18","opciones":[{"correcta":true,"texto":"Sugiere debilidad o hemiparesia del lado izquierdo"},{"explicacion":"La dominancia se establece entre los 4 y 6 años.","texto":"Indica dominancia diestra establecida"},{"explicacion":"La preferencia manual antes de los 2 años no es normal.","texto":"Es normal si el resto del desarrollo es adecuado"},{"explicacion":"La preferencia manual orienta a debilidad del lado no usado, no a un reflejo primitivo.","texto":"Se debe a la persistencia del reflejo tónico cervical asimétrico"}],"tipo":"unica"},{"enunciado":"Un niño de 4 años camina con las puntas hacia dentro. No tiene dolor, asimetría ni limitación funcional, y el examen neurológico es normal. ¿Cuál es la causa más probable y la conducta?","explicacion":"La anteversión femoral aumentada, máxima entre los 3 y 6 años, es una variante torsional benigna que se corrige con el crecimiento.","fuente":"Cap. 13, «El niño que ya camina (más de 12 meses)»","id":"c13-b19","opciones":[{"correcta":true,"texto":"Anteversión femoral aumentada; observación y tranquilizar a la familia"},{"explicacion":"La ecografía sirve antes de los 4–6 meses, y la marcha en rotación interna sin otros hallazgos es una variante benigna.","texto":"Displasia de cadera; ecografía de cadera"},{"explicacion":"El examen neurológico normal y la ausencia de asimetría no apoyan esa hipótesis.","texto":"Parálisis cerebral leve; remisión urgente"},{"explicacion":"No hay equino ni limitación funcional.","texto":"Pie equino; órtesis tobillo-pie"}],"tipo":"unica"},{"enunciado":"Un niño de 3 años cojea desde hace una semana, sin trauma conocido. ¿Cuál es la conducta?","explicacion":"La cojera puede traducir displasia de cadera, Legg-Calvé-Perthes, epifisiólisis o artritis séptica, y obliga a evaluación especializada.","fuente":"Cap. 13, «El niño que ya camina (más de 12 meses)»","id":"c13-b20","opciones":[{"correcta":true,"texto":"Evaluación especializada, porque la cojera nunca es normal"},{"explicacion":"El patrón inmaduro es simétrico; la cojera es siempre un signo de alarma.","texto":"Tranquilizar, porque es una variante del patrón inmaduro de marcha"},{"explicacion":"Puede traducir una artritis séptica u otra causa que debe descartarse sin demora.","texto":"Observar hasta el siguiente control de crecimiento y desarrollo"},{"explicacion":"No se ha descartado la patología de cadera ni la infección.","texto":"Indicar plantillas y control en tres meses"}],"tipo":"unica"},{"enunciado":"En el cribado de un niño que camina en puntas, ¿qué hallazgo obliga a pensar en una distrofia muscular?","explicacion":"La maniobra de Gowers (trepar sobre sí mismo) traduce debilidad proximal y obliga a pensar en una distrofia muscular.","fuente":"Cap. 13, «El niño que ya camina (más de 12 meses)»","id":"c13-b21","opciones":[{"correcta":true,"texto":"Que trepe sobre sí mismo para incorporarse del suelo"},{"explicacion":"Es un rasgo de la marcha en punta de pies idiopática.","texto":"Que también pueda apoyar el talón"},{"explicacion":"Es un hallazgo normal en el cribado.","texto":"Que corra y salte sin asimetrías"},{"explicacion":"La dorsiflexión limitada, no la completa, orienta a acortamiento o espasticidad.","texto":"Que la dorsiflexión pasiva del tobillo sea completa"}],"tipo":"unica"},{"enunciado":"Un niño de 10 meses de edad corregida tiene un desarrollo equivalente a 6 meses. ¿Cuál es su coeficiente de desarrollo y cómo se clasifica?","explicacion":"CD = edad neurológica / edad corregida × 100 = 6/10 × 100 = 60 %. Mayor de 85 % normal; 65–85 % leve; 50–65 % moderado; menor de 50 % severo.","fuente":"Cap. 13, «Coeficiente de desarrollo»","id":"c13-b22","opciones":[{"correcta":true,"texto":"60 %, compromiso moderado"},{"explicacion":"El compromiso leve va de 65 a 85 %.","texto":"60 %, compromiso leve"},{"explicacion":"El cociente es edad neurológica sobre edad corregida, no al revés.","texto":"167 %, normal"},{"explicacion":"6/10 × 100 es 60 %, no 40 %.","texto":"40 %, compromiso severo"}],"tipo":"unica"},{"enunciado":"Entre las edades clave del neurodesarrollo, ¿qué representa la de los 4 meses?","explicacion":"Nacimiento a 1 mes: riesgo; 4 meses: duda; 9 meses: diagnóstico global; 12 meses: diagnóstico preciso; 18 meses: pronóstico.","fuente":"Cap. 13, tabla de edades clave","id":"c13-b23","opciones":[{"correcta":true,"texto":"La edad de la duda"},{"explicacion":"Corresponde a los 9 meses.","texto":"La edad del diagnóstico global"},{"explicacion":"Corresponde a los 18 meses.","texto":"La edad del pronóstico"},{"explicacion":"Corresponde a los 12 meses.","texto":"La edad del diagnóstico preciso"}],"tipo":"unica"},{"enunciado":"¿Cuál de estos hallazgos es un signo de alarma del lenguaje?","explicacion":"Son signos de alarma la ausencia de balbuceo a los 9 meses, de palabras con sentido a los 16, de frases de dos palabras a los 24, y cualquier regresión.","fuente":"Cap. 13, «El desarrollo del lenguaje y su vigilancia»","id":"c13-b24","opciones":[{"correcta":true,"texto":"Ausencia de palabras con sentido a los 16 meses"},{"explicacion":"La comprensión precede a la expresión; es lo esperado.","texto":"Comprender más palabras de las que dice a los 14 meses"},{"explicacion":"El bilingüismo no causa retraso; el repertorio total es normal.","texto":"Mezclar dos idiomas a los 2 años"},{"explicacion":"Las frases de dos palabras aparecen hacia los 24 meses.","texto":"Ausencia de frases de dos palabras a los 15 meses"}],"tipo":"unica"},{"enunciado":"Lactante de 10 meses con tos frecuente al comer, tomas de más de una hora y dos neumonías en el semestre. ¿Qué se sospecha y qué se hace?","explicacion":"Tos o atragantamiento con la comida, tomas muy prolongadas, rechazo de texturas, infecciones respiratorias de repetición y estancamiento del crecimiento son banderas de disfagia.","fuente":"Cap. 13, «Alimentación y deglución»","id":"c13-b25","opciones":[{"correcta":true,"texto":"Disfagia con aspiración; remitir a fonoaudiología y estudio de la deglución"},{"explicacion":"Tos con la comida, tomas prolongadas e infecciones de repetición son banderas de disfagia.","texto":"Reflujo fisiológico; espesar las tomas y esperar"},{"explicacion":"Estas banderas obligan a remitir y no a esperar.","texto":"Inmadurez transitoria; control en tres meses"},{"explicacion":"Las neumonías de repetición con tos al comer orientan a aspiración.","texto":"Asma del lactante; broncodilatadores"}],"tipo":"unica"},{"enunciado":"¿Cuándo se toma idealmente la muestra del tamizaje neonatal endocrino-metabólico?","explicacion":"Punción capilar de talón en papel filtro entre las 48 y 72 horas (límite 120 horas), tras al menos tres tomas completas. Todo resultado alterado es una urgencia con rellamado inmediato.","fuente":"Cap. 13, «Tamizaje neonatal endocrino-metabólico»","id":"c13-b26","opciones":[{"correcta":true,"texto":"Entre las 48 y 72 horas de vida, tras al menos tres tomas completas"},{"explicacion":"Tomarla sin alimentación previa favorece los falsos negativos.","texto":"En las primeras 6 horas, antes de la primera toma"},{"explicacion":"El límite admisible es de 120 horas.","texto":"Al mes de vida, junto con el tamizaje auditivo"},{"explicacion":"Es obligatorio y universal.","texto":"Solo si el recién nacido tiene factores de riesgo"}],"tipo":"unica"},{"enunciado":"¿Qué prueba auditiva es la de elección en un recién nacido de la unidad de cuidado intensivo neonatal?","explicacion":"Los potenciales evocados auditivos de tronco evalúan toda la vía hasta el tronco: prueba de elección en el recién nacido de alto riesgo y confirmatoria tras unas emisiones otoacústicas alteradas.","fuente":"Cap. 13, tabla de pruebas de tamizaje auditivo","id":"c13-b27","opciones":[{"correcta":true,"texto":"Potenciales evocados auditivos de tronco"},{"explicacion":"Son el tamizaje de primera línea, pero no evalúan la vía retrococlear.","texto":"Emisiones otoacústicas"},{"explicacion":"No se menciona como prueba de tamizaje neonatal.","texto":"Audiometría tonal"},{"explicacion":"Es una respuesta subcortical del recién nacido, no una prueba de tamizaje.","texto":"Reflejo cócleo-palpebral"}],"tipo":"unica"},{"enunciado":"Lactante de 2 meses, primogénita, nacida en presentación podálica, con exploración dudosa de la cadera. ¿Qué estudio de imagen corresponde?","explicacion":"Antes de los 4–6 meses el núcleo femoral no está osificado y el estudio es la ecografía. Una exploración dudosa con factores de riesgo se remite a ortopedia infantil.","fuente":"Cap. 13, «Detección de displasia del desarrollo de la cadera»","id":"c13-b28","opciones":[{"correcta":true,"texto":"Ecografía de cadera"},{"explicacion":"Se usa después de los 4–6 meses, cuando el núcleo femoral se osifica.","texto":"Radiografía anteroposterior de pelvis"},{"explicacion":"No es el estudio que indica el capítulo.","texto":"Resonancia de cadera"},{"explicacion":"Pierden sensibilidad después de las 8–12 semanas, y hay factores de riesgo.","texto":"Ninguno, porque Ortolani y Barlow siguen siendo sensibles"}],"tipo":"unica"},{"enunciado":"Niño de 20 meses que no responde a su nombre, no señala y evita el contacto visual. ¿Qué instrumento de tamizaje corresponde?","explicacion":"El déficit de atención conjunta, contacto visual y respuesta al nombre orienta al trastorno del espectro autista; se tamiza con M-CHAT-R/F entre los 16 y 30 meses.","fuente":"Cap. 13, tabla de trastornos del neurodesarrollo","id":"c13-b29","opciones":[{"correcta":true,"texto":"M-CHAT-R/F"},{"explicacion":"Es una escala motora para el seguimiento del niño de alto riesgo.","texto":"Escala de Alberta (AIMS)"},{"explicacion":"Es un examen neurológico con valor pronóstico motor.","texto":"HINE"},{"explicacion":"Tamizan la audición, no el trastorno del espectro autista.","texto":"Emisiones otoacústicas"}],"tipo":"unica"},{"enunciado":"¿Cuál es un principio común de los programas de intervención temprana con mejor evidencia?","explicacion":"Los programas comparten participación de la familia, objetivos funcionales, exploración por ensayo y error, enriquecimiento del ambiente y dispositivos de asistencia tempranos.","fuente":"Cap. 13, «Intervención temprana»","id":"c13-b30","opciones":[{"correcta":true,"texto":"La participación de la familia como eje del cuidado"},{"explicacion":"Se minimiza la ayuda de mano para que el niño explore y aprenda por ensayo y error.","texto":"La ayuda «de mano» constante del terapeuta"},{"explicacion":"Se recomienda su implementación temprana.","texto":"Postergar los dispositivos de asistencia hasta los 5 años"},{"explicacion":"Se recomienda enriquecer el ambiente con variedad de juguetes, tareas y posiciones.","texto":"Un ambiente simple, con pocos juguetes"}],"tipo":"unica"}],"titulo":"Habilitación infantil I: desarrollo, evaluación y tamizaje"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="pagination-link" aria-label="13 · Habilitación infantil I">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">13 · Habilitación infantil I</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="pagination-link" aria-label="14 · Habilitación infantil II">
+        <span class="nav-page-text">14 · Habilitación infantil II</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

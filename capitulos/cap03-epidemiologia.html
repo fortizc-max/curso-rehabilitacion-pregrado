@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3 · Epidemiología aplicada – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap03-evaluacion.html" rel="next">
+<link href="../capitulos/cap02-evaluacion.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap03-epidemiologia.html">3 · Epidemiología aplicada</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#antes-de-empezar" id="toc-antes-de-empezar" class="nav-link active" data-scroll-target="#antes-de-empezar">Antes de empezar</a></li>
+  <li><a href="#medidas-descriptivas" id="toc-medidas-descriptivas" class="nav-link" data-scroll-target="#medidas-descriptivas">Medidas descriptivas</a></li>
+  <li><a href="#medidas-de-frecuencia" id="toc-medidas-de-frecuencia" class="nav-link" data-scroll-target="#medidas-de-frecuencia">Medidas de frecuencia</a></li>
+  <li><a href="#inferencia-estadística" id="toc-inferencia-estadística" class="nav-link" data-scroll-target="#inferencia-estadística">Inferencia estadística</a></li>
+  <li><a href="#medidas-de-asociación-e-impacto" id="toc-medidas-de-asociación-e-impacto" class="nav-link" data-scroll-target="#medidas-de-asociación-e-impacto">Medidas de asociación e impacto</a>
+  <ul class="collapse">
+  <li><a href="#asociación-predicción-y-causalidad" id="toc-asociación-predicción-y-causalidad" class="nav-link" data-scroll-target="#asociación-predicción-y-causalidad">Asociación, predicción y causalidad</a></li>
+  </ul></li>
+  <li><a href="#pruebas-diagnósticas" id="toc-pruebas-diagnósticas" class="nav-link" data-scroll-target="#pruebas-diagnósticas">Pruebas diagnósticas</a></li>
+  <li><a href="#diseños-epidemiológicos-y-sesgos" id="toc-diseños-epidemiológicos-y-sesgos" class="nav-link" data-scroll-target="#diseños-epidemiológicos-y-sesgos">Diseños epidemiológicos y sesgos</a></li>
+  <li><a href="#pronóstico" id="toc-pronóstico" class="nav-link" data-scroll-target="#pronóstico">Pronóstico</a></li>
+  <li><a href="#análisis-de-supervivencia" id="toc-análisis-de-supervivencia" class="nav-link" data-scroll-target="#análisis-de-supervivencia">Análisis de supervivencia</a></li>
+  <li><a href="#medición-de-resultados-en-rehabilitación" id="toc-medición-de-resultados-en-rehabilitación" class="nav-link" data-scroll-target="#medición-de-resultados-en-rehabilitación">Medición de resultados en rehabilitación</a></li>
+  <li><a href="#lo-mínimo-en-la-consulta-de-quince-minutos" id="toc-lo-mínimo-en-la-consulta-de-quince-minutos" class="nav-link" data-scroll-target="#lo-mínimo-en-la-consulta-de-quince-minutos">Lo mínimo en la consulta de quince minutos</a></li>
+  <li><a href="#caso-clínico" id="toc-caso-clínico" class="nav-link" data-scroll-target="#caso-clínico">Caso clínico</a></li>
+  <li><a href="#preguntas-de-práctica" id="toc-preguntas-de-práctica" class="nav-link" data-scroll-target="#preguntas-de-práctica">Preguntas de práctica</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap03-epidemiologia.html">3 · Epidemiología aplicada</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">3 · Epidemiología aplicada</h1>
+<p class="subtitle lead">Frecuencia, asociación, pruebas diagnósticas, pronóstico y cambio clínico</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Basado en el capítulo 3</strong> del <em>Manual de Rehabilitación para el Médico General</em>, de Juan Camilo Ibarra Jurado. Este resumen recoge lo esencial; el capítulo completo trae los ejemplos resueltos con todos sus cálculos, la lectura crítica de un estudio punto por punto y cinco ejercicios con soluciones razonadas.</p>
+</div>
+</div>
+</div>
+<section id="antes-de-empezar" class="level2">
+<h2 class="anchored" data-anchor-id="antes-de-empezar">Antes de empezar</h2>
+<p>Cada decisión clínica se apoya en una cifra tomada de otras personas: la frecuencia de un cuadro, la fuerza de una asociación, el rendimiento de una prueba o el pronóstico de una enfermedad. La rehabilitación añade una exigencia propia, porque mide el funcionamiento con escalas aplicadas una y otra vez al mismo paciente y obliga a distinguir cuánto de un cambio en la puntuación es error de medición y cuánto es mejoría real. El capítulo usa como hilo un caso: una mujer de 46 años que trabaja ocho horas diarias frente a un computador y consulta por parestesias nocturnas en los tres primeros dedos de la mano derecha. ¿Con qué frecuencia aparece el cuadro en personas como ella? ¿Cuánto aumenta el riesgo trabajar sin pausas? ¿Qué tan confiable es la prueba que se va a pedir? ¿Cuál es el pronóstico?</p>
+<p><strong>Al terminar, usted debe poder:</strong></p>
+<ul>
+<li>distinguir prevalencia, incidencia acumulada y densidad de incidencia, y reconocer qué denominador exige cada una;</li>
+<li>calcular, a partir de una tabla de 2 × 2, el riesgo relativo, la razón de momios, la diferencia de riesgos y el número necesario a tratar;</li>
+<li>calcular la sensibilidad, la especificidad, los valores predictivos y las razones de verosimilitud de una prueba, y explicar por qué los valores predictivos cambian con la prevalencia;</li>
+<li>interpretar un intervalo de confianza por sus extremos y no solo por si incluye el valor nulo;</li>
+<li>leer una curva de Kaplan-Meier y un <em>hazard ratio</em>;</li>
+<li>diferenciar el cambio mínimo detectable de la diferencia mínima clínicamente importante y aplicarlos al cambio de un paciente.</li>
+</ul>
+<p><strong>Lo que no se debe olvidar</strong></p>
+<ol type="1">
+<li>El denominador define la medida: quién entra en él y durante cuánto tiempo determina si se obtiene una prevalencia, un riesgo o una tasa.</li>
+<li>La sensibilidad y la especificidad pertenecen a la prueba; los valores predictivos, a la población en que se aplica.</li>
+<li>Asociación no es causalidad, y el ajuste estadístico solo controla la confusión por variables medidas.</li>
+<li>Un cambio menor que el cambio mínimo detectable no puede distinguirse del error de medición; uno mayor puede ser real sin ser importante para el paciente.</li>
+<li>La significación estadística depende del tamaño de la muestra; la relevancia clínica, no.</li>
+</ol>
+</section>
+<section id="medidas-descriptivas" class="level2">
+<h2 class="anchored" data-anchor-id="medidas-descriptivas">Medidas descriptivas</h2>
+<p><strong>Unidad de análisis.</strong> Es la entidad sobre la que se mide y se cuenta, y no siempre coincide con el individuo: en los estudios de síndrome del túnel del carpo es con frecuencia la mano, de modo que un paciente aporta dos manos al denominador. Confundir ambas unidades infla el tamaño aparente de la muestra y estrecha indebidamente los intervalos de confianza.</p>
+<p><strong>Tipos de variables.</strong> Las cualitativas son <em>nominales</em> (sin orden: lado afectado) u <em>ordinales</em> (con orden, sin distancias interpretables: Rankin modificada, grados de fuerza). Las cuantitativas son de <em>intervalo</em> (cero arbitrario) o de <em>razón</em> (el cero es ausencia: velocidad de marcha). La mayoría de las escalas de discapacidad son ordinales y se suman como si fueran cuantitativas: ganar cinco puntos de Barthel desde dependencia grave no representa el mismo cambio que ganarlos desde dependencia leve.</p>
+<p><strong>Tendencia central y dispersión.</strong> La media se desplaza hacia los valores extremos; la mediana es mucho menos sensible a ellos. En una distribución simétrica se informa media con desviación estándar; en una asimétrica, mediana con rango intercuartílico. Ejemplo del libro, días de estancia de diez pacientes: 12, 14, 15, 15, 16, 18, 19, 21, 24 y 96. La media es 25,0 días y nueve de los diez estuvieron menos que eso; la mediana es 17,0 días, con rango intercuartílico de 6 (percentiles 25 y 75 de 15 y 21).</p>
+<p><strong>Proporción, razón y tasa.</strong> En la proporción el numerador está contenido en el denominador (111 de 270 personas con obesidad: 41,1 %). En la razón no (111 con obesidad frente a 159 sin ella: 0,70). La tasa incorpora el tiempo en el denominador, no está acotada entre 0 y 1 y lleva unidades.</p>
+<p><strong>Desviación estándar frente a intervalo de confianza.</strong> En 100 pacientes con velocidad de marcha media de 0,82 m/s y desviación estándar de 0,24 m/s, la mayoría se sitúa entre 0,34 y 1,30 m/s (variabilidad entre pacientes). El error estándar es 0,24/√100 = 0,024, y el IC 95 % de la media va de 0,77 a 0,87 m/s (precisión de la estimación). Con 400 pacientes el intervalo se estrecha a 0,80–0,84 y la desviación estándar sigue en 0,24.</p>
+</section>
+<section id="medidas-de-frecuencia" class="level2">
+<h2 class="anchored" data-anchor-id="medidas-de-frecuencia">Medidas de frecuencia</h2>
+<table class="caption-top table">
+<caption>Prevalencia, incidencia acumulada y densidad de incidencia</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 27%">
+<col style="width: 22%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Medida</th>
+<th>Fórmula</th>
+<th>Naturaleza</th>
+<th>Ejemplo del libro</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Prevalencia puntual</strong></td>
+<td>Casos existentes / población total en ese momento</td>
+<td>Proporción, sin unidades</td>
+<td>Túnel del carpo confirmado clínicamente en 969 oficinistas: 9,6 %; síntomas de muñeca y mano: 22 % y 15 %. La cifra depende de la definición de caso</td>
+</tr>
+<tr class="even">
+<td><strong>Incidencia acumulada</strong></td>
+<td>Casos nuevos en el período / población en riesgo al inicio</td>
+<td>Proporción; estima el riesgo. Sin el período no significa nada</td>
+<td>«8 %» de una complicación ¿en tres meses o en diez años?</td>
+</tr>
+<tr class="odd">
+<td><strong>Densidad de incidencia</strong></td>
+<td>Casos nuevos / suma de los tiempos individuales en riesgo (persona-tiempo)</td>
+<td>Tasa: mínimo cero, sin límite superior, con unidades</td>
+<td>ELA en Beijing: 0,38 por 100 000 personas-año</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ejemplo resuelto de persona-tiempo.</strong> Seis pacientes hospitalizados con 30, 20, 45, 10, 15 y 60 días en riesgo y dos lesiones por presión nuevas. La incidencia acumulada daría 2/6 = 33,3 %, como si todos hubieran estado expuestos el mismo tiempo. La densidad de incidencia usa las 180 personas-día: 2/180 = 0,0111 por persona-día, es decir <strong>1,11 por 100 personas-día</strong>. Esa tasa no se lee como «1,11 % de riesgo», porque no especifica plazo. El denominador incluye solo a quienes pueden presentar el evento: los que ingresan con una lesión por presión no entran en el cálculo de su incidencia.</p>
+<p><strong>Prevalencia, incidencia y duración.</strong> En una población estable, <strong>prevalencia ≈ densidad de incidencia × duración media</strong> (aproximación válida cuando la prevalencia es baja). La prevalencia no permite deducir la incidencia: la misma cifra resulta de una incidencia alta con duración corta o de una baja con duración larga. La ELA tiene incidencia baja y supervivencia corta (mediana de 58,89 meses hasta muerte o traqueostomía); el túnel del carpo dura años porque no es letal. Un tratamiento que prolonga la supervivencia sin modificar la incidencia aumenta la prevalencia y la demanda de rehabilitación.</p>
+<p>Los estudios transversales, de los que proviene la prevalencia, miden exposición y desenlace a la vez y <strong>no establecen temporalidad</strong>: la asociación entre el uso prolongado del computador y los síntomas de mano no dice qué precedió a qué.</p>
+</section>
+<section id="inferencia-estadística" class="level2">
+<h2 class="anchored" data-anchor-id="inferencia-estadística">Inferencia estadística</h2>
+<p>El <strong>error aleatorio</strong> disminuye al aumentar la muestra y se cuantifica con el intervalo de confianza. El <strong>error sistemático</strong> (sesgo) no disminuye con la muestra: un estudio con sesgo de selección y diez mil participantes produce una estimación precisa de una cifra equivocada.</p>
+<p>El <strong>intervalo de confianza del 95 %</strong> es el rango de valores compatibles con los datos (estimación ± valor crítico × error estándar) y se lee por sus extremos. Ejemplo: razón de momios ajustada de 1,88 (IC 95 % 1,12 a 3,14) entre trabajar sin pausas y síntomas de mano. Excluye el 1, de modo que es significativa, y sus extremos son compatibles con momios un 12 % mayores o más de tres veces mayores. Un intervalo que incluye el valor nulo tampoco demuestra ausencia de efecto: si es amplio, el resultado es ambiguo.</p>
+<p>El <strong>valor <em>p</em></strong> es la probabilidad de observar un resultado tan extremo o más si la hipótesis nula fuera verdadera. No es la probabilidad de que la nula sea verdadera, no es la probabilidad de que el resultado se repita y no mide la magnitud del efecto: una diferencia de 0,4 puntos en una escala funcional puede dar <em>p</em> &lt; 0,001 en un ensayo con miles de participantes y ser inferior al error de medición del instrumento. El <strong>error tipo I</strong> (α, convencionalmente 0,05) declara un efecto que no existe; el <strong>tipo II</strong> (β) no detecta uno existente; la <strong>potencia</strong> es 1 − β.</p>
+</section>
+<section id="medidas-de-asociación-e-impacto" class="level2">
+<h2 class="anchored" data-anchor-id="medidas-de-asociación-e-impacto">Medidas de asociación e impacto</h2>
+<table class="caption-top table">
+<caption>Cohorte hipotética de 400 oficinistas seguidos dos años</caption>
+<colgroup>
+<col style="width: 40%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: center;">Síndrome</th>
+<th style="text-align: center;">Sin síndrome</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trabaja sin pausas</td>
+<td style="text-align: center;">30</td>
+<td style="text-align: center;">120</td>
+<td style="text-align: center;">150</td>
+</tr>
+<tr class="even">
+<td>Trabaja con pausas</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">225</td>
+<td style="text-align: center;">250</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td style="text-align: center;">55</td>
+<td style="text-align: center;">345</td>
+<td style="text-align: center;">400</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>Medidas derivadas de la tabla de 2 × 2</caption>
+<colgroup>
+<col style="width: 38%">
+<col style="width: 32%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Medida</th>
+<th>Cálculo</th>
+<th>Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Riesgo en expuestos / no expuestos</td>
+<td>30/150; 25/250</td>
+<td>20,0 % y 10,0 % en dos años</td>
+</tr>
+<tr class="even">
+<td><strong>Riesgo relativo (RR)</strong></td>
+<td>0,200/0,100</td>
+<td><strong>2,00</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Razón de momios (OR)</strong></td>
+<td>(30 × 225)/(120 × 25)</td>
+<td><strong>2,25</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Diferencia de riesgos</strong></td>
+<td>0,200 − 0,100</td>
+<td><strong>0,100</strong> (10 puntos porcentuales)</td>
+</tr>
+<tr class="odd">
+<td>Fracción atribuible en expuestos</td>
+<td>(RR − 1)/RR</td>
+<td>0,50</td>
+</tr>
+<tr class="even">
+<td><strong>Número necesario para dañar (NND)</strong></td>
+<td>1/0,100</td>
+<td><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+<p>La OR se aleja más del valor nulo que el RR, y la diferencia crece cuanto más frecuente es el desenlace; con riesgos de 2 % y 1 % el RR sigue en 2,00 y la OR vale 2,02. La OR predomina en la literatura porque es la medida obligada de los estudios de casos y controles y la que produce la regresión logística.</p>
+<p><strong>Medidas de impacto de una intervención.</strong> Ensayo hipotético de prevención de caídas, 200 por grupo, un año: 30 caídas en el grupo intervenido y 50 en el control (desenlace: al menos una caída). Riesgo 0,150 frente a 0,250; RR 0,60; <strong>reducción absoluta del riesgo 0,100</strong>; reducción relativa 40 %; <strong>NNT = 1/0,100 = 10</strong>. La reducción relativa es la misma con riesgo basal alto o bajo; la absoluta y el NNT no: 40 % de reducción relativa sobre un riesgo basal de 2 % evita 0,8 eventos por cada 100 tratados, un NNT de 125.</p>
+<section id="asociación-predicción-y-causalidad" class="level3">
+<h3 class="anchored" data-anchor-id="asociación-predicción-y-causalidad">Asociación, predicción y causalidad</h3>
+<p>Estar <em>asociado</em> significa que la variable se distribuye distinto entre quienes tienen el desenlace y quienes no; <em>predecir</em>, que conocerla mejora la estimación de su probabilidad; <em>causar</em>, que modificarla modificaría el desenlace. Hay <strong>confusión</strong> cuando una tercera variable se asocia con la exposición, causa el desenlace y no es consecuencia de la exposición; ajustar por una variable de la cadena causal elimina el efecto que se quiere estimar. La confusión residual por factores no medidos permanece tras cualquier ajuste. La <strong>modificación del efecto</strong> es otro fenómeno: la magnitud de la asociación difiere según una tercera variable, y lo correcto es presentar las estimaciones por estrato.</p>
+</section>
+</section>
+<section id="pruebas-diagnósticas" class="level2">
+<h2 class="anchored" data-anchor-id="pruebas-diagnósticas">Pruebas diagnósticas</h2>
+<table class="caption-top table">
+<caption>Las cuatro categorías frente al estándar de referencia</caption>
+<colgroup>
+<col style="width: 30%">
+<col style="width: 35%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: center;">Condición presente</th>
+<th style="text-align: center;">Condición ausente</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prueba positiva</td>
+<td style="text-align: center;">Verdaderos positivos (VP)</td>
+<td style="text-align: center;">Falsos positivos (FP)</td>
+</tr>
+<tr class="even">
+<td>Prueba negativa</td>
+<td style="text-align: center;">Falsos negativos (FN)</td>
+<td style="text-align: center;">Verdaderos negativos (VN)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Sensibilidad</strong> = VP/(VP + FN); <strong>especificidad</strong> = VN/(VN + FP). Se calculan dentro de grupos definidos por el estándar de referencia y no dependen algebraicamente de la prevalencia, aunque pueden variar con el espectro clínico de los casos. Si cambia el estándar de referencia, cambian ellas.</li>
+<li><strong>Valor predictivo positivo</strong> = VP/(VP + FP); <strong>negativo</strong> = VN/(VN + FN). Dependen de la prevalencia.</li>
+<li><strong>Razones de verosimilitud:</strong> RV+ = sensibilidad/(1 − especificidad); RV− = (1 − sensibilidad)/especificidad. No dependen de la prevalencia. <strong>Momios preprueba × RV = momios posprueba.</strong></li>
+</ul>
+<p><strong>Ejemplo del libro: electrodiagnóstico en el túnel del carpo.</strong> Un metaanálisis de 1751 manos (743 con diagnóstico clínico) dio para el electrodiagnóstico sensibilidad de 91,6 % y especificidad de 81,9 % (ecografía: 86,4 % y 79,3 %, sin diferencias significativas). En una tabla reconstruida con fines didácticos: VP 681, FN 62, VN 826, FP 182.</p>
+<table class="caption-top table">
+<caption>La misma prueba en dos poblaciones</caption>
+<colgroup>
+<col style="width: 32%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Prevalencia</th>
+<th style="text-align: center;">Sensibilidad</th>
+<th style="text-align: center;">Especificidad</th>
+<th style="text-align: center;">VPP</th>
+<th style="text-align: center;">VPN</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">42,4 % (población remitida por sospecha)</td>
+<td style="text-align: center;">91,6 %</td>
+<td style="text-align: center;">81,9 %</td>
+<td style="text-align: center;">78,9 %</td>
+<td style="text-align: center;">93,0 %</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">9,6 % (oficinistas)</td>
+<td style="text-align: center;">91,6 %</td>
+<td style="text-align: center;">81,9 %</td>
+<td style="text-align: center;">35,0 %</td>
+<td style="text-align: center;">98,9 %</td>
+</tr>
+</tbody>
+</table>
+<p>En el laboratorio de electrodiagnóstico cuatro de cada cinco positivos son enfermos; en la población trabajadora general casi dos de cada tres serían falsos. Con RV+ = 0,916/0,181 = <strong>5,06</strong> y RV− = 0,084/0,819 = <strong>0,103</strong>, la vía de Bayes da el mismo resultado: momios preprueba 0,096/0,904 = 0,106; × 5,06 = 0,537; probabilidad posprueba 0,537/1,537 = 35,0 %. Ningún valor predictivo publicado se traslada a otra población sin recalcularlo.</p>
+<p><strong>Umbrales y curvas ROC.</strong> Con un resultado continuo (latencia distal, área de sección del mediano), bajar el umbral aumenta la sensibilidad y reduce la especificidad. La curva ROC representa sensibilidad frente a 1 − especificidad en todos los umbrales; el <strong>área bajo la curva</strong> va de 0,5 (sin capacidad discriminativa) a 1 (prueba perfecta) y no garantiza calibración ni beneficio clínico. <strong>Sesgo de verificación:</strong> el estándar se aplica preferentemente a los positivos, la sensibilidad queda sobreestimada y la especificidad subestimada. <strong>Sesgo de espectro:</strong> comparar enfermos graves con controles sanos exagera el rendimiento.</p>
+<p><strong>Prueba diagnóstica frente a escala de gravedad.</strong> El Barthel, la Rankin modificada o la Fugl-Meyer miden gravedad o funcionamiento en un continuo y no tienen, por sí mismos, sensibilidad ni especificidad; sus propiedades son fiabilidad, validez, error de medición y capacidad de respuesta. Las maniobras del examen físico sí son pruebas diagnósticas: con una sensibilidad de 59 % para Phalen (67 % para Durkan), cuatro de cada diez pacientes con túnel del carpo tienen la maniobra negativa.</p>
+</section>
+<section id="diseños-epidemiológicos-y-sesgos" class="level2">
+<h2 class="anchored" data-anchor-id="diseños-epidemiológicos-y-sesgos">Diseños epidemiológicos y sesgos</h2>
+<table class="caption-top table">
+<caption>Diseños y alcance de cada uno</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 24%">
+<col style="width: 30%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Diseño</th>
+<th>Parte de</th>
+<th>Permite</th>
+<th>Limitación principal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Transversal</strong></td>
+<td>Exposición y desenlace a la vez</td>
+<td>Prevalencia</td>
+<td>Sin temporalidad</td>
+</tr>
+<tr class="even">
+<td><strong>Casos y controles</strong></td>
+<td>El desenlace, hacia atrás</td>
+<td>OR (medida obligada); desenlaces poco frecuentes</td>
+<td>Sesgo de recuerdo</td>
+</tr>
+<tr class="odd">
+<td><strong>Cohortes</strong></td>
+<td>La exposición, hacia adelante</td>
+<td>Incidencia, RR, densidad de incidencia; temporalidad</td>
+<td>Pérdidas durante el seguimiento</td>
+</tr>
+<tr class="even">
+<td><strong>Ensayo clínico</strong></td>
+<td>La asignación aleatoria</td>
+<td>Controla confusión conocida y desconocida</td>
+<td>Protege solo la comparación aleatorizada</td>
+</tr>
+<tr class="odd">
+<td><strong>Ecológico</strong></td>
+<td>Poblaciones, no individuos</td>
+<td>Generar hipótesis</td>
+<td>Falacia ecológica</td>
+</tr>
+</tbody>
+</table>
+<p>El <strong>sesgo de selección</strong> aparece cuando entrar o permanecer en el estudio depende de la exposición y del desenlace: incluir solo a quienes completaron un programa de rehabilitación sobreestima su eficacia. El <strong>sesgo de información</strong> no diferencial atenúa la asociación hacia el nulo; el diferencial la desplaza en cualquier dirección. En rehabilitación las <strong>pérdidas de seguimiento</strong> son un sesgo con nombre propio, porque los pacientes con peor evolución son los que más dejan de asistir. La <strong>validez interna</strong> es la corrección del resultado en la población estudiada; la <strong>externa</strong>, su traslado a otras poblaciones, versiones de la intervención, desenlaces y contextos.</p>
+</section>
+<section id="pronóstico" class="level2">
+<h2 class="anchored" data-anchor-id="pronóstico">Pronóstico</h2>
+<p>Un <strong>factor de riesgo</strong> se asocia con desarrollar una condición en quien no la tiene; un <strong>factor pronóstico</strong>, con su evolución en quien ya la tiene. En ELA, una demora diagnóstica de un año o menos se asoció con peor supervivencia (HR 3,43; IC 95 % 2,01 a 5,85): el diagnóstico temprano refleja una enfermedad que progresa deprisa, y la demora funciona como marcador de agresividad, no como causa modificable.</p>
+<p>Tres curvas que no se confunden: la de <strong>progresión</strong> y la de <strong>recuperación funcional</strong> tienen en el eje vertical la puntuación de una escala; la de <strong>supervivencia</strong>, una probabilidad entre 0 y 1. Una supervivencia del 60 % a los cinco años no significa que los pacientes conserven el 60 % de su función. En ELA, la escala funcional revisada cae en promedio 0,89 puntos por mes, con 95 % de los pacientes entre 0,04 y 1,96: la media describe la población, no al individuo. Después de un ACV las funciones alcanzan una meseta entre los 12 y los 18 meses y empiezan a descender después de los 30.</p>
+<p>Un modelo predictivo se evalúa por <strong>discriminación</strong> (ordena bien a los pacientes según su riesgo; área bajo la curva ROC) y por <strong>calibración</strong> (las probabilidades predichas coinciden con las observadas). Son independientes.</p>
+</section>
+<section id="análisis-de-supervivencia" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-de-supervivencia">Análisis de supervivencia</h2>
+<p>Estudia el tiempo hasta un evento, que en rehabilitación puede ser la recuperación de una capacidad. Un dato está <strong>censurado</strong> cuando se sabe que el evento no había ocurrido hasta cierto momento, pero no cuándo ocurrió después. El método exige <strong>censura no informativa</strong>: si los pacientes abandonan porque evolucionan mal, la curva resulta demasiado optimista.</p>
+<table class="caption-top table">
+<caption>Kaplan-Meier en ocho pacientes hipotéticos; evento: recuperación de la marcha independiente; S(t): probabilidad de seguir sin marcha independiente</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 24%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Semana</th>
+<th style="text-align: center;">En riesgo</th>
+<th style="text-align: center;">Eventos</th>
+<th style="text-align: center;">1 − d/n</th>
+<th style="text-align: center;">S(t)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0,875</td>
+<td style="text-align: center;">0,875</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0,857</td>
+<td style="text-align: center;">0,750</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">censura</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">0,750</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0,800</td>
+<td style="text-align: center;">0,600</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">censura</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">0,600</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0,667</td>
+<td style="text-align: center;">0,400</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0,500</td>
+<td style="text-align: center;">0,200</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">censura</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">0,200</td>
+</tr>
+</tbody>
+</table>
+<p>En cada momento con eventos, S(tₖ) = S(tₖ₋₁) × (1 − dₖ/nₖ). Los censurados no producen escalón, pero salen del conjunto en riesgo y aumentan el peso de cada evento posterior. La <strong>mediana</strong> es el primer momento en que la curva alcanza o cruza 0,50: aquí, <strong>9 semanas</strong>. Si la curva no baja de 0,50, la mediana se declara «no alcanzada». La prueba de <strong>log-rank</strong> compara curvas y produce un valor <em>p</em>, no una magnitud.</p>
+<p>El <strong><em>hazard ratio</em></strong> (HR) es el cociente entre las tasas instantáneas del evento en dos grupos; el modelo de Cox lo estima ajustando por varias variables y supone riesgos proporcionales. En ELA, el inicio entre los 60 y 69 años tuvo HR 3,08 (1,64–5,78) y entre 50 y 59 años, 1,70 (0,93–3,09): este último intervalo incluye el 1, de modo que el resultado es impreciso, no negativo. <strong>Un HR no es un riesgo relativo</strong>: un HR de 3,41 significa que el evento ocurre a una velocidad unas tres veces mayor por unidad de tiempo en riesgo, no que la probabilidad sea el triple a un plazo dado.</p>
+</section>
+<section id="medición-de-resultados-en-rehabilitación" class="level2">
+<h2 class="anchored" data-anchor-id="medición-de-resultados-en-rehabilitación">Medición de resultados en rehabilitación</h2>
+<p>Lo que la rehabilitación mide son <strong>constructos</strong> (independencia funcional, función del miembro superior) que se infieren de ítems. La <strong>validez</strong> puede ser de contenido (los ítems representan el constructo), de constructo (la puntuación se relaciona con otras medidas como debería) o de criterio (concuerda con un patrón aceptado). La <strong>fiabilidad</strong> test-retest e interevaluador se estima con el coeficiente de correlación intraclase y el gráfico de Bland y Altman, o con kappa en variables categóricas.</p>
+<p><strong>Cambio mínimo detectable (MDC).</strong> A partir del error estándar de medición (EEM): <strong>MDC₉₅ = EEM × 1,96 × √2</strong>. El 1,96 delimita el 95 % central; el √2 aparece porque el cambio es la diferencia entre dos mediciones, cada una con su error. Ejemplo publicado: EEM de 0,70 puntos → MDC₉₅ de 1,94; un paciente que mejora 1,5 puntos en esa escala no permite afirmar que cambió. Es un umbral de error, no de importancia.</p>
+<p><strong>Diferencia mínima clínicamente importante (DMCI).</strong> Es el cambio más pequeño relevante para el clínico o el paciente (en el capítulo 2 aparece como cambio mínimo importante, CMI). Los <strong>métodos de anclaje</strong> la derivan de un criterio externo, como una pregunta de percepción global de cambio; los <strong>métodos de distribución</strong>, de propiedades estadísticas de la muestra (0,5 desviaciones estándar o un múltiplo del EEM), e informan sobre magnitud estadística. En atrofia muscular espinobulbar, la 6MWT dio −34,5 y −32,4 m por anclaje y 61,85 m por distribución. Un umbral solo se usa si se conocen cinco elementos: población, versión del instrumento, método, horizonte temporal y dirección del cambio (mejoría y deterioro no son simétricos: 1,5 y −3,2 puntos en la escala motora de Hammersmith ampliada). Los <strong>efectos suelo y techo</strong> impiden registrar cambios en los extremos de la escala.</p>
+<p><strong>Grupo frente a individuo.</strong> Ante el cambio de un paciente, primero se compara con el MDC y solo si lo supera, con la DMCI. Ante un ensayo, la diferencia entre grupos y su intervalo se comparan con la DMCI, nunca con el MDC, que es un umbral para mediciones individuales. Ejemplo del libro con EEM de 1,5 puntos (MDC₉₅ = 4,16) y DMCI publicada de 5:</p>
+<table class="caption-top table">
+<caption>Umbral de detección y umbral de relevancia</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situación</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Un paciente mejora 3 puntos</td>
+<td>No alcanza el MDC de 4,16: no se distingue del error de medición y la pregunta por su importancia no llega a plantearse</td>
+</tr>
+<tr class="even">
+<td>Un ensayo informa diferencia de 2,0 puntos, IC 95 % −0,5 a 4,5</td>
+<td>No es significativo; además, todo el intervalo queda por debajo de la DMCI de 5, de modo que el ensayo descarta razonablemente un beneficio clínicamente importante. Si el intervalo hubiera llegado a 12 puntos, el estudio sería no concluyente</td>
+</tr>
+</tbody>
+</table>
+<p>Un ensayo puede alcanzar significación con una diferencia inferior a la DMCI: la significación depende del tamaño de la muestra y la relevancia no.</p>
+</section>
+<section id="lo-mínimo-en-la-consulta-de-quince-minutos" class="level2">
+<h2 class="anchored" data-anchor-id="lo-mínimo-en-la-consulta-de-quince-minutos">Lo mínimo en la consulta de quince minutos</h2>
+<p><strong>Tres preguntas ante un número</strong> (un resultado de prueba, una puntuación de control, una cifra de un artículo):</p>
+<ol type="1">
+<li><strong>¿De qué población viene?</strong> Un valor predictivo o una prevalencia solo valen en la población en que se obtuvieron. Antes de aceptar un positivo, estimar la probabilidad preprueba del paciente que se tiene enfrente.</li>
+<li><strong>¿El cambio es real y, además, importa?</strong> Se compara primero con el cambio mínimo detectable y después con la diferencia mínima clínicamente importante derivada en pacientes comparables.</li>
+<li><strong>¿Cuánto cambia en términos absolutos?</strong> Ante una reducción relativa, buscar el riesgo basal y traducirlo a diferencia de riesgos y a número necesario a tratar.</li>
+</ol>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Errores de lectura frecuentes:</strong> leer un valor <em>p</em> pequeño como efecto grande; tomar un intervalo que incluye el valor nulo como prueba de ausencia de efecto; trasladar un valor predictivo publicado a otra población; leer un HR como riesgo relativo; comparar la diferencia entre grupos de un ensayo con el cambio mínimo detectable.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="caso-clínico" class="level2">
+<h2 class="anchored" data-anchor-id="caso-clínico">Caso clínico</h2>
+<div id="c03-e01" class="ejercicio">
+<p>Mujer de 46 años, oficinista, con parestesias nocturnas en los tres primeros dedos de la mano derecha. La maniobra de Phalen es negativa. Se plantea solicitar electrodiagnóstico (sensibilidad 91,6 %, especificidad 81,9 %).</p>
+<p>¿Qué afirmaciones son correctas?</p>
+<div class="opciones">
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">Con una sensibilidad cercana al 59 %, la maniobra de Phalen negativa no descarta el síndrome del túnel del carpo.</label></li>
+<li><label><input type="checkbox" checked="">Como el cuadro es típico, su probabilidad preprueba se parece más a la de una población remitida por sospecha (alrededor del 42 %) que a la de los oficinistas en general (9,6 %).</label></li>
+<li><label><input type="checkbox">Si el electrodiagnóstico resulta positivo, la probabilidad de enfermedad es del 91,6 %, igual a la sensibilidad.</label></li>
+<li><label><input type="checkbox" checked="">La misma prueba positiva en una persona sin síntomas típicos dejaría una probabilidad posprueba cercana al 35 %.</label></li>
+<li><label><input type="checkbox">Como la sensibilidad y la especificidad no cambian, el valor predictivo positivo es el mismo en cualquier población.</label></li>
+</ul>
+</div>
+<div class="respuesta-modelo">
+<p>Con una sensibilidad de 59 %, cuatro de cada diez pacientes con túnel del carpo tienen Phalen negativo. El cuadro típico ubica a la paciente cerca de la prevalencia de una población remitida por sospecha clínica (42,4 %), y con esa probabilidad preprueba un electrodiagnóstico positivo deja una probabilidad posprueba cercana al <strong>79 %</strong> (valor predictivo positivo, no sensibilidad). Con la prevalencia de los oficinistas en general (9,6 %), el mismo positivo deja alrededor del <strong>35 %</strong>. La sensibilidad y la especificidad pertenecen a la prueba; los valores predictivos, a la población. Plan: solicitar el electrodiagnóstico con la pregunta clínica explícita y registrar una escala funcional basal para comparar en el control. Tiempo total: diez minutos.</p>
+</div>
+</div>
+</section>
+<section id="preguntas-de-práctica" class="level2">
+<h2 class="anchored" data-anchor-id="preguntas-de-práctica">Preguntas de práctica</h2>
+<p>Estas preguntas no cuentan para la nota. Cuando las domine, pase a la <a href="../capitulos/cap03-evaluacion.html">evaluación del capítulo</a>.</p>
+<div class="quiz" data-quiz="cap03"><script type="application/json">{"capitulo":"3","preguntas":[{"enunciado":"Un estudio informa 0,38 casos de esclerosis lateral amiotrófica por 100 000 personas-año. ¿Qué medida es?","explicacion":"Las unidades (personas-año) indican que el tiempo está en el denominador: es una tasa o densidad de incidencia, sin límite superior y con unidades.","fuente":"Cap. 3, «Densidad de incidencia y persona-tiempo»","id":"c03-q01","opciones":[{"correcta":true,"texto":"Una densidad de incidencia"},{"explicacion":"La prevalencia es una proporción sin unidades de tiempo.","texto":"Una prevalencia puntual"},{"explicacion":"El riesgo es adimensional y referido a un período; aquí el tiempo está en el denominador.","texto":"Una incidencia acumulada, es decir, un riesgo individual a un año"},{"explicacion":"La razón de momios compara grupos; no es una medida de frecuencia.","texto":"Una razón de momios"}],"tipo":"unica"},{"enunciado":"En una cohorte, 45 de 150 expuestos y 15 de 150 no expuestos presentan el desenlace. ¿Cuál es el riesgo relativo?","explicacion":"Riesgo en expuestos 45/150 = 0,30; en no expuestos 15/150 = 0,10. El riesgo relativo es 0,30/0,10 = 3,0.","fuente":"Cap. 3, «Tabla de contingencia de 2 × 2: un ejemplo resuelto»","id":"c03-q02","opciones":[{"correcta":true,"texto":"3,0"},{"explicacion":"Es la diferencia de riesgos (0,30 − 0,10), no el cociente.","texto":"0,20"},{"explicacion":"Es la razón de momios, (45 × 135)/(105 × 15).","texto":"3,86"},{"explicacion":"Es el número necesario para dañar, 1/0,20.","texto":"5"}],"tipo":"unica"},{"enunciado":"Al aplicar una prueba en una población con menor prevalencia, su sensibilidad disminuye por razones algebraicas.","explicacion":"La sensibilidad y la especificidad se calculan dentro de grupos definidos por el estándar de referencia y no dependen algebraicamente de la prevalencia; lo que cambia son los valores predictivos. Sí pueden variar cuando cambia el espectro clínico de los casos.","fuente":"Cap. 3, «Sensibilidad y especificidad»","id":"c03-q03","respuesta":"falso","tipo":"vf"},{"enunciado":"En un ensayo, el riesgo de caída a un año es 0,20 en el grupo control y 0,15 en el grupo intervenido. ¿Cuál es el número necesario a tratar?","explicacion":"Reducción absoluta del riesgo = 0,20 − 0,15 = 0,05; NNT = 1/0,05 = 20: hay que tratar a veinte personas un año para evitar que una presente una caída.","fuente":"Cap. 3, «Medidas de impacto en intervenciones»","id":"c03-q04","opciones":[{"correcta":true,"texto":"20"},{"explicacion":"Sería 1/0,20, el recíproco del riesgo del control.","texto":"5"},{"explicacion":"El NNT es el recíproco de la reducción absoluta, no de la relativa.","texto":"4"},{"explicacion":"La reducción relativa es 25 %, pero el NNT no se deriva de ella.","texto":"25"}],"tipo":"unica"},{"enunciado":"Un estudio informa una razón de momios de 1,40 con IC 95 % de 0,90 a 2,20. ¿Qué lectura es correcta?","explicacion":"El intervalo se lee por sus extremos. Al incluir el 1 no es estadísticamente significativo, pero un intervalo amplio compatible con un efecto nulo y con uno grande es un resultado ambiguo, no una conclusión negativa.","fuente":"Cap. 3, «Estimación puntual e intervalo de confianza»","id":"c03-q05","opciones":[{"correcta":true,"texto":"Es impreciso y compatible tanto con ausencia de efecto como con un aumento"},{"explicacion":"Un intervalo que incluye el valor nulo no demuestra ausencia de efecto.","texto":"Demuestra que no hay asociación"},{"explicacion":"La significación se juzga por el intervalo, y este incluye el 1.","texto":"Es significativo, porque la estimación puntual de 1,40 está por encima del valor nulo"},{"explicacion":"Son momios, no riesgos; además, el intervalo incluye el valor nulo.","texto":"Indica que el riesgo es un 40 % mayor"}],"tipo":"unica"},{"enunciado":"Una escala tiene un error estándar de medición de 2 puntos. Un paciente mejora 4 puntos. ¿Qué puede afirmarse?","explicacion":"MDC₉₅ = 2 × 1,96 × 1,414 ≈ 5,54 puntos. Un cambio de 4 puntos queda por debajo y no permite afirmar que el paciente cambió.","fuente":"Cap. 3, «Error estándar de medición y cambio mínimo detectable»","id":"c03-q06","opciones":[{"correcta":true,"texto":"No se distingue del error de medición (MDC₉₅ ≈ 5,5)"},{"explicacion":"El umbral no es el error estándar sino el MDC₉₅ = EEM × 1,96 × √2.","texto":"Es un cambio real, porque supera el error estándar de medición"},{"explicacion":"Ni siquiera supera el cambio mínimo detectable.","texto":"Es un cambio real e importante para el paciente"},{"explicacion":"Primero se compara con el cambio mínimo detectable; si no lo supera, la pregunta por su importancia no se plantea.","texto":"Depende solo de la diferencia mínima clínicamente importante"}],"tipo":"unica"}],"titulo":"Epidemiología aplicada a la Medicina Física y Rehabilitación"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap02-evaluacion.html" class="pagination-link" aria-label="Evaluación · capítulo 2">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Evaluación · capítulo 2</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap03-evaluacion.html" class="pagination-link" aria-label="Evaluación · capítulo 3">
+        <span class="nav-page-text">Evaluación · capítulo 3</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

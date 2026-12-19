@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evaluación · capítulo 14 – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap14-habilitacion-infantil-2.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap13-habilitacion-infantil-1.html">Rotación pediátrica · 8.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap14-evaluacion.html">Evaluación · capítulo 14</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap13-habilitacion-infantil-1.html">Rotación pediátrica · 8.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap14-evaluacion.html">Evaluación · capítulo 14</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Evaluación · capítulo 14</h1>
+<p class="subtitle lead">Habilitación infantil II: patologías discapacitantes</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="evaluacion" data-quiz="cap14"><script type="application/json">{"capitulo":"14","escala":"5","minutos":"15","nota_minima":"3.5","por_intento":"10","preguntas":[{"enunciado":"En un niño con una enfermedad neuromuscular progresiva, ¿cuál es la meta de la rehabilitación?","explicacion":"La historia natural fija la meta: progresar en el cuadro estático, recuperar en el adquirido, conservar y anticiparse en el progresivo.","fuente":"Cap. 14, «Objetivos de la atención rehabilitadora»","id":"c14-b01","opciones":[{"correcta":true,"texto":"Conservar lo que hay, anticiparse a las pérdidas y equipar antes"},{"explicacion":"Prometer progreso motor en una enfermedad progresiva es el error más común y el que más confianza cuesta.","texto":"Lograr progreso motor sostenido con terapia intensiva"},{"explicacion":"Esa es la meta en un cuadro adquirido, como el trauma craneoencefálico.","texto":"Recuperar lo perdido y acompañar el reingreso escolar"},{"explicacion":"Esa es la meta en un cuadro estático, como la parálisis cerebral.","texto":"Progresar en función y contener la deformidad del crecimiento"}],"tipo":"unica"},{"enunciado":"¿Cuál de estos es un objetivo de rehabilitación bien formulado?","explicacion":"Un objetivo útil es concreto, funcional, observable por la familia y con plazo. Se acuerda con la familia, se escribe y se revisa en la consulta siguiente.","fuente":"Cap. 14, «Objetivos que sirven»","id":"c14-b02","opciones":[{"correcta":true,"texto":"Que se pase de la silla a la cama sin ayuda en tres meses"},{"explicacion":"No es concreto, observable por la familia ni tiene plazo.","texto":"Mejorar el equilibrio"},{"explicacion":"Es vago y no tiene plazo.","texto":"Aumentar la fuerza global del niño"},{"explicacion":"No es funcional ni observable por la familia.","texto":"Normalizar el tono muscular"}],"tipo":"unica"},{"enunciado":"¿Qué afirmación sobre la parálisis cerebral es correcta?","explicacion":"Es un cuadro estático en su origen pero dinámico en su expresión, que evoluciona a lo largo de toda la vida.","fuente":"Cap. 14, «Parálisis cerebral»","id":"c14-b03","opciones":[{"correcta":true,"texto":"La lesión no es progresiva, pero sus manifestaciones cambian con el crecimiento"},{"explicacion":"La alteración es única y no progresiva.","texto":"La lesión cerebral progresa con la edad"},{"explicacion":"La espasticidad genera contracturas, deformidades y luxación de cadera; el seguimiento es de por vida.","texto":"Una vez establecida, el cuadro no cambia en toda la vida"},{"explicacion":"La causa es prenatal en la mayoría de los casos.","texto":"La lesión ocurre solo en el periodo perinatal"}],"tipo":"unica"},{"enunciado":"¿En qué periodo se ubica la causa de la mayoría de los casos de parálisis cerebral?","explicacion":"La causa es prenatal en la mayoría de los casos: malformaciones, infecciones congénitas, lesiones de la sustancia blanca del prematuro, eventos vasculares.","fuente":"Cap. 14, «Etiología y momento de la lesión»","id":"c14-b04","opciones":[{"correcta":true,"texto":"Prenatal"},{"explicacion":"La encefalopatía hipóxico-isquémica es menos frecuente que las causas prenatales.","texto":"Perinatal"},{"explicacion":"Meningitis, trauma o evento vascular posnatal son menos frecuentes.","texto":"Posnatal"},{"explicacion":"Es uno de los momentos en que se buscan factores de riesgo, no donde se ubica la mayoría de las causas.","texto":"Preconcepcional"}],"tipo":"unica"},{"enunciado":"Niño con parálisis cerebral sin antecedentes perinatales, con rasgos dismórficos y un primo con un cuadro parecido. ¿Qué se considera?","explicacion":"Hasta el 30 % de los casos tiene una contribución genética. Sin causa adquirida clara, y sobre todo con malformaciones, dismorfias o antecedentes familiares, se considera el estudio genético.","fuente":"Cap. 14, «Etiología y momento de la lesión»","id":"c14-b05","opciones":[{"correcta":true,"texto":"Estudio genético"},{"explicacion":"Hasta el 30 % de los casos tiene una contribución genética.","texto":"Nada más, porque la parálisis cerebral no tiene base genética"},{"explicacion":"No orienta la causa de una parálisis cerebral.","texto":"Electromiografía"},{"explicacion":"Ante una parálisis cerebral sin causa adquirida clara se considera el estudio genético.","texto":"Repetir la historia perinatal hasta encontrar la causa"}],"tipo":"unica"},{"enunciado":"¿A qué gestante se indica sulfato de magnesio como neuroprotector fetal?","explicacion":"Sulfato de magnesio a la madre con amenaza de parto antes de las 30 semanas: NNT cercano a 56–60, alta certeza.","fuente":"Cap. 14, «Prevención: la parálisis cerebral se puede reducir»","id":"c14-b06","opciones":[{"correcta":true,"texto":"A la que tiene amenaza de parto antes de las 30 semanas"},{"explicacion":"La indicación es la amenaza de parto antes de las 30 semanas.","texto":"A toda gestante a término"},{"explicacion":"El umbral que da el capítulo es antes de las 30 semanas.","texto":"A la que tiene amenaza de parto entre las 34 y 37 semanas"},{"explicacion":"En ese caso la intervención es la hipotermia terapéutica.","texto":"Al recién nacido con encefalopatía en las primeras 6 horas"}],"tipo":"unica"},{"enunciado":"¿Cuál es el tipo de trastorno motor más frecuente en la parálisis cerebral?","explicacion":"La forma espástica (hipertonía, hiperreflexia, signo de Babinski) es la más frecuente, cerca del 85 %.","fuente":"Cap. 14, tabla de ejes de clasificación de la parálisis cerebral","id":"c14-b07","opciones":[{"correcta":true,"texto":"Espástico, alrededor del 85 %"},{"explicacion":"Es menos frecuente que el espástico.","texto":"Discinético"},{"explicacion":"Es una forma poco frecuente.","texto":"Atáxico"},{"explicacion":"Es menos frecuente que el espástico.","texto":"Mixto"}],"tipo":"unica"},{"enunciado":"Un niño con parálisis cerebral bilateral tiene compromiso de predominio en los miembros inferiores. ¿Cómo se denomina por su topografía?","explicacion":"La forma bilateral se divide en diplejía (predominio en miembros inferiores) y cuadriparesia (cuatro miembros y tronco).","fuente":"Cap. 14, tabla de ejes de clasificación de la parálisis cerebral","id":"c14-b08","opciones":[{"correcta":true,"texto":"Diplejía"},{"explicacion":"La hemiparesia es la forma unilateral.","texto":"Hemiparesia"},{"explicacion":"La cuadriparesia compromete los cuatro miembros y el tronco.","texto":"Cuadriparesia"},{"explicacion":"Es un tipo de trastorno motor, no una topografía.","texto":"Discinesia"}],"tipo":"unica"},{"enunciado":"¿Qué clasifica el GMFCS?","explicacion":"El GMFCS E&amp;R clasifica el desempeño habitual en cinco niveles, con descripciones por banda de edad, según la necesidad de dispositivos y asistencia.","fuente":"Cap. 14, «Clasificación de la función motora gruesa (GMFCS)»","id":"c14-b09","opciones":[{"correcta":true,"texto":"El desempeño habitual en casa, la escuela y la comunidad"},{"explicacion":"El GMFCS no clasifica la mejor capacidad sino el desempeño habitual.","texto":"La mejor capacidad que el niño muestra en la consulta"},{"explicacion":"La calidad del movimiento no es lo que distingue los niveles.","texto":"La calidad del movimiento"},{"explicacion":"La distinción se basa en la necesidad de dispositivos y asistencia, no en el diagnóstico.","texto":"El tipo de lesión en la neuroimagen"}],"tipo":"unica"},{"enunciado":"Los padres de un niño de 3 años con parálisis cerebral, GMFCS nivel V, preguntan si caminará solo. ¿Qué indica el pronóstico del GMFCS?","explicacion":"El nivel es estable: I–II alcanzan marcha independiente, III camina con asistencia, IV–V no logran marcha funcional. En el nivel V los objetivos son confort, control postural, prevención del dolor y comunicación.","fuente":"Cap. 14, «El GMFCS predice y guía decisiones»","id":"c14-b10","opciones":[{"correcta":true,"texto":"Que los niveles IV y V no logran marcha funcional"},{"explicacion":"El nivel III camina con asistencia; el V no logra marcha funcional.","texto":"Que caminará con asistencia, como el nivel III"},{"explicacion":"El nivel es estable en el tiempo, y eso lo hace pronóstico.","texto":"Que el nivel cambia con frecuencia y no permite pronosticar"},{"explicacion":"Perseguir marcha independiente en un nivel V desplaza trabajo más útil.","texto":"Que alcanzará marcha independiente con terapia intensiva"}],"tipo":"unica"},{"enunciado":"En un niño con parálisis cerebral, ¿según qué se programa la radiografía de cadera?","explicacion":"A mayor nivel GMFCS, mayor riesgo de luxación. Los programas de vigilancia sistemática previenen la luxación dolorosa.","fuente":"Cap. 14, «El GMFCS predice y guía decisiones»","id":"c14-b11","opciones":[{"correcta":true,"texto":"Según el nivel GMFCS"},{"explicacion":"Se pide según el nivel GMFCS, no según el dolor; la luxación se previene antes de que duela.","texto":"Según la presencia de dolor"},{"explicacion":"La vigilancia es sistemática y depende del nivel.","texto":"Solo cuando hay asimetría de pliegues"},{"explicacion":"En los niveles de mayor riesgo la vigilancia radiológica es periódica o estrecha.","texto":"Una sola vez, al diagnóstico"}],"tipo":"unica"},{"enunciado":"¿Qué escala clasifica la función manual en la parálisis cerebral?","explicacion":"GMFCS (motora gruesa), MACS (función manual), CFCS (comunicación) y EDACS (comer y beber) son escalas ordinales de cinco niveles.","fuente":"Cap. 14, «Otras escalas de clasificación funcional»","id":"c14-b12","opciones":[{"correcta":true,"texto":"MACS"},{"explicacion":"Clasifica la comunicación.","texto":"CFCS"},{"explicacion":"Clasifica la capacidad para comer y beber.","texto":"EDACS"},{"explicacion":"Mide la asistencia para caminar a 5, 50 y 500 m.","texto":"FMS"}],"tipo":"unica"},{"enunciado":"Con las herramientas estandarizadas actuales, ¿desde cuándo puede predecirse de forma fiable la parálisis cerebral?","explicacion":"Combinando herramientas estandarizadas con la historia clínica, la parálisis cerebral o el alto riesgo se predicen antes de los 5 meses de edad corregida, incluso desde los 3 meses.","fuente":"Cap. 14, «Diagnóstico temprano»","id":"c14-b13","opciones":[{"correcta":true,"texto":"Antes de los 5 meses de edad corregida"},{"explicacion":"Ese «periodo silente» es un concepto obsoleto.","texto":"Solo entre los 12 y 24 meses"},{"explicacion":"Esperar a esa edad pierde la ventana de plasticidad.","texto":"Después de los 2 años, cuando el niño camina"},{"explicacion":"Los hallazgos congruentes de varias herramientas son más exactos que cualquier prueba aislada.","texto":"Solo con resonancia, a cualquier edad"}],"tipo":"unica"},{"enunciado":"Lactante de 7 meses de edad corregida, nacido a término sin complicaciones, que no usa la mano izquierda. ¿Qué combinación es la más predictiva para detectar parálisis cerebral?","explicacion":"En el riesgo detectado en el lactante (hito retrasado o asimetría) con más de 5 meses de edad corregida: resonancia (si es segura y factible), HINE y Developmental Assessment of Young Children.","fuente":"Cap. 14, tabla de las dos vías de detección temprana","id":"c14-b14","opciones":[{"correcta":true,"texto":"Resonancia, HINE y Developmental Assessment of Young Children"},{"explicacion":"Los movimientos generales se usan antes de los 5 meses de edad corregida.","texto":"Resonancia y movimientos generales de Prechtl"},{"explicacion":"Estudian la unidad motora, no la detección de parálisis cerebral.","texto":"Electromiografía y CK"},{"explicacion":"Una asimetría con más de 5 meses de edad corregida obliga a evaluar.","texto":"Solo observación hasta los 12 meses"}],"tipo":"unica"},{"enunciado":"En la evaluación de los movimientos generales de Prechtl, ¿qué hallazgo es altamente predictivo de parálisis cerebral?","explicacion":"La ausencia de fidgety (semanas 9–20) es altamente predictiva de alteración del desarrollo, sobre todo parálisis cerebral, igual que el patrón cramped-synchronized persistente.","fuente":"Cap. 14, tabla de patrones de los movimientos generales","id":"c14-b15","opciones":[{"correcta":true,"texto":"La ausencia de movimientos fidgety"},{"explicacion":"Es un patrón normal.","texto":"Movimientos writhing entre el término y los 2 meses"},{"explicacion":"Es un patrón normal.","texto":"Movimientos fidgety a los 3–5 meses"},{"explicacion":"Tiene valor predictivo bajo.","texto":"Un repertorio pobre aislado"}],"tipo":"unica"},{"enunciado":"¿Qué puntaje global del HINE tiene alto valor predictivo de parálisis cerebral a cualquier edad?","explicacion":"El HINE puntúa de 0 a 78. Un global menor de 40 a cualquier edad, o menor de 52 antes de los 5 meses, tiene alto valor predictivo de parálisis cerebral.","fuente":"Cap. 14, «HINE»","id":"c14-b16","opciones":[{"correcta":true,"texto":"Menor de 40"},{"explicacion":"Un valor mayor de 54 entre los 6 y 15 meses predice marcha independiente.","texto":"Mayor de 54"},{"explicacion":"Es un puntaje óptimo a los 9–12 meses.","texto":"Mayor o igual a 73"},{"explicacion":"El capítulo da 67 como puntaje óptimo a los 3 meses, no como corte de riesgo.","texto":"Menor de 67"}],"tipo":"unica"},{"enunciado":"¿Qué exige el diagnóstico provisional de «alto riesgo de parálisis cerebral»?","explicacion":"El criterio esencial es la disfunción motora; se suma al menos uno de dos adicionales: neuroimagen anormal o historia clínica de riesgo. Se usa para no perder la ventana terapéutica.","fuente":"Cap. 14, «Diagnóstico provisional de alto riesgo de PC»","id":"c14-b17","opciones":[{"correcta":true,"texto":"Disfunción motora más neuroimagen anormal o historia clínica de riesgo"},{"explicacion":"La disfunción motora es el criterio esencial.","texto":"Solo una historia clínica de riesgo"},{"explicacion":"Falta el criterio esencial de disfunción motora.","texto":"Neuroimagen anormal sin disfunción motora"},{"explicacion":"No forma parte de los criterios.","texto":"Confirmación genética"}],"tipo":"unica"},{"enunciado":"Escolar con trauma craneoencefálico y Glasgow pediátrico de 11. ¿Cómo se clasifica?","explicacion":"Leve 13–15, moderado 9–12, grave ≤ 8.","fuente":"Cap. 14, «Trauma craneoencefálico»","id":"c14-b18","opciones":[{"correcta":true,"texto":"Moderado"},{"explicacion":"El leve va de 13 a 15.","texto":"Leve"},{"explicacion":"El grave es menor o igual a 8.","texto":"Grave"},{"explicacion":"No es una categoría de la escala; se usan leve, moderado y grave.","texto":"Crítico"}],"tipo":"unica"},{"enunciado":"Tras un trauma craneoencefálico moderado, un niño de 10 años vuelve al colegio; rinde bien la primera hora y en la tercera se distrae y se irrita. ¿Qué lo explica?","explicacion":"El reingreso escolar es gradual, con indicaciones escritas al colegio y anticipando que la fatiga cognitiva aparece antes que la motora.","fuente":"Cap. 14, «El reingreso escolar es la intervención principal»","id":"c14-b19","opciones":[{"correcta":true,"texto":"La fatiga cognitiva, que aparece antes que la motora"},{"explicacion":"La fatiga cognitiva se confunde con desinterés o mala conducta si nadie la anticipó.","texto":"El desinterés por el colegio"},{"explicacion":"El patrón de rendimiento que cae con las horas es el de la fatiga cognitiva.","texto":"Una epilepsia postraumática de ausencias"},{"explicacion":"El patrón muestra una secuela que exige reingreso gradual.","texto":"Una recuperación completa"}],"tipo":"unica"},{"enunciado":"Una niña tuvo un trauma craneoencefálico grave a los 6 años y quedó bien al alta. ¿Qué seguimiento corresponde?","explicacion":"Las secuelas cognitivas, conductuales y del lenguaje pueden aparecer cuando aumentan las exigencias académicas. El niño con trauma moderado o grave se reevalúa en cada cambio de ciclo escolar.","fuente":"Cap. 14, «Objetivos por dominio»","id":"c14-b20","opciones":[{"correcta":true,"texto":"Reevaluarla en cada cambio de ciclo escolar"},{"explicacion":"Las secuelas pueden hacerse evidentes años después.","texto":"Darle de alta definitiva si el examen es normal"},{"explicacion":"Además de la epilepsia hay secuelas cognitivas, conductuales y del lenguaje.","texto":"Control solo si aparecen convulsiones"},{"explicacion":"El capítulo indica reevaluación clínica en cada cambio de ciclo escolar.","texto":"Neuroimagen anual"}],"tipo":"unica"},{"enunciado":"¿Qué intervención de salud pública previene en gran medida el mielomeningocele?","explicacion":"El mielomeningocele es en gran medida prevenible con ácido fólico periconcepcional.","fuente":"Cap. 14, «Mielomeningocele (espina bífida)»","id":"c14-b21","opciones":[{"correcta":true,"texto":"Ácido fólico periconcepcional"},{"explicacion":"Es neuroprotector frente a la parálisis cerebral en el parto pretérmino.","texto":"Sulfato de magnesio antenatal"},{"explicacion":"Detecta enfermedades endocrino-metabólicas, no previene defectos del tubo neural.","texto":"Tamizaje neonatal de talón"},{"explicacion":"Se usan para la maduración pulmonar fetal.","texto":"Corticoides antenatales"}],"tipo":"unica"},{"enunciado":"En el mielomeningocele, ¿qué protege el cateterismo intermitente limpio?","explicacion":"El cateterismo y el programa intestinal protegen la función renal, principal causa de morbilidad tardía, y favorecen la continencia.","fuente":"Cap. 14, «Un compromiso multisistémico»","id":"c14-b22","opciones":[{"correcta":true,"texto":"La función renal"},{"explicacion":"La válvula se vigila por cefalea, vómito y letargia; el cateterismo maneja la vejiga neurógena.","texto":"La válvula de derivación ventricular"},{"explicacion":"La piel se protege con cambios de posición e inspección diaria.","texto":"La piel bajo el nivel de la lesión"},{"explicacion":"El cateterismo no previene el anclaje medular.","texto":"La médula anclada"}],"tipo":"unica"},{"enunciado":"Niña de 2 años que se sienta sola desde los 9 meses pero nunca ha caminado; tiene debilidad proximal, arreflexia, fasciculaciones en la lengua y está alerta. ¿Qué diagnóstico es el más probable?","explicacion":"El tipo 2 inicia entre los 6 y 18 meses: se sienta pero no camina de forma autónoma. El niño está alerta porque el intelecto se conserva.","fuente":"Cap. 14, «Atrofia muscular espinal (AME)»","id":"c14-b23","opciones":[{"correcta":true,"texto":"Atrofia muscular espinal tipo 2"},{"explicacion":"En el tipo 1 el niño nunca logra sentarse sin apoyo.","texto":"Atrofia muscular espinal tipo 1"},{"explicacion":"Afecta a varones, con CK muy elevada y pseudohipertrofia, sin fasciculaciones.","texto":"Distrofia de Duchenne"},{"explicacion":"Da debilidad distal y pie cavo, de curso lento.","texto":"Charcot-Marie-Tooth"}],"tipo":"unica"},{"enunciado":"En la atrofia muscular espinal, ¿qué modula la gravedad del cuadro?","explicacion":"La deleción homocigota de SMN1 causa la enfermedad; el número de copias del gen parálogo SMN2, que produce una fracción pequeña de proteína funcional, modula la gravedad.","fuente":"Cap. 14, «Atrofia muscular espinal (AME)»","id":"c14-b24","opciones":[{"correcta":true,"texto":"El número de copias del gen SMN2"},{"explicacion":"Eso distingue Duchenne de Becker.","texto":"El tipo de mutación de la distrofina"},{"explicacion":"Es la causa de CMT1A.","texto":"La duplicación de PMP22"},{"explicacion":"La herencia es autosómica recesiva.","texto":"El sexo del paciente"}],"tipo":"unica"},{"enunciado":"Adolescente con esguinces de repetición, pie cavo, dedos en martillo, piernas delgadas distales, arreflexia y marcha en estepaje. ¿Qué estudio orienta el tipo?","explicacion":"En la enfermedad de Charcot-Marie-Tooth, la conducción nerviosa orienta el tipo (desmielinizante o axonal) y el panel genético lo confirma.","fuente":"Cap. 14, «Enfermedad de Charcot-Marie-Tooth (CMT)»","id":"c14-b25","opciones":[{"correcta":true,"texto":"Conducción nerviosa, seguida de panel genético"},{"explicacion":"La CK muy elevada orienta a distrofinopatía; aquí el cuadro es de nervio periférico.","texto":"CK sérica, que estará muy elevada"},{"explicacion":"El cuadro es periférico y distal.","texto":"Resonancia cerebral"},{"explicacion":"Se pide ante sospecha de atrofia muscular espinal.","texto":"Prueba genética de SMN1"}],"tipo":"unica"},{"enunciado":"Un niño con enfermedad de Charcot-Marie-Tooth va a recibir quimioterapia. ¿Qué fármaco puede precipitar un deterioro grave?","explicacion":"Conviene evitar fármacos neurotóxicos como la vincristina, y revisar toda prescripción nueva a la luz de la enfermedad.","fuente":"Cap. 14, «Lo que aporta el médico general»","id":"c14-b26","opciones":[{"correcta":true,"texto":"Vincristina"},{"explicacion":"No se menciona como neurotóxico.","texto":"Acetaminofén"},{"explicacion":"Se usan en Duchenne; no son el ejemplo de neurotóxico del capítulo.","texto":"Corticoides"},{"explicacion":"No se menciona como neurotóxico.","texto":"Ondansetrón"}],"tipo":"unica"},{"enunciado":"La madre de un niño con distrofia de Duchenne pregunta qué ejercicio puede hacer. ¿Qué se recomienda?","explicacion":"Movimiento regular sin llegar al agotamiento. Si el niño queda más débil al día siguiente, la carga fue excesiva.","fuente":"Cap. 14, «Cuánto ejercicio, y de qué tipo»","id":"c14-b27","opciones":[{"correcta":true,"texto":"Actividad submáxima y aeróbica, como natación o bicicleta"},{"explicacion":"Se recomienda movimiento regular, no reposo.","texto":"Reposo, para no gastar el músculo"},{"explicacion":"El esfuerzo máximo y el trabajo excéntrico pueden agravar el daño del músculo distrófico.","texto":"Entrenamiento de fuerza intensivo"},{"explicacion":"Es precisamente lo que se evita.","texto":"Ejercicio excéntrico hasta la fatiga"}],"tipo":"unica"},{"enunciado":"En la atrofia muscular espinal y la distrofia de Duchenne, ¿qué determina sobre todo la supervivencia y las hospitalizaciones?","explicacion":"El seguimiento incluye espirometría, asistencia de la tos, ventilación no invasiva nocturna cuando aparece hipoventilación, vacunación y manejo temprano de las infecciones respiratorias.","fuente":"Cap. 14, «El eje respiratorio decide el pronóstico»","id":"c14-b28","opciones":[{"correcta":true,"texto":"La capacidad de toser y de ventilar"},{"explicacion":"Lo que decide el pronóstico no es la marcha sino el eje respiratorio.","texto":"La edad de pérdida de la marcha"},{"explicacion":"Se vigila, pero el eje respiratorio decide el pronóstico.","texto":"El grado de escoliosis"},{"explicacion":"No es lo que determina la supervivencia.","texto":"La fuerza de prensión"}],"tipo":"unica"},{"enunciado":"Niño de 6 años con fiebre y dolor agudo en la rodilla derecha, que está caliente, roja y tumefacta; no deja que se la muevan. ¿Qué se descarta de forma prioritaria?","explicacion":"El dolor articular agudo, sobre todo monoarticular, con articulación caliente, roja o tumefacta y rechazo a movilizarla obliga a descartar artritis séptica y osteomielitis.","fuente":"Cap. 14, «Presentaciones que obligan a descartar causa grave»","id":"c14-b29","opciones":[{"correcta":true,"texto":"Artritis séptica y osteomielitis"},{"explicacion":"Son bilaterales, sin signos inflamatorios ni síntomas sistémicos.","texto":"Dolores de crecimiento"},{"explicacion":"La sinovitis transitoria es un diagnóstico de exclusión que solo se sostiene tras descartar la artritis séptica.","texto":"Sinovitis transitoria, que no requiere estudio"},{"explicacion":"La fiebre y la articulación inflamada obligan a descartar infección.","texto":"Sobrecarga por deporte"}],"tipo":"unica"},{"enunciado":"Niño de 5 años con dolor lumbar verdadero desde hace dos semanas, sin trauma. ¿Cuál es la actitud correcta?","explicacion":"La lumbalgia es rara antes de la edad escolar. En el niño pequeño, el dolor lumbar verdadero obliga a descartar discitis, espondilólisis, infección y neoplasia.","fuente":"Cap. 14, «La lumbalgia en el niño: un diferencial propio»","id":"c14-b30","opciones":[{"correcta":true,"texto":"Descartar discitis, espondilólisis, infección y neoplasia"},{"explicacion":"En el niño pequeño el dolor lumbar no se atribuye de entrada a causa mecánica.","texto":"Atribuirlo a causa mecánica, como en el adulto"},{"explicacion":"Ese dato es de un seguimiento de niños con lumbalgia en general; en el niño pequeño la lumbalgia obliga a descartar causa grave.","texto":"Tranquilizar, porque el 80 % no llega a un diagnóstico"},{"explicacion":"La lumbalgia es rara antes de la edad escolar y obliga a estudiarla.","texto":"Indicar reposo y control en tres meses"}],"tipo":"unica"}],"titulo":"Habilitación infantil II: patologías discapacitantes"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="pagination-link" aria-label="14 · Habilitación infantil II">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">14 · Habilitación infantil II</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

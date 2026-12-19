@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Evaluación · capítulo 8 – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap09-ejercicio.html" rel="next">
+<link href="../capitulos/cap08-lesiones-neurologicas.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap08-evaluacion.html">Evaluación · capítulo 8</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap08-evaluacion.html">Evaluación · capítulo 8</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Evaluación · capítulo 8</h1>
+<p class="subtitle lead">Rehabilitación de lesiones neurológicas</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="evaluacion" data-quiz="cap08"><script type="application/json">{"capitulo":"8","escala":"5","minutos":"15","nota_minima":"3.5","por_intento":"10","preguntas":[{"enunciado":"¿Cuál de estos instrumentos mide la recuperación funcional y no la neurológica?","explicacion":"La recuperación funcional se mide con instrumentos de actividad: índice de Barthel, Rankin modificada, velocidad de marcha, SCIM. La neurológica, con instrumentos de deficiencia: ASIA, NIHSS, Fugl-Meyer, fuerza por grupo muscular.","fuente":"Cap. 8, «Dos recuperaciones que no son la misma»","id":"c08-b01","opciones":[{"correcta":true,"texto":"El Barthel"},{"explicacion":"El NIHSS explora la deficiencia; mide recuperación neurológica.","texto":"El NIHSS"},{"explicacion":"La escala ASIA explora la deficiencia motora y sensitiva.","texto":"La escala ASIA"},{"explicacion":"El Fugl-Meyer mide la deficiencia motora.","texto":"El Fugl-Meyer"}],"tipo":"unica"},{"enunciado":"Un hombre con lesión medular completa (ASIA A) desde hace tres años pregunta si todavía puede ganar independencia. ¿Qué es correcto?","explicacion":"La compensación (cambiar la técnica, usar ayudas, silla de ruedas, modificar el entorno) no tiene ventana temporal. Un paciente con lesión medular completa puede lograr una recuperación funcional enorme años después de la lesión.","fuente":"Cap. 8, «Dos recuperaciones que no son la misma»","id":"c08-b02","opciones":[{"correcta":true,"texto":"Sí, porque la compensación no tiene ventana temporal"},{"explicacion":"A los seis meses se aplana la recuperación neurológica, no la funcional por compensación.","texto":"No, porque la recuperación termina a los seis meses"},{"explicacion":"La ganancia funcional puede ocurrir sin ninguna recuperación neurológica.","texto":"Solo si se demuestra conversión a ASIA B"},{"explicacion":"La irreversibilidad neurológica no impide ganar actividad con técnicas, silla y entorno adaptado.","texto":"No, porque una lesión completa es irreversible en todos los planos"}],"tipo":"unica"},{"enunciado":"En una enfermedad degenerativa como la ELA o la enfermedad de Parkinson, ¿cuál es la meta de la rehabilitación?","explicacion":"En lo degenerativo la meta es mantener el máximo nivel posible de actividad y participación y prevenir complicaciones (contracturas, úlceras, broncoaspiración, caídas, desacondicionamiento), anticipando movilización, ayudas técnicas y voluntades anticipadas.","fuente":"Cap. 8, «Curso temporal y pronóstico funcional»","id":"c08-b03","opciones":[{"explicacion":"En las enfermedades degenerativas la rehabilitación no busca revertir las deficiencias.","texto":"Revertir las deficiencias acumuladas con terapia intensiva"},{"correcta":true,"texto":"Mantener la actividad y prevenir complicaciones"},{"explicacion":"Las decisiones se anticipan al deterioro previsible y no se posponen hasta la urgencia.","texto":"Esperar a que aparezca cada complicación para decidir la conducta"},{"explicacion":"La ventana de seis meses describe las lesiones agudas.","texto":"Concentrar el esfuerzo en los primeros seis meses"}],"tipo":"unica"},{"enunciado":"¿Qué síndrome describe el libro como el que peor responde a la rehabilitación, en el que el objetivo es estabilizar, simplificar la tarea y adaptar el entorno?","explicacion":"En la lesión cerebelosa el movimiento existe pero está descalibrado; la ataxia no se fortalece. El objetivo es estabilizar con lastres y apoyos, simplificar la tarea y adaptar el entorno.","fuente":"Cap. 8, «Neuroanatomía funcional: de la lesión al síndrome»","id":"c08-b04","opciones":[{"correcta":true,"texto":"El cerebeloso"},{"explicacion":"En los ganglios basales el paciente sabe moverse pero no arranca; responde a claves externas y a LSVT-BIG.","texto":"El de ganglios basales"},{"explicacion":"La ataxia sensitiva se compensa con la vista; se aprovecha esa compensación.","texto":"El de cordones posteriores"},{"explicacion":"Se maneja ortetizando el segmento y previniendo retracciones.","texto":"El de motoneurona inferior"}],"tipo":"unica"},{"enunciado":"¿Cuál es la primera causa de muerte tardía en la lesión medular, que el programa de vaciamiento vesical busca prevenir?","explicacion":"El deterioro renal es la primera causa de muerte tardía en lesión medular. Se previene con un programa de vaciamiento; nunca se deja una sonda permanente por comodidad.","fuente":"Cap. 8, «Los síndromes funcionales de la rehabilitación»","id":"c08-b05","opciones":[{"explicacion":"La broncoaspiración es la complicación letal de la disfagia, no la causa tardía principal en lesión medular.","texto":"La neumonía por broncoaspiración"},{"explicacion":"Las úlceras son prevenibles y graves, pero el libro señala otra causa como la primera.","texto":"La sepsis por úlcera por presión"},{"correcta":true,"texto":"El deterioro renal"},{"explicacion":"La disreflexia es una emergencia aguda, no la primera causa de muerte tardía.","texto":"La disreflexia autonómica"}],"tipo":"unica"},{"enunciado":"Un paciente con lesión medular tiene dolor neuropático central. ¿Qué indica el capítulo?","explicacion":"El dolor central no responde a AINE: requiere duales o gabapentinoides (capítulo 4). El hombro doloroso, en cambio, se previene con el posicionamiento del miembro pléjico.","fuente":"Cap. 8, tabla de síndromes funcionales","id":"c08-b06","opciones":[{"explicacion":"El dolor central no responde a AINE.","texto":"AINE a dosis plenas"},{"correcta":true,"texto":"Duales o gabapentinoides"},{"explicacion":"El reposo agrega desacondicionamiento y no trata el dolor central.","texto":"Reposo hasta que ceda"},{"explicacion":"No es la indicación que da el capítulo para el dolor central.","texto":"Acetaminofén como monoterapia de mantenimiento"}],"tipo":"unica"},{"enunciado":"Tras un ACV, una paciente con buena fuerza ignora el lado izquierdo de su cuerpo y no reconoce el déficit. ¿Dónde está la lesión más probable?","explicacion":"Heminegligencia y anosognosia son propias de la corteza parietal del hemisferio no dominante. Es uno de los predictores negativos más fuertes de recuperación funcional tras un ACV y obliga a supervisión.","fuente":"Cap. 8, «Neuroanatomía funcional: de la lesión al síndrome»","id":"c08-b07","opciones":[{"correcta":true,"texto":"Corteza parietal del hemisferio no dominante"},{"explicacion":"El área de Broca produce afasia de expresión.","texto":"Área de Broca del hemisferio dominante"},{"explicacion":"El cerebelo produce ataxia y dismetría, no heminegligencia.","texto":"Hemisferio cerebeloso izquierdo"},{"explicacion":"La lesión de la vía visual da hemianopsia; el paciente reconoce el déficit.","texto":"Vía visual en el lóbulo occipital"}],"tipo":"unica"},{"enunciado":"¿Cuál de estas situaciones del cuidador es un criterio de intervención por trabajo social según el capítulo?","explicacion":"Son criterios de intervención social: cuidador único con jornada mayor de 8 horas, problema de salud propio significativo, conflictos familiares no resueltos, situación económica que compromete el plan y riesgo de maltrato.","fuente":"Cap. 8, «Factores contextuales y rol del cuidador»","id":"c08-b08","opciones":[{"explicacion":"Pedir información es parte de la educación al cuidador, no un criterio de intervención social.","texto":"Cuidador que pide información sobre la enfermedad"},{"explicacion":"Tener cuidadores secundarios es una estrategia de apoyo, no un riesgo.","texto":"Cuidador que comparte turnos con dos hermanos"},{"correcta":true,"texto":"Cuidador único con jornada de cuidado superior a 8 horas"},{"explicacion":"El grupo de apoyo es una estrategia de respiro.","texto":"Cuidador que asiste cada semana a un grupo de apoyo de familiares"}],"tipo":"unica"},{"enunciado":"En el control de un paciente con ACV crónico, el Barthel bajó 10 puntos respecto de la visita anterior. ¿Qué se hace?","explicacion":"Cualquier caída de más de 5 puntos en el Barthel obliga a buscar la causa: recidiva, infección, fármaco nuevo, depresión o sobrecarga del cuidador.","fuente":"Cap. 8, «Lo mínimo en la consulta de quince minutos»","id":"c08-b09","opciones":[{"explicacion":"Una caída de más de 5 puntos no se atribuye a la secuela sin buscar causa.","texto":"Registrarlo en la historia como evolución esperada de la secuela crónica"},{"correcta":true,"texto":"Buscar la causa en esta misma visita"},{"explicacion":"El deterioro funcional nuevo exige estudio en esta visita.","texto":"Repetir el Barthel en seis meses"},{"explicacion":"La caída del Barthel no se interpreta como fracaso del programa sin buscar la causa.","texto":"Suspender la fisioterapia por falta de respuesta"}],"tipo":"unica"},{"enunciado":"¿Qué componente del examen ASIA es obligatorio para poder asignar un grado AIS?","explicacion":"El examen ASIA tiene componente sensitivo, motor y anorrectal (presión anal profunda, sensibilidad perianal y contracción anal voluntaria). Sin tacto rectal no puede asignarse un grado AIS.","fuente":"Cap. 8, «Tres componentes y el tacto rectal obligatorio»","id":"c08-b10","opciones":[{"correcta":true,"texto":"El examen anorrectal"},{"explicacion":"El ASIA es un examen clínico; la imagen no asigna el grado.","texto":"La resonancia de columna"},{"explicacion":"Los reflejos no forman parte de los tres componentes del ASIA.","texto":"La evaluación de reflejos osteotendinosos"},{"explicacion":"No es un componente del examen ASIA.","texto":"La electromiografía"}],"tipo":"unica"},{"enunciado":"Un paciente con TRM tiene función motora preservada bajo el nivel, y la mayoría de los músculos clave caudales vence la gravedad. ¿Qué grado AIS tiene?","explicacion":"AIS D es incompleta motora con la mayoría de los músculos clave caudales con fuerza de 3 o más. Los AIS D en fase temprana son, en su mayoría, caminantes al año.","fuente":"Cap. 8, tabla «ASIA Impairment Scale»","id":"c08-b11","opciones":[{"explicacion":"En el grado C la mayoría de los músculos clave caudales tiene fuerza menor de 3.","texto":"C"},{"correcta":true,"texto":"D"},{"explicacion":"En el grado B no hay función motora útil bajo el nivel.","texto":"B"},{"explicacion":"El grado E exige sensibilidad y fuerza normales.","texto":"E"}],"tipo":"unica"},{"enunciado":"¿Cuándo es completa una lesión medular?","explicacion":"La lesión es completa cuando faltan los tres signos sacros. Si cualquiera de ellos está presente, la lesión es incompleta.","fuente":"Cap. 8, «Completa vs. incompleta»","id":"c08-b12","opciones":[{"correcta":true,"texto":"Cuando faltan los tres signos sacros"},{"explicacion":"La completitud se define por la preservación sacra, no por la fuerza de los miembros.","texto":"Cuando no hay ninguna fuerza en los músculos clave de los miembros inferiores"},{"explicacion":"El nivel óseo puede diferir del neurológico y no define la completitud.","texto":"Cuando el nivel óseo coincide con el neurológico"},{"explicacion":"Basta con que uno de los tres signos esté presente para que la lesión sea incompleta.","texto":"Cuando falta cualquiera de los tres signos sacros del examen anorrectal"}],"tipo":"unica"},{"enunciado":"En la regla de van Middendorp para predecir la marcha independiente al año, ¿qué variable resta puntos?","explicacion":"La regla usa cinco variables: edad ≥ 65 años (−10), motor L3 y S1 (×2) y tacto ligero L3 y S1 (×5), tomando el mejor lado. El total va de −10 a +40; con 25 o más, la probabilidad de caminar es ≥ 97 %.","fuente":"Cap. 8, «Regla de predicción de marcha (van Middendorp 2011)»","id":"c08-b13","opciones":[{"explicacion":"Suma hasta 10 puntos (0–2, por 5).","texto":"La sensibilidad al tacto ligero en S1"},{"explicacion":"Suma hasta 10 puntos (MRC 0–5, por 2).","texto":"La fuerza del <em>quadriceps femoris<\/em>"},{"correcta":true,"texto":"La edad de 65 años o más"},{"explicacion":"Suma hasta 10 puntos (MRC 0–5, por 2).","texto":"La fuerza del <em>triceps surae<\/em>"}],"tipo":"unica"},{"enunciado":"En una lesión medular completa, ¿qué nivel es el primero que permite transferencias y propulsión de silla de ruedas en plano gracias a la extensión del codo?","explicacion":"En C7 el <em>triceps brachii<\/em> alcanza fuerza de 3 o más: extensión del codo, transferencias y propulsión de la silla en plano. En C8–T1 la función de la mano es completa.","fuente":"Cap. 8, «Pronóstico funcional según el nivel medular»","id":"c08-b14","opciones":[{"explicacion":"En C5 hay flexión de codo, no extensión útil.","texto":"C5"},{"explicacion":"C6 aporta la extensión del carpo y la tenodesis.","texto":"C6"},{"correcta":true,"texto":"C7"},{"explicacion":"En T6 la función de los miembros superiores es completa desde mucho antes.","texto":"T6"}],"tipo":"unica"},{"enunciado":"Un paciente con lesión medular T4 presenta cefalea pulsátil, sudoración facial y presión arterial de 190/110 mmHg. ¿Qué se hace primero?","explicacion":"La disreflexia autonómica, propia de las lesiones por encima de T6, es una emergencia. Se identifica y retira el estímulo nocivo, se eleva la cabecera a 90° y solo si no cede se usa un antihipertensivo de acción rápida.","fuente":"Cap. 8, «Disreflexia autonómica»","id":"c08-b15","opciones":[{"explicacion":"El antihipertensivo se usa solo si la crisis no cede al retirar el estímulo.","texto":"Administrar un antihipertensivo de acción rápida y repetir la toma de la presión arterial"},{"correcta":true,"texto":"Retirar el estímulo y elevar la cabecera a 90°"},{"explicacion":"La conducta del capítulo es elevar la cabecera a 90°.","texto":"Acostar al paciente en decúbito con las piernas elevadas"},{"explicacion":"El cuadro es una disreflexia autonómica; la prioridad es retirar el estímulo.","texto":"Solicitar una tomografía de cráneo urgente"}],"tipo":"unica"},{"enunciado":"Un hombre de 75 años con estenosis cervical sufre una hiperextensión del cuello en una caída menor. Tiene más debilidad en los brazos que en las piernas. ¿Qué síndrome es?","explicacion":"El síndrome medular central es más frecuente en el adulto mayor con estenosis cervical y trauma menor por hiperextensión. Los miembros superiores están más débiles que los inferiores; la recuperación de la mano fina es incompleta.","fuente":"Cap. 8, «Síndromes medulares incompletos»","id":"c08-b16","opciones":[{"explicacion":"Se debe a oclusión de la arteria espinal anterior y da pérdida motora bilateral con propiocepción preservada.","texto":"Síndrome medular anterior"},{"explicacion":"Es una hemisección, con déficit ipsilateral de fuerza y contralateral de dolor y temperatura.","texto":"Síndrome de Brown-Séquard"},{"correcta":true,"texto":"Síndrome medular central"},{"explicacion":"Afecta las raíces lumbosacras, con anestesia en silla de montar y retención urinaria.","texto":"Síndrome de cauda equina"}],"tipo":"unica"},{"enunciado":"En la lesión medular suprasacra con hiperactividad del detrusor, ¿cuál es el manejo de elección de la vejiga?","explicacion":"En la lesión suprasacra la vejiga es hiperrefléxica, a menudo con disinergia detrusor-esfínter; el manejo de elección es el cateterismo intermitente cada 4–6 h con anticolinérgicos.","fuente":"Cap. 8, «Vejiga e intestino neurogénicos»","id":"c08-b17","opciones":[{"explicacion":"El libro advierte que nunca se deja una sonda permanente por comodidad.","texto":"Sonda vesical permanente"},{"correcta":true,"texto":"Cateterismo intermitente más anticolinérgicos"},{"explicacion":"No es la conducta que describe el capítulo.","texto":"Maniobra de Credé cada 2 h"},{"explicacion":"No protege la función renal.","texto":"Pañal absorbente y medición periódica del residuo posmiccional"}],"tipo":"unica"},{"enunciado":"¿Cuál es el riesgo de ACV en los dos días siguientes a un ataque isquémico transitorio?","explicacion":"El riesgo de ACV tras un AIT es de 3 a 10 % a los dos días y de 9 a 17 % a los 90 días, con la mitad concentrada en las primeras 48 horas.","fuente":"Cap. 8, «Definición y diferencia con AIT»","id":"c08-b18","opciones":[{"explicacion":"El AIT es un evento centinela; el riesgo es bastante mayor.","texto":"Menos del 1 %"},{"correcta":true,"texto":"De 3 a 10 %"},{"explicacion":"Ese es el riesgo a los 90 días.","texto":"De 9 a 17 %"},{"explicacion":"Es superior a lo descrito en el capítulo.","texto":"Más del 30 %"}],"tipo":"unica"},{"enunciado":"Un paciente con ACV tiene NIHSS de 4 al ingreso. ¿Qué es correcto?","explicacion":"Las franjas del NIHSS sitúan el ACV leve entre 1 y 4. Cerca del 25 % de estos pacientes presenta discapacidad residual a los tres meses, lo que limita el optimismo que la etiqueta transmite.","fuente":"Cap. 8, «El ACV leve es una etiqueta engañosa»","id":"c08-b19","opciones":[{"explicacion":"La franja moderada va de 5 a 15, y un NIHSS ≤ 5 se asocia sobre todo con egreso a domicilio.","texto":"Es un ACV moderado y requiere institución de cuidado prolongado"},{"correcta":true,"texto":"Es leve, con riesgo de discapacidad residual"},{"explicacion":"El ACV «leve» es una etiqueta engañosa.","texto":"Es un ACV leve y no requiere seguimiento funcional"},{"explicacion":"La franja moderada-severa va de 16 a 20.","texto":"Es un ACV moderado-severo"}],"tipo":"unica"},{"enunciado":"Una paciente con secuela de ACV necesita algo de ayuda en su vida diaria, pero camina sin asistencia. ¿Qué puntaje de la escala de Rankin modificada tiene?","explicacion":"mRS 3 es discapacidad moderada: necesita algo de ayuda, pero camina sin asistencia. En el registro RES-Q solo un tercio de los pacientes egresó con mRS de 0 a 2.","fuente":"Cap. 8, tabla «Escala modificada de Rankin»","id":"c08-b20","opciones":[{"explicacion":"En el 2 el paciente es independiente, aunque no realiza todas las actividades previas.","texto":"2"},{"explicacion":"En el 4 necesita ayuda para caminar y para sus necesidades corporales.","texto":"4"},{"correcta":true,"texto":"3"},{"explicacion":"El 1 es sin discapacidad significativa.","texto":"1"}],"tipo":"unica"},{"enunciado":"Un paciente con ACV severo lleva seis meses de rehabilitación motora y la familia pide continuar indefinidamente. ¿Qué orientación da el capítulo?","explicacion":"Pasados los plazos de recuperación, y aun en los casos severos más allá de los cinco meses, es poco probable una recuperación adicional significativa. La meta pasa a compensar y mantener; la prevención de caídas, el dolor, la espasticidad y la participación siguen abiertos.","fuente":"Cap. 8, «Lo que la temporalidad exige del médico general»","id":"c08-b21","opciones":[{"explicacion":"Sostener la promesa de recuperación motora retrasa la adaptación del hogar y la prescripción de ayudas.","texto":"Mantener la meta de restitución motora mientras la familia lo desee"},{"explicacion":"Que la recuperación se detenga no significa que el tratamiento termine.","texto":"Suspender todo tratamiento porque la recuperación terminó"},{"correcta":true,"texto":"Cambiar la meta a compensar y mantener"},{"explicacion":"El NIHSS mide deficiencia; la decisión se basa en la temporalidad de la recuperación.","texto":"Repetir el NIHSS para decidir"}],"tipo":"unica"},{"enunciado":"¿Cuál es la ventana razonable para iniciar la rehabilitación tras un ACV, según el capítulo?","explicacion":"Hay evidencia de que iniciar en las primeras 24 horas no mejora desenlaces y puede aumentar la mortalidad. La ventana razonable son las primeras 24–72 horas, con el cuadro estabilizado.","fuente":"Cap. 8, «Rehabilitación: cuándo y qué»","id":"c08-b22","opciones":[{"explicacion":"Iniciar en las primeras 24 horas no mejora desenlaces y puede aumentar la mortalidad.","texto":"En las primeras 6 horas"},{"explicacion":"La rehabilitación empieza en la cama del hospital.","texto":"Al alta, una vez el paciente se estabilice en casa"},{"explicacion":"Retrasarla consume la ventana de recuperación.","texto":"Después de la primera semana"},{"correcta":true,"texto":"Entre las 24 y las 72 horas"}],"tipo":"unica"},{"enunciado":"¿Qué velocidad de marcha es el umbral aproximado para la deambulación comunitaria tras un ACV?","explicacion":"Cerca del 80 % de los pacientes recupera la deambulación, pero no todos caminan en la comunidad; una velocidad cercana a 0,85 m/s es el umbral aproximado.","fuente":"Cap. 8, «Pronóstico de la marcha»","id":"c08-b23","opciones":[{"correcta":true,"texto":"0,85 m/s"},{"explicacion":"Es inferior al umbral que cita el capítulo.","texto":"0,4 m/s"},{"explicacion":"Es superior al umbral que cita el capítulo.","texto":"1,5 m/s"},{"explicacion":"Es muy inferior al umbral que cita el capítulo.","texto":"0,2 m/s"}],"tipo":"unica"},{"enunciado":"Un paciente tuvo un ACV menor hace 10 horas. ¿Qué esquema antiagregante indica el capítulo?","explicacion":"La antiagregación dual con clopidogrel y aspirina durante los 21 días siguientes a un ACV menor o a un AIT de alto riesgo se inicia en las primeras 24 horas. En la estenosis intracraneana grave se mantiene 90 días.","fuente":"Cap. 8, «Prevención secundaria»","id":"c08-b24","opciones":[{"explicacion":"El capítulo indica antiagregación dual en el ACV menor o AIT de alto riesgo.","texto":"Aspirina sola de forma indefinida desde el primer día"},{"correcta":true,"texto":"Clopidogrel más aspirina durante 21 días"},{"explicacion":"Los 90 días corresponden a la estenosis intracraneana grave (70–99 %).","texto":"Clopidogrel más aspirina durante 90 días, iniciados en las primeras 24 horas"},{"explicacion":"La anticoagulación se indica en la fibrilación auricular no valvular.","texto":"Anticoagulante oral directo"}],"tipo":"unica"},{"enunciado":"¿Cuál es la meta de LDL en un paciente con ACV isquémico según el capítulo?","explicacion":"El ACV isquémico es enfermedad aterosclerótica clínica establecida y de muy alto riesgo. Se inicia estatina de alta intensidad sin umbral de LDL, con meta por debajo de 55 mg/dL y reducción de al menos 50 %.","fuente":"Cap. 8, «Prevención secundaria»","id":"c08-b25","opciones":[{"explicacion":"El ACV isquémico ubica al paciente en muy alto riesgo; la meta es mucho menor.","texto":"Menos de 130 mg/dL"},{"explicacion":"No existe un umbral de LDL para iniciar la estatina.","texto":"Menos de 100 mg/dL, y solo si el LDL inicial era alto"},{"correcta":true,"texto":"Menos de 55 mg/dL y al menos un 50 % por debajo del valor basal"},{"explicacion":"La estatina de alta intensidad se indica en todo ACV isquémico.","texto":"No hay meta; la estatina se usa solo si hay estenosis carotídea"}],"tipo":"unica"},{"enunciado":"Un joven con trauma craneoencefálico tiene un Glasgow inicial de 10. ¿Cómo se clasifica?","explicacion":"Glasgow leve 13–15, moderado 9–12 y severo ≤ 8. Un Glasgow ≤ 8 define el coma y requiere manejo avanzado de la vía aérea.","fuente":"Cap. 8, «Trauma craneoencefálico», definición y mecanismo","id":"c08-b26","opciones":[{"explicacion":"El leve va de 13 a 15.","texto":"Leve"},{"correcta":true,"texto":"Moderado"},{"explicacion":"El severo es de 8 o menos.","texto":"Severo"},{"explicacion":"El coma se define con un Glasgow de 8 o menos.","texto":"Coma"}],"tipo":"unica"},{"enunciado":"Un paciente con TCE en nivel 4 de Rancho Los Amigos está agitado pese a reducir estímulos y estructurar el ambiente. Si se requiere un fármaco, ¿cuál prioriza el capítulo?","explicacion":"La agitación es frecuente en los niveles 4–5 de Rancho. Primero se usan estrategias no farmacológicas; si se requiere fármaco, se priorizan agentes con menor impacto cognitivo (propranolol o trazodona).","fuente":"Cap. 8, «Agitación postraumática»","id":"c08-b27","opciones":[{"explicacion":"El capítulo indica evitar las benzodiacepinas.","texto":"Una benzodiacepina"},{"explicacion":"El capítulo indica evitarlos.","texto":"Un antipsicótico de primera generación"},{"explicacion":"No es una opción para la agitación postraumática en el capítulo.","texto":"Un opioide"},{"correcta":true,"texto":"Propranolol o trazodona"}],"tipo":"unica"},{"enunciado":"¿Qué valor de capacidad vital forzada identifica, en la ELA, al candidato a ventilación mecánica no invasiva?","explicacion":"La ventilación no invasiva tipo BiPAP se indica ante FVC menor del 50 % o síntomas de hipoventilación nocturna. En pacientes sin disfunción bulbar grave prolongó la sobrevida una mediana de 205 días.","fuente":"Cap. 8, «Soporte respiratorio»","id":"c08-b28","opciones":[{"explicacion":"El umbral del capítulo es más bajo.","texto":"Menos del 80 % del predicho"},{"correcta":true,"texto":"Menos del 50 % del predicho"},{"explicacion":"Esperar a ese valor retrasa una intervención que prolonga la sobrevida.","texto":"Menos del 20 % del predicho"},{"explicacion":"La CVF sentado y en supino es parte del seguimiento.","texto":"La CVF no se usa en la ELA"}],"tipo":"unica"},{"enunciado":"Un paciente con diagnóstico de enfermedad de Parkinson hace tres años tiene caídas recurrentes. ¿Qué sugiere este dato?","explicacion":"Las caídas recurrentes en los primeros 5 años sugieren un diagnóstico alternativo: parálisis supranuclear progresiva o atrofia multisistémica.","fuente":"Cap. 8, «Enfermedad de Parkinson», indicadores pronósticos","id":"c08-b29","opciones":[{"explicacion":"El predominio de inestabilidad postural y trastorno de la marcha se opone al tremórico.","texto":"Que el fenotipo es de predominio tremórico"},{"explicacion":"Antes de ajustar fármacos hay que replantear el diagnóstico.","texto":"Que requiere solo aumentar la levodopa"},{"correcta":true,"texto":"Un diagnóstico alternativo"},{"explicacion":"El estadio 1 es unilateral y sin compromiso del equilibrio.","texto":"Que está en estadio 1 de Hoehn y Yahr"}],"tipo":"unica"},{"enunciado":"Una mujer de 32 años con esclerosis múltiple recurrente-remitente teme que el ejercicio le provoque un brote. ¿Qué le responde?","explicacion":"El ejercicio aeróbico, de fuerza y combinado mejora la capacidad funcional, la fatiga, la movilidad y la calidad de vida sin aumentar el riesgo de brotes.","fuente":"Cap. 8, «Ejercicio y reacondicionamiento»","id":"c08-b30","opciones":[{"correcta":true,"texto":"Que el ejercicio mejora fatiga y movilidad sin aumentar el riesgo de brotes"},{"explicacion":"La evidencia respalda el ejercicio aeróbico, de fuerza y combinado.","texto":"Que debe evitar el ejercicio aeróbico y hacer solo estiramientos"},{"explicacion":"El beneficio no se limita a una forma evolutiva.","texto":"Que el ejercicio se reserva para las formas progresivas"},{"explicacion":"El calor empeora los síntomas (fenómeno de Uhthoff).","texto":"Que puede ejercitarse, pero solo en ambiente caluroso para mejorar la tolerancia"}],"tipo":"unica"}],"titulo":"Rehabilitación de lesiones neurológicas"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap08-lesiones-neurologicas.html" class="pagination-link" aria-label="8 · Lesiones neurológicas">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">8 · Lesiones neurológicas</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap09-ejercicio.html" class="pagination-link" aria-label="9 · Ejercicio y recuperación funcional">
+        <span class="nav-page-text">9 · Ejercicio y recuperación funcional</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

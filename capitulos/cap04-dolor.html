@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4 · Dolor – Curso de Rehabilitación para el Médico General</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../capitulos/cap04-evaluacion.html" rel="next">
+<link href="../capitulos/cap03-evaluacion.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-ac7289c3ef85ed0c3d73353ddc3b9565.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+  // Configuración del curso. endpoint/token: bitácora en Google Sheets
+  // (bitacora/Code.gs). Vacío = no se envía nada y no se pide identificación.
+  window.CURSO = {
+    curso: "rehab",
+    endpoint: "",
+    token: "",
+    // docentes: correos que ven todos los capítulos abiertos, sin evaluaciones previas.
+    docentes: ["fortizc@unal.edu.co"],
+    consulta: []
+  };
+</script>
+
+
+<link rel="stylesheet" href="../assets/curso.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap04-dolor.html">4 · Dolor</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Curso de Rehabilitación para el Médico General</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Inicio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../progreso.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mi progreso</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación de adulto · 7.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-funciones-estructuras.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Funciones y estructuras corporales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap01-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 1</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-actividades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · Actividades, participación y factores contextuales</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap02-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 2</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-epidemiologia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Epidemiología aplicada</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap03-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-dolor.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">4 · Dolor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap04-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 4</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-lumbalgia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Dolor cervical, dolor lumbar y radiculopatías</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap05-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 5</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-problemas-frecuentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Problemas frecuentes en consulta</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap06-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-electrodiagnostico.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · Electrodiagnóstico aplicado</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap07-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 7</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-lesiones-neurologicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Lesiones neurológicas</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap08-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-ejercicio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · Ejercicio y recuperación funcional</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap09-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 9</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-adulto-mayor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Rehabilitación del adulto mayor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap10-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 10</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-desacondicionamiento.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Desacondicionamiento por hospitalización</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap11-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 11</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-ayudas-movilidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Ayudas para la movilidad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap12-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 12</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Rotación pediátrica · 8.º semestre</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Alternar sección">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-habilitacion-infantil-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · Habilitación infantil I</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap13-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 13</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-habilitacion-infantil-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Habilitación infantil II</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../capitulos/cap14-evaluacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Evaluación · capítulo 14</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">En esta página</h2>
+   
+  <ul>
+  <li><a href="#antes-de-empezar" id="toc-antes-de-empezar" class="nav-link active" data-scroll-target="#antes-de-empezar">Antes de empezar</a></li>
+  <li><a href="#concepto-y-clasificación" id="toc-concepto-y-clasificación" class="nav-link" data-scroll-target="#concepto-y-clasificación">Concepto y clasificación</a></li>
+  <li><a href="#mecanismos-del-dolor" id="toc-mecanismos-del-dolor" class="nav-link" data-scroll-target="#mecanismos-del-dolor">Mecanismos del dolor</a>
+  <ul class="collapse">
+  <li><a href="#procesos-del-dolor-y-dianas-terapéuticas" id="toc-procesos-del-dolor-y-dianas-terapéuticas" class="nav-link" data-scroll-target="#procesos-del-dolor-y-dianas-terapéuticas">Procesos del dolor y dianas terapéuticas</a></li>
+  <li><a href="#tres-mecanismos-iasp" id="toc-tres-mecanismos-iasp" class="nav-link" data-scroll-target="#tres-mecanismos-iasp">Tres mecanismos (IASP)</a></li>
+  <li><a href="#vocabulario-del-dolor-neuropático" id="toc-vocabulario-del-dolor-neuropático" class="nav-link" data-scroll-target="#vocabulario-del-dolor-neuropático">Vocabulario del dolor neuropático</a></li>
+  <li><a href="#mecanismo-nociplástico" id="toc-mecanismo-nociplástico" class="nav-link" data-scroll-target="#mecanismo-nociplástico">Mecanismo nociplástico</a></li>
+  </ul></li>
+  <li><a href="#evaluación-y-medición" id="toc-evaluación-y-medición" class="nav-link" data-scroll-target="#evaluación-y-medición">Evaluación y medición</a></li>
+  <li><a href="#banderas-rojas-del-dolor" id="toc-banderas-rojas-del-dolor" class="nav-link" data-scroll-target="#banderas-rojas-del-dolor">Banderas rojas del dolor</a></li>
+  <li><a href="#opioides-y-escalera-analgésica" id="toc-opioides-y-escalera-analgésica" class="nav-link" data-scroll-target="#opioides-y-escalera-analgésica">Opioides y escalera analgésica</a></li>
+  <li><a href="#doctrina-analgésica-en-dolor-crónico-no-oncológico" id="toc-doctrina-analgésica-en-dolor-crónico-no-oncológico" class="nav-link" data-scroll-target="#doctrina-analgésica-en-dolor-crónico-no-oncológico">Doctrina analgésica en dolor crónico no oncológico</a></li>
+  <li><a href="#fibromialgia-y-dolor-nociplástico" id="toc-fibromialgia-y-dolor-nociplástico" class="nav-link" data-scroll-target="#fibromialgia-y-dolor-nociplástico">Fibromialgia y dolor nociplástico</a>
+  <ul class="collapse">
+  <li><a href="#criterios-de-kosek-2021" id="toc-criterios-de-kosek-2021" class="nav-link" data-scroll-target="#criterios-de-kosek-2021">Criterios de Kosek (2021)</a></li>
+  <li><a href="#criterios-acr-2016-de-fibromialgia" id="toc-criterios-acr-2016-de-fibromialgia" class="nav-link" data-scroll-target="#criterios-acr-2016-de-fibromialgia">Criterios ACR 2016 de fibromialgia</a></li>
+  <li><a href="#conducta" id="toc-conducta" class="nav-link" data-scroll-target="#conducta">Conducta</a></li>
+  </ul></li>
+  <li><a href="#dolor-complejo-y-remisión" id="toc-dolor-complejo-y-remisión" class="nav-link" data-scroll-target="#dolor-complejo-y-remisión">Dolor complejo y remisión</a></li>
+  <li><a href="#lo-mínimo-en-la-consulta-de-quince-minutos" id="toc-lo-mínimo-en-la-consulta-de-quince-minutos" class="nav-link" data-scroll-target="#lo-mínimo-en-la-consulta-de-quince-minutos">Lo mínimo en la consulta de quince minutos</a></li>
+  <li><a href="#caso-clínico" id="toc-caso-clínico" class="nav-link" data-scroll-target="#caso-clínico">Caso clínico</a></li>
+  <li><a href="#preguntas-de-práctica" id="toc-preguntas-de-práctica" class="nav-link" data-scroll-target="#preguntas-de-práctica">Preguntas de práctica</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../capitulos/cap01-funciones-estructuras.html">Rotación de adulto · 7.º semestre</a></li><li class="breadcrumb-item"><a href="../capitulos/cap04-dolor.html">4 · Dolor</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">4 · Dolor</h1>
+<p class="subtitle lead">Mecanismos, medición y doctrina analgésica</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Basado en el capítulo 4</strong> del <em>Manual de Rehabilitación para el Médico General</em>, de Edicson Ruiz Ospina y Santiago Abril Lombana. Este resumen recoge lo esencial; el capítulo completo trae las notas de la definición de la IASP, los perfiles <em>bottom-up</em> y <em>top-down</em>, los prototipos clínicos y las referencias.</p>
+</div>
+</div>
+</div>
+<section id="antes-de-empezar" class="level2">
+<h2 class="anchored" data-anchor-id="antes-de-empezar">Antes de empezar</h2>
+<p>La mayor parte del dolor crónico que llega a la consulta de atención primaria deja, en algún momento, de responder al manejo local: antiinflamatorios no esteroideos (AINE), infiltraciones, fisioterapia con modalidades pasivas. Reconocer cuándo el mecanismo cambió, de <strong>nociceptivo</strong> local a <strong>nociplástico</strong> central, o cuándo aparece un componente <strong>neuropático</strong>, cambia la conducta: en vez de pedir otra imagen o intentar otra infiltración, se pasa a educación, ejercicio progresivo y, en casos seleccionados, neuromoduladores o antidepresivos. Las condiciones regionales se desarrollan en sus capítulos (capítulo 5 para el dolor cervical y lumbar); este capítulo les sirve de marco.</p>
+<p><strong>Al terminar, usted debe poder:</strong></p>
+<ul>
+<li>reconocer los tres mecanismos del dolor de la IASP (nociceptivo, neuropático y nociplástico) y diferenciarlos clínicamente;</li>
+<li>sospechar dolor nociplástico ante la discordancia entre la narrativa del paciente y los hallazgos, y ante el fallo repetido del tratamiento local;</li>
+<li>aplicar la EVA, la NRS y el DN4 en consulta;</li>
+<li>decidir la analgesia según el territorio del dolor (lumbar regional, generalizado tipo fibromialgia, secundario tipo artrosis), sin trasladar las recomendaciones fuera de su territorio;</li>
+<li>diagnosticar fibromialgia con los criterios ACR 2016 y plantear los cuatro pilares del manejo;</li>
+<li>identificar las situaciones que obligan a remitir y reconocer las banderas rojas antes de aceptar el rótulo nociplástico.</li>
+</ul>
+<p><strong>Lo que no se debe olvidar</strong></p>
+<ol type="1">
+<li>Tres mecanismos, tres tratamientos. El error más costoso es tratar un dolor nociplástico con más analgesia local.</li>
+<li>La discordancia entre la narrativa del paciente y los hallazgos, junto con el fallo repetido del tratamiento local, orienta al mecanismo nociplástico.</li>
+<li>Antes de aceptar ese rótulo hay que descartar las banderas rojas: lo nociplástico no es un diagnóstico de exclusión perezoso.</li>
+<li>Los opioides se comparan en <strong>dosis de morfina oral diaria</strong>, nunca en miligramos. La hidrocodona es equipotente con la morfina oral.</li>
+<li>Todo paciente con opioide sale de la consulta con un laxante: el estreñimiento es el único efecto adverso al que no se desarrolla tolerancia.</li>
+</ol>
+</section>
+<section id="concepto-y-clasificación" class="level2">
+<h2 class="anchored" data-anchor-id="concepto-y-clasificación">Concepto y clasificación</h2>
+<p>La IASP define el dolor como <em>una experiencia sensitiva y emocional desagradable, asociada o que se parece a la asociada a daño tisular real o potencial</em>. La definición incluye lo emocional como parte constitutiva del dolor y no exige daño tisular para considerarlo real. El abordaje es <strong>biopsicosocial</strong>: lo biológico (el mecanismo), lo psicológico (catastrofismo, kinesiofobia, depresión, ansiedad) y lo social (laboral, familiar, acceso a tratamiento) interactúan en cada paciente.</p>
+<p>Dos ejes de clasificación se usan en consulta:</p>
+<ul>
+<li><strong>Temporal.</strong> Agudo, menos de tres meses; crónico, tres meses o más.</li>
+<li><strong>Etiológico (CIE-11).</strong> El <strong>dolor crónico primario</strong> no tiene una patología nociceptiva responsable identificable (fibromialgia, dolor lumbar inespecífico crónico, cefalea primaria crónica). El <strong>dolor crónico secundario</strong> es síntoma de una enfermedad reconocible (artrosis, neoplasia, neuropatía diabética, lesión medular). El primario obliga a un enfoque centrado en función, educación y ejercicio; el secundario admite además el tratamiento de la enfermedad de base.</li>
+</ul>
+</section>
+<section id="mecanismos-del-dolor" class="level2">
+<h2 class="anchored" data-anchor-id="mecanismos-del-dolor">Mecanismos del dolor</h2>
+<section id="procesos-del-dolor-y-dianas-terapéuticas" class="level3">
+<h3 class="anchored" data-anchor-id="procesos-del-dolor-y-dianas-terapéuticas">Procesos del dolor y dianas terapéuticas</h3>
+<p>Cada eslabón de la cadena del dolor es una diana terapéutica, y en eso consiste la analgesia multimodal: atacar el mismo dolor en cuatro puntos distintos, no acumular fármacos.</p>
+<table class="caption-top table">
+<caption>Los cuatro procesos del dolor y su diana terapéutica</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 42%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Proceso</th>
+<th>Dónde ocurre</th>
+<th>Diana terapéutica</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Transducción</strong></td>
+<td>Terminal del nociceptor; prostaglandinas y bradicinina la sensibilizan</td>
+<td>AINE y acetaminofén; anestésicos locales tópicos; hielo y reposo relativo</td>
+</tr>
+<tr class="even">
+<td><strong>Transmisión</strong></td>
+<td>Fibras A-delta y C → asta posterior → haz espinotalámico</td>
+<td>Anestésicos locales y bloqueos (canal de sodio); gabapentinoides (canal de calcio presináptico)</td>
+</tr>
+<tr class="odd">
+<td><strong>Integración</strong></td>
+<td>Corteza somatosensorial, sistema límbico, corteza prefrontal: el dolor se vuelve experiencia</td>
+<td>Educación en neurociencia del dolor, terapia cognitivo-conductual, higiene del sueño, exposición gradual al movimiento</td>
+</tr>
+<tr class="even">
+<td><strong>Modulación</strong></td>
+<td>Vías descendentes del tallo que frenan la transmisión con serotonina, noradrenalina y opioides endógenos</td>
+<td>Opioides (receptores μ); duloxetina, venlafaxina, amitriptilina; ejercicio aeróbico</td>
+</tr>
+</tbody>
+</table>
+<p>El dolor nociceptivo agudo se trata sobre todo en la transducción; el neuropático, en la transmisión; el nociplástico, en el que falla el freno descendente, en la modulación y la integración. Esa es la razón por la que los AINE no le sirven.</p>
+</section>
+<section id="tres-mecanismos-iasp" class="level3">
+<h3 class="anchored" data-anchor-id="tres-mecanismos-iasp">Tres mecanismos (IASP)</h3>
+<table class="caption-top table">
+<caption>Diferenciación clínica de los tres mecanismos</caption>
+<colgroup>
+<col style="width: 19%">
+<col style="width: 27%">
+<col style="width: 27%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Nociceptivo</th>
+<th>Neuropático</th>
+<th>Nociplástico</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Origen</strong></td>
+<td>Estímulo de nociceptores en tejido lesionado o en riesgo</td>
+<td>Lesión o disfunción del sistema nervioso periférico o central</td>
+<td>Nocicepción alterada sin estímulo tisular ni lesión nerviosa que la explique</td>
+</tr>
+<tr class="even">
+<td><strong>Distribución</strong></td>
+<td>Localizada en el sitio del estímulo</td>
+<td>Territorio de nervio o dermatoma</td>
+<td>Regional, multifocal o generalizada</td>
+</tr>
+<tr class="odd">
+<td><strong>Calidad</strong></td>
+<td>Punzante, opresivo, sordo</td>
+<td>Urente, eléctrico, descargas, hormigueo</td>
+<td>Difuso, profundo, mal localizado</td>
+</tr>
+<tr class="even">
+<td><strong>Examen</strong></td>
+<td>Coherente con la lesión</td>
+<td>Déficit sensitivo, alodinia en el territorio</td>
+<td>Discordante con la narrativa; hipersensibilidad difusa</td>
+</tr>
+<tr class="odd">
+<td><strong>Síntomas asociados</strong></td>
+<td>—</td>
+<td>Disestesias, parestesias</td>
+<td>Fatiga, sueño no reparador, niebla cognitiva, hipersensibilidad multisensorial</td>
+</tr>
+<tr class="even">
+<td><strong>Tamizaje</strong></td>
+<td>—</td>
+<td>DN4 ≥ 4/10</td>
+<td>Criterios de Kosek 2021</td>
+</tr>
+<tr class="odd">
+<td><strong>Respuesta esperada</strong></td>
+<td>AINE, acetaminofén</td>
+<td>Gabapentinoides, duales, tricíclicos</td>
+<td>Educación, ejercicio, antidepresivos; no AINE, no opioides</td>
+</tr>
+</tbody>
+</table>
+<p>Los tres pueden coexistir (osteoartritis con sensibilización central). Lo útil es identificar cuál <strong>predomina</strong>, porque lo que sirve en un mecanismo puede no servir, o estar contraindicado, en otro.</p>
+</section>
+<section id="vocabulario-del-dolor-neuropático" class="level3">
+<h3 class="anchored" data-anchor-id="vocabulario-del-dolor-neuropático">Vocabulario del dolor neuropático</h3>
+<table class="caption-top table">
+<caption>Términos sensitivos del dolor neuropático</caption>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 45%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Término</th>
+<th>Definición</th>
+<th>Cómo se busca</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Alodinia</strong></td>
+<td>Dolor provocado por un estímulo que normalmente no duele</td>
+<td>Roce con algodón; «no soporto la sábana»</td>
+</tr>
+<tr class="even">
+<td><strong>Hiperalgesia</strong></td>
+<td>Respuesta exagerada a un estímulo que sí duele</td>
+<td>Punta roma: intensa en el territorio afectado</td>
+</tr>
+<tr class="odd">
+<td><strong>Disestesia</strong></td>
+<td>Sensación anormal y desagradable</td>
+<td>Interrogatorio: «corrientazos», «hormigas»</td>
+</tr>
+<tr class="even">
+<td><strong>Parestesia</strong></td>
+<td>Sensación anormal no desagradable</td>
+<td>Interrogatorio</td>
+</tr>
+<tr class="odd">
+<td><strong>Hipoestesia</strong></td>
+<td>Disminución de la sensibilidad</td>
+<td>Examen sensitivo comparativo (capítulo 1)</td>
+</tr>
+</tbody>
+</table>
+<p>Un mismo territorio puede estar a la vez <strong>adormecido y doloroso al roce</strong>: esa combinación es la firma del dolor neuropático.</p>
+<p>En nuestra consulta, «ardor» no siempre es urente (el paciente llama así al dolor de una bursitis); el <strong>«corrientazo»</strong> es el descriptor neuropático más fiable, y «calambre» exige precisar si el músculo se endurece (espasmo) o si es solo una sensación (disestesia). Se pregunta por fenómenos, no por adjetivos: «¿le duele cuando lo roza la ropa o la sábana?», «¿siente la piel dormida y al mismo tiempo le duele?».</p>
+</section>
+<section id="mecanismo-nociplástico" class="level3">
+<h3 class="anchored" data-anchor-id="mecanismo-nociplástico">Mecanismo nociplástico</h3>
+<p>La IASP propuso el descriptor <em>nociplástico</em> en 2016. Su prevalencia poblacional estimada es del 5 al 15 %, con predominio femenino (aproximadamente 2:1). El sustrato común es la <strong>sensibilización central</strong>, una amplificación mantenida del procesamiento nociceptivo: el generador del dolor ya no está donde el paciente lo señala, y fracasan los antiinflamatorios y las modalidades pasivas focales.</p>
+<p>Hay factores <strong>predisponentes</strong> (sexo femenino, genética, adversidad infantil), <strong>desencadenantes</strong> (infección viral, incluido el síndrome post-COVID; lesión; cirugía; estrés agudo) y <strong>sostenedores</strong> (hipervigilancia somática, evitación por miedo, inactividad, obesidad, mal sueño, conflictos laborales o relacionales). La intervención clínica opera sobre los sostenedores; el sueño y la actividad física son a la vez factores de riesgo y pilares del tratamiento.</p>
+<p><strong>Hipersensibilidad multisensorial</strong>, en menos de un minuto: ¿le molestan las luces, los olores o los ruidos más que a los demás?, ¿siente su corazón, su estómago o su vejiga sin que pase nada?, ¿le incomoda el roce de la ropa o las etiquetas? Las respuestas afirmativas refuerzan la sospecha.</p>
+<p>Un <strong>componente nociplástico añadido</strong> se sospecha cuando una enfermedad nociceptiva o inflamatoria está en remisión bioquímica e imagenológica pero el dolor extenso y la fatiga persisten (10–48 % de los pacientes con artritis reumatoide, osteoartritis o enfermedad inflamatoria intestinal).</p>
+</section>
+</section>
+<section id="evaluación-y-medición" class="level2">
+<h2 class="anchored" data-anchor-id="evaluación-y-medición">Evaluación y medición</h2>
+<p>La anamnesis cubre localización, irradiación, calidad, intensidad, evolución, horario (mecánico o inflamatorio), agravantes y aliviadores, respuesta a analgésicos e impacto en el sueño y las actividades. Se documenta siempre el dolor <strong>en reposo y en movimiento</strong>.</p>
+<table class="caption-top table">
+<caption>Escalas de intensidad</caption>
+<colgroup>
+<col style="width: 12%">
+<col style="width: 38%">
+<col style="width: 30%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Escala</th>
+<th>Aplicación</th>
+<th>Puntos de corte</th>
+<th>Cambio mínimo importante</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>EVA</strong></td>
+<td>Línea de 10 cm sin marcas; se mide en mm</td>
+<td>0–4 sin dolor; 5–44 leve; 45–74 moderado; 75–100 grave</td>
+<td>≈ 14 mm</td>
+</tr>
+<tr class="even">
+<td><strong>NRS (0–10)</strong></td>
+<td>Oral o por teléfono; no depende del nivel educativo</td>
+<td>1–4 leve; 5–6 moderado; 7–10 grave</td>
+<td>2 puntos</td>
+</tr>
+</tbody>
+</table>
+<p>Se elige una sola escala por paciente y se mantiene en el seguimiento. El cambio mínimo importante depende del escenario: en <strong>dolor agudo</strong> el criterio es relativo, una reducción del <strong>30 %</strong> es una mejoría clínicamente significativa y una del <strong>50 %</strong>, sustancial (quien llega con 8/10 necesita bajar al menos a 5–6/10). En <strong>dolor crónico</strong> la intensidad deja de ser el desenlace principal y pesan las escalas funcionales: la pregunta de seguimiento es «¿cuánto menos le duele que la vez pasada, y qué puede hacer ahora que antes no podía?».</p>
+<p>Otras herramientas:</p>
+<ul>
+<li><strong>McGill</strong> (versión corta, 15 ítems) si se sospecha un componente emocional importante.</li>
+<li><strong>DN4</strong> ante dolor de carácter atípico: 10 ítems en 4 preguntas (descripción del dolor, parestesias, déficit sensitivo y alodinia); un puntaje <strong>≥ 4/10</strong> sugiere componente neuropático. Alternativas: painDETECT e <em>ID Pain</em>.</li>
+<li><strong>Escala de caras de Wong-Baker</strong> en niños mayores de 7 años y en el adulto mayor con dificultad para usar la EVA o la NRS.</li>
+<li><strong>PAINAD</strong> en deterioro cognitivo avanzado.</li>
+</ul>
+<p><strong>Imágenes.</strong> Con una bandera roja, imagen dirigida inmediata, sin diferir. En el dolor agudo de menos de 4–6 semanas sin banderas, y en el dolor crónico inespecífico sin focalidad, no se pide imagen de rutina. Ante la sospecha de mecanismo nociplástico, <strong>no más imagen</strong>. Una imagen previa con hallazgos no proporcionales no se repite salvo que cambie el cuadro clínico.</p>
+</section>
+<section id="banderas-rojas-del-dolor" class="level2">
+<h2 class="anchored" data-anchor-id="banderas-rojas-del-dolor">Banderas rojas del dolor</h2>
+<table class="caption-top table">
+<caption>Banderas rojas que obligan a estudiar antes de cronificar la analgesia</caption>
+<colgroup>
+<col style="width: 62%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hallazgo</th>
+<th>Qué obliga a descartar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Antecedente de cáncer; pérdida de peso involuntaria; dolor nocturno que despierta; dolor que no se modifica con la posición ni con el reposo</td>
+<td><strong>Neoplasia</strong></td>
+</tr>
+<tr class="even">
+<td>Fiebre; inmunosupresión; drogas intravenosas; procedimiento espinal reciente</td>
+<td><strong>Infección</strong> (espondilodiscitis, absceso epidural, artritis séptica)</td>
+</tr>
+<tr class="odd">
+<td>Trauma significativo; osteoporosis o fractura por fragilidad previa; esteroides prolongados; adulto mayor</td>
+<td><strong>Fractura</strong></td>
+</tr>
+<tr class="even">
+<td>Déficit neurológico progresivo; retención urinaria o incontinencia reciente; anestesia en silla de montar</td>
+<td><strong>Compresión neurológica</strong> (cauda equina, compresión medular): urgencia</td>
+</tr>
+<tr class="odd">
+<td>Sudoración nocturna profusa, anemia, marcadores inflamatorios elevados, rigidez matinal prolongada</td>
+<td><strong>Enfermedad inflamatoria, reumatológica o hematológica</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="opioides-y-escalera-analgésica" class="level2">
+<h2 class="anchored" data-anchor-id="opioides-y-escalera-analgésica">Opioides y escalera analgésica</h2>
+<p>La escalera analgésica de la OMS se usa en el <strong>dolor agudo o postoperatorio</strong>. El <strong>dolor oncológico</strong> complejo corresponde a cuidados paliativos, pero el médico general atiende al paciente entre controles y debe manejar los principios. El <strong>dolor crónico no oncológico</strong> tiene una política distinta (sección siguiente).</p>
+<table class="caption-top table">
+<caption>Escalera analgésica de la OMS en dolor agudo o postoperatorio</caption>
+<colgroup>
+<col style="width: 18%">
+<col style="width: 82%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Escalón</th>
+<th>Fármacos y precauciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1 · Leve a moderado</strong></td>
+<td><strong>AINE</strong> en cursos cortos (&lt; 7–14 días) como primera línea; precaución en adulto mayor, falla renal o cardíaca, úlcera, anticoagulantes. <strong>Acetaminofén</strong> 500–1000 mg cada 6–8 h (máx. 3 g/día en adulto mayor o hepatópata, 4 g/día en adulto sano) si los AINE están contraindicados</td>
+</tr>
+<tr class="even">
+<td><strong>2 · Moderado</strong></td>
+<td><strong>Codeína</strong> 30–60 mg cada 4–6 h (variable por CYP2D6). <strong>Tramadol</strong> 50–100 mg cada 6–8 h (máx. 400 mg/día); síndrome serotoninérgico con ISRS y duales</td>
+</tr>
+<tr class="odd">
+<td><strong>3 · Severo</strong></td>
+<td>Opioides potentes (morfina, oxicodona, hidromorfona), preferiblemente con clínica del dolor o medicina interna</td>
+</tr>
+<tr class="even">
+<td><strong>Adyuvantes</strong></td>
+<td>Gabapentinoides (titulación lenta, ajuste renal); duales; tricíclicos (anticolinérgicos en el adulto mayor); capsaicina tópica y lidocaína al 5 %</td>
+</tr>
+</tbody>
+</table>
+<p>Se formula por reloj, se titula lento, se reevalúa a las 2–4 semanas y, si a las 8–12 semanas el paciente sigue en el escalón 2 o 3, el problema ya no es agudo.</p>
+<p><strong>Opioides en dolor oncológico: cuatro nociones.</strong></p>
+<ol type="1">
+<li><strong>Dosis equianalgésicas.</strong> Todo se convierte a dosis de morfina oral diaria (DMOD) y se suma: tramadol × 0,1; codeína × 0,15; <strong>hidrocodona × 1</strong>; oxicodona × 1,5; hidromorfona × 4–5; morfina parenteral × 3; fentanilo transdérmico × 2,4 por cada µg/h (25 µg/h ≈ 60 mg de morfina oral al día; nunca se inicia en un paciente sin exposición previa). La metadona no se convierte con tabla. Al rotar, se <strong>reduce entre un 25 y un 50 %</strong> por tolerancia cruzada incompleta.</li>
+<li><strong>Dosis fija más rescates.</strong> Basal de liberación prolongada a horario fijo y rescates del 10–15 % de la dosis diaria total. Tres o más rescates al día de forma sostenida: se suma el total de los rescates a la dosis basal.</li>
+<li><strong>Efectos adversos que se previenen.</strong> Laxante desde el primer día; las náuseas y la somnolencia ceden en pocos días.</li>
+<li><strong>Tolerancia y dependencia física</strong> son fenómenos farmacológicos esperables; la <strong>adicción</strong> es una conducta (uso compulsivo, <em>craving</em>, consumo pese al daño). En dolor oncológico el riesgo de dependencia no es razón para negar el opioide.</li>
+</ol>
+<p>En el <strong>adulto mayor</strong>, los criterios de <strong>Beers</strong> señalan como potencialmente inapropiados los AINE orales no selectivos, los tricíclicos, los relajantes musculares y la combinación de opioide con benzodiacepina; <strong>STOPP/START</strong> añade lo que se está omitiendo. Evitar un fármaco obliga a buscar la alternativa más segura, no a dejar al paciente con dolor (delirium, inmovilidad, caídas).</p>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Remisión a cuidados paliativos:</strong> dolor que no se controla pese a titulación adecuada o que exige escalar rápido; necesidad de rotación, de vía subcutánea o de técnicas intervencionistas; neurotoxicidad por opioides (mioclonías, delirium, hiperalgesia paradójica); dolor neuropático o mixto de difícil control; sufrimiento existencial, familiar o social que desborda el manejo analgésico. Remitir a paliativos no significa que el paciente esté muriendo.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="doctrina-analgésica-en-dolor-crónico-no-oncológico" class="level2">
+<h2 class="anchored" data-anchor-id="doctrina-analgésica-en-dolor-crónico-no-oncológico">Doctrina analgésica en dolor crónico no oncológico</h2>
+<p>En el dolor crónico no oncológico (guías NICE, OMS y OARSI) el eje se desplaza al ejercicio, la educación y el abordaje biopsicosocial, y el fármaco pasa a ser complementario. Tres decisiones valen para todo el territorio: <strong>no se inician opioides</strong> (si el paciente parece requerirlos a largo plazo, se remite); <strong>el acetaminofén no es la columna analgésica</strong> (efecto pequeño en osteoartritis, no supera al placebo en lumbalgia aguda); y <strong>el ejercicio y la educación son la base</strong>, no un complemento.</p>
+<table class="caption-top table">
+<caption>Doctrina analgésica por territorio</caption>
+<colgroup>
+<col style="width: 24%">
+<col style="width: 40%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Territorio</th>
+<th>Sí</th>
+<th>No</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Regional lumbar</strong> (OMS)</td>
+<td>AINE en ciclo corto (no en el adulto mayor); ejercicio y educación</td>
+<td>Antidepresivos duales o tricíclicos, relajantes musculares, opioides como inicio</td>
+</tr>
+<tr class="even">
+<td><strong>Generalizado / nociplástico</strong> tipo fibromialgia (NICE)</td>
+<td>Antidepresivo (amitriptilina, duloxetina o ISRS, fuera de indicación aprobada); educación, ejercicio aeróbico gradual, higiene de sueño, terapia psicosocial</td>
+<td>AINE, opioides, gabapentinoides</td>
+</tr>
+<tr class="odd">
+<td><strong>Secundario</strong> tipo artrosis (OARSI)</td>
+<td>Guía de la condición: AINE tópico u oral a la menor dosis y tiempo eficaces; ejercicio y educación</td>
+<td>La postura de NICE contra los AINE se refiere al dolor <em>primario</em> y no aplica aquí</td>
+</tr>
+<tr class="even">
+<td><strong>Común a los tres</strong></td>
+<td>Ejercicio, educación, abordaje biopsicosocial</td>
+<td>Iniciar opioides; acetaminofén como columna</td>
+</tr>
+</tbody>
+</table>
+<p>El cambio de signo de los AINE y los antidepresivos entre territorios es una diferencia de población: NICE aborda un dolor primario dominado por la fibromialgia; la OMS, la lumbalgia regional con componente nociceptivo.</p>
+<p><strong>Manejo no farmacológico.</strong> El <strong>ejercicio supervisado</strong> es la intervención con mayor evidencia; la modalidad importa menos que la adherencia. Se suman la <strong>educación terapéutica</strong> (diferencia entre dolor y daño), la terapia cognitivo-conductual y la de aceptación y compromiso, y la <strong>termoterapia</strong> (calor en lo crónico, frío en lo agudo), con precaución si la sensibilidad está alterada. En dolor primario crónico, TENS, ultrasonido, terapia interferencial y <em>biofeedback</em> no demostraron beneficio y NICE recomienda no usarlos.</p>
+<div class="callout callout-style-simple callout-warning">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Errores frecuentes en atención primaria:</strong> pedir más imágenes al paciente que ya falló a tratamientos locales; trasladar recomendaciones de un territorio a otro; iniciar opioides «para el dolor lumbar crónico» o «para la fibromialgia»; persistir con modalidades pasivas como única intervención; aceptar el rótulo nociplástico sin descartar banderas rojas y causas farmacológicas; dejar la función fuera de la conversación.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="fibromialgia-y-dolor-nociplástico" class="level2">
+<h2 class="anchored" data-anchor-id="fibromialgia-y-dolor-nociplástico">Fibromialgia y dolor nociplástico</h2>
+<section id="criterios-de-kosek-2021" class="level3">
+<h3 class="anchored" data-anchor-id="criterios-de-kosek-2021">Criterios de Kosek (2021)</h3>
+<p><strong>Dolor nociplástico posible</strong>, cuatro requisitos: (1) duración mayor de tres meses; (2) distribución regional, multifocal o generalizada; (3) dolor no explicado del todo por mecanismos nociceptivos ni neuropáticos (imágenes normales o incidentales, sin déficit motor ni signos inflamatorios proporcionales); (4) signos clínicos de hipersensibilidad regional (alodinia, hiperalgesia, dolor a la presión leve). <strong>Probable:</strong> se suma la hipersensibilidad referida por el paciente y al menos una comorbilidad típica (sueño no reparador, fatiga, niebla cognitiva, hipersensibilidad a luz, sonido u olores).</p>
+<p>La <strong>fatiga</strong> nociplástica (cansancio sin pérdida objetiva de fuerza) no es <strong>fatigabilidad</strong> (caída objetiva de la fuerza con la repetición: unión neuromuscular o miopatía) ni <strong>somnolencia diurna</strong> (apnea del sueño, sedantes).</p>
+<p>El espectro va de <strong>regional</strong> (hombro, antebrazo, glúteo o lumbar que no responde al tratamiento local) a <strong>multifocal</strong> (dos o tres regiones no contiguas) y <strong>generalizado</strong> (cuatro o más regiones con sueño no reparador, fatiga y niebla cognitiva: la fibromialgia). El mecanismo es el mismo; cambia la extensión.</p>
+</section>
+<section id="criterios-acr-2016-de-fibromialgia" class="level3">
+<h3 class="anchored" data-anchor-id="criterios-acr-2016-de-fibromialgia">Criterios ACR 2016 de fibromialgia</h3>
+<p>Diagnóstico <strong>clínico</strong>, con sensibilidad y especificidad cercanas al 80 y 90 % en atención primaria:</p>
+<ol type="1">
+<li>Dolor en al menos <strong>4 de 5 regiones</strong>: los cuatro cuadrantes (hombro, brazo y antebrazo de cada lado; cadera, glúteo, muslo y pierna de cada lado) y el eje axial (cuello, espalda alta, espalda baja). Mandíbula, tórax y abdomen no cuentan como región.</li>
+<li>Duración de al menos <strong>tres meses</strong>, con intensidad similar.</li>
+<li><strong>WPI ≥ 7 y SSS ≥ 5</strong>, o <strong>WPI 4–6 y SSS ≥ 9</strong>.</li>
+</ol>
+<table class="caption-top table">
+<caption>Índice de dolor generalizado (WPI) y escala de severidad de síntomas (SSS)</caption>
+<colgroup>
+<col style="width: 22%">
+<col style="width: 78%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Componente</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>WPI (0–19)</strong></td>
+<td>Cuántas de 19 áreas dolieron en la última semana</td>
+</tr>
+<tr class="even">
+<td><strong>SSS (0–12)</strong></td>
+<td>Fatiga, sueño no reparador y síntomas cognitivos, de 0 a 3 cada uno, más 1 punto por cada uno de cefalea, dolor o cólicos en el abdomen inferior y depresión en los últimos seis meses</td>
+</tr>
+</tbody>
+</table>
+<p>El cuestionario se aplica en menos de cinco minutos y puede autoaplicarse en la sala de espera.</p>
+<p><strong>Evaluación funcional mínima:</strong> <strong>30-CST</strong> (levantarse y sentarse en 30 s, silla de ≈ 43 cm, brazos cruzados; mujeres sanas 14–17 repeticiones, fibromialgia 10–12; mejorar dos repeticiones es significativo), velocidad de marcha en 4 m y fuerza de prensión. El FIQ-R cuantifica el impacto.</p>
+</section>
+<section id="conducta" class="level3">
+<h3 class="anchored" data-anchor-id="conducta">Conducta</h3>
+<ol type="1">
+<li><strong>Validar el dolor</strong>: es real, con sustrato neurobiológico; no es psicógeno ni inventado.</li>
+<li><strong>No insistir en intervenciones locales</strong>: más imágenes, más infiltraciones, AINE crónicos, opioides o modalidades pasivas como única intervención. En el dolor nociplástico los opioides pueden empeorar el cuadro.</li>
+<li><strong>Reformular la meta</strong>: mejorar la función y la calidad de vida, no eliminar el dolor.</li>
+<li><strong>Cuatro pilares</strong>: educación con modelo biopsicosocial, ejercicio aeróbico de inicio gradual y progresión muy lenta, higiene del sueño y abordaje psicosocial. Como opción farmacológica, antidepresivo (amitriptilina, duloxetina o ISRS), fuera de la indicación aprobada.</li>
+</ol>
+<p>Antes de aceptar el rótulo, además de las banderas rojas: <strong>déficit motor objetivo o atrofia</strong> (el dolor nociplástico no los produce), <strong>causas farmacológicas</strong> (estatinas y mialgias, diuréticos y calambres, fluoroquinolonas y tendinopatía, inhibidores de la aromatasa y dolor articular) e <strong>inicio reciente</strong> (el dolor nociplástico se desarrolla en meses o años).</p>
+</section>
+</section>
+<section id="dolor-complejo-y-remisión" class="level2">
+<h2 class="anchored" data-anchor-id="dolor-complejo-y-remisión">Dolor complejo y remisión</h2>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>A clínica del dolor o fisiatría:</strong> dolor neuropático refractario a gabapentinoide más antidepresivo dual optimizados durante 8–12 semanas; <strong>síndrome doloroso regional complejo</strong> (dolor desproporcionado, cambios autonómicos de coloración, temperatura y sudoración, trastorno motor, alodinia; criterios de Budapest); dolor central postlesional (ACV, lesión medular, esclerosis múltiple) con respuesta parcial o nula; dolor crónico no oncológico que requiera opioides potentes a largo plazo.</p>
+<p><strong>Fibromialgia o dolor nociplástico regional:</strong> duda diagnóstica o banderas no resueltas; falla del manejo conservador adecuado tras 4–6 meses con paciente adherente; componente psiquiátrico significativo; paciente que no acepta la reformulación y sigue pidiendo estudios o procedimientos.</p>
+<p>Mientras se concreta la remisión se inician medidas de soporte: analgesia básica, prevención de complicaciones, educación al paciente y la familia.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="lo-mínimo-en-la-consulta-de-quince-minutos" class="level2">
+<h2 class="anchored" data-anchor-id="lo-mínimo-en-la-consulta-de-quince-minutos">Lo mínimo en la consulta de quince minutos</h2>
+<p><strong>Escenario:</strong> dolor de meses, imágenes normales y varios tratamientos fallidos.</p>
+<p><strong>Tres preguntas ordenan el examen:</strong></p>
+<ol type="1">
+<li><strong>¿Qué mecanismo predomina?</strong> Narrativa, distribución y calidad. Si las imágenes y los tratamientos locales no modificaron el cuadro, la sospecha vira a nociplástico.</li>
+<li><strong>¿Qué tan intenso es y cuánto interfiere?</strong> Una sola escala (EVA o NRS), dolor en reposo y en movimiento, interferencia en sueño, marcha y actividades básicas.</li>
+<li><strong>¿Hay banderas rojas?</strong> Una sola positiva exige completar el estudio.</li>
+</ol>
+<p><strong>Recorrido (diez minutos; los cinco restantes para explicar, prescribir y registrar):</strong> anamnesis dirigida (3 min) · EVA o NRS y cuatro preguntas de interferencia: sueño, trabajo, salir de casa, ejercicio (1) · DN4 si el dolor es atípico (1) · examen físico regional con examen neurológico segmentario (3) · tres preguntas de hipersensibilidad multisensorial, sueño, fatiga y niebla cognitiva (1) · decisión de imágenes y conducta con las tablas de imágenes y de doctrina por territorio (1).</p>
+</section>
+<section id="caso-clínico" class="level2">
+<h2 class="anchored" data-anchor-id="caso-clínico">Caso clínico</h2>
+<div id="c04-e01" class="ejercicio">
+<p>Hombre de 42 años, mecánico, con dolor lumbar de cinco años que inició tras un esfuerzo. Resonancia con protrusión L4–L5 sin compromiso radicular. Ha recibido ocho infiltraciones facetarias, dos epidurales, dos ciclos de fisioterapia con TENS, ultrasonido y masaje, AINE intermitentes durante años, tramadol los últimos seis meses y, hace poco, una indicación de oxicodona. El dolor sigue en 7–8/10. Refiere sueño no reparador desde hace dos años, fatiga al despertar, dificultad para concentrarse y molestia con el ruido fuerte y la luz del taller. Examen: dolor difuso a la palpación leve paravertebral y en glúteo, sin déficit motor, Lasègue negativo, reflejos simétricos, sin banderas rojas.</p>
+<p>¿Qué afirmaciones son correctas?</p>
+<div class="opciones">
+<ul class="task-list">
+<li><label><input type="checkbox" checked="">El mecanismo predominante es nociplástico regional.</label></li>
+<li><label><input type="checkbox">Antes de decidir conviene repetir la resonancia, porque la última tiene años.</label></li>
+<li><label><input type="checkbox" checked="">El plan incluye retirar progresivamente la oxicodona y el tramadol, y suspender el AINE crónico.</label></li>
+<li><label><input type="checkbox">La oxicodona está justificada porque el tramadol no controló un dolor de 7–8/10.</label></li>
+<li><label><input type="checkbox" checked="">El plan incluye ejercicio aeróbico gradual, educación estructurada, higiene del sueño y terapia cognitivo-conductual.</label></li>
+</ul>
+</div>
+<div class="respuesta-modelo">
+<p>La discordancia entre la intensidad reportada y el examen, el fallo de años de intervenciones locales y la presencia de sueño no reparador, fatiga e hipersensibilidad multisensorial indican que el mecanismo predominante <strong>ya no es nociceptivo regional sino nociplástico regional</strong>. Plan del libro: reformular el diagnóstico con el paciente y validar el dolor como real, sin decirle que «no tiene nada»; suspender progresivamente oxicodona y tramadol y retirar el AINE crónico; iniciar ejercicio aeróbico gradual y educación estructurada; amitriptilina 10 mg en la noche con titulación; higiene del sueño; psicología clínica para terapia cognitivo-conductual; <strong>no más imágenes ni infiltraciones</strong>; control a las 6–8 semanas con énfasis en la función. En dolor crónico no oncológico los opioides no se inician, y en el nociplástico pueden empeorar el cuadro.</p>
+</div>
+</div>
+</section>
+<section id="preguntas-de-práctica" class="level2">
+<h2 class="anchored" data-anchor-id="preguntas-de-práctica">Preguntas de práctica</h2>
+<p>Estas preguntas no cuentan para la nota. Cuando las domine, pase a la <a href="../capitulos/cap04-evaluacion.html">evaluación del capítulo</a>.</p>
+<div class="quiz" data-quiz="cap04"><script type="application/json">{"capitulo":"4","preguntas":[{"enunciado":"Una paciente refiere dolor quemante en el dorso del pie, con «corrientazos», que sigue el territorio de un nervio. En el examen, la zona está adormecida y a la vez le duele al roce. ¿Qué mecanismo predomina?","explicacion":"Distribución en el territorio de un nervio, calidad urente y eléctrica, y la coexistencia de hipoestesia con alodinia en el mismo territorio son la firma del dolor neuropático.","fuente":"Cap. 4, «Mecanismos del dolor»","id":"c04-q01","opciones":[{"correcta":true,"texto":"Neuropático"},{"explicacion":"El dolor nociceptivo se localiza en el sitio del estímulo y no se acompaña de déficit sensitivo ni de alodinia en un territorio nervioso.","texto":"Nociceptivo"},{"explicacion":"El nociplástico es regional, multifocal o generalizado, mal localizado, y no sigue el territorio de un nervio.","texto":"Nociplástico"},{"explicacion":"El capítulo no usa esa categoría; los tres mecanismos de la IASP son nociceptivo, neuropático y nociplástico.","texto":"Psicógeno"}],"tipo":"unica"},{"enunciado":"Un paciente llega a urgencias con dolor 8/10 por un esguince. ¿A cuánto debe bajar, como mínimo, para considerar que la analgesia fue efectiva?","explicacion":"En dolor agudo el cambio mínimo importante es relativo: una reducción del 30 % es clínicamente significativa y una del 50 %, sustancial. Desde 8/10, eso exige llegar al menos a 5–6/10.","fuente":"Cap. 4, «Evaluación y medición»","id":"c04-q02","opciones":[{"correcta":true,"texto":"A 5–6/10"},{"explicacion":"Bajar un punto no alcanza la reducción del 30 % que se considera clínicamente significativa.","texto":"A 7/10"},{"explicacion":"La eliminación completa no es el criterio de efectividad; se usa una reducción relativa.","texto":"A 0/10"},{"explicacion":"Esa sería una mejoría mayor que la sustancial (50 %), no el umbral mínimo.","texto":"A 2/10"}],"tipo":"unica"},{"enunciado":"La hidrocodona es un opioide débil, equivalente a la codeína en la conversión a dosis de morfina oral diaria.","explicacion":"La hidrocodona tiene factor 1: es equipotente con la morfina oral. Tratarla como a la codeína (factor 0,15) es un error de conversión que puede terminar en sobredosis.","fuente":"Cap. 4, «Lo que el médico general debe saber de los opioides en dolor oncológico»","id":"c04-q03","respuesta":"falso","tipo":"vf"},{"enunciado":"Una mujer de 40 años con fibromialgia que cumple criterios ACR 2016 pide un analgésico. Según la doctrina por territorio, ¿qué fármaco tiene respaldo?","explicacion":"En el dolor generalizado o nociplástico (guía NICE de dolor crónico primario) el fármaco con respaldo es un antidepresivo (amitriptilina, duloxetina o un ISRS), fuera de la indicación aprobada, junto con educación, ejercicio aeróbico gradual, higiene del sueño y terapia psicosocial.","fuente":"Cap. 4, «Doctrina analgésica»","id":"c04-q04","opciones":[{"correcta":true,"texto":"Amitriptilina"},{"explicacion":"En el territorio generalizado tipo fibromialgia los AINE no se recomiendan.","texto":"Naproxeno de forma continua"},{"explicacion":"Los gabapentinoides no están recomendados en el patrón fibromialgia según NICE.","texto":"Pregabalina"},{"explicacion":"Los opioides no se inician en dolor crónico no oncológico, y en el nociplástico pueden empeorar el cuadro.","texto":"Tramadol"}],"tipo":"unica"},{"enunciado":"Una paciente tiene dolor en cuatro de las cinco regiones desde hace seis meses, WPI de 5 y SSS de 7. ¿Cumple los criterios ACR 2016 de fibromialgia?","explicacion":"Los criterios ACR 2016 piden WPI ≥ 7 con SSS ≥ 5, o WPI 4–6 con SSS ≥ 9, además de dolor en al menos cuatro de cinco regiones durante tres meses o más.","fuente":"Cap. 4, «Fibromialgia: criterios ACR 2016»","id":"c04-q05","opciones":[{"correcta":true,"texto":"No, porque con un WPI de 4–6 se necesita un SSS de 9 o más"},{"explicacion":"La distribución y la duración son necesarias, pero también deben cumplirse los puntajes WPI y SSS.","texto":"Sí, porque tiene dolor en cuatro regiones durante más de tres meses"},{"explicacion":"SSS ≥ 5 basta solo cuando el WPI es de 7 o más.","texto":"Sí, porque el SSS es mayor de 5"},{"explicacion":"Basta con cuatro de las cinco regiones.","texto":"No, porque exige dolor en las cinco regiones"}],"tipo":"unica"},{"enunciado":"Una mujer de 58 años en tratamiento con un inhibidor de la aromatasa por cáncer de mama consulta por dolor articular generalizado de dos meses. El examen no muestra déficit. ¿Qué conducta corresponde antes de rotularla como dolor nociplástico?","explicacion":"Antes de aceptar el rótulo nociplástico se descartan las causas farmacológicas (aquí, inhibidores de la aromatasa y dolor articular generalizado) y se tiene en cuenta el inicio reciente: el dolor nociplástico se desarrolla en meses o años, y un dolor subagudo merece más estudio. Además, el antecedente de cáncer es una bandera roja.","fuente":"Cap. 4, «Banderas rojas antes de aceptar el rótulo nociplástico»","id":"c04-q06","opciones":[{"correcta":true,"texto":"Considerar la causa farmacológica y completar el estudio, porque el cuadro es reciente"},{"explicacion":"El inicio reciente y un fármaco que produce dolor articular obligan a descartar otras causas antes del rótulo.","texto":"Diagnosticar fibromialgia e iniciar amitriptilina"},{"explicacion":"No resuelve la pregunta diagnóstica y prolonga un tratamiento local.","texto":"Formular un AINE crónico y controlar en seis meses"},{"explicacion":"La imagen indiscriminada no está indicada; la pista está en la anamnesis farmacológica.","texto":"Pedir resonancia de todas las articulaciones dolorosas"}],"tipo":"unica"}],"titulo":"Dolor"}</script><noscript>Este cuestionario necesita JavaScript.</noscript></div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>(function(){var o=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement("script");s.src=(o?o.content:"./")+"assets/curso.js";document.body.appendChild(s);})();</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../capitulos/cap03-evaluacion.html" class="pagination-link" aria-label="Evaluación · capítulo 3">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Evaluación · capítulo 3</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../capitulos/cap04-evaluacion.html" class="pagination-link" aria-label="Evaluación · capítulo 4">
+        <span class="nav-page-text">Evaluación · capítulo 4</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Basado en el <em>Manual de Rehabilitación para el Médico General</em> (Ortiz Corredor F, Hernández Arévalo A, eds.; en proceso de publicación)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Departamento de Medicina Física y Rehabilitación · Universidad Nacional de Colombia</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
