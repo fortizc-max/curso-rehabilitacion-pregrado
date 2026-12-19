@@ -443,6 +443,13 @@
      Los capítulos de CFG.consulta están siempre abiertos y su evaluación no
      cierra nada.
   ------------------------------------------------------------------ */
+  const MINIMA_CURSO = 3.5;
+  const fmtNota = (x) => x.toFixed(1).replace(".", ",");
+  if (/[?&]docente\b/.test(location.search)) {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", entrarComoDocente);
+    else entrarComoDocente();
+  }
+
   async function aplicarCandados() {
     const id = await identidad();
     const docentes = (CFG.docentes || []).map((c) => c.toLowerCase());
@@ -466,8 +473,17 @@
     [...main.children].forEach((n) => { if (!n.matches("header, #title-block-header")) n.hidden = true; });
     const toc = $("#quarto-margin-sidebar"); if (toc) toc.hidden = true;
     main.appendChild(el("div", { class: "eval-candado" },
-      "<p><strong>Esta página se abre al entregar la evaluación anterior.</strong></p>" +
-      "<p><a class='btn btn-primary' href='" + evalPendiente.getAttribute("href") + "'>Ir a: " + evalPendiente.textContent.trim() + "</a></p>"));
+      "<p><strong>Esta página se abre al aprobar la evaluación anterior (nota mínima " + fmtNota(MINIMA_CURSO) + " / 5).</strong></p>" +
+      "<p><a class='btn btn-primary' href='" + evalPendiente.getAttribute("href") + "'>Ir a: " + evalPendiente.textContent.trim() + "</a></p>" +
+      "<p class='acceso-docente'><a href='#' id='acceso-docente'>Acceso docente</a></p>"));
+    const acc = $("#acceso-docente", main);
+    if (acc) acc.addEventListener("click", (e) => { e.preventDefault(); entrarComoDocente(); });
+  }
+
+  async function entrarComoDocente() {
+    LS.set("id", null); identidadPromesa = null;
+    await pedirIdentidad();
+    location.replace(location.pathname);
   }
 
   /* ---------------- Ejercicios de respuesta abierta ----------------
