@@ -53,7 +53,7 @@ Una respuesta afirmativa justifica profundizar con los instrumentos de este cap�
 |---|---|
 | **A. Aplicar** (lo ejecuta el estudiante) | Pregunta única de tamizaje funcional; WG-SS; WHODAS 2.0-12; índice de Barthel; Lawton-Brody; Katz; velocidad de marcha en 4 m; TUG; levantarse-sentarse cinco veces; equilibrio en 4 etapas; fuerza de prensión; SPPB; Mini-Cog; 4AT; escala MRC; escala numérica del dolor; escala de coma de Glasgow; DN4; STarT Back; SARC-F; FRAIL; PRISMA-7; mRS; GMFCS |
 | **B. Interpretar** (lo aplica otro; el resultado cambia la conducta) | Ashworth modificada; 6MWT; fenotipo de Fried; algoritmo EWGSOP2; índice de Rockwood; NIHSS; ISNCSCI/AIS en su versión gruesa; clasificación de Padua; Seddon-Sunderland; MoCA; escala de Borg; prueba de los nueve agujeros; DASH y QuickDASH |
-| **C. Reconocer** (lo identifica en un informe) | Fugl-Meyer; ALSFRS-R; MDS-UPDRS; Hoehn-Yahr; EDSS; GOAT; Rancho Los Amigos; Brunnstrom; MACS, CFCS y EDACS; WeeFIM y PEDI; MMSE; Tinetti; Berg; FES-I; CAM; cuestionario de Boston; hoja de trabajo completa del ISNCSCI; Tardieu; HINE; movimientos generales de Prechtl |
+| **C. Reconocer** (lo identifica en un informe) | Fugl-Meyer; ALSFRS-R; MDS-UPDRS; Hoehn-Yahr; EDSS; GOAT; Rancho Los Amigos; Brunnstrom; MACS, CFCS y EDACS; WeeFIM y PEDI; MMSE; Tinetti; Berg; FES-I; FAC; CAM; cuestionario de Boston; hoja de trabajo completa del ISNCSCI; Tardieu; HINE; movimientos generales de Prechtl |
 
 : Lo que se espera del estudiante con cada instrumento del manual {tbl-colwidths="[25,75]"}
 
@@ -228,7 +228,7 @@ Mujer de 72 años que consulta por dolor lumbar crónico y control de hipertensi
 :::
 
 ::: {.respuesta-modelo}
-Lo que la paciente refiere que hace o dejó de hacer es **desempeño**; lo que demuestra en la consulta, **capacidad**. Una velocidad de 0,7 m/s está por debajo de 0,8 m/s y un TUG de 17 s supera los 15 s. Conclusión: **fragilidad temprana con limitación de la participación**. Un Barthel de 100 no descarta discapacidad, porque mide ABVD y no participación; el corte del TUG para silla de ruedas es > 30 s. Plan: programa de ejercicio supervisado (entrenamiento de fuerza progresivo), WHODAS 2.0-12 en la próxima visita, revisión de la polifarmacia (capítulo 10) y conversación con la hija sobre la red de apoyo. Tiempo total: doce minutos.
+Lo que la paciente refiere que hace o dejó de hacer es **desempeño**; lo que demuestra en la consulta, **capacidad**. Una velocidad de 0,7 m/s está por debajo de 0,8 m/s y un TUG de 17 s supera los 15 s. Conclusión: **fragilidad temprana con limitación de la participación**. Un Barthel de 100 no descarta discapacidad, porque mide ABVD y no participación; el corte del TUG para silla de ruedas es > 30 s. Plan: valoración geriátrica integral y evaluación multifactorial del riesgo de caídas, programa de ejercicio supervisado (entrenamiento de fuerza progresivo), WHODAS 2.0-12 en la próxima visita, revisión de la polifarmacia (capítulo 10) y conversación con la hija sobre la red de apoyo. Tiempo total: doce minutos.
 :::
 :::
 

@@ -33,7 +33,7 @@ El desacondicionamiento por hospitalización es el daño que produce el hospital
 
 El desacondicionamiento asociado a hospitalización (HAD) es un deterioro multisistémico de la función fisiológica resultante de la inmovilidad prolongada. Es más frecuente en pacientes frágiles, pero aplica a cualquier adulto; lo que cambia con la edad y la reserva previa es cuánto se recupera después (capítulo 10).
 
-**Magnitud:** cerca del **30 %** de los mayores de 70 años hospitalizados por enfermedad aguda egresan con una discapacidad nueva en al menos una actividad básica; el riesgo de discapacidad nueva es **61 veces** mayor que en los no hospitalizados; el adulto mayor pasa el **83 %** del tiempo en cama.
+**Magnitud:** el **35 %** de los mayores de 70 años hospitalizados por enfermedad aguda egresan con una discapacidad nueva en al menos una actividad básica; el riesgo de discapacidad nueva es **61 veces** mayor que en los no hospitalizados; el adulto mayor pasa el **83 %** del tiempo en cama.
 
 **La cascada de las primeras 48 horas:** pérdida de masa magra de 0,5–1 % por día en la primera semana, con caída aún más veloz de la fuerza; hipotensión ortostática; atelectasias y neumonía hipostática; balance nitrogenado negativo y resistencia a la insulina; úlceras por presión; y trastornos cognitivos que van de la desorientación al delirium.
 

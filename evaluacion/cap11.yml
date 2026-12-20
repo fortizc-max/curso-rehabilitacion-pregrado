@@ -23,8 +23,8 @@ preguntas:
         correcta: true
       - texto: Alrededor del 50 %, repartido por igual con la silla
         explicacion: La cifra del libro es mucho mayor.
-      - texto: 30 %
-        explicacion: El 30 % corresponde a los que egresan con discapacidad nueva.
+      - texto: 35 %
+        explicacion: El 35 % corresponde a los que egresan con discapacidad nueva.
       - texto: 12 %
         explicacion: El 12 % es el tiempo en silla.
     explicacion: >

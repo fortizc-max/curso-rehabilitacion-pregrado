@@ -125,7 +125,7 @@ Karvonen individualiza el objetivo y es preferible cuando se dispone de la FC de
 | Aeróbico | 3–5 días/sem | Moderada (64–76 % FCmáx) o vigorosa (77–95 %) | 30–60 min moderado; 20–60 vigoroso | Caminata, bicicleta, natación | Primero el tiempo, después la intensidad |
 | Fuerza | 2–3 días/sem por grupo | 60–80 % de 1-RM; 8–12 repeticiones | 1–3 series, 8–10 ejercicios | Grupos mayores; máquinas, bandas, peso corporal | Primero repeticiones, después carga |
 | Equilibrio | 2–3 días/sem | Reducir base de sustentación y apoyo visual | 10–15 min | Tai Chi, Otago | Aumentar la dificultad, no la duración |
-| Flexibilidad | Diaria o casi diaria | Hasta tensión, nunca dolor | 15–30 s por grupo, 2–4 repeticiones | Estiramiento estático | Aumentar el tiempo de sostén |
+| Flexibilidad | 2–3 días/sem; idealmente diaria | Hasta tensión, nunca dolor | 10–30 s (30–60 s en adultos mayores), 2–4 repeticiones | Estiramiento estático | Aumentar el tiempo de sostén |
 
 : Esquema FITT-VP para el adulto sano {tbl-colwidths="[13,15,22,17,18,15]"}
 

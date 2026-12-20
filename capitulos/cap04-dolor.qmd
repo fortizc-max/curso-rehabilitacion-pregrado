@@ -113,7 +113,7 @@ Otras herramientas:
 
 - **McGill** (versión corta, 15 ítems) si se sospecha un componente emocional importante.
 - **DN4** ante dolor de carácter atípico: 10 ítems en 4 preguntas (descripción del dolor, parestesias, déficit sensitivo y alodinia); un puntaje **≥ 4/10** sugiere componente neuropático. Alternativas: painDETECT e *ID Pain*.
-- **Escala de caras de Wong-Baker** en niños mayores de 7 años y en el adulto mayor con dificultad para usar la EVA o la NRS.
+- **Escala de caras de Wong-Baker** en niños desde los 3 años y en el adulto mayor con dificultad para usar la EVA o la NRS.
 - **PAINAD** en deterioro cognitivo avanzado.
 
 **Imágenes.** Con una bandera roja, imagen dirigida inmediata, sin diferir. En el dolor agudo de menos de 4–6 semanas sin banderas, y en el dolor crónico inespecífico sin focalidad, no se pide imagen de rutina. Ante la sospecha de mecanismo nociplástico, **no más imagen**. Una imagen previa con hallazgos no proporcionales no se repite salvo que cambie el cuadro clínico.
@@ -255,7 +255,7 @@ Hombre de 42 años, mecánico, con dolor lumbar de cinco años que inició tras 
 :::
 
 ::: {.respuesta-modelo}
-La discordancia entre la intensidad reportada y el examen, el fallo de años de intervenciones locales y la presencia de sueño no reparador, fatiga e hipersensibilidad multisensorial indican que el mecanismo predominante **ya no es nociceptivo regional sino nociplástico regional**. Plan del libro: reformular el diagnóstico con el paciente y validar el dolor como real, sin decirle que «no tiene nada»; suspender progresivamente oxicodona y tramadol y retirar el AINE crónico; iniciar ejercicio aeróbico gradual y educación estructurada; amitriptilina 10 mg en la noche con titulación; higiene del sueño; psicología clínica para terapia cognitivo-conductual; **no más imágenes ni infiltraciones**; control a las 6–8 semanas con énfasis en la función. En dolor crónico no oncológico los opioides no se inician, y en el nociplástico pueden empeorar el cuadro.
+La discordancia entre la intensidad reportada y el examen, el fallo de años de intervenciones locales y la presencia de sueño no reparador, fatiga e hipersensibilidad multisensorial indican que el mecanismo predominante **ya no es nociceptivo regional sino nociplástico regional**. Plan del libro: reformular el diagnóstico con el paciente y validar el dolor como real, sin decirle que «no tiene nada»; suspender progresivamente oxicodona y tramadol y retirar el AINE crónico; iniciar ejercicio aeróbico gradual y educación estructurada; considerar amitriptilina 10 mg en la noche con titulación por el predominio nociplástico; higiene del sueño; psicología clínica para terapia cognitivo-conductual; **no más imágenes ni infiltraciones**; control a las 6–8 semanas con énfasis en la función. En dolor crónico no oncológico los opioides no se inician, y en el nociplástico pueden empeorar el cuadro.
 :::
 :::
 

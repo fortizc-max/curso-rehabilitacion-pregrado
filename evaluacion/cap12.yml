@@ -401,7 +401,7 @@ preguntas:
     enunciado: >
       ¿Cómo se calcula el ancho del asiento de una silla estándar?
     opciones:
-      - texto: Ancho de cadera sentado más 2 cm
+      - texto: Ancho de cadera sentado más 2–3 cm a cada lado
         correcta: true
       - texto: Ancho de hombros
         explicacion: La referencia es la cadera sentado.

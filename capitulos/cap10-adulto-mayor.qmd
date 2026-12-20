@@ -116,7 +116,7 @@ La **acumulación de déficits de Rockwood** es multidimensional y útil para es
 
 ### Tamizaje breve: FRAIL y PRISMA-7
 
-**FRAIL** pregunta por fatiga, resistencia (subir un piso sin pausas), deambulación (100 m sin pausas), enfermedades (cinco o más) y pérdida de peso (> 5 % en seis meses). Dos respuestas afirmativas indican prefragilidad; tres o más, fragilidad. Frente al fenotipo de Fried tiene sensibilidad del 100 % y especificidad del 58 %: descarta con confianza y, si es positivo, se confirma con Fried.
+**FRAIL** pregunta por fatiga, resistencia (subir un piso sin pausas), deambulación (100 m sin pausas), enfermedades (cinco o más) y pérdida de peso (> 5 % en seis meses). Una o dos respuestas afirmativas indican prefragilidad; tres o más, fragilidad; ninguna, robustez. Frente al fenotipo de Fried tiene sensibilidad del 100 % y especificidad del 58 %: descarta con confianza y, si es positivo, se confirma con Fried.
 
 **PRISMA-7**, para urgencias o consulta breve: más de 85 años; sexo masculino; problema de salud que impide la actividad habitual; necesita ayuda regular; problema de salud que obliga a permanecer en casa; no cuenta con alguien cercano en caso de necesidad (el «no» suma); usa bastón, caminador o silla de ruedas. **Tres o más** positivas sugieren fragilidad. Predice el ingreso a UCI y la mortalidad a 28 días en urgencias.
 

@@ -106,6 +106,7 @@ Domina el **hipertono flexor**, y el examen se centra en la postura, el tono y l
 | Prensión palmar | Estímulo en el borde cubital de la mano → cierre de la mano | RN–6 m |
 | Prensión plantar | Presión bajo las cabezas de los metatarsianos → flexión de los artejos | RN–9/12 m |
 | Tónico cervical asimétrico | Supino, cabeza a un lado → extensión de las extremidades del lado facial («espadachín») | RN–4/6 m |
+| Moro | Semirreclinado, se deja caer súbitamente → abducción, extensión y rotación externa de los brazos, con apertura de los dedos | RN–3 m |
 
 : Reflejos primitivos {tbl-colwidths="[24,56,20]"}
 
@@ -138,7 +139,6 @@ Los reflejos primitivos se integran y surgen las **respuestas adaptativas**, que
 | Reacción o respuesta | Descripción y maniobra | Cronología |
 |---|---|---|
 | Enderezamiento (laberíntico, óptico) | Alinea la cabeza con el cuerpo en el espacio | Desde 1–2 m en prono; perdura |
-| Moro | Semirreclinado, se deja caer súbitamente → abducción, extensión y rotación externa de los brazos, con apertura de los dedos | RN–3 m |
 | Landau | En prono, sostenido por el tórax → extensión de cabeza, tronco y miembros inferiores | Desde el nacimiento; perdura |
 | Protectora (paracaídas) | En prono, al dejarlo caer al frente → extensión de los brazos con apertura de los dedos | Desde 6 m; perdura |
 
@@ -179,7 +179,7 @@ La marcha es **inmadura hasta cerca de los 4 años**. Son variantes **benignas**
 **Coeficiente de desarrollo (CD)** = edad neurológica / edad cronológica (corregida) × 100. Mayor de 85 %: normal; 65–85 %: compromiso leve; 50–65 %: moderado; menor de 50 %: severo.
 
 ::: {.callout-important appearance="simple"}
-**Signos de alarma (remitir para valoración especializada):** estado general alterado (llanto excesivo, letargia); hipotonía o hipertonía marcadas o asimetrías; persistencia de reflejos primitivos más allá de su edad (por ejemplo, Moro persistente); no seguimiento visual; respuesta auditiva ausente o ausencia de balbuceo o de palabras según la edad; perímetro cefálico detenido o acelerado; disociación motora (buen control de tronco con miembros inferiores rígidos); **regresión** de hitos.
+**Signos de alarma (remitir para valoración especializada):** estado general alterado (llanto excesivo, letargia); hipotonía o hipertonía marcadas o asimetrías; manos empuñadas con pulgar incluido después de los 3–4 meses; persistencia de reflejos primitivos más allá de su edad (por ejemplo, Moro persistente); no seguimiento visual; respuesta auditiva ausente o ausencia de balbuceo o de palabras según la edad; perímetro cefálico detenido o acelerado; disociación motora (buen control de tronco con miembros inferiores rígidos); **regresión** de hitos.
 :::
 
 ## Lenguaje y alimentación
@@ -257,13 +257,13 @@ Los programas con mejor evidencia comparten principios: **participación de la f
 **Educación:** decir a la familia qué se espera en los próximos tres meses y con qué señal debe volver antes.
 
 ::: {.callout-important appearance="simple"}
-**Remisión:** regresión de hitos; ausencia de sonrisa social a los 3 meses; no sedestación a los 9; no marcha a los 18; ausencia de palabras a los 18 meses o de frases a los 24; asimetría persistente; tamizaje auditivo o visual alterado. Ante la duda razonable se remite sin esperar al siguiente control.
+**Remisión:** regresión de hitos; ausencia de sonrisa social a los 3 meses; no sedestación a los 9; no marcha a los 18; ausencia de palabras a los 16 meses o de frases a los 24; asimetría persistente; tamizaje auditivo o visual alterado. Ante la duda razonable se remite sin esperar al siguiente control.
 :::
 
 ## Caso clínico
 
 ::: {.ejercicio #c13-e01}
-Lactante de 8 meses, nacido a las 32 semanas, traído a control. No sostiene sedente, mantiene las manos empuñadas con el pulgar incluido, tiene preferencia por el lado derecho y persiste un esbozo de reflejo de Moro.
+Lactante de 8 meses, nacido a las 32 semanas, traído a control. No tiene sostén de tronco, mantiene las manos empuñadas con el pulgar incluido, tiene preferencia por el lado derecho y persiste un esbozo de reflejo de Moro.
 
 ¿Qué afirmaciones son correctas?
 
